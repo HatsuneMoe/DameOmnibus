@@ -197,3 +197,8 @@
 #citationReturn { display: inline-flex; align-items: center; min-height: 44px; color: var(--green); }
 .volume:has(#citationBar:not([hidden])) #content [tabindex] { scroll-margin-top: 3.5rem; }
 .library.loading :is(.catalog-head, #directory, #results, #status) { display: none; }
+
+a.speaker { text-decoration-thickness: 1px; text-decoration-style: dotted; text-underline-offset: .25em; }
+a.speaker:hover { text-decoration-style: solid; }
+#openPerson { display: inline-block; margin: .7rem 0 0; font-size: .88rem; }
+#openPerson[hidden] { display: none; }

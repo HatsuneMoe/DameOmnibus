@@ -36,3 +36,8 @@ header nav [aria-current="page"] { text-decoration: underline; text-underline-of
 .chapter-evidence { margin: 1.6rem 0; padding-inline-start: 1rem; border-inline-start: 2px solid var(--rule); }
 .chapter-evidence h3 { font: 600 1.2rem/1.5 var(--serif); }
 .chapter-evidence a { font-size: .875rem; }
+
+.chapter-people { display: flex; align-items: baseline; flex-wrap: wrap; gap: .1rem .9rem; margin: .4rem 0 1rem; }
+.chapter-people span { color: var(--sub); font-size: .78rem; }
+.chapter-people a { font-size: .87rem; color: var(--ink); }
+@media(max-width:760px) { .chapter-people a { padding-block: .3rem; } }

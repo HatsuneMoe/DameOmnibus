@@ -84,3 +84,10 @@ header nav [aria-current="page"] { text-decoration: underline; text-underline-of
 .chapter-shelf a:first-child:hover { text-decoration: underline; }
 .chapter-shelf small { display: inline-block; min-width: 4em; color: #675b45; font-weight: normal; }
 .chapter-shelf .source { flex: none; font-size: .875rem; }
+
+.cast-all { display: inline-block; font-weight: 600; font-size: .87rem; padding-block: .4rem; }
+
+.side .case-people { display: flex; gap: .1rem .8rem; flex-wrap: wrap; align-items: baseline; margin: .75rem 0; }
+.case-people small { color: var(--sub); width: 100%; }
+.side .case-people a { display: inline-flex; align-items: center; font-size: .86rem; min-height: 32px; }
+@media(max-width:650px) { .side .case-people a { min-height: 44px; } }

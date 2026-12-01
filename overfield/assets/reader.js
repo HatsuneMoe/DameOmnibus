@@ -1,6 +1,7 @@
 'use strict';
 
 const paths = JSON.parse(document.getElementById('source-data').textContent);
+const castIndex = JSON.parse(document.getElementById('character-index').textContent);
 const scenePlates = JSON.parse(document.getElementById('plate-data').textContent);
 const el = id => document.getElementById(id);
 const file = el('file');
@@ -86,7 +87,7 @@ function parse(key, text) {
 }
 function citationOrigin(params) {
   const id = params.get('from');
-  return /^(note|story)-[a-f0-9]{12}(?:-2)?$/.test(id) ? id : null;
+  return /^(?:(?:note|story)-[a-f0-9]{12}(?:-2)?|cast-[a-z0-9]+(?:-[a-z0-9]+-[1-9]\d*)?-[a-f0-9]{12})$/.test(id) ? id : null;
 }
 function withOrigin(hash) {
   const origin = citationOrigin(new URLSearchParams(location.hash.slice(1)));
@@ -215,7 +216,13 @@ function showContent(requestedArt) {
       const [,speaker,words] = speech;
       if (speaker !== lastSpeaker || !group) {
         group = make('div','speech');
-        const tag = make('span','speaker');
+        const person = castIndex.scenes[activeFile]?.[s.title]?.[speaker]
+          || castIndex.books[activeFile]?.[speaker] || castIndex.voices[speaker];
+        const tag = make(person ? 'a' : 'span', 'speaker');
+        if (person) {
+          tag.href = 'characters/' + person + '.html';
+          tag.setAttribute('aria-label', '查看' + speaker + '的人物条目');
+        }
         tag.dataset.tone = String([...speaker].reduce((sum,c) => sum+c.codePointAt(0),0)%3);
         withHighlight(tag,speaker);
         const block = make('div','spoken');
@@ -241,6 +248,13 @@ function showContent(requestedArt) {
   body.replaceChildren(frag);
   body.classList.toggle('archive-text',!s.dialogue);
   const visibleTitle = s.dialogue ? ([...names].slice(0,4).join(' · ') || '场景记录') : s.title;
+  const person = activeFile === '角色档案' && castIndex.profiles[s.title];
+  const dossierLink = el('openPerson');
+  dossierLink.hidden = !person;
+  if (person) {
+    dossierLink.href = 'characters/' + person + '.html';
+    dossierLink.textContent = '查看' + s.title + '的人物关系 ›';
+  }
   el('passageTitle').replaceChildren();
   withHighlight(el('passageTitle'),visibleTitle);
   el('sectionTitle').replaceChildren();
@@ -288,6 +302,12 @@ function updateCitation(params, kind) {
   const back = el('citationReturn');
   back.hidden = !origin;
   if (origin) {
+    if (origin.startsWith('cast-')) {
+      const page = origin.slice(5, origin.lastIndexOf('-'));
+      back.href = 'characters/' + page + '.html#' + origin;
+      back.textContent = '返回人物出处';
+      return;
+    }
     const story = origin.startsWith('story-');
     back.href = (story ? 'story.html#' : 'index.html#') + origin;
     back.textContent = story ? '返回剧情导览' : '返回手记出处';
