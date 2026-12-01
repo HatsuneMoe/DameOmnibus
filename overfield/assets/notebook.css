@@ -73,3 +73,14 @@
   .cover .cover-art { min-height: clamp(265px, 27vw, 385px); }
   .cover .cover-art img { position: absolute; inset: 0; max-height: none; }
 }
+
+header nav [aria-current="page"] { text-decoration: underline; text-underline-offset: .4em; }
+.shelf-heading { margin: 1.25rem 0 .25rem; font: 600 1.05rem/1.5 var(--serif); }
+.shelf-heading:first-child { margin-top: 0; }
+.chapter-shelf { list-style: none; margin: 0; padding: 0; }
+.chapter-shelf li { display: flex; align-items: baseline; gap: 1rem; border-bottom: 1px solid var(--rule); }
+.chapter-shelf a { padding-block: .55rem; }
+.chapter-shelf a:first-child { flex: 1; text-decoration: none; font-family: var(--serif); font-weight: 600; }
+.chapter-shelf a:first-child:hover { text-decoration: underline; }
+.chapter-shelf small { display: inline-block; min-width: 4em; color: #675b45; font-weight: normal; }
+.chapter-shelf .source { flex: none; font-size: .875rem; }

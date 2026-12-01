@@ -11,7 +11,8 @@ let frame = 0;
 function updateTopic() {
   frame = 0;
   if (!mobile.matches) return;
-  const boundary = menu.querySelector('summary').offsetHeight + 30;
+  // A section link leaves room for the sticky menu and the section’s top padding.
+  const boundary = menu.querySelector('summary').offsetHeight + 84;
   const heading = headings.findLast(item => item.getBoundingClientRect().top <= boundary);
   const title = heading?.textContent || '';
   if (currentTopic.textContent !== title) currentTopic.textContent = title;

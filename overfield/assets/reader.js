@@ -290,7 +290,7 @@ function updateCitation(params, kind) {
   if (origin) {
     const story = origin.startsWith('story-');
     back.href = (story ? 'story.html#' : 'index.html#') + origin;
-    back.textContent = story ? '返回剧情导览' : '返回这条考据';
+    back.textContent = story ? '返回剧情导览' : '返回手记出处';
   }
 }
 async function loadLocation() {
