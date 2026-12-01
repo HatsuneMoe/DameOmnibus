@@ -5,7 +5,7 @@ const slot = document.getElementById('menuSlot');
 const overview = document.querySelector('.overview');
 const currentTopic = document.getElementById('currentTopic');
 const mobile = matchMedia('(max-width: 650px)');
-const headings = [...document.querySelectorAll('.reading h2, .reading h3')];
+const headings = [...document.querySelectorAll('#first-day h2, .reading h2, .reading h3')];
 let frame = 0;
 
 function updateTopic() {
