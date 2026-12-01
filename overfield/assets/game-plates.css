@@ -1,0 +1,16 @@
+/* Game illustrations keep the original composition inside chapter entries. */
+.game-plate { max-width: 38rem; margin: 1.4rem auto; }
+.game-plate img { display: block; width: 100%; height: auto; }
+.game-plate figcaption { padding: .6rem 0 .25rem; color: #645b49; font-size: .85rem; line-height: 1.65; }
+.game-plate figcaption strong { color: #344d47; }
+.paired-plates { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1.4rem 0; }
+.paired-plates .game-plate { margin: 0; }
+.cover .cover-art { position: relative; align-self: stretch; margin: 0; }
+.cover .cover-art img { height: 100%; min-height: 260px; max-height: 385px; object-position: 50% 30%; }
+.cover-art figcaption { position: absolute; bottom: .65rem; right: .75rem; padding: .18rem .55rem; color: #fff; background: #102b33df; font-size: .75rem; line-height: 1.6; }
+@media (max-width: 750px) {
+  .cover .cover-art img { min-height: 0; height: clamp(170px, 40vw, 260px); }
+}
+@media (max-width: 520px) {
+  .paired-plates { grid-template-columns: 1fr; }
+}
