@@ -186,3 +186,14 @@
   .library { position: static; }
   #directory, .archive #results { max-height: 240px; }
 }
+
+#loadNotice { padding: 24px var(--gutter); color: var(--sub); }
+#citationBar {
+  position: sticky; top: 0; z-index: 2; display: flex;
+  align-items: center; justify-content: space-between; gap: 12px;
+  padding: 0 var(--gutter); min-height: 44px; background: var(--sheet);
+  border-bottom: 1px solid var(--rule); color: var(--sub); font-size: 14px;
+}
+#citationReturn { display: inline-flex; align-items: center; min-height: 44px; color: var(--green); }
+.volume:has(#citationBar:not([hidden])) #content [tabindex] { scroll-margin-top: 3.5rem; }
+.library.loading :is(.catalog-head, #directory, #results, #status) { display: none; }

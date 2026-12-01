@@ -1,12 +1,15 @@
 'use strict';
 
-const sources = JSON.parse(document.getElementById('source-data').textContent);
+const paths = JSON.parse(document.getElementById('source-data').textContent);
 const scenePlates = JSON.parse(document.getElementById('plate-data').textContent);
 const el = id => document.getElementById(id);
 const file = el('file');
 const find = el('find');
 const compact = matchMedia('(max-width: 760px)');
 const cache = new Map();
+const pending = new Map();
+let offlineLoad;
+let navigationVersion = 0;
 const storageKey = 'overfield.reader.v2.';
 let sections = [];
 let active = -1;
@@ -27,12 +30,40 @@ function make(tag, className, value) {
   if (value != null) node.textContent = value;
   return node;
 }
-function parse(key) {
-  if (cache.has(key)) return cache.get(key);
-  const collected = sources[key].path.includes('收集文本/');
+function offlineTexts() {
+  if (!offlineLoad) {
+    offlineLoad = new Promise((resolve, reject) => {
+      const script = document.createElement('script');
+      script.src = 'assets/offline-texts.js';
+      script.onload = () => resolve(window.overfieldOfflineTexts);
+      script.onerror = () => {
+        offlineLoad = null;
+        script.remove();
+        reject(new Error('离线文本载入失败'));
+      };
+      document.head.append(script);
+    });
+  }
+  return offlineLoad;
+}
+async function readSections(key) {
+  let text;
+  if (location.protocol === 'file:') {
+    text = (await offlineTexts())[key];
+  } else {
+    const response = await fetch(paths[key]);
+    if (!response.ok) throw new Error('文本载入失败');
+    text = await response.text();
+  }
+  const parts = parse(key, text);
+  cache.set(key, parts);
+  return parts;
+}
+function parse(key, text) {
+  const collected = paths[key].includes('收集文本/');
   const header = collected ? /^【(.+)】\s+(\d+)\s*$/ : /^【(.+)】\s*$/;
   const parts = [];
-  for (const line of sources[key].text.split(/\r\n|\r|\n/)) {
+  for (const line of text.split(/\r\n|\r|\n/)) {
     const match = header.exec(line);
     if (match) parts.push({title: match[1], id: match[2] || match[1], lines: []});
     else {
@@ -41,7 +72,7 @@ function parse(key) {
       parts[parts.length-1].lines.push(line);
     }
   }
-  const dialogue = sources[key].path.includes('分章对白/');
+  const dialogue = paths[key].includes('分章对白/');
   const seen = new Set();
   for (const s of parts) {
     s.duplicate = seen.has(s.title);
@@ -51,11 +82,18 @@ function parse(key) {
     s.caption = dialogue ? first.replace(/^[^：]{1,24}：/, '') : s.title;
     s.dialogue = dialogue;
   }
-  cache.set(key, parts);
   return parts;
 }
+function citationOrigin(params) {
+  const id = params.get('from');
+  return /^(note|story)-[a-f0-9]{12}(?:-2)?$/.test(id) ? id : null;
+}
+function withOrigin(hash) {
+  const origin = citationOrigin(new URLSearchParams(location.hash.slice(1)));
+  return origin ? hash + '&from=' + origin : hash;
+}
 function hashFor(key, index) {
-  const parts = parse(key);
+  const parts = cache.get(key);
   const item = parts[index];
   const params = new URLSearchParams({file:key, scene:item.title});
   if (item.duplicate) params.set('entry', String(index+1));
@@ -81,7 +119,7 @@ function withHighlight(target, text) {
   target.append(text.slice(start));
 }
 function navigate(key, index, scroll = true) {
-  const hash = hashFor(key,index);
+  const hash = withOrigin(hashFor(key,index));
   scrollOnNavigate = scroll;
   if (location.hash.slice(1) === hash) loadLocation();
   else location.hash = hash;
@@ -99,7 +137,7 @@ function renderCatalog() {
   sections.forEach((s,i) => {
     const li = make('li');
     const link = make('a');
-    link.href = '#' + hashFor(activeFile,i);
+    link.href = '#' + withOrigin(hashFor(activeFile,i));
     link.append(make('span','num',String(i+1).padStart(2,'0')),make('span','peek',s.caption));
     link.title = s.caption;
     link.addEventListener('click', event => {
@@ -234,14 +272,57 @@ function updateResults() {
 function clearSearch() {
   find.value=''; term=''; updateResults();
 }
-function loadLocation() {
+function showLoadNotice(message, retry) {
+  const notice = el('loadNotice');
+  notice.hidden = !message;
+  notice.firstElementChild.textContent = message;
+  el('retry').hidden = !retry;
+  document.querySelector('.volume').hidden = !!message;
+  document.querySelector('.library').classList.toggle('loading', !!message);
+  find.disabled = !!message;
+}
+function updateCitation(params, kind) {
+  const origin = citationOrigin(params);
+  el('citationBar').hidden = !(origin || params.has('quote') || params.has('art'));
+  el('citationPlace').textContent = kind + ' · 第 ' + (active + 1) + ' 节';
+  const back = el('citationReturn');
+  back.hidden = !origin;
+  if (origin) {
+    const story = origin.startsWith('story-');
+    back.href = (story ? 'story.html#' : 'index.html#') + origin;
+    back.textContent = story ? '返回剧情导览' : '返回这条考据';
+  }
+}
+async function loadLocation() {
+  const version = ++navigationVersion;
   let params = new URLSearchParams(location.hash.slice(1));
   if (!location.hash) params = new URLSearchParams(recall('place') || '');
-  const key = Object.hasOwn(sources, params.get('file')) ? params.get('file') : 'C00';
+  const key = Object.hasOwn(paths, params.get('file')) ? params.get('file') : 'C00';
+  file.value = key;
+  if (!cache.has(key)) {
+    showLoadNotice('正在载入' + file.selectedOptions[0].textContent + '…', false);
+    if (!pending.has(key)) {
+      pending.set(key, readSections(key).finally(() => pending.delete(key)));
+    }
+    try {
+      await pending.get(key);
+    } catch {
+      if (version === navigationVersion) showLoadNotice('这一篇未能载入，请重试。', true);
+      return;
+    }
+    if (version !== navigationVersion) return;
+  }
+  showLoadNotice('', false);
   const switched = key !== activeFile;
-  activeFile=key; file.value=key; sections=parse(key);
+  activeFile = key;
+  sections = cache.get(key);
   active=indexFrom(params);
-  if (switched) { clearSearch(); renderCatalog(); }
+  const origin = citationOrigin(params) || '';
+  if (switched) clearSearch();
+  if (switched || el('catalog').dataset.origin !== origin) {
+    renderCatalog();
+    el('catalog').dataset.origin = origin;
+  }
   const total=sections.length;
   for(const a of el('catalog').querySelectorAll('[aria-current]')) a.removeAttribute('aria-current');
   const chosen=el('catalog').children[active].firstChild;
@@ -255,7 +336,8 @@ function loadLocation() {
   el('progress').max=total; el('progress').value=active+1;
   el('prev').disabled=active===0;
   el('next').disabled=active===total-1;
-  el('raw').href=sources[key].path;
+  el('raw').href=paths[key];
+  updateCitation(params, label[0]);
   const requestedLine = showContent(params.get('art'));
   save('place',hashFor(key,active));
   if (requestedLine) {
@@ -272,7 +354,11 @@ function loadLocation() {
   scrollOnNavigate=false;
 }
 
-file.onchange=()=>navigate(file.value,0,false);
+file.onchange = () => {
+  scrollOnNavigate = false;
+  location.hash = withOrigin(new URLSearchParams({file:file.value}).toString());
+};
+el('retry').onclick = loadLocation;
 find.oninput=()=>{term=find.value.trim();catalogOpen=!!term || !compact.matches;updateResults();showContent();};
 find.onfocus=()=>{if(term){catalogOpen=true;updateDirectory();}};
 el('catalogToggle').onclick=()=>{
