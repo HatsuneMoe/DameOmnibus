@@ -17,3 +17,17 @@ select,input,button{font:inherit;color:var(--ink);background:#fffbef;border:1px 
   header nav a { display: inline-flex; align-items: center; min-height: 44px; }
 }
 a[id^="story-"]:target { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+.story-quote {
+  margin: 1.25rem 0; padding: .85rem 1.2rem .45rem;
+  background: #f0e7d3; border-inline-start: 3px solid #b28b48;
+}
+.storyitem .story-quote blockquote { margin: 0; padding: 0; background: none; border: 0; }
+.story-quote figcaption { text-align: end; }
+.story-quote a {
+  display: inline-flex; align-items: center; min-height: 36px;
+  color: #34564d; font-size: .875rem; text-underline-offset: .2em;
+}
+@media (max-width: 760px) {
+  .story-quote a { min-height: 44px; }
+}

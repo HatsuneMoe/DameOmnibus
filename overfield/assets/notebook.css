@@ -33,3 +33,16 @@
   .overview { border-top: 0; }
 }
 @media print { #readingMenu { display: none; } }
+
+.entry .refs {
+  align-items: baseline; gap: 0 1rem; margin: 0 0 1rem;
+  padding-inline-start: .75rem; border-inline-start: 1px solid var(--rule);
+}
+.entry .refs .source {
+  display: inline-flex; align-items: center; min-height: 26px;
+  font: .8125rem/1.55 "Microsoft YaHei", "PingFang SC", sans-serif;
+}
+.world-facts dd .refs { margin: .3rem 0 0; }
+@media (max-width: 650px) {
+  .entry .refs .source { min-height: 34px; }
+}
