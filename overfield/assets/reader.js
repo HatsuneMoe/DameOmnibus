@@ -1,113 +1,257 @@
 'use strict';
-const sources = JSON.parse(document.querySelector('#source-data').textContent);
-const byId = id => document.getElementById(id);
-const file = byId('file');
-const scene = byId('scene');
-const find = byId('find');
-const results = byId('results');
-const cache = new Map();
-let sections = [];
 
-function parseFile(key) {
+const sources = JSON.parse(document.getElementById('source-data').textContent);
+const el = id => document.getElementById(id);
+const file = el('file');
+const find = el('find');
+const compact = matchMedia('(max-width: 760px)');
+const cache = new Map();
+const storageKey = 'overfield.reader.v2.';
+let sections = [];
+let active = -1;
+let activeFile = '';
+let term = '';
+let catalogOpen = !compact.matches;
+let scrollOnNavigate = false;
+
+function recall(key) {
+  try { return localStorage.getItem(storageKey + key); } catch { return null; }
+}
+function save(key, value) {
+  try { localStorage.setItem(storageKey + key, value); } catch { /* Optional in private and offline contexts. */ }
+}
+function make(tag, className, value) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (value != null) node.textContent = value;
+  return node;
+}
+function parse(key) {
   if (cache.has(key)) return cache.get(key);
-  const lines = sources[key].text.split(/\r\n|\r|\n/);
   const collected = sources[key].path.includes('收集文本/');
-  const header = collected ? /^【(.+)】\s+\d+\s*$/ : /^【(.+)】\s*$/;
+  const header = collected ? /^【(.+)】\s+(\d+)\s*$/ : /^【(.+)】\s*$/;
   const parts = [];
-  let current;
-  for (const line of lines) {
+  for (const line of sources[key].text.split(/\r\n|\r|\n/)) {
     const match = header.exec(line);
-    if (match) {
-      current = { title: match[1], lines: [line] };
-      parts.push(current);
-    } else if (current) {
-      current.lines.push(line);
-    } else if (line.trim()) {
-      current = { title: '卷首', lines: [line] };
-      parts.push(current);
+    if (match) parts.push({title: match[1], id: match[2] || match[1], lines: []});
+    else {
+      if (!parts.length && !line.trim()) continue;
+      if (!parts.length) parts.push({title:'卷首', id:'卷首', lines:[]});
+      parts[parts.length-1].lines.push(line);
     }
   }
-  const parsed = parts.map(p => ({title:p.title, text:p.lines.join('\n').trimEnd()}));
-  cache.set(key, parsed);
-  return parsed;
+  const dialogue = sources[key].path.includes('分章对白/');
+  const seen = new Set();
+  for (const s of parts) {
+    s.duplicate = seen.has(s.title);
+    seen.add(s.title);
+    s.text = [s.title, s.id, ...s.lines].join('\n');
+    const first = s.lines.find(l => l.trim()) || s.title;
+    s.caption = dialogue ? first.replace(/^[^：]{1,24}：/, '') : s.title;
+    s.dialogue = dialogue;
+  }
+  cache.set(key, parts);
+  return parts;
 }
-
-function display() {
-  const i = scene.selectedIndex;
-  const section = sections[i];
-  byId('sectionTitle').textContent = section.title;
-  byId('content').textContent = section.text;
-  byId('prev').disabled = i === 0;
-  byId('next').disabled = i === sections.length - 1;
-  byId('raw').href = sources[file.value].path;
-  byId('raw').textContent = '原始 TXT ↗';
-  byId('status').textContent = sources[file.value].name + ' · ' + (i + 1) + ' / ' + sections.length;
+function hashFor(key, index) {
+  const parts = parse(key);
+  const item = parts[index];
+  const params = new URLSearchParams({file:key, scene:item.title});
+  if (item.duplicate) params.set('entry', String(index+1));
+  return params.toString();
 }
-
-function cleanSearch() {
-  find.value = '';
-  results.replaceChildren();
-  results.hidden = true;
+function indexFrom(params) {
+  const hinted = Number(params.get('entry')) - 1;
+  const title = params.get('scene');
+  if (sections[hinted]?.title === title) return hinted;
+  return Math.max(0, sections.findIndex(p => p.title === title));
 }
-
-function loadLocation() {
-  const params = new URLSearchParams(location.hash.slice(1));
-  const key = params.get('file');
-  file.value = Object.hasOwn(sources, key) ? key : 'C00';
-  sections = parseFile(file.value);
-  scene.replaceChildren(...sections.map((section,i) => new Option(section.title,String(i))));
-  const wanted = params.get('scene');
-  scene.selectedIndex = Math.max(0, sections.findIndex(s => s.title === wanted));
-  cleanSearch();
-  display();
+function withHighlight(target, text) {
+  if (!term) { target.textContent = text; return; }
+  const lower = text.toLocaleLowerCase();
+  const needle = term.toLocaleLowerCase();
+  let start = 0;
+  let pos = lower.indexOf(needle);
+  while (pos !== -1) {
+    target.append(text.slice(start, pos), make('mark', '', text.slice(pos, pos + term.length)));
+    start = pos + term.length;
+    pos = lower.indexOf(needle,start);
+  }
+  target.append(text.slice(start));
 }
-
-function navigate(key, title) {
-  const hash = new URLSearchParams({file:key});
-  if (title) hash.set('scene',title);
-  if (location.hash.slice(1) === hash.toString()) loadLocation();
-  else location.hash = hash.toString();
+function navigate(key, index, scroll = true) {
+  const hash = hashFor(key,index);
+  scrollOnNavigate = scroll;
+  if (location.hash.slice(1) === hash) loadLocation();
+  else location.hash = hash;
 }
-
-file.addEventListener('change', () => navigate(file.value));
-scene.addEventListener('change', () => navigate(file.value, sections[scene.selectedIndex].title));
-for (const [id, step] of [['prev',-1],['next',1]]) {
-  byId(id).addEventListener('click', () => {
-    navigate(file.value, sections[scene.selectedIndex + step].title);
-    byId('page').scrollIntoView();
-  });
+function updateDirectory() {
+  el('directory').hidden = !catalogOpen || !!term;
+  el('results').hidden = !catalogOpen || !term;
+  const toggle = el('catalogToggle');
+  toggle.firstChild.textContent = term ? '匹配条目 ' : '篇内目录 ';
+  toggle.setAttribute('aria-expanded', String(catalogOpen));
+  toggle.setAttribute('aria-controls', term ? 'results' : 'directory');
 }
-find.addEventListener('input', () => {
-  const term = find.value.trim().toLocaleLowerCase();
-  results.replaceChildren();
-  results.hidden = !term;
-  if (!term) { display(); return; }
+function renderCatalog() {
   const items = document.createDocumentFragment();
-  let count = 0;
-  sections.forEach((s) => {
-    const index = s.text.toLocaleLowerCase().indexOf(term);
-    if (index < 0) return;
-    count++;
-    const btn = document.createElement('button');
-    btn.type = 'button';
-    const heading = document.createElement('strong');
-    heading.textContent = s.title;
-    const preview = document.createElement('span');
-    preview.textContent = s.text.slice(Math.max(0,index-18),index+term.length+35).replace(/\s+/g,' ');
-    btn.append(heading, preview);
-    btn.addEventListener('click', () => {
-      navigate(file.value,s.title);
-      byId('page').scrollIntoView();
+  sections.forEach((s,i) => {
+    const li = make('li');
+    const link = make('a');
+    link.href = '#' + hashFor(activeFile,i);
+    link.append(make('span','num',String(i+1).padStart(2,'0')),make('span','peek',s.caption));
+    link.title = s.caption;
+    link.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault(); navigate(activeFile,i);
     });
-    items.append(btn);
+    li.append(link); items.append(li);
   });
-  byId('status').textContent = '匹配 ' + count + ' 个条目';
-  if (count) results.append(items);
-  else results.textContent = '本文件没有匹配条目。可缩短关键词，或切换文件。';
-});
-byId('back').addEventListener('click', event => {
-  event.preventDefault();
-  window.scrollTo(0,0);
-});
+  el('catalog').replaceChildren(items);
+  el('catalogCount').textContent = sections.length+' 节';
+}
+function profileHeader(lines, target) {
+  const height = lines.findIndex(line => /^\d{2,3}\s*cm$/i.test(line));
+  if (height < 3 || height > 10) return lines;
+  const card = make('div','profile-header');
+  const title = make('strong');
+  withHighlight(title,lines[0]);
+  card.append(title);
+  const facts = make('div','facts');
+  for (const line of lines.slice(1,height+1)) {
+    const fact = make('span');
+    withHighlight(fact,line);
+    facts.append(fact);
+  }
+  card.append(facts); target.append(card);
+  return lines.slice(height+1);
+}
+function showContent() {
+  const s = sections[active];
+  const body = el('content');
+  const frag = document.createDocumentFragment();
+  let lastSpeaker = '';
+  let group;
+  const names = new Set();
+  const nonempty = s.lines.filter(line => line.trim());
+  const lines = activeFile === '角色档案' ? profileHeader(nonempty,frag) : nonempty;
+  for (const line of lines) {
+    const speech = s.dialogue && /^([^：]{1,24})：(.*)$/.exec(line);
+    if (speech) {
+      const [,speaker,words] = speech;
+      if (speaker !== lastSpeaker || !group) {
+        group = make('div','speech');
+        const tag = make('span','speaker');
+        tag.dataset.tone = String([...speaker].reduce((sum,c) => sum+c.codePointAt(0),0)%3);
+        withHighlight(tag,speaker);
+        const block = make('div','spoken');
+        group.append(tag,block); frag.append(group);
+        lastSpeaker = speaker; names.add(speaker);
+      }
+      const p = make('p'); withHighlight(p,words);
+      group.lastChild.append(p);
+    } else {
+      group = null; lastSpeaker = '';
+      if (/^─{3,}$/.test(line.trim())) { frag.append(make('hr')); continue; }
+      const p = make('p',line.startsWith('Home/') ? 'source-path' : 'prose');
+      withHighlight(p,line); frag.append(p);
+    }
+  }
+  body.replaceChildren(frag);
+  body.classList.toggle('archive-text',!s.dialogue);
+  const visibleTitle = s.dialogue ? ([...names].slice(0,4).join(' · ') || '场景记录') : s.title;
+  el('passageTitle').replaceChildren();
+  withHighlight(el('passageTitle'),visibleTitle);
+  el('sectionTitle').replaceChildren();
+  withHighlight(el('sectionTitle'),s.id);
+}
+function updateResults() {
+  const box = el('results');
+  box.replaceChildren(); updateDirectory();
+  if (!term) { el('status').textContent=''; return; }
+  let count=0;
+  const needle=term.toLocaleLowerCase();
+  for (const [i,s] of sections.entries()) {
+    const idx=s.text.toLocaleLowerCase().indexOf(needle);
+    if (idx<0) continue;
+    ++count;
+    const btn=make('button');
+    btn.type='button';
+    btn.append(make('strong','', '第 '+(i+1)+' 节 · '+(s.dialogue?s.title:s.caption)));
+    const snippet=make('span');
+    withHighlight(snippet,s.text.slice(Math.max(0,idx-15),idx+term.length+32).replace(/\s+/g,' '));
+    btn.append(snippet);
+    btn.onclick=()=>navigate(activeFile,i);
+    box.append(btn);
+  }
+  el('status').textContent='匹配 '+count+' 个条目';
+  if (!count) box.append('本篇没有匹配的条目。');
+}
+function clearSearch() {
+  find.value=''; term=''; updateResults();
+}
+function loadLocation() {
+  let params = new URLSearchParams(location.hash.slice(1));
+  if (!location.hash) params = new URLSearchParams(recall('place') || '');
+  const key = Object.hasOwn(sources, params.get('file')) ? params.get('file') : 'C00';
+  const switched = key !== activeFile;
+  activeFile=key; file.value=key; sections=parse(key);
+  active=indexFrom(params);
+  if (switched) { clearSearch(); renderCatalog(); }
+  const total=sections.length;
+  for(const a of el('catalog').querySelectorAll('[aria-current]')) a.removeAttribute('aria-current');
+  const chosen=el('catalog').children[active].firstChild;
+  chosen.setAttribute('aria-current','location');
+  const directory=el('directory');
+  if (!directory.hidden) directory.scrollTop += chosen.getBoundingClientRect().top-directory.getBoundingClientRect().top-directory.clientHeight*.32;
+  const label=file.selectedOptions[0].textContent.split(' · ');
+  el('volumeKind').textContent=label.length>1?label[0]:'文库选读';
+  el('volumeTitle').textContent=label[1] || label[0];
+  el('ordinal').textContent='第 '+(active+1)+' / '+total+' 节';
+  el('progress').max=total; el('progress').value=active+1;
+  el('prev').disabled=active===0;
+  el('next').disabled=active===total-1;
+  el('raw').href=sources[key].path;
+  showContent();
+  save('place',hashFor(key,active));
+  if (scrollOnNavigate) {
+    if (compact.matches) { catalogOpen=false; updateDirectory(); }
+    el('page').focus({preventScroll:true});
+    const match=term && (el('content').querySelector('mark') || el('page').querySelector('mark'));
+    if (match) match.scrollIntoView({block:'center'});
+    else el('page').scrollIntoView({block:'start'});
+  }
+  scrollOnNavigate=false;
+}
+
+file.onchange=()=>navigate(file.value,0,false);
+find.oninput=()=>{term=find.value.trim();catalogOpen=!!term || !compact.matches;updateResults();showContent();};
+find.onfocus=()=>{if(term){catalogOpen=true;updateDirectory();}};
+el('catalogToggle').onclick=()=>{
+  catalogOpen=!catalogOpen;
+  updateDirectory();
+};
+compact.addEventListener('change',()=>{catalogOpen=!compact.matches;updateDirectory();});
+el('prev').onclick=()=>navigate(activeFile,active-1);
+el('next').onclick=()=>navigate(activeFile,active+1);
+el('back').onclick=e=>{e.preventDefault();window.scrollTo(0,0);};
+let fontSize=Math.min(24,Math.max(16,Number(recall('size'))||18));
+function applyType() {
+  document.documentElement.style.setProperty('--read-size',fontSize+'px');
+  el('smaller').disabled=fontSize<=16; el('larger').disabled=fontSize>=24;
+}
+for(const [id,step] of [['smaller',-2],['larger',2]]) {
+  el(id).onclick=()=>{fontSize+=step;save('size',String(fontSize));applyType();};
+}
+function applyTheme(night) {
+  document.body.classList.toggle('night',night);
+  el('theme').setAttribute('aria-pressed',String(night));
+  el('theme').textContent=night?'日间':'夜读';
+}
+el('theme').onclick=()=>{
+  const night=!document.body.classList.contains('night');
+  applyTheme(night);save('night',night?'1':'0');
+};
+applyType();applyTheme(recall('night')==='1');
 window.addEventListener('hashchange',loadLocation);
 loadLocation();
