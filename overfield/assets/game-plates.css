@@ -14,3 +14,11 @@
 @media (max-width: 520px) {
   .paired-plates { grid-template-columns: 1fr; }
 }
+
+.scene-source { display: inline-block; color: #34564d; white-space: nowrap; font-weight: 600; }
+.scene-album { border-block: 1px solid var(--rule); margin: 1.25rem 0; }
+.scene-album summary { cursor: pointer; padding: .8rem .2rem; color: var(--ink); font-size: 1rem; }
+.scene-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; padding: .25rem 0 .8rem; }
+.scene-grid .game-plate { width: 100%; margin: 0; }
+.scene-grid:has(> :only-child) { grid-template-columns: minmax(0,38rem); justify-content: center; }
+@media (max-width: 600px) { .scene-grid { grid-template-columns: 1fr; } }
