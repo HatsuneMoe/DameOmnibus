@@ -111,17 +111,17 @@ function renderCatalog() {
   el('catalog').replaceChildren(items);
   el('catalogCount').textContent = sections.length+' 节';
 }
-function profileHeader(lines, target) {
+function profileHeader(lines, target, writeLine) {
   const height = lines.findIndex(line => /^\d{2,3}\s*cm$/i.test(line));
   if (height < 3 || height > 10) return lines;
   const card = make('div','profile-header');
   const title = make('strong');
-  withHighlight(title,lines[0]);
+  writeLine(title,lines[0]);
   card.append(title);
   const facts = make('div','facts');
   for (const line of lines.slice(1,height+1)) {
     const fact = make('span');
-    withHighlight(fact,line);
+    writeLine(fact,line);
     facts.append(fact);
   }
   card.append(facts); target.append(card);
@@ -158,7 +158,19 @@ function showContent(requestedArt) {
   let group;
   const names = new Set();
   const nonempty = s.lines.filter(line => line.trim());
-  const lines = activeFile === '角色档案' ? profileHeader(nonempty,frag) : nonempty;
+  const params = new URLSearchParams(location.hash.slice(1));
+  const quote = params.get('file') === activeFile && params.get('scene') === s.title
+    ? params.get('quote') : null;
+  const matches = quote ? nonempty.filter(line => line.startsWith(quote)) : [];
+  const citedLine = matches.length === 1 ? matches[0] : null;
+  function writeLine(node, sourceLine, displayText = sourceLine) {
+    withHighlight(node, displayText);
+    if (sourceLine === citedLine) {
+      node.classList.add('cited-line');
+      requestedLine = node;
+    }
+  }
+  const lines = activeFile === '角色档案' ? profileHeader(nonempty,frag,writeLine) : nonempty;
   for (const line of lines) {
     const speech = s.dialogue && /^([^：]{1,24})：(.*)$/.exec(line);
     if (speech) {
@@ -172,20 +184,20 @@ function showContent(requestedArt) {
         group.append(tag,block); frag.append(group);
         lastSpeaker = speaker; names.add(speaker);
       }
-      const p = make('p'); withHighlight(p,words);
+      const p = make('p'); writeLine(p,line,words);
       group.lastChild.append(p);
       const plate = plates.find(item => item.line === line);
       if (plate) {
         const selected = plate.id === requestedArt;
         frag.append(makePlate(plate, requestedArt ? selected : openIds.has(plate.id)));
         group = null;
-        if (selected) requestedLine = p;
+        if (selected && !citedLine) requestedLine = p;
       }
     } else {
       group = null; lastSpeaker = '';
       if (/^─{3,}$/.test(line.trim())) { frag.append(make('hr')); continue; }
       const p = make('p',line.startsWith('Home/') ? 'source-path' : 'prose');
-      withHighlight(p,line); frag.append(p);
+      writeLine(p,line); frag.append(p);
     }
   }
   body.replaceChildren(frag);
@@ -250,7 +262,7 @@ function loadLocation() {
     requestedLine.tabIndex = -1;
     requestedLine.focus({preventScroll:true});
     requestedLine.scrollIntoView({block:'start'});
-  } else if (scrollOnNavigate) {
+  } else if (scrollOnNavigate || params.has('quote')) {
     if (compact.matches) { catalogOpen=false; updateDirectory(); }
     el('page').focus({preventScroll:true});
     const match=term && (el('content').querySelector('mark') || el('page').querySelector('mark'));
