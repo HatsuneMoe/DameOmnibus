@@ -120,6 +120,34 @@
 .facts { display: flex; align-items: baseline; flex-wrap: wrap; gap: 2px 1.2em; margin-top: 3px; font: .85em/1.8 "Microsoft YaHei", sans-serif; }
 .source-path { font: 12px/1.6 Consolas, monospace; color: var(--sub); overflow-wrap: anywhere; }
 #content hr { border: 0; border-top: 1px solid var(--rule); margin: 1.5em 0; }
+.reader-plate {
+  max-width: 34rem;
+  margin: 0 0 1.2rem calc(clamp(72px, 9vw, 124px) + 12px);
+  border: 1px solid var(--rule);
+  background: var(--paper);
+}
+.reader-plate summary {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: .45rem .7rem;
+  min-height: 44px;
+  cursor: pointer;
+  list-style: none;
+}
+.reader-plate summary::-webkit-details-marker { display: none; }
+.reader-plate summary:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+.plate-preview { width: 8.5rem; max-width: 40%; height: auto; display: block; }
+.plate-label { display: grid; gap: .25rem; }
+.plate-label strong { color: var(--ink); font: 600 1rem/1.4 var(--serif); }
+.plate-label span { color: var(--green); font: .8rem/1.5 sans-serif; }
+.plate-expand::after { content: ' ＋'; }
+.plate-collapse::after { content: ' −'; }
+.reader-plate:not([open]) .plate-collapse,
+.reader-plate[open] :is(.plate-preview, .plate-expand) { display: none; }
+.reader-plate[open] .plate-label { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: .5rem; }
+.plate-full { display: block; width: 100%; max-height: 52vh; height: auto; object-fit: contain; }
+.spoken p[tabindex] { scroll-margin-top: 1.25rem; }
 .turn { border-top: 3px double var(--rule); margin: 0 var(--gutter); padding: 18px 0 22px; }
 .turn button { padding: 4px 14px; font-size: 14px; border-color: var(--rule); }
 .turn button:enabled { color: var(--green); }
@@ -144,6 +172,8 @@
   #volumeTitle { font-size: clamp(26px, 6.5vw, 35px); }
   .tools { padding-block: 2px; }
   .speech { grid-template-columns: minmax(56px, 19%) minmax(0, 1fr); gap: 10px; padding: 12px 0; }
+  .reader-plate { margin: 0 0 .85rem; }
+  .plate-preview { width: 4.75rem; }
   .turn button { min-height: 40px; }
 }
 @media (max-height: 540px) and (min-width: 761px) {

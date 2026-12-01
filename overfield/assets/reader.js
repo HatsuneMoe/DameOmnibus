@@ -1,6 +1,7 @@
 'use strict';
 
 const sources = JSON.parse(document.getElementById('source-data').textContent);
+const scenePlates = JSON.parse(document.getElementById('plate-data').textContent);
 const el = id => document.getElementById(id);
 const file = el('file');
 const find = el('find');
@@ -126,9 +127,32 @@ function profileHeader(lines, target) {
   card.append(facts); target.append(card);
   return lines.slice(height+1);
 }
-function showContent() {
+function makePlate(plate, open) {
+  const details = make('details', 'reader-plate');
+  details.dataset.art = plate.id;
+  details.open = open;
+  const summary = make('summary');
+  const preview = make('img', 'plate-preview');
+  preview.src = 'assets/' + plate.id + '.webp';
+  preview.width = plate.width;
+  preview.height = plate.height;
+  preview.alt = '';
+  preview.loading = 'lazy';
+  const label = make('span', 'plate-label');
+  label.append(make('strong', '', plate.title), make('span', 'plate-expand', '展开映像'), make('span', 'plate-collapse', '收起映像'));
+  summary.append(preview, label);
+  const full = preview.cloneNode();
+  full.className = 'plate-full';
+  full.alt = plate.alt;
+  details.append(summary, full);
+  return details;
+}
+function showContent(requestedArt) {
   const s = sections[active];
   const body = el('content');
+  const plates = scenePlates[activeFile]?.[s.title] || [];
+  const openIds = new Set([...body.querySelectorAll('.reader-plate[open]')].map(node => node.dataset.art));
+  let requestedLine;
   const frag = document.createDocumentFragment();
   let lastSpeaker = '';
   let group;
@@ -150,6 +174,13 @@ function showContent() {
       }
       const p = make('p'); withHighlight(p,words);
       group.lastChild.append(p);
+      const plate = plates.find(item => item.line === line);
+      if (plate) {
+        const selected = plate.id === requestedArt;
+        frag.append(makePlate(plate, requestedArt ? selected : openIds.has(plate.id)));
+        group = null;
+        if (selected) requestedLine = p;
+      }
     } else {
       group = null; lastSpeaker = '';
       if (/^─{3,}$/.test(line.trim())) { frag.append(make('hr')); continue; }
@@ -164,6 +195,7 @@ function showContent() {
   withHighlight(el('passageTitle'),visibleTitle);
   el('sectionTitle').replaceChildren();
   withHighlight(el('sectionTitle'),s.id);
+  return requestedLine;
 }
 function updateResults() {
   const box = el('results');
@@ -212,9 +244,13 @@ function loadLocation() {
   el('prev').disabled=active===0;
   el('next').disabled=active===total-1;
   el('raw').href=sources[key].path;
-  showContent();
+  const requestedLine = showContent(params.get('art'));
   save('place',hashFor(key,active));
-  if (scrollOnNavigate) {
+  if (requestedLine) {
+    requestedLine.tabIndex = -1;
+    requestedLine.focus({preventScroll:true});
+    requestedLine.scrollIntoView({block:'start'});
+  } else if (scrollOnNavigate) {
     if (compact.matches) { catalogOpen=false; updateDirectory(); }
     el('page').focus({preventScroll:true});
     const match=term && (el('content').querySelector('mark') || el('page').querySelector('mark'));
