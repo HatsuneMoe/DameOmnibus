@@ -201,7 +201,8 @@ function showContent(requestedArt) {
   const params = new URLSearchParams(location.hash.slice(1));
   const quote = params.get('file') === activeFile && params.get('scene') === s.title
     ? params.get('quote') : null;
-  const matches = quote ? nonempty.filter(line => line.startsWith(quote)) : [];
+  const prefix = quote?.trimStart();
+  const matches = prefix ? nonempty.filter(line => line.trimStart().startsWith(prefix)) : [];
   const citedLine = matches.length === 1 ? matches[0] : null;
   function writeLine(node, sourceLine, displayText = sourceLine) {
     withHighlight(node, displayText);
