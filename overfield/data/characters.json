@@ -545,7 +545,22 @@
             "又明显有所保留"
           ]
         }
-      ]
+      ],
+      "portrait": "cast/pan-dialogue.webp",
+      "avatar": "cast/pan.webp",
+      "portraitEvidence": {
+        "kind": "对白立绘",
+        "alt": "潘恩在这段对白中的造型",
+        "caption": "这张立绘出现在潘恩说“给，砂糖”时。",
+        "reference": {
+          "label": "读这句对白 ›",
+          "source": [
+            "S02",
+            "Dialog220092_Chat",
+            "潘恩：给，砂糖。"
+          ]
+        }
+      }
     },
     {
       "id": "parsifal",
@@ -1899,7 +1914,21 @@
       "playback": [
         "咲"
       ],
-      "avatar": "cast/saki.webp"
+      "avatar": "cast/saki.webp",
+      "portrait": "cast/saki-dialogue.webp",
+      "portraitEvidence": {
+        "kind": "对白立绘",
+        "alt": "天根咲在这段对白中的造型",
+        "caption": "这张立绘出现在咲说“哈……我没事，谢谢。你们是芳汀说要来帮忙的小队吗”时。",
+        "reference": {
+          "label": "读这句对白 ›",
+          "source": [
+            "C01",
+            "Dialog101015_Chat",
+            "咲：哈……我没事，谢谢。你们是芳汀说要来帮忙的小队吗"
+          ]
+        }
+      }
     },
     {
       "id": "fang",
@@ -1928,7 +1957,22 @@
       ],
       "mentions": [
         "芳汀"
-      ]
+      ],
+      "portrait": "cast/fang-dialogue.webp",
+      "avatar": "cast/fang.webp",
+      "portraitEvidence": {
+        "kind": "对白立绘",
+        "alt": "芳汀在这段对白中的造型",
+        "caption": "这张立绘出现在芳汀说“因为异常的空间现象，从遥远的地方被传送过来的哦”时。",
+        "reference": {
+          "label": "读这句对白 ›",
+          "source": [
+            "Activity",
+            "Dialog100001_Chat",
+            "芳汀：因为异常的空间现象，从遥远的地方被传送过来的哦。"
+          ]
+        }
+      }
     },
     {
       "id": "ying",
@@ -1963,7 +2007,22 @@
       ],
       "mentions": [
         "荧荧"
-      ]
+      ],
+      "portrait": "cast/ying-dialogue.webp",
+      "avatar": "cast/ying.webp",
+      "portraitEvidence": {
+        "kind": "对白立绘",
+        "alt": "罗荧荧在这段对白中的造型",
+        "caption": "这张立绘出现在荧荧说“挺可爱的对吧？它们叫菇菇，好多同事都很喜欢这些小家伙来着”时。",
+        "reference": {
+          "label": "读这句对白 ›",
+          "source": [
+            "Activity",
+            "Dialog100001_Chat",
+            "荧荧：挺可爱的对吧？它们叫菇菇，好多同事都很喜欢这些小"
+          ]
+        }
+      }
     },
     {
       "id": "potter",
@@ -2023,7 +2082,22 @@
             "44小时记录"
           ]
         ]
-      ]
+      ],
+      "portrait": "cast/potter-dialogue.webp",
+      "avatar": "cast/potter.webp",
+      "portraitEvidence": {
+        "kind": "对白立绘",
+        "alt": "艾德文·波特在这段对白中的造型",
+        "caption": "序章派出探索小队时，这张立绘的发言人署名“部长”。客户端的 NPC 表将波特登记为探索部部长，F25 的通知则写出了他的全名。",
+        "reference": {
+          "label": "读这句对白 ›",
+          "source": [
+            "C00",
+            "Dialog100071_Chat",
+            "部长：那就你们吧，（打哈欠）倒是给我省了麻烦……"
+          ]
+        }
+      }
     },
     {
       "id": "bina",
@@ -2060,7 +2134,22 @@
       ],
       "voiceBooks": [
         "S03"
-      ]
+      ],
+      "portrait": "cast/bina-dialogue.webp",
+      "avatar": "cast/bina.webp",
+      "portraitEvidence": {
+        "kind": "对白立绘",
+        "alt": "碧娜·托尔纳在这段对白中的造型",
+        "caption": "菲回忆往事时，画面上这位关心她探索进展的人署名“博士”。客户端的 NPC 表将托尔纳博士登记为碧娜。奈赛琪条目收录了母女合照。",
+        "reference": {
+          "label": "读这句对白 ›",
+          "source": [
+            "S03",
+            "Dialog230019_End",
+            "博士：真稀奇，你之前对空间没有那么大的好奇心，我还担心"
+          ]
+        }
+      }
     },
     {
       "id": "qiu",
@@ -2119,7 +2208,22 @@
         "Dialog100011_Chat",
         "她正好不在，不介意的话我可以告诉你怎么做"
       ],
-      "mentions": []
+      "mentions": [],
+      "portrait": "cast/azusa-dialogue.webp",
+      "avatar": "cast/azusa.webp",
+      "portraitEvidence": {
+        "kind": "对白立绘",
+        "alt": "梓在这段对白中的造型",
+        "caption": "这张立绘出现在梓说“请问，你是在找罗塔公司的人事小姐吗”时。",
+        "reference": {
+          "label": "读这句对白 ›",
+          "source": [
+            "C00",
+            "Dialog100011_Chat",
+            "梓：请问，你是在找罗塔公司的人事小姐吗？"
+          ]
+        }
+      }
     },
     {
       "id": "aya",
@@ -2135,7 +2239,22 @@
         "Dialog106015_Chat",
         "这里是Star Buster咖啡店"
       ],
-      "mentions": []
+      "mentions": [],
+      "portrait": "cast/aya-dialogue.webp",
+      "avatar": "cast/aya.webp",
+      "portraitEvidence": {
+        "kind": "对白立绘",
+        "alt": "绫在这段对白中的造型",
+        "caption": "这张立绘出现在绫说“欢迎光、啊，又是来招人的吗？怎么每次这种时候人事姐姐都不在”时。",
+        "reference": {
+          "label": "读这句对白 ›",
+          "source": [
+            "C00",
+            "Dialog100011_Chat",
+            "绫：欢迎光、啊，又是来招人的吗？怎么每次这种时候人事"
+          ]
+        }
+      }
     },
     {
       "id": "chang",
@@ -2156,7 +2275,22 @@
       ],
       "mentions": [
         "常爷爷"
-      ]
+      ],
+      "portrait": "cast/chang-dialogue.webp",
+      "avatar": "cast/chang.webp",
+      "portraitEvidence": {
+        "kind": "对白立绘",
+        "alt": "常在这段对白中的造型",
+        "caption": "这张立绘出现在常说“你们来了啊！我就说嘛……也该到你们要来的时候了”时。",
+        "reference": {
+          "label": "读这句对白 ›",
+          "source": [
+            "C00",
+            "Dialog100085_Chat",
+            "常：你们来了啊！我就说嘛……也该到你们要来的时候了！"
+          ]
+        }
+      }
     },
     {
       "id": "susu",
@@ -2174,7 +2308,22 @@
       ],
       "mentions": [
         "苏苏"
-      ]
+      ],
+      "portrait": "cast/susu-dialogue.webp",
+      "avatar": "cast/susu.webp",
+      "portraitEvidence": {
+        "kind": "对白立绘",
+        "alt": "苏苏在这段对白中的造型",
+        "caption": "这张立绘出现在苏苏说“爷爷我没！我才回来，刚刚把那边钓鱼的哥哥姐姐点的烧烤送过去了”时。",
+        "reference": {
+          "label": "读这句对白 ›",
+          "source": [
+            "S04",
+            "Dialog240054_Chat",
+            "苏苏：爷爷我没！我才回来，刚刚把那边钓鱼的哥哥姐姐点的"
+          ]
+        }
+      }
     },
     {
       "id": "master",
@@ -2246,7 +2395,22 @@
             ]
           ]
         }
-      ]
+      ],
+      "portrait": "cast/hermet-dialogue.webp",
+      "avatar": "cast/hermet.webp",
+      "portraitEvidence": {
+        "kind": "对白立绘",
+        "alt": "霍塞姆（霍恩）·赫美特在这段对白中的造型",
+        "caption": "第八章来探索部洽谈委托的是当代研究员。早年创立外域学派的同名学者另有一幅自画像，收在他的旧档案条目中。",
+        "reference": {
+          "label": "读这句对白 ›",
+          "source": [
+            "C08",
+            "Dialog108021_Chat",
+            "赫美特：是的，我没有要求。我对贵部门的人员并不了解，就由"
+          ]
+        }
+      }
     },
     {
       "id": "aina",
@@ -2282,6 +2446,21 @@
         "S02": [
           "魔女"
         ]
+      },
+      "portrait": "cast/aina-dialogue.webp",
+      "avatar": "cast/aina.webp",
+      "portraitEvidence": {
+        "kind": "对白立绘",
+        "alt": "艾娜·莉厄在这段对白中的造型",
+        "caption": "这张立绘出现在艾娜说“像车站一样的地方，还有站牌——”时。",
+        "reference": {
+          "label": "读这句对白 ›",
+          "source": [
+            "S02",
+            "Dialog220071_Chat",
+            "艾娜：像车站一样的地方，还有站牌——"
+          ]
+        }
       }
     },
     {
@@ -2329,6 +2508,21 @@
           ],
           "Dialog104132_Chat": [
             "朵拉"
+          ]
+        }
+      },
+      "portrait": "cast/dora-dialogue.webp",
+      "avatar": "cast/dora.webp",
+      "portraitEvidence": {
+        "kind": "对白立绘",
+        "alt": "朵拉在这段对白中的造型",
+        "caption": "小队再次相救时，这位朵拉听不懂他们说的“又一次”。这句对白调用的表情，和后来蝶子揭晓身份时用的那张略有不同。",
+        "reference": {
+          "label": "读这句对白 ›",
+          "source": [
+            "C04",
+            "Dialog104041_Chat",
+            "朵拉：啊？什么又一次？衍生空间、灰物……你们在说什么啊"
           ]
         }
       }
@@ -2382,6 +2576,21 @@
             "朵拉？"
           ]
         }
+      },
+      "portrait": "cast/cho-dialogue.webp",
+      "avatar": "cast/cho.webp",
+      "portraitEvidence": {
+        "kind": "对白立绘",
+        "alt": "绵贯蝶子在这段对白中的造型",
+        "caption": "诗叫出“绵贯蝶子”的名字后，发言署名随之变为“蝶子”，画面仍是她以朵拉身份露面的模样。这里记录的是她在这场对话中的外观，本貌仍待考。",
+        "reference": {
+          "label": "读这句对白 ›",
+          "source": [
+            "C04",
+            "Dialog104134_End",
+            "蝶子：同伴？我们不是同伴。"
+          ]
+        }
       }
     },
     {
@@ -2404,7 +2613,22 @@
       ],
       "mentions": [
         "周漆园"
-      ]
+      ],
+      "portrait": "cast/zhou-dialogue.webp",
+      "avatar": "cast/zhou.webp",
+      "portraitEvidence": {
+        "kind": "对白立绘",
+        "alt": "周漆园在这段对白中的造型",
+        "caption": "这张立绘出现在周漆园说“这么巧，小黑！大家都出来喝咖啡了”时。",
+        "reference": {
+          "label": "读这句对白 ›",
+          "source": [
+            "S01",
+            "Dialog200012_Chat",
+            "周漆园：这么巧，小黑！大家都出来喝咖啡了？"
+          ]
+        }
+      }
     },
     {
       "id": "mary",
@@ -2425,7 +2649,22 @@
       ],
       "mentions": [
         "玛丽"
-      ]
+      ],
+      "portrait": "cast/mary-dialogue.webp",
+      "avatar": "cast/mary.webp",
+      "portraitEvidence": {
+        "kind": "对白立绘",
+        "alt": "玛丽在这段对白中的造型",
+        "caption": "这张立绘出现在玛丽说“希望……以后能有机会”时。",
+        "reference": {
+          "label": "读这句对白 ›",
+          "source": [
+            "S01",
+            "Dialog200012_Chat",
+            "玛丽：希望……以后能有机会。"
+          ]
+        }
+      }
     },
     {
       "id": "kuro",
@@ -2448,7 +2687,22 @@
       ],
       "mentions": [
         "黑川京亮"
-      ]
+      ],
+      "portrait": "cast/kuro-dialogue.webp",
+      "avatar": "cast/kuro.webp",
+      "portraitEvidence": {
+        "kind": "对白立绘",
+        "alt": "黑川京亮在这段对白中的造型",
+        "caption": "这张立绘出现在黑川京亮说“来杯黑咖啡，要浓一点的”时。",
+        "reference": {
+          "label": "读这句对白 ›",
+          "source": [
+            "S01",
+            "Dialog200012_Chat",
+            "黑川京亮：来杯黑咖啡，要浓一点的。"
+          ]
+        }
+      }
     },
     {
       "id": "shelly",
@@ -2466,7 +2720,22 @@
       ],
       "mentions": [
         "雪莉"
-      ]
+      ],
+      "portrait": "cast/shelly-dialogue.webp",
+      "avatar": "cast/shelly.webp",
+      "portraitEvidence": {
+        "kind": "对白立绘",
+        "alt": "雪莉在这段对白中的造型",
+        "caption": "这张立绘出现在雪莉说“你们……好像在调查什么事”时。",
+        "reference": {
+          "label": "读这句对白 ›",
+          "source": [
+            "C06",
+            "Dialog106017_Chat",
+            "雪莉：你们……好像在调查什么事？"
+          ]
+        }
+      }
     },
     {
       "id": "ca",
@@ -2672,7 +2941,22 @@
             "刚刚又有怪物出现了"
           ]
         ]
-      ]
+      ],
+      "portrait": "cast/tornare-family.webp",
+      "avatar": "cast/naseqi.webp",
+      "portraitEvidence": {
+        "kind": "合照",
+        "alt": "托尔纳母女的合照",
+        "caption": "左边穿灰色校服、举起手比出胜利手势的是奈赛琪。藏品说明直接写出她和母亲碧娜的名字。",
+        "reference": {
+          "label": "读收藏品说明 ›",
+          "source": [
+            "收藏品",
+            "照片/托尔纳母女的合照",
+            "碧娜·托尔纳与女儿奈赛琪的合照"
+          ]
+        }
+      }
     },
     {
       "id": "helen",
@@ -2712,7 +2996,22 @@
       "aliases": [
         "海洛琳",
         "八音盒里的海伦"
-      ]
+      ],
+      "portrait": "cast/rota-family.webp",
+      "avatar": "cast/helen.webp",
+      "portraitEvidence": {
+        "kind": "合照",
+        "alt": "罗塔家的合照",
+        "caption": "坐在父母身前、脸庞落在反光里的孩子，在藏品说明中名叫海洛琳。人物目录采用她童年时的照片。芳汀讲往事时称她为“海伦”。",
+        "reference": {
+          "label": "读收藏品说明 ›",
+          "source": [
+            "收藏品",
+            "照片/罗塔家的合照",
+            "雪莱·罗塔与丈夫斯坦因、还有女儿海洛琳的全家照"
+          ]
+        }
+      }
     },
     {
       "id": "kuon",
@@ -3086,7 +3385,22 @@
           "从早期观测到稳定环",
           "index.html#space-history"
         ]
-      ]
+      ],
+      "portrait": "cast/rota-family.webp",
+      "avatar": "cast/shelley.webp",
+      "portraitEvidence": {
+        "kind": "合照",
+        "alt": "罗塔家的合照",
+        "caption": "右侧穿长裙的是雪莱。藏品说明记载，这张全家照曾保存在罗塔夫妇的研究室里。",
+        "reference": {
+          "label": "读收藏品说明 ›",
+          "source": [
+            "收藏品",
+            "照片/罗塔家的合照",
+            "雪莱·罗塔与丈夫斯坦因、还有女儿海洛琳的全家照"
+          ]
+        }
+      }
     },
     {
       "id": "stein",
@@ -3124,7 +3438,22 @@
           "追查怀表的下落",
           "index.html#watch-stein"
         ]
-      ]
+      ],
+      "portrait": "cast/rota-family.webp",
+      "avatar": "cast/stein.webp",
+      "portraitEvidence": {
+        "kind": "合照",
+        "alt": "罗塔家的合照",
+        "caption": "左侧留胡须的是斯坦因。藏品说明写出了他与妻子雪莱、女儿海洛琳的名字。",
+        "reference": {
+          "label": "读收藏品说明 ›",
+          "source": [
+            "收藏品",
+            "照片/罗塔家的合照",
+            "雪莱·罗塔与丈夫斯坦因、还有女儿海洛琳的全家照"
+          ]
+        }
+      }
     },
     {
       "id": "mei",
@@ -3323,7 +3652,22 @@
             "霍塞姆·赫美特 著"
           ]
         ]
-      ]
+      ],
+      "portrait": "cast/hermet-self-portrait.webp",
+      "avatar": "cast/elderhermet.webp",
+      "portraitEvidence": {
+        "kind": "自画像",
+        "alt": "肖像画《赫美特的自画像》",
+        "caption": "画中手握书本的是创立外域学派的神秘学家赫美特。菲拾取这幅自画像时，还说他长得像公司的一位灵会研究员。",
+        "reference": {
+          "label": "读收藏品说明 ›",
+          "source": [
+            "收藏品",
+            "图画/肖像画《赫美特的自画像》",
+            "这是神秘学家赫美特的自画像"
+          ]
+        }
+      }
     },
     {
       "id": "aelu",

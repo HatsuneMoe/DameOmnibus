@@ -20,6 +20,9 @@
 .view-switch a { display: inline-flex; align-items: center; min-height: 46px; font: 600 1.1rem var(--serif); border-bottom: 3px solid transparent; }
 .view-switch a[aria-current] { color: var(--leaf); border-color: var(--leaf); }
 .cast-finder { display: flex; flex-wrap: wrap; gap: .6rem 2rem; align-items: end; justify-content: space-between; }
+.portrait-audit { margin: 0 0 1.5rem; color: var(--muted); font-size: .9rem; }
+.portrait-audit summary { cursor: pointer; padding: .45rem 0; }
+.portrait-audit p { max-width: 65em; line-height: 2; }
 .cast-search label,.map-tools label { display: block; font-size: .85rem; font-weight: 600; }
 .cast-search > div { position: relative; }
 .cast-search input,.map-tools select {
@@ -47,6 +50,7 @@
 .role-name { font: 600 1.15rem/1.5 var(--serif); margin: .55rem 0 0; }
 .aliases { font-size: .85rem; margin: .35rem 0; }
 .intro { max-width: 39em; margin: 1rem 0 .4rem; }
+.portrait-caption { max-width: 42em; margin: .85rem 0 .2rem; font-size: .9rem; }
 .portrait { width: clamp(5rem,15vw,10rem); height: 11.5rem; object-fit: contain; }
 .portrait-link { flex: none; display: grid; justify-items: center; gap: .2rem; font-size: .8rem; color: var(--muted); cursor: zoom-in; }
 .dossier-nav { gap: 1.5rem; border-bottom: 1px solid var(--line); }
@@ -108,7 +112,7 @@
   .identity:has(.portrait-link) { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: start; }
   .identity:has(.portrait-link) > div { display: contents; }
   .identity:has(.portrait-link) :is(.dossier-group,h1,.role-name,.aliases) { grid-column: 1; }
-  .identity:has(.portrait-link) :is(.intro,.cast-refs) { grid-column: 1/-1; }
+  .identity:has(.portrait-link) :is(.intro,.portrait-caption,.cast-refs) { grid-column: 1/-1; }
   .portrait-link { grid-column: 2; grid-row: 1/span 4; align-self: center; }
   .portrait { width: clamp(5.5rem,27vw,8rem); height: 7.5rem; }
   .dossier-section { margin-block: 1.55rem; }
