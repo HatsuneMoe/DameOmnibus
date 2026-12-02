@@ -635,7 +635,23 @@
             "帕西法尔·弗雷，大约16周岁"
           ]
         }
-      ]
+      ],
+      "portrait": "cast/parsifal-garden.webp",
+      "portraitEvidence": {
+        "kind": "映像",
+        "alt": "帕西法尔 · 《照料花草》",
+        "caption": "映像图注称他为“帕”。画里的人一手拿着水管，一手托着花盆，辫子上还插着画笔。他在档案里也用这个简称，探索时总带着相机和速写本。",
+        "reference": {
+          "label": "读帕的档案 ›",
+          "source": [
+            "角色档案",
+            "帕西法尔",
+            "用相机和速写本捕捉空间的美景"
+          ]
+        },
+        "wide": true
+      },
+      "avatar": "cast/parsifal.webp"
     },
     {
       "id": "dove",
@@ -897,7 +913,22 @@
           ]
         }
       ],
-      "avatar": "cast/jie.webp"
+      "avatar": "cast/jie.webp",
+      "portrait": "cast/jie-afternoon.webp",
+      "portraitEvidence": {
+        "kind": "映像",
+        "alt": "草芥 · 《午后》",
+        "caption": "《午后》的图注直接写了草芥的名字。画里，她仰卧在草地上，身边散落着花。角色档案记下了同事寻她时常去的两个地方：温室和园区的绿化带。",
+        "reference": {
+          "label": "读草芥的档案 ›",
+          "source": [
+            "角色档案",
+            "草芥",
+            "在温室和绿化区这些无人问津的地方容易找到她"
+          ]
+        },
+        "wide": true
+      }
     },
     {
       "id": "una",
@@ -1534,7 +1565,23 @@
             "如果看出有人力不从心"
           ]
         }
-      ]
+      ],
+      "portrait": "cast/liang-tea.webp",
+      "portraitEvidence": {
+        "kind": "映像",
+        "alt": "良泊 · 《雨茶》",
+        "caption": "《雨茶》的图注点出了良泊。画里他一手端茶、一手拿书，身份还能同档案里一个很具体的习惯相互印证：他喜欢坐在角落里喝茶看书，同时留心过路人的谈话。",
+        "reference": {
+          "label": "读良泊的档案 ›",
+          "source": [
+            "角色档案",
+            "良泊",
+            "坐在角落里喝茶看书"
+          ]
+        },
+        "wide": true
+      },
+      "avatar": "cast/liang.webp"
     },
     {
       "id": "lolo",
@@ -1777,7 +1824,22 @@
           ]
         }
       ],
-      "avatar": "cast/qiqi.webp"
+      "avatar": "cast/qiqi.webp",
+      "portrait": "cast/qiqi-broadcast.webp",
+      "portraitEvidence": {
+        "kind": "映像",
+        "alt": "明琪慧 · 《吃播》",
+        "caption": "《吃播》里，琪琪对着桌边的手机做试吃。映像图注用她招呼观众点赞的口吻写成，档案里她还亲口说过，成为博主的契机就是逛街后坐在蛋糕店里录的一段视频。",
+        "reference": {
+          "label": "读琪琪的采访 ›",
+          "source": [
+            "角色档案",
+            "明琪慧",
+            "在街边的蛋糕店休息"
+          ]
+        },
+        "wide": true
+      }
     },
     {
       "id": "ning",
@@ -3057,7 +3119,33 @@
             "概要"
           ]
         ]
-      ]
+      ],
+      "portrait": "cast/kuon-family.webp",
+      "portraitEvidence": {
+        "kind": "合照",
+        "alt": "东方号上的雅各·琼斯与母亲",
+        "caption": "右侧的男孩是雅各·琼斯。藏品说明记下了拍摄地点和日期：东方号七号舱，1992 年 1 月 3 日。外传三里，白鸽先读出照片背后的名字，再说出少年后来的名字“小鸟游久远”。目录头像取自这张童年合照。",
+        "reference": {
+          "label": "读照片说明 ›",
+          "source": [
+            "收藏品",
+            "旧照片",
+            "雅各.琼斯与他的母亲"
+          ]
+        },
+        "wide": true,
+        "also": [
+          {
+            "label": "对读外传三 ›",
+            "source": [
+              "S03",
+              "Dialog230041_Chat",
+              "而这个人此后却名为——小鸟游久远"
+            ]
+          }
+        ]
+      },
+      "avatar": "cast/kuon.webp"
     },
     {
       "id": "sakura",
@@ -3172,7 +3260,21 @@
           "F20 的鸳鸯锅",
           "index.html#f20-table"
         ]
-      ]
+      ],
+      "portrait": "cast/f20-dining-room.webp",
+      "portraitEvidence": {
+        "kind": "合影",
+        "alt": "罗塔餐厅 · 六人火锅合影",
+        "caption": "F20《碎纸/合影》认出了同桌的六人：雷、林国槐、张泽兴、乔·马德里、钟归宁、凯·宫田。菲记得这张照片登过《星物质》。原文没有标座次，手记保留整张合影。",
+        "reference": {
+          "label": "读合影上的人名 ›",
+          "source": [
+            "资料与信件",
+            "碎纸/合影",
+            "众人在罗塔餐厅吃火锅的合影"
+          ]
+        }
+      }
     },
     {
       "id": "ray",
@@ -3202,7 +3304,21 @@
           "F20 的鸳鸯锅",
           "index.html#f20-table"
         ]
-      ]
+      ],
+      "portrait": "cast/f20-dining-room.webp",
+      "portraitEvidence": {
+        "kind": "合影",
+        "alt": "罗塔餐厅 · 六人火锅合影",
+        "caption": "F20《碎纸/合影》认出了同桌的六人：雷、林国槐、张泽兴、乔·马德里、钟归宁、凯·宫田。菲记得这张照片登过《星物质》。原文没有标座次，手记保留整张合影。",
+        "reference": {
+          "label": "读合影上的人名 ›",
+          "source": [
+            "资料与信件",
+            "碎纸/合影",
+            "众人在罗塔餐厅吃火锅的合影"
+          ]
+        }
+      }
     },
     {
       "id": "lisa",
@@ -3258,7 +3374,21 @@
             "到时一定要让妈妈看看"
           ]
         }
-      ]
+      ],
+      "portrait": "cast/f20-dining-room.webp",
+      "portraitEvidence": {
+        "kind": "合影",
+        "alt": "罗塔餐厅 · 六人火锅合影",
+        "caption": "F20《碎纸/合影》认出了同桌的六人：雷、林国槐、张泽兴、乔·马德里、钟归宁、凯·宫田。菲记得这张照片登过《星物质》。原文没有标座次，手记保留整张合影。",
+        "reference": {
+          "label": "读合影上的人名 ›",
+          "source": [
+            "资料与信件",
+            "碎纸/合影",
+            "众人在罗塔餐厅吃火锅的合影"
+          ]
+        }
+      }
     },
     {
       "id": "bianchi",
@@ -3341,7 +3471,21 @@
             "羊肉白菜萝卜"
           ]
         }
-      ]
+      ],
+      "portrait": "cast/f20-dining-room.webp",
+      "portraitEvidence": {
+        "kind": "合影",
+        "alt": "罗塔餐厅 · 六人火锅合影",
+        "caption": "F20《碎纸/合影》认出了同桌的六人：雷、林国槐、张泽兴、乔·马德里、钟归宁、凯·宫田。菲记得这张照片登过《星物质》。原文没有标座次，手记保留整张合影。",
+        "reference": {
+          "label": "读合影上的人名 ›",
+          "source": [
+            "资料与信件",
+            "碎纸/合影",
+            "众人在罗塔餐厅吃火锅的合影"
+          ]
+        }
+      }
     },
     {
       "id": "editor",
@@ -3773,7 +3917,21 @@
           "F20 的鸳鸯锅",
           "index.html#f20-table"
         ]
-      ]
+      ],
+      "portrait": "cast/f20-dining-room.webp",
+      "portraitEvidence": {
+        "kind": "合影",
+        "alt": "罗塔餐厅 · 六人火锅合影",
+        "caption": "F20《碎纸/合影》认出了同桌的六人：雷、林国槐、张泽兴、乔·马德里、钟归宁、凯·宫田。菲记得这张照片登过《星物质》。原文没有标座次，手记保留整张合影。",
+        "reference": {
+          "label": "读合影上的人名 ›",
+          "source": [
+            "资料与信件",
+            "碎纸/合影",
+            "众人在罗塔餐厅吃火锅的合影"
+          ]
+        }
+      }
     },
     {
       "id": "luke",
@@ -3897,7 +4055,21 @@
           "F20 的鸳鸯锅",
           "index.html#f20-table"
         ]
-      ]
+      ],
+      "portrait": "cast/f20-dining-room.webp",
+      "portraitEvidence": {
+        "kind": "合影",
+        "alt": "罗塔餐厅 · 六人火锅合影",
+        "caption": "F20《碎纸/合影》认出了同桌的六人：雷、林国槐、张泽兴、乔·马德里、钟归宁、凯·宫田。菲记得这张照片登过《星物质》。原文没有标座次，手记保留整张合影。",
+        "reference": {
+          "label": "读合影上的人名 ›",
+          "source": [
+            "资料与信件",
+            "碎纸/合影",
+            "众人在罗塔餐厅吃火锅的合影"
+          ]
+        }
+      }
     },
     {
       "id": "jane",

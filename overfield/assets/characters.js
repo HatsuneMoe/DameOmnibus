@@ -182,6 +182,61 @@ function initializeDirectory() {
 }
 
 for (const link of document.querySelectorAll('.interactive-map')) link.hidden = false;
+function initializeArtViewer() {
+  const dossier = document.querySelector('.dossier');
+  if (!dossier || typeof HTMLDialogElement === 'undefined' || !HTMLDialogElement.prototype.showModal) return;
+  const links = dossier.querySelectorAll('.portrait-link, .sheet-detail a[href$=".webp"]');
+  if (!links.length) return;
+
+  const dialog = document.createElement('dialog');
+  dialog.className = 'art-viewer';
+  dialog.setAttribute('aria-labelledby', 'art-title');
+  dialog.innerHTML = `<div class="art-frame"><div class="art-toolbar">
+    <h2 id="art-title"></h2><button type="button" class="art-close" autofocus aria-label="关闭大图">×</button>
+    </div><div class="art-stage" tabindex="0" aria-label="图片查看区域"><img alt=""></div>
+    <div class="art-controls"><button type="button" aria-pressed="false">原始尺寸</button></div></div>`;
+  document.body.append(dialog);
+  const stage = dialog.querySelector('.art-stage');
+  const image = stage.querySelector('img');
+  const size = dialog.querySelector('.art-controls button');
+  const close = dialog.querySelector('.art-close');
+  const title = dialog.querySelector('h2');
+  let trigger;
+
+  function setActualSize(actual) {
+    stage.classList.toggle('actual-size', actual);
+    size.setAttribute('aria-pressed', String(actual));
+    stage.scrollTo(0, 0);
+  }
+  size.addEventListener('click', () => setActualSize(!stage.classList.contains('actual-size')));
+  close.addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('close', () => {
+    document.documentElement.classList.remove('art-viewing');
+    trigger?.focus({preventScroll:true});
+  });
+  for (const link of links) {
+    link.setAttribute('aria-haspopup', 'dialog');
+    link.addEventListener('click', event => {
+      if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      trigger = link;
+      const preview = link.querySelector('img') || link.closest('figure').querySelector('img');
+      const ratio = preview.naturalWidth / preview.naturalHeight;
+      dialog.style.setProperty('--art-ratio', Number.isFinite(ratio) && ratio > 0 ? ratio : 1);
+      const person = dossier.querySelector('h1').textContent;
+      title.textContent = link.closest('.sheet-detail') ? person + '的小编手记' : preview.alt;
+      image.alt = preview.alt;
+      image.src = link.href;
+      setActualSize(false);
+      document.documentElement.classList.add('art-viewing');
+      dialog.showModal();
+    });
+  }
+}
+initializeArtViewer();
 initializeDirectory();
 window.addEventListener('hashchange', revealCitation);
 window.addEventListener('pageshow', revealCitation);

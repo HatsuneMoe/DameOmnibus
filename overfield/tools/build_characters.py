@@ -142,9 +142,12 @@ def directory(people, edges):
     out.append(f'</div></section><a class="sheet-entry" href="characters/editor-notes.html"><strong>角色小编手记</strong><span>翻看 {sheet_count} 张有署名的角色设计页 ›</span></a>')
     out.append('<details class="portrait-audit" id="portrait-audit"><summary>还有哪些人物缺图？</summary>')
     for title, members in [
-        ('已有头像，仍缺立绘或藏品大图', [p for p in people.values() if p.get('avatar') and not p.get('portrait')]),
+        ('已有头像，仍缺人物大图', [p for p in people.values() if p.get('avatar') and not p.get('portrait')]),
+        ('合影点名，个人位置待辨', [p for p in people.values() if p.get('portrait') and not p.get('avatar')]),
         ('尚未找到可确认的肖像', [p for p in people.values() if not p.get('avatar') and not p.get('portrait')]),
     ]:
+        if not members:
+            continue
         links = '、'.join(f'<a href="characters/{p["id"]}.html">{escape(p["name"])}</a>' for p in members)
         out.append(f'<p><strong>{title}（{len(members)} 人）</strong><br>{links}</p>')
     out.append('</details>')
@@ -378,13 +381,15 @@ class Dossier:
         out.append(f'<p class="intro">{escape(p["intro"])}</p>{self.refs([p["source"]], "intro")}')
         picture = p.get('portraitEvidence')
         if picture:
-            out.append(f'<p class="portrait-caption">{escape(picture["caption"])}</p>{self.refs([picture["reference"]], "portrait")}')
+            references = [picture['reference'], *picture.get('also', [])]
+            out.append(f'<p class="portrait-caption">{escape(picture["caption"])}</p>{self.refs(references, "portrait")}')
         out[-1] += '</div>'
         if p.get('portrait'):
             src = '../assets/' + escape(p['portrait'])
             kind = escape(picture['kind']) if picture else '立绘'
             alt = escape(picture['alt']) if picture else f'{name}的游戏立绘'
-            out.append(f'<a class="portrait-link" href="{src}" aria-label="放大{alt}"><img class="portrait" src="{src}" alt="{alt}"><span>放大{kind} ↗</span></a>')
+            layout = ' wide-art' if picture and picture.get('wide') else ''
+            out.append(f'<a class="portrait-link{layout}" href="{src}" aria-label="放大{alt}"><img class="portrait" src="{src}" alt="{alt}"><span>放大{kind} ↗</span></a>')
         elif p.get('avatar'):
             out.append(f'<img class="identity-avatar" src="../assets/{escape(p["avatar"])}" width="128" height="128" alt="{name}">')
         out.append('</section>')
