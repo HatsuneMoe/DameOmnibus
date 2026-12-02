@@ -81,7 +81,7 @@
   position: absolute;
   z-index: -1;
   inset: 0 0 0 22%;
-  background: linear-gradient(90deg, var(--paper) 1%, transparent 75%), url("cover.webp") center 53% / cover;
+  background: linear-gradient(90deg, var(--paper) 1%, transparent 75%), url("eye-over-sakura-960.webp") center 53% / cover;
 }
 .night .frontispiece::before { opacity: .55; }
 .front-text { padding: 18px var(--gutter); max-width: 70%; }

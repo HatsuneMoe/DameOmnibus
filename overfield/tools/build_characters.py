@@ -369,7 +369,8 @@ class Dossier:
             out.append('<p class="aliases">也可查作　' + '、'.join(map(escape, aliases)) + '</p>')
         out.append(f'<p class="intro">{escape(p["intro"])}</p>{self.refs([p["source"]], "intro")}</div>')
         if p.get('portrait'):
-            out.append(f'<img class="portrait" src="../assets/{escape(p["portrait"])}" alt="{name}的游戏立绘">')
+            src = '../assets/' + escape(p['portrait'])
+            out.append(f'<a class="portrait-link" href="{src}" aria-label="放大{name}的游戏立绘"><img class="portrait" src="{src}" alt="{name}的游戏立绘"><span>放大立绘 ↗</span></a>')
         elif p.get('avatar'):
             out.append(f'<img class="identity-avatar" src="../assets/{escape(p["avatar"])}" width="128" height="128" alt="{name}">')
         out.append('</section>')

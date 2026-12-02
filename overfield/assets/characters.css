@@ -48,6 +48,7 @@
 .aliases { font-size: .85rem; margin: .35rem 0; }
 .intro { max-width: 39em; margin: 1rem 0 .4rem; }
 .portrait { width: clamp(5rem,15vw,10rem); height: 11.5rem; object-fit: contain; }
+.portrait-link { flex: none; display: grid; justify-items: center; gap: .2rem; font-size: .8rem; color: var(--muted); cursor: zoom-in; }
 .dossier-nav { gap: 1.5rem; border-bottom: 1px solid var(--line); }
 .dossier-section { margin: 2.2rem 0; }
 .section-hint { font-size: .9rem; margin: -.5rem 0 1rem; }
@@ -103,10 +104,13 @@
   .view-switch { margin: .75rem 0; }
   .group-nav { gap: 0 1rem; }
   .group-nav a,.dossier-nav a,.map-evidence { display: inline-flex; align-items: center; min-height: 42px; }
-  .portrait { width: 4.2rem; height: 8rem; align-self: start; }
   .identity { position: relative; gap: .45rem; }
-  .identity:has(.portrait) h1,.identity:has(.portrait) .role-name { padding-right: 4.5rem; }
-  .portrait { position: absolute; top: 1.2rem; right: 0; max-height: 6.1rem; }
+  .identity:has(.portrait-link) { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: start; }
+  .identity:has(.portrait-link) > div { display: contents; }
+  .identity:has(.portrait-link) :is(.dossier-group,h1,.role-name,.aliases) { grid-column: 1; }
+  .identity:has(.portrait-link) :is(.intro,.cast-refs) { grid-column: 1/-1; }
+  .portrait-link { grid-column: 2; grid-row: 1/span 4; align-self: center; }
+  .portrait { width: clamp(5.5rem,27vw,8rem); height: 7.5rem; }
   .dossier-section { margin-block: 1.55rem; }
   .relation-tree { display: block; }
   .tree-origin,.map-center { display: inline-block; text-align: left; max-width: 100%; }
