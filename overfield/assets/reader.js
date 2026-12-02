@@ -166,6 +166,16 @@ function profileHeader(lines, target, writeLine) {
   card.append(facts); target.append(card);
   return lines.slice(height+1);
 }
+function appendAvatar(target, person) {
+  const file = castIndex.avatars[person];
+  if (!file) return;
+  const img = make('img', 'speaker-avatar');
+  img.src = 'assets/' + file;
+  img.alt = '';
+  img.width = img.height = 32;
+  img.loading = 'lazy';
+  target.append(img);
+}
 function makePlate(plate, open) {
   const details = make('details', 'reader-plate');
   details.dataset.art = plate.id;
@@ -212,22 +222,28 @@ function showContent(requestedArt) {
     }
   }
   const lines = activeFile === '角色档案' ? profileHeader(nonempty,frag,writeLine) : nonempty;
+  const sceneSpeakers = castIndex.scenes[activeFile]?.[s.title] || {};
+  let inPlayback = false;
   for (const line of lines) {
-    const speech = s.dialogue && /^([^：]{1,24})：(.*)$/.exec(line);
+    if (line === '拾取或播放时的语音') inPlayback = true;
+    const speech = /^([^：]{1,24})：(.*)$/.exec(line);
     let p;
-    if (speech) {
+    if (speech && (s.dialogue || inPlayback || sceneSpeakers[speech[1]])) {
       const [,speaker,words] = speech;
       if (speaker !== lastSpeaker || !group) {
         group = make('div','speech');
-        const person = castIndex.scenes[activeFile]?.[s.title]?.[speaker]
-          || castIndex.books[activeFile]?.[speaker] || castIndex.voices[speaker];
+        const person = sceneSpeakers[speaker] || (inPlayback ? castIndex.playback[speaker]
+          : castIndex.books[activeFile]?.[speaker] || castIndex.voices[speaker]);
         const tag = make(person ? 'a' : 'span', 'speaker');
         if (person) {
           tag.href = 'characters/' + person + '.html';
           tag.setAttribute('aria-label', '查看' + speaker + '的人物条目');
+          appendAvatar(tag, person);
         }
         tag.dataset.tone = String([...speaker].reduce((sum,c) => sum+c.codePointAt(0),0)%3);
-        withHighlight(tag,speaker);
+        const name = make('span');
+        withHighlight(name,speaker);
+        tag.append(name);
         const block = make('div','spoken');
         group.append(tag,block); frag.append(group);
         lastSpeaker = speaker; names.add(speaker);
@@ -259,7 +275,10 @@ function showContent(requestedArt) {
     dossierLink.textContent = '查看' + s.title + '的人物关系 ›';
   }
   el('passageTitle').replaceChildren();
-  withHighlight(el('passageTitle'),visibleTitle);
+  if (person) appendAvatar(el('passageTitle'), person);
+  const heading = make('span');
+  withHighlight(heading,visibleTitle);
+  el('passageTitle').append(heading);
   el('sectionTitle').replaceChildren();
   withHighlight(el('sectionTitle'),s.id);
   return requestedLine;

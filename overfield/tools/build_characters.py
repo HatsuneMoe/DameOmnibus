@@ -442,8 +442,12 @@ class Dossier:
 
 
 def reader_with_index(people):
-    data = {'profiles': {}, 'voices': {}, 'books': {}, 'scenes': {}}
+    data = {'profiles': {}, 'voices': {}, 'books': {}, 'scenes': {}, 'playback': {}, 'avatars': {}}
     for slug, p in people.items():
+        if p.get('avatar'):
+            data['avatars'][slug] = p['avatar']
+        for speaker in [p['name'], *p.get('playback', [])]:
+            data['playback'][speaker] = slug
         if 'profile' in p:
             data['profiles'][p['profile']] = slug
         for voice in p.get('voices', []):

@@ -111,6 +111,14 @@
 .speaker { font-family: "Microsoft YaHei", "PingFang SC", sans-serif; font-size: .85em; padding-top: .16em; font-weight: 600; color: var(--green); }
 .speaker[data-tone="1"] { color: var(--accent); }
 .speaker[data-tone="2"] { color: var(--alt); }
+.speaker:has(.speaker-avatar) { display: flex; align-self: start; align-items: center; flex-wrap: wrap; column-gap: .4rem; line-height: 1.45; }
+.speaker-avatar { flex: none; width: 2rem; height: 2rem; border-radius: 50%; object-fit: cover; background: var(--tint); border: 1px solid var(--rule); }
+#passageTitle .speaker-avatar { vertical-align: -.2em; margin-inline-end: .4em; }
+.speaker span { min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 760px) {
+  .speaker:has(.speaker-avatar) { flex-direction: column; align-items: flex-start; gap: .2rem; }
+  .speaker-avatar { width: 1.65rem; height: 1.65rem; }
+}
 .spoken p, .prose { margin: 0; white-space: pre-wrap; }
 #content .cited-line {
   background-color: var(--tint);
