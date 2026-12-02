@@ -50,6 +50,7 @@ function initializeDirectory() {
   const map = document.getElementById('cast-map');
   const switcher = document.querySelector('.view-switch');
   const mapLink = switcher.querySelector('[data-view="map"]');
+  for (const link of directory.querySelectorAll('.story-route')) link.href = '#map-' + link.dataset.map;
   for (const card of cards) {
     const id = card.id.slice(2);
     select.add(new Option(graph.people[id], id));
@@ -89,12 +90,22 @@ function initializeDirectory() {
   }
 
   function draw(id) {
+    function addAvatar(node, person) {
+      const asset = graph.avatars?.[person];
+      if (!asset) return;
+      const image = element('img', 'cast-avatar', '');
+      image.src = 'assets/' + asset;
+      image.alt = '';
+      image.width = image.height = 48;
+      node.prepend(image);
+    }
     const center = element('a', 'map-center', '');
     center.href = 'characters/' + id + '.html';
     center.append(element('strong', 'map-focus', graph.people[id]), element('small', '', '读人物条目 ›'));
+    addAvatar(center, id);
     const branches = element('ul', 'map-branches', '');
     const adjacent = new Set();
-    for (const [a, b, label] of graph.edges) {
+    for (const [a, b, label, description] of graph.edges) {
       if (a !== id && b !== id) continue;
       const peer = a === id ? b : a;
       adjacent.add(peer);
@@ -102,12 +113,13 @@ function initializeDirectory() {
       const row = element('li', label === '身份待考' ? 'map-branch tentative' : 'map-branch', '');
       const destination = element(isContact ? 'strong' : 'a', 'map-peer', isContact ? peer.slice(1) : graph.people[peer]);
       if (!isContact) destination.href = '#map-' + peer;
+      addAvatar(destination, peer);
       const evidence = element('a', 'map-evidence', '出处 ›');
       evidence.href = 'characters/' + id + '.html#rel-' + (isContact ? 'contact' : peer);
       evidence.setAttribute('aria-label', '查看“' + label + '”的出处');
       const edge = element('div', 'map-edge', '');
       edge.append(element('small', '', label), evidence);
-      row.append(destination, edge);
+      row.append(destination, edge, element('p','map-description', description));
       branches.append(row);
     }
     const rows = Math.ceil(adjacent.size / 2);

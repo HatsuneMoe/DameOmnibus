@@ -53,7 +53,9 @@
             "队长，我是诗。这是为这次罗塔庆典特意录制的录音，你应该捡到不少了吧？"
           ]
         ]
-      ]
+      ],
+      "avatar": "shi-avatar.webp",
+      "portrait": "shi-standing.webp"
     },
     {
       "id": "fei",
@@ -118,7 +120,9 @@
             "只要我还在做探索员一天"
           ]
         ]
-      ]
+      ],
+      "avatar": "fei-avatar.webp",
+      "portrait": "fei-standing.webp"
     },
     {
       "id": "ke",
@@ -173,7 +177,9 @@
             "这是给您的庆典留言。我是珂珂玛。"
           ]
         ]
-      ]
+      ],
+      "avatar": "ke-avatar.webp",
+      "portrait": "ke-standing.webp"
     },
     {
       "id": "hikari",
@@ -263,7 +269,9 @@
             "“光”"
           ]
         }
-      }
+      },
+      "avatar": "cast/hikari.webp",
+      "portrait": "cast/hikari-standing.webp"
     },
     {
       "id": "greta",
@@ -314,7 +322,9 @@
             "美工刀怎么弄都不会真的破坏掉"
           ]
         }
-      ]
+      ],
+      "avatar": "cast/greta.webp",
+      "portrait": "cast/greta-standing.webp"
     },
     {
       "id": "flavoure",
@@ -398,7 +408,9 @@
             "所有人都能享用的轻食"
           ]
         }
-      ]
+      ],
+      "avatar": "cast/flavoure.webp",
+      "portrait": "cast/flavoure-standing.webp"
     },
     {
       "id": "coco",
@@ -444,7 +456,9 @@
             "但这些故事并不属于我"
           ]
         }
-      ]
+      ],
+      "avatar": "cast/coco.webp",
+      "portrait": "cast/coco-standing.webp"
     },
     {
       "id": "wil",
@@ -631,7 +645,9 @@
             "一段话语，不论媒介是纸张，物品，还是声音，在空间里就像一滴水落进了大海。"
           ]
         ]
-      ]
+      ],
+      "avatar": "cast/dove.webp",
+      "portrait": "cast/dove-standing.webp"
     },
     {
       "id": "fu",
@@ -677,7 +693,9 @@
             "菲说想录一个给队长的惊喜……啊？说出来就不叫惊喜了？哦，那就当我没说——"
           ]
         ]
-      ]
+      ],
+      "avatar": "cast/fu.webp",
+      "portrait": "cast/fu-standing.webp"
     },
     {
       "id": "hu",
@@ -723,7 +741,9 @@
             "头儿，庆典快乐啊！一听说有热闹凑我就等不及了！"
           ]
         ]
-      ]
+      ],
+      "avatar": "cast/hu.webp",
+      "portrait": "cast/hu-standing.webp"
     },
     {
       "id": "cheng",
@@ -759,7 +779,9 @@
             "橙总是能敏锐地感觉到什么时候会下雨"
           ]
         }
-      ]
+      ],
+      "avatar": "cast/cheng.webp",
+      "portrait": "cast/cheng-standing.webp"
     },
     {
       "id": "molly",
@@ -817,7 +839,8 @@
             "芥在刚到公司时濒临死亡"
           ]
         }
-      ]
+      ],
+      "avatar": "cast/jie.webp"
     },
     {
       "id": "una",
@@ -846,7 +869,9 @@
             "装扮成幽灵的大围裙"
           ]
         }
-      ]
+      ],
+      "avatar": "cast/una.webp",
+      "portrait": "cast/una-standing.webp"
     },
     {
       "id": "lin",
@@ -891,7 +916,9 @@
             "见不到丽菈和洛洛莓"
           ]
         }
-      ]
+      ],
+      "avatar": "cast/lin.webp",
+      "portrait": "cast/lin-standing.webp"
     },
     {
       "id": "dan",
@@ -930,7 +957,9 @@
             "为了让小裙子自然的蓬起来"
           ]
         ]
-      ]
+      ],
+      "avatar": "cast/dan.webp",
+      "portrait": "cast/dan-standing.webp"
     },
     {
       "id": "naoki",
@@ -975,7 +1004,9 @@
             "我是直辉，这里就是搭建好的模拟空间，【星愿学园】！我很喜欢这个名字——"
           ]
         ]
-      ]
+      ],
+      "avatar": "cast/naoki.webp",
+      "portrait": "cast/naoki-standing.webp"
     },
     {
       "id": "katerina",
@@ -1047,7 +1078,9 @@
             "抱歉，是演的"
           ]
         }
-      ]
+      ],
+      "avatar": "cast/lex.webp",
+      "portrait": "cast/lex-standing.webp"
     },
     {
       "id": "lily",
@@ -1093,7 +1126,9 @@
             "那不是测试用的模拟空间"
           ]
         }
-      ]
+      ],
+      "avatar": "cast/lily.webp",
+      "portrait": "cast/lily-standing.webp"
     },
     {
       "id": "connie",
@@ -1167,7 +1202,9 @@
             "我是最擅长准备茶会的人"
           ]
         }
-      ]
+      ],
+      "avatar": "cast/miao.webp",
+      "portrait": "cast/miao-standing.webp"
     },
     {
       "id": "meng",
@@ -1205,7 +1242,9 @@
             "以前梦里见过的人"
           ]
         }
-      ]
+      ],
+      "avatar": "cast/meng.webp",
+      "portrait": "cast/meng-standing.webp"
     },
     {
       "id": "lan",
@@ -1251,7 +1290,9 @@
             "变！是录音。说要送给，照顾我的，队长……队长，听得到？"
           ]
         ]
-      ]
+      ],
+      "avatar": "cast/lan.webp",
+      "portrait": "cast/lan-standing.webp"
     },
     {
       "id": "ai",
@@ -1299,7 +1340,9 @@
             "在校园故事里，最浪漫的活动就是集体活动，校园庆典是最适合发生事件的场合。"
           ]
         ]
-      ]
+      ],
+      "avatar": "cast/ai.webp",
+      "portrait": "cast/ai-standing.webp"
     },
     {
       "id": "sixi",
@@ -1325,7 +1368,9 @@
             "老家的古董店还开着"
           ]
         }
-      ]
+      ],
+      "avatar": "cast/sixi.webp",
+      "portrait": "cast/sixi-standing.webp"
     },
     {
       "id": "liang",
@@ -1396,7 +1441,9 @@
             "《魔术师》，《隐者》，《世界》，《星星》……"
           ]
         ]
-      ]
+      ],
+      "avatar": "cast/lolo.webp",
+      "portrait": "cast/lolo-standing.webp"
     },
     {
       "id": "nancy",
@@ -1441,7 +1488,9 @@
             "你好，我是奈茜，这是我给队长的留言：庆典过得怎么样？"
           ]
         ]
-      ]
+      ],
+      "avatar": "cast/nancy.webp",
+      "portrait": "cast/nancy-standing.webp"
     },
     {
       "id": "momo",
@@ -1488,7 +1537,9 @@
             "“苏打汽水”的白桃桃子来啦！这是给一直以来带着大家探索空间的队长的留言。"
           ]
         ]
-      ]
+      ],
+      "avatar": "cast/momo.webp",
+      "portrait": "cast/momo-standing.webp"
     },
     {
       "id": "tu",
@@ -1534,7 +1585,9 @@
             "给队长的留言？是要书写在纸上吗？唔？只要祝队长庆典快乐？好。"
           ]
         ]
-      ]
+      ],
+      "avatar": "cast/tu.webp",
+      "portrait": "cast/tu-standing.webp"
     },
     {
       "id": "qiqi",
@@ -1611,7 +1664,9 @@
             "当舞台落幕"
           ]
         }
-      ]
+      ],
+      "avatar": "cast/ning.webp",
+      "portrait": "cast/ning-standing.webp"
     },
     {
       "id": "captain",
@@ -1693,7 +1748,8 @@
       ],
       "playback": [
         "咲"
-      ]
+      ],
+      "avatar": "cast/saki.webp"
     },
     {
       "id": "fang",
@@ -4714,6 +4770,138 @@
           "资料与信件",
           "刊物/社刊《星物质》272 交流篇",
           "我只在训练部的作战影像中见过雷队长"
+        ]
+      ]
+    },
+    {
+      "a": "bina",
+      "b": "potter",
+      "label": "博士与助手",
+      "text": "奈赛琪抱怨妈妈又派助手看着自己，转头就喊波特的名字。波特在另一份录音里叫碧娜“老师”，对这趟差事同样满腹牢骚。",
+      "sources": [
+        [
+          "录音",
+          "F07-6022-1",
+          "奈赛琪·托尔纳：妈妈怎么又叫她那个助手来看着我？"
+        ],
+        [
+          "录音",
+          "F11-4024",
+          "艾德文·波特：虽说是老师的女儿"
+        ]
+      ]
+    },
+    {
+      "a": "ke",
+      "b": "helen",
+      "label": "解释八音盒的重现",
+      "text": "珂告诉小队，只要在元素流向的位置打开八音盒，就能再次看见那时的海伦。",
+      "sources": [
+        [
+          "C02",
+          "Dialog102134_End",
+          "只要在元素流向的位置打开八音盒"
+        ]
+      ]
+    },
+    {
+      "a": "fei",
+      "b": "hikari",
+      "label": "邀请她走出旧日樱庭",
+      "text": "天亮时，菲重新向海石榴介绍自己，也给“引导员”一个具体的许诺：陪她去找那些光。",
+      "sources": [
+        [
+          "C03",
+          "Dialog103135_Chat",
+          "我想引导你去找到那些"
+        ]
+      ]
+    },
+    {
+      "a": "shi",
+      "b": "hikari",
+      "label": "相约探索与广场初游",
+      "text": "诗在比加里的旧事讲完后邀请光同行。等光成为探索员，诗又带她看广场上的喷泉，提起从前带给她看的照片。",
+      "sources": [
+        [
+          "C03",
+          "Dialog103135_Chat",
+          "我想和你一起去探索更多的地方"
+        ],
+        [
+          "S02",
+          "Dialog220044_Chat",
+          "那时候拍的照片里有这个"
+        ]
+      ]
+    },
+    {
+      "a": "saki",
+      "b": "naoki",
+      "label": "为咲重办祭典",
+      "text": "直辉知道祭典会牵动咲的旧事，便邀请她来广场。他希望这次能让她和愿意一起过节的人相聚。",
+      "sources": [
+        [
+          "S03",
+          "Dialog230034_Chat",
+          "真心希望咲姐能来参加"
+        ],
+        [
+          "S03",
+          "Dialog230035_End",
+          "这一次的祭典，一定会不一样"
+        ]
+      ]
+    },
+    {
+      "a": "aina",
+      "b": "lily",
+      "label": "茶会上的道别",
+      "text": "茶会将散，莉舍不得离开魔女婆婆。临去取礼物时，莉还约她下次再见，艾娜也这样回答了她。",
+      "sources": [
+        [
+          "C08",
+          "Dialog108101_Chat",
+          "下次再见咯，魔女婆婆"
+        ]
+      ]
+    },
+    {
+      "a": "fei",
+      "b": "una",
+      "label": "交付定制稳定环",
+      "text": "万圣节讨糖的孩子们来到办公室。菲留给乌娜的特别礼物是她哥哥申请定制的稳定环，菲叮嘱她戴好。",
+      "sources": [
+        [
+          "S04",
+          "Dialog240055_Chat",
+          "是你哥哥专门为你申请定制的稳定环"
+        ]
+      ]
+    },
+    {
+      "a": "lily",
+      "b": "una",
+      "label": "邀请加入万圣节小分队",
+      "text": "乌娜想躲进影子里，莉却认定她正适合一起去讨糖。乌娜就这样成了小分队的一员。",
+      "sources": [
+        [
+          "S04",
+          "Dialog240051_Chat",
+          "我们打算组成万圣节小分队"
+        ]
+      ]
+    },
+    {
+      "a": "shi",
+      "b": "dora",
+      "label": "为朵拉重建救援经过",
+      "text": "诗从异化器多出来的一步推测，正是异化使研究部有机会观测到朵拉。这是诗复盘案情时的解释。",
+      "sources": [
+        [
+          "C04",
+          "Dialog104147_Chat",
+          "所以是异化器保护了朵拉"
         ]
       ]
     }

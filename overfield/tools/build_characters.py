@@ -130,6 +130,15 @@ def directory(people, edges):
 <figure><img src="assets/shis-friend.webp" alt="珂在蓝光中回过头"><figcaption>游戏映像《诗的朋友》</figcaption></figure></section>''')
     out.append('''<nav class="view-switch" aria-label="浏览方式" hidden><a href="#directory" data-view="directory">人物目录</a><a href="#map-shi" data-view="map">看关系图</a></nav>
 <section id="cast-map" hidden><div class="map-tools"><div><h2>人物关系图</h2><p>选一个人做起点，点人名旁的「出处」查证，点人名继续看对方的关系。</p></div><label>图中人物 <select id="map-person"></select></label></div><div id="map-chart"></div><div id="map-ties" hidden></div></section><div id="directory">''')
+    out.append('<section class="story-routes"><h2>沿剧情看关系</h2><div class="route-grid">')
+    for slug, title, image, clue in [
+        ('ke', '诗与珂重逢', 'shis-friend', '从一份推荐读到异变空间里的并肩作战'),
+        ('naseqi', 'F07 的失踪者', 'cast/beihaim', '跟随奈赛琪、碧娜与波特留下的记录'),
+        ('hikari', '海石榴的绣带', 'story-134', '一根带子，怎样把直辉的故乡与光连在一起'),
+        ('greta', '格与艾娜的茶会', 'farewell-witch', '循着格和莉的约定，回到茶会告别的那一刻'),
+    ]:
+        out.append(f'<a class="story-route" data-map="{slug}" href="characters/{slug}.html#relations"><img src="assets/{image}.webp" alt="" width="320" height="172"><strong>{title}</strong><span>{clue}</span></a>')
+    out.append('</div></section>')
     out.append('''<div class="cast-finder"><div class="cast-search" hidden><label for="cast-query">查找人物</label>
 <div><input id="cast-query" type="search" autocomplete="off" placeholder="输入姓名或称呼，如「阿虎」"><button type="button" id="clear-query" hidden>清除</button></div></div>
 <nav class="group-nav" aria-label="人物目录分组">''')
@@ -145,15 +154,22 @@ def directory(people, edges):
             clues = [note['title'] for note in p.get('notes', [])]
             search = ' '.join([p['name'], p['role'], p.get('roman', ''), *p.get('aliases', []), *clues])
             exact = '|'.join([p['name'], *p.get('aliases', [])])
-            out.append(f'<li data-names="{escape(exact, quote=True)}" id="p-{p["id"]}" data-search="{escape(search, quote=True)}"><a href="characters/{p["id"]}.html"><strong>{escape(p["name"])}</strong><span>{escape(p["role"])}</span></a></li>')
+            out.append(f'<li data-names="{escape(exact, quote=True)}" id="p-{p["id"]}" data-search="{escape(search, quote=True)}"><a href="characters/{p["id"]}.html">{avatar(p)}<div><strong>{escape(p["name"])}</strong><span>{escape(p["role"])}</span></div></a></li>')
         out.append('</ul></section>')
     graph = {
         'people': {p['id']: p['name'] for p in people.values()},
-        'edges': [[e['a'], e['b'], e['label']] for e in edges]
+        'avatars': {p['id']: p['avatar'] for p in people.values() if p.get('avatar')},
+        'edges': [[e['a'], e['b'], e['label'], e['text']] for e in edges]
     }
     graph_json = json.dumps(graph, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
     out.append(f'</div><script type="application/json" id="map-data">{graph_json}</script></main></body></html>')
     return '\n'.join(out) + '\n'
+
+
+def avatar(person, up=''):
+    if not person.get('avatar'):
+        return ''
+    return f'<img class="cast-avatar" src="{up}assets/{escape(person["avatar"])}" alt="" loading="lazy" width="48" height="48">'
 
 
 def find_source(volumes, ref):
@@ -333,8 +349,10 @@ class Dossier:
         if aliases:
             out.append('<p class="aliases">也可查作　' + '、'.join(map(escape, aliases)) + '</p>')
         out.append(f'<p class="intro">{escape(p["intro"])}</p>{self.refs([p["source"]], "intro")}</div>')
-        if p['id'] in ('shi', 'fei', 'ke'):
-            out.append(f'<img class="portrait" src="../assets/{p["id"]}-standing.webp" alt="{name}的游戏立绘">')
+        if p.get('portrait'):
+            out.append(f'<img class="portrait" src="../assets/{escape(p["portrait"])}" alt="{name}的游戏立绘">')
+        elif p.get('avatar'):
+            out.append(f'<img class="identity-avatar" src="../assets/{escape(p["avatar"])}" width="128" height="128" alt="{name}">')
         out.append('</section>')
         library = self.library()
         notes = p.get('notes', [])
@@ -347,7 +365,7 @@ class Dossier:
         out.append(f'<div class="relation-tree"><div class="tree-origin"><strong>{name}</strong><a class="interactive-map" hidden href="../characters.html#map-{p["id"]}">展开关系图 ›</a></div><ul class="tree-branches">')
         for edge in edges:
             other = edge['b'] if edge['a'] == p['id'] else edge['a']
-            peer = escape(other[1:]) if other.startswith('*') else f'<a class="peer" href="{other}.html">{escape(self.people[other]["name"])} <span aria-hidden="true">›</span></a>'
+            peer = escape(other[1:]) if other.startswith('*') else f'<a class="peer" href="{other}.html">{avatar(self.people[other], "../")}{escape(self.people[other]["name"])} <span aria-hidden="true">›</span></a>'
             context = 'relation-' + other
             css = ' class="tentative"' if edge['label'] == '身份待考' else ''
             anchor = 'rel-' + (other if not other.startswith('*') else 'contact')

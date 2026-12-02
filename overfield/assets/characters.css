@@ -156,3 +156,28 @@
   #map-chart .map-edge { min-height: 1.5rem; }
   #map-chart .map-evidence { min-height: 44px; }
 }
+
+.story-routes { margin: 1.6rem 0 2.1rem; }
+.route-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 1rem; }
+.story-route { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line); padding-bottom: .7rem; }
+.story-route img { display: block; width: 100%; height: auto; aspect-ratio: 1.92; object-fit: cover; object-position: center 39%; }
+.story-route strong { display: block; margin: .55rem 0 .15rem; font: 600 1.12rem/1.5 var(--serif); }
+.story-route span,.map-description { color: var(--muted); font-size: .85rem; line-height: 1.6; }
+.story-route:hover strong { text-decoration: underline; }
+.cast-avatar,.identity-avatar { object-fit: cover; border-radius: 50%; border: 1px solid var(--line); background: var(--wash); }
+.cast-avatar { width: 2.85rem; height: 2.85rem; flex: none; }
+.cast-grid a,.edge-head .peer,#map-chart .map-peer { display: flex; align-items: center; gap: .65rem; }
+.cast-grid a { min-height: 4.5rem; }
+.edge-head .peer .cast-avatar { width: 2rem; height: 2rem; }
+.map-center .cast-avatar { display: block; width: 4rem; height: 4rem; margin: .25rem auto .45rem; }
+#map-chart .map-branch { padding: .65rem .85rem; }
+.map-description { margin: .25rem 0 0; }
+.identity-avatar { width: clamp(5rem,12vw,8rem); height: auto; flex: none; }
+@media(max-width:850px) { .route-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media(max-width:650px) {
+  .route-grid { gap: .85rem; }
+  .cast-grid .cast-avatar { width: 2.25rem; height: 2.25rem; }
+  .cast-grid a { gap: .4rem; }
+  .map-center .cast-avatar { display: inline-block; width: 2.5rem; height: 2.5rem; margin: 0 .55rem 0 0; vertical-align: middle; }
+  .identity-avatar { width: 4.25rem; align-self: start; }
+}
