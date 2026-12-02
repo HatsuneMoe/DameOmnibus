@@ -138,7 +138,8 @@ def directory(people, edges):
         ('greta', '格与艾娜的茶会', 'farewell-witch', '循着格和莉的约定，回到茶会告别的那一刻'),
     ]:
         out.append(f'<a class="story-route" data-map="{slug}" href="characters/{slug}.html#relations"><img src="assets/{image}.webp" alt="" width="320" height="172"><strong>{title}</strong><span>{clue}</span></a>')
-    out.append('</div></section>')
+    sheet_count = sum('editorSheet' in p for p in people.values())
+    out.append(f'</div></section><a class="sheet-entry" href="characters/editor-notes.html"><strong>角色小编手记</strong><span>翻看 {sheet_count} 张有署名的角色设计页 ›</span></a>')
     out.append('''<div class="cast-finder"><div class="cast-search" hidden><label for="cast-query">查找人物</label>
 <div><input id="cast-query" type="search" autocomplete="off" placeholder="输入姓名或称呼，如「阿虎」"><button type="button" id="clear-query" hidden>清除</button></div></div>
 <nav class="group-nav" aria-label="人物目录分组">''')
@@ -170,6 +171,17 @@ def avatar(person, up=''):
     if not person.get('avatar'):
         return ''
     return f'<img class="cast-avatar" src="{up}assets/{escape(person["avatar"])}" alt="" loading="lazy" width="48" height="48">'
+
+
+def editor_notes(people):
+    out = [head('角色小编手记', '../'), '<main class="cast-directory sheet-album"><a class="back-index" href="../characters.html">‹ 人物目录</a>',
+           '<h1>角色小编手记</h1><p>有些线索写在立绘的页边。选一张看服装、随身物和创作留言，再沿人物档案读回剧情。</p><div class="sheet-grid">']
+    for slug, p in people.items():
+        if 'editorSheet' in p:
+            name = escape(p['name'])
+            motif = escape(p['editorSheet']['motif'])
+            out.append(f'<a href="{slug}.html#editor-note"><img src="../assets/editor-notes/{slug}-small.webp" alt="" width="384" height="230" loading="lazy"><strong>{name}</strong><span>{motif}</span></a>')
+    return '\n'.join(out + ['</div></main></body></html>']) + '\n'
 
 
 def find_source(volumes, ref):
@@ -260,6 +272,13 @@ class Dossier:
     def refs(self, refs, context):
         anchors = []
         for ref in refs:
+            if isinstance(ref, dict) and 'sheet' in ref:
+                slug = ref['sheet']
+                person = self.people[slug]
+                if 'editorSheet' not in person:
+                    raise ValueError(f'缺少小编手记：{slug}')
+                anchors.append(f'<a class="cast-cite" href="{slug}.html#editor-note">小编手记 · {escape(person["name"])}</a>')
+                continue
             if isinstance(ref, dict):
                 section, line = find_source(self.volumes, ref['source'])
                 label = ref['label']
@@ -359,6 +378,8 @@ class Dossier:
         out.append('<nav class="dossier-nav" aria-label="本页目录"><a href="#relations">人物关系</a>')
         if notes or p.get('topics') or p.get('profile'):
             out.append('<a href="#clues">人物线索</a>')
+        if 'editorSheet' in p:
+            out.append('<a href="#editor-note">小编手记</a>')
         if library:
             out.append('<a href="#passages">查找原文</a>')
         out.append('</nav><section class="dossier-section" id="relations"><h2>人物关系</h2>')
@@ -367,7 +388,7 @@ class Dossier:
             other = edge['b'] if edge['a'] == p['id'] else edge['a']
             peer = escape(other[1:]) if other.startswith('*') else f'<a class="peer" href="{other}.html">{avatar(self.people[other], "../")}{escape(self.people[other]["name"])} <span aria-hidden="true">›</span></a>'
             context = 'relation-' + other
-            css = ' class="tentative"' if edge['label'] == '身份待考' else ''
+            css = ' class="tentative"' if edge['label'] in ('身份待考', '肖像待辨') else ''
             anchor = 'rel-' + (other if not other.startswith('*') else 'contact')
             out.append(f'<li id="{anchor}"{css}><div class="edge-body"><div class="edge-head">{peer}<small>{escape(edge["label"])}</small></div><p>{escape(edge["text"])}</p>{self.refs(edge["sources"],context)}</div></li>')
         out.append('</ul></div></section>')
@@ -382,6 +403,13 @@ class Dossier:
             if p.get('topics'):
                 out.append('<div class="topic-links">' + ''.join(f'<a href="../{escape(url)}">{escape(title)} ›</a>' for title,url in p['topics']) + '</div>')
             out.append('</section>')
+        if 'editorSheet' in p:
+            sheet = p['editorSheet']
+            slug = p['id']
+            src = f'../assets/editor-notes/{slug}.webp'
+            out.append(f'''<section class="dossier-section sheet-detail" id="editor-note"><h2>小编手记</h2>
+<p>{escape(sheet['caption'])}</p><figure><a href="{src}" aria-label="放大{name}的小编手记"><img src="{src}" width="1920" height="1150" loading="lazy" alt="{name}的角色设计页，含立绘、{escape(sheet['motif'])}与创作留言"></a>
+<figcaption><a href="{src}">放大看图 ↗</a><a href="editor-notes.html">翻看其他角色的手记 ›</a></figcaption></figure></section>''')
         out.extend([library, f'<footer><a href="../characters.html#p-{p["id"]}">‹ 返回人物目录</a><a href="#top">回到页首 ↑</a></footer></main></body></html>'])
         return '\n'.join(out) + '\n'
 
@@ -438,6 +466,7 @@ def main():
         for page_id, supplement in dossier.supplements.items():
             outputs[target / (page_id + '.html')] = supplement
     outputs[ROOT / 'characters.html'] = directory(people, data['relationships'])
+    outputs[target / 'editor-notes.html'] = editor_notes(people)
     outputs[ROOT / 'reader.html'] = reader_with_index(people)
 
     changed = [path for path, content in outputs.items() if not path.exists() or path.read_text() != content]

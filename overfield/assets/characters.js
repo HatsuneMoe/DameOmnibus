@@ -110,7 +110,8 @@ function initializeDirectory() {
       const peer = a === id ? b : a;
       adjacent.add(peer);
       const isContact = peer.startsWith('*');
-      const row = element('li', label === '身份待考' ? 'map-branch tentative' : 'map-branch', '');
+      const tentative = label === '身份待考' || label === '肖像待辨';
+      const row = element('li', tentative ? 'map-branch tentative' : 'map-branch', '');
       const destination = element(isContact ? 'strong' : 'a', 'map-peer', isContact ? peer.slice(1) : graph.people[peer]);
       if (!isContact) destination.href = '#map-' + peer;
       addAvatar(destination, peer);

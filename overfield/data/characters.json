@@ -55,7 +55,12 @@
         ]
       ],
       "avatar": "shi-avatar.webp",
-      "portrait": "shi-standing.webp"
+      "portrait": "shi-standing.webp",
+      "editorSheet": {
+        "file": "dm8y8pk9t6v3gov3gf1z9ba4vgqc5e8.png",
+        "motif": "时钟",
+        "caption": "手记写到诗一直与珂通信。钥匙旁提到她失去的记忆，主美则用“代表时间”来介绍诗。"
+      }
     },
     {
       "id": "fei",
@@ -122,7 +127,12 @@
         ]
       ],
       "avatar": "fei-avatar.webp",
-      "portrait": "fei-standing.webp"
+      "portrait": "fei-standing.webp",
+      "editorSheet": {
+        "file": "qj9sgq4w2pt921k72p7ao3jnsqyo3fc.png",
+        "motif": "银色挂饰",
+        "caption": "胸前的 A 是测试时期的代号。图注把记忆不完整和画涂鸦的习惯连在一起：菲想把现在的日子记下来。"
+      }
     },
     {
       "id": "ke",
@@ -179,7 +189,12 @@
         ]
       ],
       "avatar": "ke-avatar.webp",
-      "portrait": "ke-standing.webp"
+      "portrait": "ke-standing.webp",
+      "editorSheet": {
+        "file": "i7xr19tors0r0l0kofi0vh463aw4hbp.png",
+        "motif": "地图与书",
+        "caption": "旅行笔记夹着车票、机票和一张泛黄的好友照片。手记称珂是“代表空间的人”，照片里的人没有署名。"
+      }
     },
     {
       "id": "hikari",
@@ -271,7 +286,12 @@
         }
       },
       "avatar": "cast/hikari.webp",
-      "portrait": "cast/hikari-standing.webp"
+      "portrait": "cast/hikari-standing.webp",
+      "editorSheet": {
+        "file": "alxbys1mcgtrl376ccbpo6gem06584j.png",
+        "motif": "山茶花",
+        "caption": "光的外套用大家送她的衣服裁剪拼接，山茶花也是手工做的。图注还点出她身上的蓝色带子对她很重要。"
+      }
     },
     {
       "id": "greta",
@@ -324,7 +344,12 @@
         }
       ],
       "avatar": "cast/greta.webp",
-      "portrait": "cast/greta-standing.webp"
+      "portrait": "cast/greta-standing.webp",
+      "editorSheet": {
+        "file": "rw01tbebi83z4s90swqh3132vt42l9j.png",
+        "motif": "剪报拼贴",
+        "caption": "那只看起来古怪的人偶，是探索员同伴照着格的样子做的。她嘴上嫌弃，却一直把它带在身边。"
+      }
     },
     {
       "id": "flavoure",
@@ -743,7 +768,12 @@
         ]
       ],
       "avatar": "cast/hu.webp",
-      "portrait": "cast/hu-standing.webp"
+      "portrait": "cast/hu-standing.webp",
+      "editorSheet": {
+        "file": "foogrwl3lsew3bpoqt1sl5oolz3t8pi.png",
+        "motif": "虎头帽",
+        "caption": "朱寅收藏了很多款舞狮用的绒球。帽子借了狮头的轮廓，配饰里的虎纹又呼应她的名字。"
+      }
     },
     {
       "id": "cheng",
@@ -781,7 +811,12 @@
         }
       ],
       "avatar": "cast/cheng.webp",
-      "portrait": "cast/cheng-standing.webp"
+      "portrait": "cast/cheng-standing.webp",
+      "editorSheet": {
+        "file": "8xu96zl8y5zq2nt8u11m8pl6db6w03k.png",
+        "motif": "轮滑鞋与天气图标",
+        "caption": "橙橙用轮滑加速去感受风。图里的天气符号对应她凭风预判天气的经历，像素装饰则来自她爱玩的电子游戏。"
+      }
     },
     {
       "id": "molly",
@@ -810,7 +845,12 @@
             "自己的侦探故事专栏"
           ]
         }
-      ]
+      ],
+      "editorSheet": {
+        "file": "9qfqzgu0fnt5uyx9jd4afilk9yh4r7w.png",
+        "motif": "放大镜",
+        "caption": "莫莉把案件板上的红线一根根牵好，连自己的脚印也没放过，最后才发现自己站在网中央。"
+      }
     },
     {
       "id": "jie",
@@ -871,7 +911,12 @@
         }
       ],
       "avatar": "cast/una.webp",
-      "portrait": "cast/una-standing.webp"
+      "portrait": "cast/una-standing.webp",
+      "editorSheet": {
+        "file": "rscv216sh5mri792hhg7bhvrnv5vf27.png",
+        "motif": "番茄",
+        "caption": "乌娜的“特制番茄汁”是按她的体质调配的。手记把饮料的红色讲清楚了，却给她身后的神秘女性留了一个问号。"
+      }
     },
     {
       "id": "lin",
@@ -918,7 +963,12 @@
         }
       ],
       "avatar": "cast/lin.webp",
-      "portrait": "cast/lin-standing.webp"
+      "portrait": "cast/lin-standing.webp",
+      "editorSheet": {
+        "file": "i67dfyu8x8k1fs03swz20ebmrdypj1b.png",
+        "motif": "甜甜圈",
+        "caption": "琳的造型用了许多派对元素，甜点和派对装饰把它们连在了一起。"
+      }
     },
     {
       "id": "dan",
@@ -959,7 +1009,12 @@
         ]
       ],
       "avatar": "cast/dan.webp",
-      "portrait": "cast/dan-standing.webp"
+      "portrait": "cast/dan-standing.webp",
+      "editorSheet": {
+        "file": "cfn6mggj3n3w7c0spyr6pgfdgowqsir.png",
+        "motif": "拼布与卷尺",
+        "caption": "丹把斗巾当作随身针插，拼布裙上的碎布来自各种委托。裙边有专门擦眼镜的布，百褶也可以插针。"
+      }
     },
     {
       "id": "naoki",
@@ -1006,7 +1061,12 @@
         ]
       ],
       "avatar": "cast/naoki.webp",
-      "portrait": "cast/naoki-standing.webp"
+      "portrait": "cast/naoki-standing.webp",
+      "editorSheet": {
+        "file": "gwdfh17fecy2f21dtnuiqsn9g6rwk7g.png",
+        "motif": "护目镜",
+        "caption": "护目镜、相机和登山装备，让人从直辉随身带的东西认出这位登山少年。"
+      }
     },
     {
       "id": "katerina",
@@ -1128,7 +1188,12 @@
         }
       ],
       "avatar": "cast/lily.webp",
-      "portrait": "cast/lily-standing.webp"
+      "portrait": "cast/lily-standing.webp",
+      "editorSheet": {
+        "file": "7dxd4iy9wrq1fhz8ebxdpsigtc93tpi.png",
+        "motif": "左轮手枪",
+        "caption": "地上的扫把帮莉完成了魔女的打扮。手记特地说，她并不会飞，拿的也只是一把普通扫把。"
+      }
     },
     {
       "id": "connie",
@@ -1136,7 +1201,9 @@
       "group": "探索员档案",
       "profile": "康妮·艾蕾塔",
       "aliases": [
-        "艾蕾塔"
+        "艾蕾塔",
+        "蕾",
+        "康妮"
       ],
       "intro": "康妮是有战地调查经验的自由记者，经麦塔的熟人接触罗塔，也曾在《星物质》协助采访探索员。",
       "source": [
@@ -1156,8 +1223,29 @@
             "康妮·艾蕾塔",
             "但是每次我想采访她"
           ]
+        },
+        {
+          "title": "立绘上的记者是谁",
+          "text": "编号 24 的游戏立绘配有 Connie Aleta 的英文签名。小编手记同时写出全名和简称“蕾”，还提到她当战地记者时穿的皮质背带裙。",
+          "sources": [
+            {
+              "sheet": "connie"
+            },
+            [
+              "角色档案",
+              "康妮·艾蕾塔",
+              "自由记者，曾有过战地调查的经验"
+            ]
+          ]
         }
-      ]
+      ],
+      "editorSheet": {
+        "file": "nce4nzrbnke34go3qazsbv2lehnjsq4.png",
+        "motif": "枪械",
+        "caption": "图中直接用“蕾”称呼康妮。黑发女性被介绍为她调查的民俗学者，据说笔名叫下白原和子；另一幅肖像的注释只说“很可能是”前部长阿丽安娜。"
+      },
+      "avatar": "cast/connie.webp",
+      "portrait": "cast/connie-standing.webp"
     },
     {
       "id": "miao",
@@ -1244,7 +1332,12 @@
         }
       ],
       "avatar": "cast/meng.webp",
-      "portrait": "cast/meng-standing.webp"
+      "portrait": "cast/meng-standing.webp",
+      "editorSheet": {
+        "file": "5kh743wud7ynxycpn3kfcv6ztmrhvwp.png",
+        "motif": "蝴蝶",
+        "caption": "光总是失眠，却喜欢待在梦纱身边。立绘旁把这两件事放在一起：梦纱能影响周围环境，身边的人也容易睡着。"
+      }
     },
     {
       "id": "lan",
@@ -1292,7 +1385,12 @@
         ]
       ],
       "avatar": "cast/lan.webp",
-      "portrait": "cast/lan-standing.webp"
+      "portrait": "cast/lan-standing.webp",
+      "editorSheet": {
+        "file": "bgwo6wnxe4hbn7y11l2wsojqxsowyc4.png",
+        "motif": "小丑帽",
+        "caption": "蓝希会用小道具变魔术逗朋友开心，莉因此把她当成了魔女同伴。她身后的旋转木马则牵出在游乐场走失的往事。"
+      }
     },
     {
       "id": "ai",
@@ -1342,7 +1440,12 @@
         ]
       ],
       "avatar": "cast/ai.webp",
-      "portrait": "cast/ai-standing.webp"
+      "portrait": "cast/ai-standing.webp",
+      "editorSheet": {
+        "file": "9pf3599u3964dsak3kvyf2lppd7d5e4.png",
+        "motif": "粉色海月水母",
+        "caption": "从帽子、发饰到头发的轮廓，都能看出海月水母的形状。设计者还提到，她爱画漫画，也会和附近大学的朋友一起玩。"
+      }
     },
     {
       "id": "sixi",
@@ -1370,7 +1473,12 @@
         }
       ],
       "avatar": "cast/sixi.webp",
-      "portrait": "cast/sixi-standing.webp"
+      "portrait": "cast/sixi-standing.webp",
+      "editorSheet": {
+        "file": "kzccb5o4k7s4oo2d6d0b8d0hd3spz5j.png",
+        "motif": "麻将",
+        "caption": "小黑帽上饰着麻将。四喜平时拿来把玩的烟斗其实是件古物，旗袍的尾部则裁成了鸟尾的形状。"
+      }
     },
     {
       "id": "liang",
@@ -1443,7 +1551,12 @@
         ]
       ],
       "avatar": "cast/lolo.webp",
-      "portrait": "cast/lolo-standing.webp"
+      "portrait": "cast/lolo-standing.webp",
+      "editorSheet": {
+        "file": "i61lq9ulyj8650pc5nqn4llrtvddirv.png",
+        "motif": "沙漏",
+        "caption": "沙漏装着洛洛莓占卜时得到的粉色结晶灰。灰在不断变成普通的灰，她希望弄清它和自己能力的关系。"
+      }
     },
     {
       "id": "nancy",
@@ -1539,7 +1652,12 @@
         ]
       ],
       "avatar": "cast/momo.webp",
-      "portrait": "cast/momo-standing.webp"
+      "portrait": "cast/momo-standing.webp",
+      "editorSheet": {
+        "file": "cotmhvw5hw1aa4ml5m9vlr9olisw88y.png",
+        "motif": "桃子",
+        "caption": "桃桃的签名、应援物和桃子装饰，拼出她在舞台上的模样。"
+      }
     },
     {
       "id": "tu",
@@ -1587,7 +1705,12 @@
         ]
       ],
       "avatar": "cast/tu.webp",
-      "portrait": "cast/tu-standing.webp"
+      "portrait": "cast/tu-standing.webp",
+      "editorSheet": {
+        "file": "223dc543-271b-4b39-989d-c3848e04a675.png",
+        "motif": "兔子",
+        "caption": "立绘并排画了现代的窗和古代的门。安兔兔曾在与月兔有关的节日穿越，来到现代后仍保留了一些旧时的穿着。"
+      }
     },
     {
       "id": "qiqi",
@@ -1617,7 +1740,8 @@
             "买了三十二件衣服"
           ]
         }
-      ]
+      ],
+      "avatar": "cast/qiqi.webp"
     },
     {
       "id": "ning",
@@ -1666,7 +1790,12 @@
         }
       ],
       "avatar": "cast/ning.webp",
-      "portrait": "cast/ning-standing.webp"
+      "portrait": "cast/ning-standing.webp",
+      "editorSheet": {
+        "file": "dmcuwdq880slppx90oaufo6t5xq63kz.png",
+        "motif": "柠檬",
+        "caption": "背后的剪影是搭档桃桃。设计者把柠檬和桃子放进“苏打汽水”组合的造型，回应两个人不同的性格。"
+      }
     },
     {
       "id": "captain",
@@ -3405,6 +3534,32 @@
           ]
         ]
       ]
+    },
+    {
+      "id": "kazuko",
+      "name": "下白原和子",
+      "group": "旧档案人物",
+      "role": "民俗学者、编者",
+      "intro": "和子整理老师绵贯喜一的遗稿，编成《下原风土考拾遗》。白鸽谈起小鸟游久远的写作经历时，也提到这位来岛上调查的民俗作家。",
+      "source": [
+        "书籍",
+        "著作/《下原风土考拾遗》一",
+        "绵贯喜一 著/下白原和子 编"
+      ],
+      "mentions": [
+        "下白原和子"
+      ],
+      "notes": [
+        {
+          "title": "留在岛上的作家线索",
+          "text": "白鸽说久远可能认识和子，又转述她为岛上团体代笔的传闻。两人是否有过来往，在这段对白里仍是白鸽的猜测。",
+          "source": [
+            "S03",
+            "Dialog230042_Chat",
+            "来岛上做调查的民俗作家——下白原和子"
+          ]
+        }
+      ]
     }
   ],
   "relationships": [
@@ -3438,7 +3593,7 @@
       "a": "shi",
       "b": "ke",
       "label": "旧友与推荐人",
-      "text": "珂推荐诗做探索员。诗来罗塔以后，珂也决定亲自加入探索。",
+      "text": "珂推荐诗做探索员。诗来罗塔以后，珂也决定亲自加入探索。诗的手记还写到，两位好友一直保持书信来往。",
       "sources": [
         [
           "C02",
@@ -3449,7 +3604,10 @@
           "角色档案",
           "珂珂玛",
           "成为探索员则是这之后与诗重逢才决定的"
-        ]
+        ],
+        {
+          "sheet": "shi"
+        }
       ]
     },
     {
@@ -3893,7 +4051,10 @@
           "角色档案",
           "宁蒙",
           "结成了偶像组合“苏打汽水”"
-        ]
+        ],
+        {
+          "sheet": "ning"
+        }
       ]
     },
     {
@@ -4114,7 +4275,10 @@
           "角色档案",
           "蓝希·拉古纳",
           "把她当做新来的小魔女"
-        ]
+        ],
+        {
+          "sheet": "lan"
+        }
       ]
     },
     {
@@ -4902,6 +5066,67 @@
           "C04",
           "Dialog104147_Chat",
           "所以是异化器保护了朵拉"
+        ]
+      ]
+    },
+    {
+      "a": "connie",
+      "b": "kazuko",
+      "label": "记者调查的对象",
+      "text": "康妮的手记指认画中的黑发女性，说她是被调查的民俗学者，据说以“下白原和子”为笔名。收集到的《下原风土考拾遗》恰好保留了这个笔名的编者署名。",
+      "sources": [
+        {
+          "sheet": "connie"
+        },
+        [
+          "书籍",
+          "著作/《下原风土考拾遗》一",
+          "绵贯喜一 著/下白原和子 编"
+        ]
+      ]
+    },
+    {
+      "a": "kazuko",
+      "b": "kiichi",
+      "label": "整理老师的遗稿",
+      "text": "和子称喜一为老师。喜一去世后，她把先前来不及收录的遗稿编成《拾遗》，也解释了哪些注释出自老师本人。",
+      "sources": [
+        [
+          "书籍",
+          "著作/《下原风土考拾遗》一",
+          "在绵贯老师离开后"
+        ]
+      ]
+    },
+    {
+      "a": "connie",
+      "b": "arianna",
+      "label": "肖像待辨",
+      "text": "康妮手记的一幅肖像被标为“很可能是探索部的前部长阿丽安娜”。F07 报告另有阿丽安娜的姓名和编号。肖像的身份、蕾调查她的缘由，仍是手记留下的问题。",
+      "sources": [
+        {
+          "sheet": "connie"
+        },
+        [
+          "文件",
+          "F07第一次预探索完成报告",
+          "14，阿丽安娜·贝海姆"
+        ]
+      ]
+    },
+    {
+      "a": "hikari",
+      "b": "meng",
+      "label": "失眠时喜欢待在她身边",
+      "text": "光的档案写到反复侵扰她的噩梦。梦纱的手记补了一个日常细节：光喜欢待在她身边，而离梦纱近的人也容易睡着。",
+      "sources": [
+        {
+          "sheet": "meng"
+        },
+        [
+          "角色档案",
+          "光海石榴",
+          "光之所以会失眠，全是因为噩梦"
         ]
       ]
     }
