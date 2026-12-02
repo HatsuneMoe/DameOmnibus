@@ -142,7 +142,8 @@ def directory(people, edges):
             group_people.sort(key=lambda p: STARTERS.index(p['id']))
         out.append(f'<section class="cast-group" id="group-{index}"><h2>{group} <small>{len(group_people)} 人</small></h2><ul class="cast-grid">')
         for p in group_people:
-            search = ' '.join([p['name'], p['role'], p.get('roman', ''), *p.get('aliases', [])])
+            clues = [note['title'] for note in p.get('notes', [])]
+            search = ' '.join([p['name'], p['role'], p.get('roman', ''), *p.get('aliases', []), *clues])
             exact = '|'.join([p['name'], *p.get('aliases', [])])
             out.append(f'<li data-names="{escape(exact, quote=True)}" id="p-{p["id"]}" data-search="{escape(search, quote=True)}"><a href="characters/{p["id"]}.html"><strong>{escape(p["name"])}</strong><span>{escape(p["role"])}</span></a></li>')
         out.append('</ul></section>')
@@ -243,13 +244,17 @@ class Dossier:
     def refs(self, refs, context):
         anchors = []
         for ref in refs:
-            s, line = find_source(self.volumes, ref)
-            label = self.labels[s.book].split(' · ')[0]
-            if s.book in COLLECTIONS or s.book == '角色档案':
-                label += ' · ' + s.name
+            if isinstance(ref, dict):
+                section, line = find_source(self.volumes, ref['source'])
+                label = ref['label']
             else:
-                label += f' · 第 {s.number} 节'
-            anchors.append(self.link(s, line, context, label))
+                section, line = find_source(self.volumes, ref)
+                label = self.labels[section.book].split(' · ')[0]
+                if section.book in COLLECTIONS or section.book == '角色档案':
+                    label += ' · ' + section.name
+                else:
+                    label += f' · 第 {section.number} 节'
+            anchors.append(self.link(section, line, context, label))
         return '<span class="cast-refs">' + ''.join(anchors) + '</span>'
 
     def source_rows(self, rows):
