@@ -416,7 +416,13 @@ class Dossier:
             out.append('<section class="dossier-section" id="clues"><h2>人物线索</h2>')
             for note in notes:
                 sources = note['sources'] if 'sources' in note else [note['source']]
-                out.append(f'<article class="clue"><h3>{escape(note["title"])}</h3><p>{escape(note["text"])}</p>{self.refs(sources,"note-"+note["title"])}</article>')
+                pictures = []
+                for art in note.get('pictures', []):
+                    src = '../assets/' + escape(art['file'])
+                    alt = escape(art['alt'])
+                    pictures.append(f'<figure><a data-clue-art href="{src}" aria-label="放大{alt}"><img loading="lazy" src="{src}" alt="{alt}"></a><figcaption>{escape(art["caption"])}</figcaption></figure>')
+                gallery = '<div class="clue-pictures">' + ''.join(pictures) + '</div>' if pictures else ''
+                out.append(f'<article class="clue"><h3>{escape(note["title"])}</h3><p>{escape(note["text"])}</p>{gallery}{self.refs(sources,"note-"+note["title"])}</article>')
             if p.get('profile'):
                 s = next(s for s in self.volumes['角色档案'] if s.name == p['profile'])
                 out.append(self.link(s, s.lines[0], 'profile', '完整角色档案 · ' + p['profile']))

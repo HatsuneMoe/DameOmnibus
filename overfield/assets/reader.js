@@ -178,7 +178,8 @@ function makePlate(plate, open) {
   preview.alt = '';
   preview.loading = 'lazy';
   const label = make('span', 'plate-label');
-  label.append(make('strong', '', plate.title), make('span', 'plate-expand', '展开映像'), make('span', 'plate-collapse', '收起映像'));
+  const kind = plate.kind || '映像';
+  label.append(make('strong', '', plate.title), make('span', 'plate-expand', '展开' + kind), make('span', 'plate-collapse', '收起' + kind));
   summary.append(preview, label);
   const full = preview.cloneNode();
   full.className = 'plate-full';
@@ -212,6 +213,7 @@ function showContent(requestedArt) {
   const lines = activeFile === '角色档案' ? profileHeader(nonempty,frag,writeLine) : nonempty;
   for (const line of lines) {
     const speech = s.dialogue && /^([^：]{1,24})：(.*)$/.exec(line);
+    let p;
     if (speech) {
       const [,speaker,words] = speech;
       if (speaker !== lastSpeaker || !group) {
@@ -229,20 +231,20 @@ function showContent(requestedArt) {
         group.append(tag,block); frag.append(group);
         lastSpeaker = speaker; names.add(speaker);
       }
-      const p = make('p'); writeLine(p,line,words);
+      p = make('p'); writeLine(p,line,words);
       group.lastChild.append(p);
-      const plate = plates.find(item => item.line === line);
-      if (plate) {
-        const selected = plate.id === requestedArt;
-        frag.append(makePlate(plate, requestedArt ? selected : openIds.has(plate.id)));
-        group = null;
-        if (selected && !citedLine) requestedLine = p;
-      }
     } else {
       group = null; lastSpeaker = '';
       if (/^─{3,}$/.test(line.trim())) { frag.append(make('hr')); continue; }
-      const p = make('p',line.startsWith('Home/') ? 'source-path' : 'prose');
+      p = make('p',line.startsWith('Home/') ? 'source-path' : 'prose');
       writeLine(p,line); frag.append(p);
+    }
+    const plate = plates.find(item => item.line === line);
+    if (plate) {
+      const selected = plate.id === requestedArt;
+      frag.append(makePlate(plate, requestedArt ? selected : openIds.has(plate.id)));
+      group = null;
+      if (selected && !citedLine) requestedLine = p;
     }
   }
   body.replaceChildren(frag);

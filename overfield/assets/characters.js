@@ -185,7 +185,7 @@ for (const link of document.querySelectorAll('.interactive-map')) link.hidden = 
 function initializeArtViewer() {
   const dossier = document.querySelector('.dossier');
   if (!dossier || typeof HTMLDialogElement === 'undefined' || !HTMLDialogElement.prototype.showModal) return;
-  const links = dossier.querySelectorAll('.portrait-link, .sheet-detail a[href$=".webp"]');
+  const links = dossier.querySelectorAll('.portrait-link, [data-clue-art], .sheet-detail a[href$=".webp"]');
   if (!links.length) return;
 
   const dialog = document.createElement('dialog');
