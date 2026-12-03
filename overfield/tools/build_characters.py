@@ -95,8 +95,9 @@ def compact(text, limit):
     return text if len(text) <= limit else text[:limit].rstrip() + '…'
 
 
-def head(title, up, *, field_leaf=False):
+def head(title, up, *, field_leaf=False, dossier_leaf=False):
     leaf_css = f'<link rel="stylesheet" href="{up}assets/field-journal.css?v=3">\n' if field_leaf else ""
+    dossier_css = f'<link rel="stylesheet" href="{up}assets/dossier-journal.css?v=1">\n' if dossier_leaf else ""
     leaf_classes = " field-notebook-leaf field-dossier" if field_leaf else ""
     brand = '<svg aria-hidden="true" viewBox="0 0 30 25" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M15 6c-3-2.7-7.5-3.6-12-2v14c4.5-1.2 8.9-.5 12 2 3.1-2.5 7.5-3.2 12-2V4c-4.5-1.6-9-.7-12 2Zm0 0v14M3 21c4.5-1 8.8-.6 12 1.7 3.2-2.3 7.5-2.7 12-1.7"/></svg>开放空间手记 <span>OVERFIELD</span>' if field_leaf else "OVERFIELD <b>／ 开放空间手记</b>"
     return f'''<!doctype html>
@@ -104,7 +105,7 @@ def head(title, up, *, field_leaf=False):
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{escape(title)} · OverField 开放空间手记</title>
 <link rel="stylesheet" href="{up}assets/reading.css"><link rel="stylesheet" href="{up}assets/characters.css">
-{leaf_css}<script defer src="{up}assets/characters.js"></script></head><body class="cast-page{leaf_classes}">
+{leaf_css}{dossier_css}<script defer src="{up}assets/characters.js"></script></head><body class="cast-page{leaf_classes}">
 <header><a class="brand" href="{up}index.html">{brand}</a>
 <nav aria-label="站点导航"><a href="{up}index.html">手记首页</a><a href="{up}characters.html" aria-current="page">人物关系</a><a href="{up}story.html">剧情导览</a><a href="{up}reader.html">原文阅读器</a></nav></header>
 '''
@@ -205,8 +206,8 @@ def avatar(person, up=''):
 
 
 def editor_notes(people):
-    out = [head('角色小编手记', '../'), '<main class="cast-directory sheet-album"><a class="back-index" href="../characters.html">‹ 人物目录</a>',
-           '<h1>角色小编手记</h1><p>有些线索写在立绘的页边。选一张看服装、随身物和创作留言，再沿人物档案读回剧情。</p><div class="sheet-grid">']
+    out = [head('角色小编手记', '../', dossier_leaf=True), '<main class="cast-directory sheet-album"><a class="back-index" href="../characters.html">‹ 人物目录</a>',
+           '<section class="sheet-intro"><p class="sheet-tab">画册 · 角色设计页</p><h1>角色小编手记</h1><p>有些线索藏在立绘页边。选一张能看大图、看署名，也能回人物档案找剧情出处。小编的猜测和剧情里的确认不是一回事。</p></section><div class="sheet-grid">']
     for slug, p in people.items():
         if 'editorSheet' in p:
             name = escape(p['name'])
@@ -391,7 +392,7 @@ class Dossier:
     def page(self, edges):
         p = self.p
         name = escape(p['name'])
-        out = [head(name + ' · 人物关系', '../', field_leaf=self.p['id'] == 'fei'), '<main class="dossier" id="top">']
+        out = [head(name + ' · 人物关系', '../', field_leaf=self.p['id'] == 'fei', dossier_leaf=True), '<main class="dossier" id="top">']
         out.append(f'<a class="back-index" href="../characters.html#p-{p["id"]}">‹ 人物目录</a>')
         role = escape(p['role'])
         out.append(f'<section class="identity"><div><p class="dossier-group">{p["group"]}</p><h1>{name}</h1><p class="role-name">{role}</p>')

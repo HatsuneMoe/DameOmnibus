@@ -1,0 +1,50 @@
+/* Quiet paper surfaces for reading character files, not for implying provenance. */
+.cast-page .dossier > .identity {
+  position: relative;
+  background: #f0f7f4;
+  border: 1px solid #b9d1ca;
+  border-radius: .6rem .28rem .65rem .3rem;
+  padding: clamp(.85rem,3vw,2rem);
+}
+.cast-page .dossier .dossier-group {
+  color: #2c5b55;
+  font-weight: 650;
+  letter-spacing: .075em;
+}
+.cast-page .dossier > .dossier-nav { padding: .35rem 0; }
+.cast-page .dossier > .dossier-nav a {
+  text-decoration: underline;
+  text-underline-offset: .24em;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.cast-page .dossier > .dossier-nav a:focus-visible,
+.cast-page .sheet-grid a:focus-visible {
+  outline: 2px solid #2c5b55;
+  outline-offset: 3px;
+}
+.cast-page .dossier [id] { scroll-margin-top: .85rem; }
+.cast-page .sheet-intro {
+  background: #eef7f4;
+  color: #274f4a;
+  padding: clamp(1rem,3vw,2rem);
+  border-block: 1px dashed #a5c3b7;
+}
+.cast-page .sheet-intro h1 { margin: .45rem 0; }
+.cast-page .sheet-intro p:last-child { max-width: 38em; margin-bottom: 0; line-height: 1.7; }
+.cast-page .sheet-tab {
+  display: inline-block;
+  background: #d5ebe4;
+  color: #305d55;
+  padding: .15rem .5rem;
+  border-radius: .2rem .4rem .15rem .25rem;
+  font-size: .83rem;
+  margin: 0;
+  transform: rotate(-2deg);
+}
+.cast-page .sheet-grid a { min-width: 0; border-bottom: 1px dashed #b7cdc4; padding-bottom: .7rem; }
+@media(max-width: 650px) {
+  .cast-page .dossier > .identity { column-gap: .6rem; }
+  .cast-page .dossier .portrait-link img { max-width: 100%; }
+}
