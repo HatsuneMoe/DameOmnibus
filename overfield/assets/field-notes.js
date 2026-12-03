@@ -9,7 +9,6 @@ if (stack) {
   stack.dataset.enhanced = '';
   let active = 0;
   let gesture = null;
-  let fromSwipe = false;
 
   function resolveTarget() {
     try {
@@ -19,31 +18,50 @@ if (stack) {
     }
   }
 
-  function showCard() {
+  function showCard({direction = 0, keepScroll = false} = {}) {
     const target = resolveTarget();
     const selected = cards.indexOf(target?.closest('[data-note-card]'));
     const next = selected < 0 ? 0 : selected;
     const card = cards[next];
     const focusMoved = cards.some(item => item !== card && item.contains(document.activeElement));
     const wasHidden = card.hidden;
-    const direction = Math.sign(next - active);
     active = next;
     stack.dataset.position = String(next + 1);
-    for (const [i, item] of cards.entries()) item.hidden = i !== next;
+    for (const [i, item] of cards.entries()) {
+      item.hidden = i !== next;
+      item.inert = i !== next;
+    }
     for (const [i, tab] of tabs.entries()) {
       if (i === next) tab.setAttribute('aria-current', 'true');
       else tab.removeAttribute('aria-current');
     }
 
     if (focusMoved) card.querySelector('[data-note-heading]').focus({preventScroll: true});
-    if (wasHidden && selected >= 0 && target) {
+    if (!keepScroll && wasHidden && selected >= 0 && target) {
       (target === card ? stack : target).scrollIntoView({block: 'start'});
     }
-    if (fromSwipe && direction && !reducedMotion.matches) {
+    if (direction && !reducedMotion.matches) {
+      for (const animation of card.getAnimations()) animation.cancel();
       card.animate([{transform: 'translateX(' + direction * 23 + 'px)', opacity: .8}, {transform: 'none', opacity: 1}], {duration: 180, easing: 'ease-out'});
     }
-    fromSwipe = false;
   }
+
+  function goTo(hash, direction) {
+    if (!hash || hash === location.hash) return;
+    // A card turn changes the shareable URL, not the reader's scroll position.
+    history.pushState(null, '', hash);
+    showCard({direction, keepScroll: true});
+  }
+
+  stack.addEventListener('click', event => {
+    const link = event.target.closest('[data-stack-tab], .card-turn a');
+    if (!link || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    const next = tabs.findIndex(tab => tab.hash === link.hash);
+    if (next < 0) return;
+    event.preventDefault();
+    const offset = (next - active + cards.length) % cards.length;
+    goTo(link.hash, offset === 1 ? 1 : offset ? -1 : 0);
+  });
 
   stack.addEventListener('pointerdown', event => {
     if (!event.isPrimary || event.button !== 0 || event.target.closest('a, button, input, textarea, select, summary, [contenteditable]')) return;
@@ -66,8 +84,7 @@ if (stack) {
       stack.dataset.dragging = '';
     }
     if (!reducedMotion.matches) {
-      const atEdge = (active === 0 && x > 0) || (active === cards.length - 1 && x < 0);
-      gesture.surface.style.setProperty('--pull', Math.max(-25, Math.min(25, x * (atEdge ? .1 : .27))) + 'px');
+      gesture.surface.style.setProperty('--pull', Math.max(-25, Math.min(25, x * .27)) + 'px');
     }
   });
 
@@ -80,10 +97,9 @@ if (stack) {
     surface.style.removeProperty('--pull');
     if (stack.hasPointerCapture(event.pointerId)) stack.releasePointerCapture(event.pointerId);
     if (event.type !== 'pointerup' || !horizontal || Math.abs(dx) < 52 || Math.abs(dx) <= Math.abs(dy) * 1.2) return;
-    const next = active + (dx < 0 ? 1 : -1);
-    if (!tabs[next]) return;
-    fromSwipe = true;
-    location.hash = tabs[next].hash;
+    const direction = dx < 0 ? 1 : -1;
+    const next = (active + direction + cards.length) % cards.length;
+    goTo(tabs[next].hash, direction);
   }
 
   stack.addEventListener('dragstart', event => {
@@ -94,7 +110,8 @@ if (stack) {
   stack.addEventListener('lostpointercapture', event => {
     if (event.target === stack) finish(event);
   });
-  addEventListener('hashchange', showCard);
-  addEventListener('pageshow', showCard);
+  addEventListener('hashchange', () => showCard());
+  addEventListener('popstate', () => showCard({keepScroll: true}));
+  addEventListener('pageshow', () => showCard());
   showCard();
 }
