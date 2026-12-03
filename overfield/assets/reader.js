@@ -244,6 +244,7 @@ function makePlate(plate, open) {
   const zoom = make('a', 'game-image-link');
   zoom.href = full.src;
   zoom.dataset.imageTitle = plate.title;
+  if (plate.alt) zoom.dataset.imageEditorial = plate.alt;
   zoom.setAttribute('aria-label', '查看大图：' + plate.title);
   if (typeof HTMLDialogElement !== 'undefined' && HTMLDialogElement.prototype.showModal) {
     zoom.setAttribute('aria-haspopup', 'dialog');
@@ -316,9 +317,10 @@ function showContent(requestedArt) {
     const plate = plates.find(item => item.line === line);
     if (plate) {
       const selected = plate.id === requestedArt;
-      frag.append(makePlate(plate, requestedArt ? selected : openIds.has(plate.id)));
+      const panel = makePlate(plate, requestedArt ? selected : openIds.has(plate.id));
+      frag.append(panel);
       group = null;
-      if (selected && !citedLine) requestedLine = p;
+      if (selected && !citedLine) requestedLine = panel.querySelector('summary');
     }
   }
   body.replaceChildren(frag);
