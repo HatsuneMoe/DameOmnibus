@@ -1502,3 +1502,58 @@
   outline: 2px solid #67482c;
   outline-offset: 3px;
 }
+
+/* One sketch, two accounts of how to tell the ritual has ended. */
+#moon-rite .moon-field-sketch {
+  margin: 0 0 1.2rem;
+  padding: clamp(.85rem, 2.2vw, 1.35rem);
+  color: #293e4d;
+  background-color: #edf5fa;
+  background-image: repeating-linear-gradient(transparent 0 1.49rem, #dbe8ef 1.49rem 1.54rem);
+  border: 1px solid #abbfcb;
+  border-radius: .85rem .45rem .74rem .38rem;
+}
+#moon-rite .moon-field-sketch figcaption > * { display: block; }
+#moon-rite .moon-field-sketch figcaption span { color: #455f74; font-size: .75rem; }
+#moon-rite .moon-field-sketch figcaption strong { font: 700 1.14rem/1.55 var(--serif); }
+#moon-rite .moon-field-sketch__routes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: .5rem 1.2rem;
+  margin-top: .7rem;
+}
+#moon-rite .moon-field-sketch__routes > div {
+  display: grid;
+  grid-template-columns: 3.1rem minmax(0, 1fr);
+  gap: .58rem;
+  align-items: start;
+  padding-block-start: .45rem;
+  border-block-start: 1px dashed #849faa;
+}
+#moon-rite .moon-field-sketch__routes b { font: 700 .9rem/1.5 var(--serif); }
+#moon-rite .moon-field-sketch__routes p { margin: .16rem 0 0; font: .9rem/1.55 var(--serif); color: inherit; }
+#moon-rite .moon-field-sketch svg {
+  display: block;
+  width: 100%;
+  fill: none;
+  stroke: #466b82;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transform: rotate(-5deg);
+}
+#moon-rite .moon-field-sketch__moon { fill: #d5e5f2; }
+#moon-rite .moon-field-sketch__trace { stroke: #6b6186; }
+@media(max-width: 720px) {
+  #moon-rite .moon-field-sketch__routes { grid-template-columns: minmax(0, 1fr); }
+}
+@media(prefers-reduced-motion: no-preference) {
+  #moon-rite .journal-moment-played .moon-field-sketch__trace {
+    stroke-dasharray: 1;
+    animation: moon-sketch-trace .8s ease-out both;
+  }
+  @keyframes moon-sketch-trace {
+    from { stroke-dashoffset: 1; }
+    to { stroke-dashoffset: 0; }
+  }
+}
