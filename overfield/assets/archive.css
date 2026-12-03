@@ -214,3 +214,24 @@ a.speaker { text-decoration-thickness: 1px; text-decoration-style: dotted; text-
 a.speaker:hover { text-decoration-style: solid; }
 #openPerson { display: inline-block; margin: .7rem 0 0; font-size: .88rem; }
 #openPerson[hidden] { display: none; }
+
+/* A quiet shelf beside the text. Controls, not the artwork, stay in charge. */
+.archive .library .book-icon {
+  display: inline-flex;
+  padding: .24rem .34rem;
+  border: 1px solid var(--rule);
+  border-radius: .24rem .42rem .2rem .35rem;
+  background: var(--tint);
+}
+.archive .library .book-icon svg { width: 1.65rem; height: 1.45rem; }
+.archive .library-hint { margin: .5rem 0 .6rem; color: var(--sub); font-size: .8rem; line-height: 1.65; }
+.archive .library :is(select,input) { width: 100%; min-width: 0; min-height: 44px; }
+.archive .library :is(select,input,button,a):focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+.archive #catalogToggle { min-height: 44px; }
+.archive #catalog a { min-height: 44px; box-sizing: border-box; }
+.archive .frontispiece::before { background-image: linear-gradient(90deg,var(--paper) 0%,var(--paper) 8%,transparent 86%),url("eye-over-sakura-960.webp"); }
+@media(max-width: 760px) {
+  .archive .library { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .archive .library-hint { display: none; }
+  .archive .library input { font-size: 16px; }
+}
