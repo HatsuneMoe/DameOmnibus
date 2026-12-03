@@ -1222,3 +1222,86 @@
   .field-notebook-home #pair .topic-photo--pair { width: calc(100% - 8px); margin-inline: auto; }
   .field-notebook-home #pair .pair-opening-paper { padding: .95rem 1.05rem; }
 }
+
+/* Letters, a watch insert, and the captain's field notes. Text stays on flat paper. */
+.field-notebook-home #pair .pair-letter-note,
+.field-notebook-home .pair-watch-note {
+  padding: clamp(1.15rem,3vw,2.2rem);
+  border: 1px solid #d9dcc7; border-radius: 3px 11px 6px 4px;
+  background: #fffdf3; box-shadow: 3px 4px 0 #8f9e8823;
+}
+.field-notebook-home .journal-leaf-head { position: relative; margin: 0 0 .8rem; }
+.field-notebook-home .journal-leaf-head h3 { margin: 0; scroll-margin-top: 5rem; }
+.field-notebook-home .journal-leaf-head .journal-leaf-kicker {
+  font-size: .75rem; letter-spacing: .08em; font-weight: 700; margin: 0 0 .4rem; color: #49696a;
+}
+.field-notebook-home .pair-letter-note .journal-leaf-head,
+.field-notebook-home .pair-watch-note .journal-leaf-head { padding-inline-end: 4.5rem; }
+.field-notebook-home .journal-leaf-doodle { position: absolute; top: -.25rem; right: 0; color: #667e80; pointer-events: none; }
+.field-notebook-home .envelope-doodle { color: #967358; rotate: 7deg; }
+.field-notebook-home .watch-doodle { rotate: -8deg; }
+.field-notebook-home .journal-margin-passage {
+  display: grid; align-items: start; grid-template-columns: minmax(0,1fr) minmax(9rem,12rem);
+  gap: .55rem 1.25rem; border-top: 1px solid #e5e4d4; padding-top: .85rem; margin-top: .85rem;
+}
+.field-notebook-home .journal-margin-passage > p { margin: 0; }
+.field-notebook-home .journal-margin-refs {
+  display: grid; justify-items: start; gap: .25rem; border-inline-start: 1px dashed #ded2b7; padding-inline-start: .8rem;
+}
+.field-notebook-home .journal-margin-refs a.source {
+  background: none; box-shadow: none; border: 0; padding: .12rem .25rem; text-decoration: underline; text-underline-offset: .2em;
+}
+.field-notebook-home .journal-reading-turn {
+  margin: 1.65rem auto 1.9rem; padding: .1rem 0 .1rem .78rem; width: fit-content; max-width: 100%;
+  border-inline-start: 3px double #b7a17b; color: #6a543e; font-size: .8rem;
+}
+.field-notebook-home .journal-reading-turn span { display: block; font-size: .94rem; }
+.field-notebook-home .pair-watch-note {
+  background: linear-gradient(#96b2ab24 1px,transparent 1px),linear-gradient(90deg,#96b2ab24 1px,transparent 1px),#f8fbf3;
+  background-size: 16px 16px; border-color: #ccdacf;
+}
+.field-notebook-home .journal-leaf-caution {
+  margin-top: 1.1rem; padding: .75rem .95rem; border-inline-start: 3px solid #bd9d67;
+  background: #fff9e8; color: #493f30; border-radius: 1px 5px 5px 1px;
+}
+.field-notebook-home .journal-leaf-caution h4,
+.field-notebook-home .captain-scene-row h4 { margin: 0 0 .28rem; color: #3e6469; font-size: .98rem; }
+.field-notebook-home .journal-leaf-caution h4 { color: #6a5037; }
+.field-notebook-home .journal-leaf-caution p:last-child { margin-bottom: 0; }
+.field-notebook-home #captain .topic-photo--captain { width: min(100%,218px); }
+.field-notebook-home #captain .topic-photo--captain img { aspect-ratio: 1080 / 763; object-fit: contain; }
+.field-notebook-home #captain .captain-dispatch .topic-letter-pieces { border-top: 0; padding-top: .25rem; }
+.field-notebook-home #captain .captain-dispatch .topic-letter-pieces > div {
+  border: 1px solid #e3ccd1; padding: .72rem .8rem; border-radius: 4px 7px 5px 3px;
+  background: repeating-linear-gradient(#fffdf9 0 25px,#f1e1e3 25px 26px); box-shadow: 2px 3px 0 #b590a01f;
+}
+.field-notebook-home #captain .captain-dispatch .topic-letter-pieces > div + div {
+  background: repeating-linear-gradient(#f7fcfa 0 25px,#dfece8 25px 26px); border-color: #c9ddd7;
+}
+.field-notebook-home .captain-reading-turn { margin-inline: 0; }
+.field-notebook-home .captain-scenes,.field-notebook-home .captain-fei-leaf,
+.field-notebook-home .captain-file,.field-notebook-home .captain-pronoun-sheet { padding: clamp(1rem,2.6vw,1.85rem); }
+.field-notebook-home .captain-scenes { background: #f7fcfa; border: 1px solid #c6ded7; border-radius: 7px 3px 8px 4px; }
+.field-notebook-home .captain-scene-thread { border-inline-start: 1px dashed #80aaa2; margin-inline-start: .3rem; }
+.field-notebook-home .captain-scene-row { position: relative; padding: .3rem 0 .8rem 1.25rem; }
+.field-notebook-home .captain-scene-row::before {
+  content: ""; position: absolute; width: .54rem; height: .54rem; top: .65rem; inset-inline-start: -.34rem;
+  background: #fffef5; border: 1.5px solid #739c94; border-radius: 45% 60% 46% 53%;
+}
+.field-notebook-home .captain-scene-row p { margin: .3rem 0; }
+.field-notebook-home .captain-thread-end { margin: .4rem 0 0; color: #3d6568; font-weight: 650; }
+.field-notebook-home .captain-fei-leaf { background: #fffdf1; border: 1px solid #e7dec5; border-inline-start: 4px solid #e7c98f; border-radius: 2px 8px 6px 3px; scroll-margin-top: 5rem; }
+.field-notebook-home .captain-file-stack { margin-bottom: 1.25rem; border: 1px solid #d2dedb; background: #f8fbfb; border-radius: 4px 9px 6px 5px; }
+.field-notebook-home .captain-file-stack .captain-file { margin: 0; }
+.field-notebook-home .captain-file-stack .captain-file + .captain-file { border-top: 1px dashed #a8c3c0; }
+.field-notebook-home .captain-pronoun-sheet { background: #fff9f7; border: 1px solid #e4cdd5; border-radius: 4px 9px 7px 4px; scroll-margin-top: 5rem; }
+.field-notebook-home .captain-pronoun-sheet .journal-leaf-kicker { color: #76566a; }
+.field-notebook-home .captain-endnote { padding-block-start: 1.3rem; border-top: 2px dotted #b7ccc6; }
+@media (max-width: 650px) {
+  .field-notebook-home .journal-margin-passage { grid-template-columns: minmax(0,1fr); gap: .45rem; }
+  .field-notebook-home .journal-margin-refs { display: flex; flex-wrap: wrap; }
+  .field-notebook-home .journal-leaf-doodle { width: 46px; }
+  .field-notebook-home .pair-letter-note .journal-leaf-head,
+  .field-notebook-home .pair-watch-note .journal-leaf-head { padding-inline-end: 3.2rem; }
+  .field-notebook-home #captain .topic-photo--captain { width: min(58%,155px); }
+}
