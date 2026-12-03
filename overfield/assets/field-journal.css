@@ -1464,3 +1464,41 @@
   margin: .8rem 0; padding: .5rem .7rem; border-inline-start: 2px solid #c1a16d; color: #634e39;
   background: #fff8ea; border-radius: 2px 6px 6px 2px; font-size: .88rem;
 }
+
+/* The reporter's two clippings are evidence, not a combined identity card. */
+#ca-investigator .case-envelope__clippings {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font: .91rem/1.65 var(--serif);
+}
+#ca-investigator .case-envelope__clippings li + li { margin-block-start: .42rem; }
+#ca-investigator .case-envelope__clippings b {
+  margin-inline-end: .3em;
+  padding: .08em .32em;
+  background: #e1ece4;
+  border-radius: .15rem .24rem .16rem .32rem;
+  color: #34483e;
+  white-space: nowrap;
+}
+#ca-investigator .case-envelope__routes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .2rem 1.15rem;
+  margin-block-start: .63rem;
+  padding-inline: .48rem;
+  border-block-start: 1px dashed var(--ca-edge);
+}
+#ca-investigator .case-envelope__routes a {
+  display: inline-flex;
+  align-items: center;
+  gap: .28rem;
+  min-height: 44px;
+  color: #59402d;
+  font-size: .83rem;
+  text-underline-offset: .22rem;
+}
+#ca-investigator .case-envelope__routes a:focus-visible {
+  outline: 2px solid #67482c;
+  outline-offset: 3px;
+}
