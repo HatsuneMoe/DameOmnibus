@@ -141,7 +141,7 @@ def directory(people, edges):
         else:
             visible[slug] = p
     people = visible
-    out = [head('人物关系', '').replace('</head>', '<link rel="stylesheet" href="assets/game-image-viewer.css?v=1"><script defer src="assets/game-image-viewer.js?v=1"></script>' + '</head>'), '<main class="cast-directory" id="top">']
+    out = [head('人物关系', '').replace('</head>', '<link rel="stylesheet" href="assets/game-image-viewer.css?v=2"><script defer src="assets/game-image-viewer.js?v=2"></script>' + '</head>'), '<main class="cast-directory" id="top">']
     out.append('''<section class="cast-cover"><div><h1>人物关系</h1><p>从一个名字出发，看这个人怎样来到罗塔、遇见了谁，以及谁留下了另一种说法。</p><small>含主线、外传与收集文本剧透</small></div>
 <figure><img src="assets/shis-friend.webp" alt="珂在蓝光中回过头"><figcaption>游戏映像《诗的朋友》</figcaption></figure></section>''')
     out.append('''<nav class="view-switch" aria-label="浏览方式" hidden><a href="#directory" data-view="directory">人物目录</a><a href="#map-shi" data-view="map">看关系图</a></nav>

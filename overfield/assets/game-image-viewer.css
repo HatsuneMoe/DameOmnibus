@@ -41,3 +41,15 @@
 }
 .cast-cover figure > .game-image-link { position: absolute; inset: 0; }
 .cast-cover .game-image-badge { inset-block: .35rem auto; }
+
+.game-image-caption {
+  display: grid; gap: .2rem; margin: 0; padding: .6rem .9rem .65rem;
+  color: #34535b; background: #f5f7ec; border-top: 1px solid #dbe2d4; font-size: .92rem;
+}
+.game-image-caption[hidden] { display: none; }
+.game-image-caption small { color: #536963; font-size: .71rem; font-weight: 650; }
+.game-image-caption p { margin: 0; line-height: 1.58; }
+.game-image-viewer:has(.game-image-caption:not([hidden])) .game-image-stage,
+.game-image-viewer:has(.game-image-caption:not([hidden])) .game-image-stage:not(.actual-size) img {
+  max-height: 62vh; max-height: 62dvh;
+}
