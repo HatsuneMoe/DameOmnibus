@@ -1665,3 +1665,36 @@
 #kentucky-69 .kentucky-wire dt { font-size: .77rem; color: #6a5647; }
 #kentucky-69 .kentucky-wire dd { margin: .12rem 0 0; font: .96rem/1.58 var(--serif); overflow-wrap: anywhere; }
 #kentucky-69 .kentucky-wire b { color: #654466; }
+
+/* A hand-drawn tasting sheet, not three more archive cards. */
+#f20-table .f20-tasting-note {
+  margin: .75rem 0 1rem;
+  padding: clamp(.72rem, 2vw, 1rem);
+  background: #fcf4e9;
+  border-block: 1px dashed #bfa591;
+  color: #5a473d;
+}
+#f20-table .f20-tasting-note figcaption { font-size: .8rem; color: #675040; margin-bottom: .38rem; }
+#f20-table .f20-tasting-note ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .2rem .75rem;
+}
+#f20-table .f20-tasting-note li { display: grid; justify-items: start; align-content: start; gap: .14rem; }
+#f20-table .f20-tasting-note b { font: 700 .83rem/1.55 var(--serif); }
+#f20-table .f20-tasting-note p { margin: 0; font: .83rem/1.55 var(--serif); color: inherit; }
+#f20-table .f20-tasting-note svg { width: 4.1rem; height: auto; fill: none; stroke: #80594a; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+#f20-table .f20-water { fill: #dfedec; }
+#f20-table .f20-broth { fill: #edc5ad; }
+@media(max-width: 560px) {
+  #f20-table .f20-tasting-note ol { grid-template-columns: minmax(0, 1fr); }
+  #f20-table .f20-tasting-note li { grid-template-columns: 3.7rem minmax(0, 1fr); gap: .05rem .48rem; align-items: center; }
+  #f20-table .f20-tasting-note svg { grid-row: 1 / 3; width: 3.55rem; }
+}
+@media(prefers-reduced-motion: no-preference) {
+  #f20-table .journal-moment-played .f20-steam { animation: f20-steam-lift .85s ease-out both; }
+  @keyframes f20-steam-lift { from { opacity: .25; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+}
