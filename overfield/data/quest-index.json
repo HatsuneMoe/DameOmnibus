@@ -3,6 +3,307 @@
   "manifest": "2026-11-25-19-54-41",
   "configBundle": "63fd83b3b51cecbc1d604f40f76db609",
   "books": {
+    "C00": {
+      "groups": [
+        {
+          "id": 100011,
+          "storyId": 1000001,
+          "previousStoryId": null,
+          "title": "申请队员",
+          "scenes": [
+            {"id":"Dialog100011_Begin","dialogId":1000111,"stepId":100011,"localeId":11000111,"title":"申请队员","objective":"去咖啡厅问问情况"},
+            {"id":"Dialog100011_Chat","dialogId":1000112,"stepId":100011,"localeId":11000111,"title":"申请队员","objective":"去咖啡厅问问情况"},
+            {"id":"Dialog100012_Chat","dialogId":1000122,"stepId":100012,"localeId":11000121,"title":"关于招募","objective":"找绫了解一下招募"},
+            {"id":"Dialog100013_End","dialogId":1000133,"stepId":100013,"localeId":11000131,"title":null,"objective":"使用\"招募\" 获得1名队员"}
+          ]
+        },
+        {
+          "id": 100021,
+          "storyId": 1000002,
+          "previousStoryId": 1000001,
+          "title": "初入空间",
+          "scenes": [
+            {"id":"Dialog100021_Chat","dialogId":1000212,"stepId":100021,"localeId":11000211,"title":"初入空间","objective":"和附近的员工对话"},
+            {"id":"Dialog100022_End","dialogId":1000223,"stepId":100022,"localeId":11000221,"title":null,"objective":"前往【樱庭世界】"},
+            {"id":"Dialog100023_End","dialogId":1000233,"stepId":100023,"localeId":11000231,"title":null,"objective":"登录区域装置"},
+            {"id":"Dialog100024_End","dialogId":1000243,"stepId":100024,"localeId":11000241,"title":null,"objective":"登录转移地标"},
+            {"id":"Dialog100025_End","dialogId":1000253,"stepId":100025,"localeId":11000251,"title":null,"objective":"拾取闪光点"},
+            {"id":"Dialog100026_End","dialogId":1000263,"stepId":100026,"localeId":11000261,"title":null,"objective":"返回现实世界"}
+          ]
+        },
+        {
+          "id": 100031,
+          "storyId": 1000003,
+          "previousStoryId": 1000002,
+          "title": "登录完成",
+          "scenes": [
+            {"id":"Dialog100031_Chat","dialogId":1000312,"stepId":100031,"localeId":11000311,"title":"登录完成","objective":"前往公司，向芳汀汇报工作"},
+            {"id":"Dialog100032_End","dialogId":1000323,"stepId":100032,"localeId":11000321,"title":null,"objective":"通过【星云树】解锁【二段跳】"},
+            {"id":"Dialog100033_End","dialogId":1000333,"stepId":100033,"localeId":11000331,"title":null,"objective":"前往【樱庭世界】"},
+            {"id":"Dialog100034_End","dialogId":1000343,"stepId":100034,"localeId":11000341,"title":null,"objective":"使用二段跳到达目标地点"},
+            {"id":"Dialog100035_End","dialogId":1000353,"stepId":100035,"localeId":11000351,"title":null,"objective":"进行一次缓降"}
+          ]
+        },
+        {
+          "id": 100041,
+          "storyId": 1000004,
+          "previousStoryId": 1000003,
+          "title": null,
+          "scenes": [
+            {"id":"Dialog100041_Chat","dialogId":1000412,"stepId":100041,"localeId":11000411,"title":null,"objective":"前往【樱庭世界】寻找采集地"},
+            {"id":"Dialog100042_End","dialogId":1000423,"stepId":100042,"localeId":11000421,"title":null,"objective":"前往目标地点"},
+            {"id":"Dialog100043_End","dialogId":1000433,"stepId":100043,"localeId":11000431,"title":null,"objective":"使用一次回溯"},
+            {"id":"Dialog100044_End","dialogId":1000443,"stepId":100044,"localeId":11000441,"title":null,"objective":"使用探测仪器"},
+            {"id":"Dialog100045_End","dialogId":1000453,"stepId":100045,"localeId":11000451,"title":null,"objective":"进行采集"}
+          ]
+        },
+        {
+          "id": 100051,
+          "storyId": 1000005,
+          "previousStoryId": 1000004,
+          "title": "之后的工作",
+          "scenes": [
+            {"id":"Dialog100051_Chat","dialogId":1000512,"stepId":100051,"localeId":11000511,"title":"之后的工作","objective":"向芳汀，汇报工作"},
+            {"id":"Dialog100052_Chat","dialogId":1000522,"stepId":100052,"localeId":11000521,"title":null,"objective":"前往【樱庭世界】"},
+            {"id":"Dialog100052_End","dialogId":1000523,"stepId":100052,"localeId":11000521,"title":null,"objective":"前往【樱庭世界】"},
+            {"id":"Dialog100053_Chat","dialogId":1000532,"stepId":100053,"localeId":11000531,"title":null,"objective":"排除异化灰物"},
+            {"id":"Dialog100053_End","dialogId":1000533,"stepId":100053,"localeId":11000531,"title":null,"objective":"排除异化灰物"},
+            {"id":"Dialog100054_End","dialogId":1000543,"stepId":100054,"localeId":11000541,"title":null,"objective":"撤退至安全地点"},
+            {"id":"Dialog100055_Chat","dialogId":1000552,"stepId":100055,"localeId":11000551,"title":"工作情况","objective":"返回公司，汇报工作"}
+          ]
+        },
+        {
+          "id": 100061,
+          "storyId": 1000006,
+          "previousStoryId": 1000005,
+          "title": "找回文件",
+          "scenes": [
+            {"id":"Dialog100061_Chat","dialogId":1000612,"stepId":100061,"localeId":11000611,"title":"找回文件","objective":"与陌生的员工谈话"},
+            {"id":"Dialog100062_End","dialogId":1000623,"stepId":100062,"localeId":11000621,"title":null,"objective":"前往【樱庭世界】"},
+            {"id":"Dialog100064_Begin","dialogId":1000641,"stepId":100064,"localeId":11000641,"title":null,"objective":"清除灰物"},
+            {"id":"Dialog100064_End","dialogId":1000643,"stepId":100064,"localeId":11000641,"title":null,"objective":"清除灰物"},
+            {"id":"Dialog100065_End","dialogId":1000653,"stepId":100065,"localeId":11000651,"title":null,"objective":"返回公司"},
+            {"id":"Dialog100066_Chat","dialogId":1000662,"stepId":100066,"localeId":11000661,"title":"提交文件","objective":"返回公司，提交文件给荧荧"}
+          ]
+        },
+        {
+          "id": 100071,
+          "storyId": 1000007,
+          "previousStoryId": 1000006,
+          "title": "认识部长",
+          "scenes": [
+            {"id":"Dialog100071_Chat","dialogId":1000712,"stepId":100071,"localeId":11000711,"title":"认识部长","objective":"与芳汀交谈"},
+            {"id":"Dialog100072_End","dialogId":1000723,"stepId":100072,"localeId":11000721,"title":null,"objective":"前往【樱庭世界】"},
+            {"id":"Dialog100073_End","dialogId":1000733,"stepId":100073,"localeId":null,"title":null,"objective":null},
+            {"id":"Dialog100074_End","dialogId":1000743,"stepId":100074,"localeId":11000741,"title":null,"objective":"前往水车附近"},
+            {"id":"Dialog100075_Chat","dialogId":1000752,"stepId":100075,"localeId":11000751,"title":null,"objective":"登上水车的最高处"}
+          ]
+        },
+        {
+          "id": 100081,
+          "storyId": 1000008,
+          "previousStoryId": 1000007,
+          "title": "汇报工作",
+          "scenes": [
+            {"id":"Dialog100081_Chat","dialogId":1000812,"stepId":100081,"localeId":11000811,"title":"汇报工作","objective":"前往公司，汇报工作"},
+            {"id":"Dialog100082_Chat","dialogId":1000822,"stepId":100082,"localeId":11000821,"title":"神秘的任务","objective":"前往咖啡店"},
+            {"id":"Dialog100083_End","dialogId":1000833,"stepId":100083,"localeId":11000831,"title":null,"objective":"寻找指定材料"},
+            {"id":"Dialog100084_Chat","dialogId":1000842,"stepId":100084,"localeId":11000841,"title":"交付食材","objective":"去咖啡店把食材交给绫"},
+            {"id":"Dialog100085_Chat","dialogId":1000852,"stepId":100085,"localeId":11000851,"title":"神秘的任务","objective":"前往小吃店"},
+            {"id":"Dialog100087_Chat","dialogId":1000872,"stepId":100087,"localeId":11000871,"title":"料理完成","objective":"与小吃店老板常交谈"},
+            {"id":"Dialog100088_Chat","dialogId":1000882,"stepId":100088,"localeId":11000881,"title":"神秘的任务","objective":"返回公司"},
+            {"id":"Dialog100089_Chat","dialogId":1000892,"stepId":100089,"localeId":11000891,"title":null,"objective":"前往海滩，天黑后点燃篝火"},
+            {"id":"Dialog100090_End","dialogId":1000903,"stepId":100090,"localeId":11000901,"title":null,"objective":"点燃篝火"}
+          ]
+        },
+        {
+          "id": 100091,
+          "storyId": 1000009,
+          "previousStoryId": 1000008,
+          "title": "深入探索",
+          "scenes": [
+            {"id":"Dialog100091_Chat","dialogId":1000912,"stepId":100091,"localeId":11000911,"title":"深入探索","objective":"芳汀正在公司等待大家返回"},
+            {"id":"Dialog100092_End","dialogId":1000923,"stepId":100092,"localeId":11000921,"title":null,"objective":"前往【樱庭世界】"},
+            {"id":"Dialog100093_End","dialogId":1000933,"stepId":100093,"localeId":11000931,"title":null,"objective":"樱庭世界的完成度达到10%"},
+            {"id":"Dialog100094_Chat","dialogId":1000942,"stepId":100094,"localeId":11000941,"title":"汇报探索进度","objective":"返回公司，汇报探索进度"}
+          ]
+        }
+      ]
+    },
+    "C01": {
+      "groups": [
+        {
+          "id": 101011,
+          "storyId": 1000101,
+          "previousStoryId": 1000009,
+          "title": "芳汀的安排",
+          "scenes": [
+            {"id":"Dialog101011_Chat","dialogId":1010112,"stepId":101011,"localeId":11010111,"title":"芳汀的安排","objective":"和芳汀交接新的任务"},
+            {"id":"Dialog101012_End","dialogId":1010123,"stepId":101012,"localeId":11010121,"title":null,"objective":"进入空间"},
+            {"id":"Dialog101013_End","dialogId":1010133,"stepId":101013,"localeId":11010131,"title":null,"objective":"到达目标地进行通讯"},
+            {"id":"Dialog101015_Chat","dialogId":1010152,"stepId":101015,"localeId":11010151,"title":"探索邀请","objective":"询问探索员的情况"},
+            {"id":"Dialog101016_End","dialogId":1010163,"stepId":101016,"localeId":11010161,"title":null,"objective":"到达任务地点"},
+            {"id":"Dialog101018_End","dialogId":1010183,"stepId":101018,"localeId":11010181,"title":"大家的发现","objective":"咲似乎有话想说"}
+          ]
+        },
+        {
+          "id": 101021,
+          "storyId": 1000102,
+          "previousStoryId": 1000101,
+          "title": "木片的猜想",
+          "scenes": [
+            {"id":"Dialog101021_Chat","dialogId":1010212,"stepId":101021,"localeId":11010211,"title":"木片的猜想","objective":"荧荧带来了研究部的疑问"},
+            {"id":"Dialog101022_End","dialogId":1010223,"stepId":101022,"localeId":11010221,"title":null,"objective":"进入空间"},
+            {"id":"Dialog101023_Chat","dialogId":1010232,"stepId":101023,"localeId":11010231,"title":null,"objective":"到达任务地点"},
+            {"id":"Dialog101025_Chat","dialogId":1010252,"stepId":101025,"localeId":11010251,"title":"咲的感谢","objective":"咲似乎有话想说"}
+          ]
+        },
+        {
+          "id": 101031,
+          "storyId": 1000103,
+          "previousStoryId": 1000102,
+          "title": "荧荧的发现",
+          "scenes": [
+            {"id":"Dialog101031_Chat","dialogId":1010312,"stepId":101031,"localeId":11010311,"title":"荧荧的发现","objective":"荧荧似乎有所发现"},
+            {"id":"Dialog101032_End","dialogId":1010323,"stepId":101032,"localeId":11010321,"title":null,"objective":"进入空间，准备工作"},
+            {"id":"Dialog101034_Chat","dialogId":1010342,"stepId":101034,"localeId":11010341,"title":"咲的收获","objective":"询问咲那边的收获"},
+            {"id":"Dialog101036_Chat","dialogId":1010362,"stepId":101036,"localeId":11010361,"title":"咲的想法","objective":"咲似乎有话想说"}
+          ]
+        },
+        {
+          "id": 101041,
+          "storyId": 1000104,
+          "previousStoryId": 1000103,
+          "title": "研究结果",
+          "scenes": [
+            {"id":"Dialog101041_Chat","dialogId":1010412,"stepId":101041,"localeId":11010411,"title":"研究结果","objective":"芳汀似乎有话想说。"},
+            {"id":"Dialog101042_End","dialogId":1010423,"stepId":101042,"localeId":11010421,"title":null,"objective":"菲建议一起进入【樱庭世界】"},
+            {"id":"Dialog101044_Chat","dialogId":1010442,"stepId":101044,"localeId":11010441,"title":"咲的心情","objective":"询问咲那边的情况"}
+          ]
+        },
+        {
+          "id": 101051,
+          "storyId": 1000105,
+          "previousStoryId": 1000104,
+          "title": "研究部的消息",
+          "scenes": [
+            {"id":"Dialog101051_Chat","dialogId":1010512,"stepId":101051,"localeId":11010511,"title":"研究部的消息","objective":"芳汀带来了研究部的消息"},
+            {"id":"Dialog101052_End","dialogId":1010523,"stepId":101052,"localeId":11010521,"title":null,"objective":"进入空间，前往采集地"},
+            {"id":"Dialog101053_End","dialogId":1010533,"stepId":101053,"localeId":11010531,"title":null,"objective":"完成素材采集"},
+            {"id":"Dialog101054_End","dialogId":1010543,"stepId":101054,"localeId":11010541,"title":null,"objective":"到达咲的坐标"},
+            {"id":"Dialog101055_End","dialogId":1010553,"stepId":101055,"localeId":11010551,"title":null,"objective":"排除灰物"},
+            {"id":"Dialog101056_Chat","dialogId":1010562,"stepId":101056,"localeId":11010561,"title":"咲的下落","objective":"向荧荧打听咲有没有回来"},
+            {"id":"Dialog101057_Chat","dialogId":1010572,"stepId":101057,"localeId":11010571,"title":"去找咲","objective":"芳汀叫住了我们，她有话要说"}
+          ]
+        },
+        {
+          "id": 101061,
+          "storyId": 1000106,
+          "previousStoryId": 1000105,
+          "title": "新的消息",
+          "scenes": [
+            {"id":"Dialog101061_Chat","dialogId":1010612,"stepId":101061,"localeId":11010611,"title":"新的消息","objective":"荧荧有一些消息"},
+            {"id":"Dialog101062_End","dialogId":1010623,"stepId":101062,"localeId":11010621,"title":null,"objective":"进入空间，寻找消失的咲"},
+            {"id":"Dialog101063_Chat","dialogId":1010632,"stepId":101063,"localeId":11010631,"title":null,"objective":"到达第一个坐标"},
+            {"id":"Dialog101064_Chat","dialogId":1010642,"stepId":101064,"localeId":11010641,"title":null,"objective":"到达第二个坐标"},
+            {"id":"Dialog101065_End","dialogId":1010653,"stepId":101065,"localeId":11010651,"title":null,"objective":"排除灰物"},
+            {"id":"Dialog101066_Chat","dialogId":1010662,"stepId":101066,"localeId":11010661,"title":"新的线索","objective":"荧荧有了新的发现"}
+          ]
+        },
+        {
+          "id": 101071,
+          "storyId": 1000107,
+          "previousStoryId": 1000106,
+          "title": "月之岛面具",
+          "scenes": [
+            {"id":"Dialog101071_Chat","dialogId":1010712,"stepId":101071,"localeId":11010711,"title":"月之岛面具","objective":"和芳汀交接任务"},
+            {"id":"Dialog101072_End","dialogId":1010723,"stepId":101072,"localeId":11010721,"title":null,"objective":"进入空间，寻找消失的咲"},
+            {"id":"Dialog101073_Chat","dialogId":1010732,"stepId":101073,"localeId":11010731,"title":null,"objective":"到达第一个坐标"},
+            {"id":"Dialog101074_End","dialogId":1010743,"stepId":101074,"localeId":11010741,"title":null,"objective":"排除灰物"},
+            {"id":"Dialog101075_End","dialogId":1010753,"stepId":101075,"localeId":11010751,"title":"咲的近况","objective":"询问咲的近况"}
+          ]
+        },
+        {
+          "id": 101081,
+          "storyId": 1000108,
+          "previousStoryId": 1000107,
+          "title": "报告情况",
+          "scenes": [
+            {"id":"Dialog101081_Chat","dialogId":1010812,"stepId":101081,"localeId":11010811,"title":"报告情况","objective":"芳汀有话要说"},
+            {"id":"Dialog101082_End","dialogId":1010823,"stepId":101082,"localeId":11010821,"title":null,"objective":"进入空间"},
+            {"id":"Dialog101083_Chat","dialogId":1010832,"stepId":101083,"localeId":11010831,"title":null,"objective":"到达第一个坐标"},
+            {"id":"Dialog101084_End","dialogId":1010843,"stepId":101084,"localeId":11010841,"title":null,"objective":"排除灰物"}
+          ]
+        },
+        {
+          "id": 101091,
+          "storyId": 1000109,
+          "previousStoryId": 1000108,
+          "title": "咲的邀请",
+          "scenes": [
+            {"id":"Dialog101091_Chat","dialogId":1010912,"stepId":101091,"localeId":11010911,"title":"咲的邀请","objective":"咲似乎在公司等我们"},
+            {"id":"Dialog101092_End","dialogId":1010923,"stepId":101092,"localeId":11010921,"title":null,"objective":"进入空间，前往咲发来的坐标"},
+            {"id":"Dialog101093_Chat","dialogId":1010932,"stepId":101093,"localeId":11010931,"title":"咲的邀请","objective":"咲在“秘密基地”等着大家"},
+            {"id":"Dialog101095_Chat","dialogId":1010952,"stepId":101095,"localeId":11010951,"title":"篝火已经准备好了","objective":"告诉咲篝火已经准备好了"},
+            {"id":"Dialog101096_Chat","dialogId":1010962,"stepId":101096,"localeId":11010961,"title":null,"objective":"空间异变"}
+          ]
+        },
+        {
+          "id": 101101,
+          "storyId": 1000110,
+          "previousStoryId": 1000109,
+          "title": "汇报情况",
+          "scenes": [
+            {"id":"Dialog101101_Chat","dialogId":1011012,"stepId":101101,"localeId":11011011,"title":"汇报情况","objective":"向芳汀汇报眼的情况"},
+            {"id":"Dialog101102_Chat","dialogId":1011022,"stepId":101102,"localeId":11011021,"title":"眼现象","objective":"和咲一起讨论“眼”"},
+            {"id":"Dialog101103_End","dialogId":1011033,"stepId":101103,"localeId":11011031,"title":null,"objective":"进入空间，偷偷跟上咲"},
+            {"id":"Dialog101104_Chat","dialogId":1011042,"stepId":101104,"localeId":11011041,"title":null,"objective":"找到咲"},
+            {"id":"Dialog101105_Chat","dialogId":1011052,"stepId":101105,"localeId":11011051,"title":null,"objective":"偷偷跟上咲"},
+            {"id":"Dialog101106_Chat","dialogId":1011062,"stepId":101106,"localeId":11011061,"title":null,"objective":"继续跟着咲"},
+            {"id":"Dialog101107_End","dialogId":1011073,"stepId":101107,"localeId":11011071,"title":null,"objective":"排除灰物"},
+            {"id":"Dialog101108_Chat","dialogId":1011082,"stepId":101108,"localeId":11011081,"title":"她的想法","objective":"询问咲的情况"}
+          ]
+        },
+        {
+          "id": 101111,
+          "storyId": 1000111,
+          "previousStoryId": 1000110,
+          "title": "空间的情况",
+          "scenes": [
+            {"id":"Dialog101111_Chat","dialogId":1011112,"stepId":101111,"localeId":11011111,"title":"空间的情况","objective":"芳汀有急事要通知大家"},
+            {"id":"Dialog101112_End","dialogId":1011123,"stepId":101112,"localeId":11011121,"title":null,"objective":"进入空间，前往任务坐标"},
+            {"id":"Dialog101113_Chat","dialogId":1011132,"stepId":101113,"localeId":11011131,"title":null,"objective":"到达第一个坐标"},
+            {"id":"Dialog101115_Chat","dialogId":1011152,"stepId":101115,"localeId":11011151,"title":"咲的想法","objective":"询问咲的情况"},
+            {"id":"Dialog101116_End","dialogId":1011163,"stepId":101116,"localeId":11011161,"title":null,"objective":"寻找突然消失的咲"}
+          ]
+        },
+        {
+          "id": 101121,
+          "storyId": 1000112,
+          "previousStoryId": 1000111,
+          "title": "咲的下落",
+          "scenes": [
+            {"id":"Dialog101121_Chat","dialogId":1011212,"stepId":101121,"localeId":11011211,"title":"咲的下落","objective":"向芳汀汇报情况"},
+            {"id":"Dialog101122_End","dialogId":1011223,"stepId":101122,"localeId":11011221,"title":null,"objective":"进入空间，寻找消失的咲"},
+            {"id":"Dialog101123_Chat","dialogId":1011232,"stepId":101123,"localeId":11011231,"title":null,"objective":"到达坐标地点"},
+            {"id":"Dialog101124_Chat","dialogId":1011242,"stepId":101124,"localeId":11011241,"title":null,"objective":"使用面具"},
+            {"id":"Dialog101125_End","dialogId":1011253,"stepId":101125,"localeId":11011251,"title":null,"objective":"排除灰物"},
+            {"id":"Dialog101126_End","dialogId":1011263,"stepId":101126,"localeId":11011261,"title":null,"objective":"排除精英灰物"},
+            {"id":"Dialog101127_Chat","dialogId":1011272,"stepId":101127,"localeId":11011271,"title":"咲的发现","objective":"去咲的身边。"}
+          ]
+        },
+        {
+          "id": 101131,
+          "storyId": 1000113,
+          "previousStoryId": 1000112,
+          "title": "最近的遭遇",
+          "scenes": [
+            {"id":"Dialog101131_Chat","dialogId":1011312,"stepId":101131,"localeId":11011311,"title":"最近的遭遇","objective":"向芳汀汇报情况"},
+            {"id":"Dialog101132_Chat","dialogId":1011322,"stepId":101132,"localeId":11011321,"title":"新的开始","objective":"咲似乎想告诉大家一些事"}
+          ]
+        }
+      ]
+    },
     "C02": {
       "groups": [
         {
@@ -189,6 +490,1390 @@
           "title": null,
           "scenes": [
             {"id":"Dialog102141_Chat","dialogId":1021412,"stepId":102141,"localeId":11021411,"title":null,"objective":"神秘人"}
+          ]
+        }
+      ]
+    },
+    "C03": {
+      "groups": [
+        {
+          "id": 103011,
+          "storyId": 1000301,
+          "previousStoryId": 1000214,
+          "title": "神秘的哭声",
+          "scenes": [
+            {"id":"Dialog103011_Chat","dialogId":1030112,"stepId":103011,"localeId":11030111,"title":"神秘的哭声","objective":"咲希望和大家聊聊天"},
+            {"id":"Dialog103012_End","dialogId":1030123,"stepId":103012,"localeId":11030121,"title":null,"objective":"进入空间"},
+            {"id":"Dialog103013_Chat","dialogId":1030132,"stepId":103013,"localeId":11030131,"title":"问问咲具体的情况","objective":"问问咲具体的情况"},
+            {"id":"Dialog103014_End","dialogId":1030143,"stepId":103014,"localeId":11030141,"title":null,"objective":"追随声音前进"},
+            {"id":"Dialog103015_End","dialogId":1030153,"stepId":103015,"localeId":11030151,"title":null,"objective":"排除灰物"},
+            {"id":"Dialog103016_Chat","dialogId":1030162,"stepId":103016,"localeId":11030161,"title":null,"objective":"返回公司"}
+          ]
+        },
+        {
+          "id": 103021,
+          "storyId": 1000302,
+          "previousStoryId": 1000301,
+          "title": "灵会的委托",
+          "scenes": [
+            {"id":"Dialog103021_Chat","dialogId":1030212,"stepId":103021,"localeId":11030211,"title":"灵会的委托","objective":"接取新的任务"},
+            {"id":"Dialog103022_End","dialogId":1030223,"stepId":103022,"localeId":11030221,"title":null,"objective":"进入【樱庭世界·夜】"},
+            {"id":"Dialog103023_End","dialogId":1030233,"stepId":103023,"localeId":11030231,"title":null,"objective":"前往提供的坐标"},
+            {"id":"Dialog103024_End","dialogId":1030243,"stepId":103024,"localeId":11030241,"title":null,"objective":"排除灰物"},
+            {"id":"Dialog103025_End","dialogId":1030253,"stepId":103025,"localeId":11030251,"title":null,"objective":"到达直辉的任务目标点"},
+            {"id":"Dialog103027_End","dialogId":1030273,"stepId":103027,"localeId":11030271,"title":null,"objective":"前往任务地点"},
+            {"id":"Dialog103029_End","dialogId":1030293,"stepId":103029,"localeId":11030291,"title":null,"objective":"直辉有话要对大家说"}
+          ]
+        },
+        {
+          "id": 103031,
+          "storyId": 1000303,
+          "previousStoryId": 1000302,
+          "title": "提交任务结果",
+          "scenes": [
+            {"id":"Dialog103031_Chat","dialogId":1030312,"stepId":103031,"localeId":11030311,"title":"提交任务结果","objective":"和直辉一起提交任务"},
+            {"id":"Dialog103032_End","dialogId":1030323,"stepId":103032,"localeId":11030321,"title":null,"objective":"进入【樱庭世界·夜】"},
+            {"id":"Dialog103033_End","dialogId":1030333,"stepId":103033,"localeId":11030331,"title":null,"objective":"到达标记的地点"},
+            {"id":"Dialog103034_End","dialogId":1030343,"stepId":103034,"localeId":11030341,"title":null,"objective":"完成鼓面翻转小游戏"},
+            {"id":"Dialog103035_End","dialogId":1030353,"stepId":103035,"localeId":11030351,"title":null,"objective":"追随哭声"},
+            {"id":"Dialog103036_End","dialogId":1030363,"stepId":103036,"localeId":11030361,"title":null,"objective":"排除灰物"}
+          ]
+        },
+        {
+          "id": 103041,
+          "storyId": 1000304,
+          "previousStoryId": 1000303,
+          "title": "汇报新发现",
+          "scenes": [
+            {"id":"Dialog103041_Chat","dialogId":1030412,"stepId":103041,"localeId":11030411,"title":"汇报新发现","objective":"和芳汀对话"},
+            {"id":"Dialog103042_End","dialogId":1030423,"stepId":103042,"localeId":11030421,"title":null,"objective":"到达标记的地点"},
+            {"id":"Dialog103043_End","dialogId":1030433,"stepId":103043,"localeId":11030431,"title":null,"objective":"寻找少女的踪迹"},
+            {"id":"Dialog103044_End","dialogId":1030443,"stepId":103044,"localeId":11030441,"title":null,"objective":"追上神秘的少女"},
+            {"id":"Dialog103045_End","dialogId":1030453,"stepId":103045,"localeId":11030451,"title":null,"objective":"追踪神秘少女留下的踪迹"},
+            {"id":"Dialog103047_End","dialogId":1030473,"stepId":103047,"localeId":11030471,"title":null,"objective":"继续探索"},
+            {"id":"Dialog103049_End","dialogId":1030493,"stepId":103049,"localeId":11030491,"title":null,"objective":"调查地上的山茶花"}
+          ]
+        },
+        {
+          "id": 103051,
+          "storyId": 1000305,
+          "previousStoryId": 1000304,
+          "title": "汇报进展",
+          "scenes": [
+            {"id":"Dialog103051_Chat","dialogId":1030512,"stepId":103051,"localeId":11030511,"title":"汇报进展","objective":"和芳汀对话"},
+            {"id":"Dialog103052_Chat","dialogId":1030522,"stepId":103052,"localeId":11030521,"title":"荧荧的想法","objective":"和荧荧对话"},
+            {"id":"Dialog103053_End","dialogId":1030533,"stepId":103053,"localeId":11030531,"title":null,"objective":"前往樱庭空间"},
+            {"id":"Dialog103054_End","dialogId":1030543,"stepId":103054,"localeId":11030541,"title":null,"objective":"到达鸟居附近"},
+            {"id":"Dialog103055_End","dialogId":1030553,"stepId":103055,"localeId":11030551,"title":null,"objective":"搜索附近区域"},
+            {"id":"Dialog103057_End","dialogId":1030573,"stepId":103057,"localeId":11030571,"title":null,"objective":"前往隐藏的空间"},
+            {"id":"Dialog103058_End","dialogId":1030583,"stepId":null,"localeId":null,"title":null,"objective":null}
+          ]
+        },
+        {
+          "id": 103061,
+          "storyId": 1000306,
+          "previousStoryId": 1000305,
+          "title": "询问进展",
+          "scenes": [
+            {"id":"Dialog103061_Chat","dialogId":1030612,"stepId":103061,"localeId":11030611,"title":"询问进展","objective":"和芳汀对话"},
+            {"id":"Dialog103062_Chat","dialogId":1030622,"stepId":103062,"localeId":11030621,"title":null,"objective":"和咲交谈"},
+            {"id":"Dialog103063_End","dialogId":1030633,"stepId":103063,"localeId":11030631,"title":null,"objective":"前往樱庭空间进行调查"},
+            {"id":"Dialog103064_End","dialogId":1030643,"stepId":103064,"localeId":11030641,"title":null,"objective":"安置研究部需要的仪器"},
+            {"id":"Dialog103066_End","dialogId":1030663,"stepId":103066,"localeId":11030661,"title":null,"objective":"安置下一处仪器"},
+            {"id":"Dialog103067_End","dialogId":1030673,"stepId":103067,"localeId":11030671,"title":null,"objective":"安置下一处仪器"},
+            {"id":"Dialog103068_Chat","dialogId":1030682,"stepId":103068,"localeId":11030681,"title":null,"objective":"追上神秘的少女"},
+            {"id":"Dialog103069_End","dialogId":1030693,"stepId":103069,"localeId":11030691,"title":null,"objective":"回到樱花树下"}
+          ]
+        },
+        {
+          "id": 103071,
+          "storyId": 1000307,
+          "previousStoryId": 1000306,
+          "title": "故事的结局",
+          "scenes": [
+            {"id":"Dialog103071_Chat","dialogId":1030712,"stepId":103071,"localeId":11030711,"title":"故事的结局","objective":"和荧荧对话"},
+            {"id":"Dialog103072_Chat","dialogId":1030722,"stepId":103072,"localeId":11030721,"title":"汇报进展","objective":"和芳汀对话"},
+            {"id":"Dialog103073_End","dialogId":1030733,"stepId":103073,"localeId":11030731,"title":null,"objective":"前往樱庭空间"},
+            {"id":"Dialog103076_End","dialogId":1030763,"stepId":103076,"localeId":11030761,"title":null,"objective":"前往上次分别的地点"},
+            {"id":"Dialog103077_Chat","dialogId":1030772,"stepId":103077,"localeId":11030771,"title":null,"objective":"和神秘少女交谈"},
+            {"id":"Dialog103078_End","dialogId":1030783,"stepId":103078,"localeId":11030781,"title":null,"objective":"解决异常"}
+          ]
+        },
+        {
+          "id": 103081,
+          "storyId": 1000308,
+          "previousStoryId": 1000307,
+          "title": "汇报进展",
+          "scenes": [
+            {"id":"Dialog103081_Chat","dialogId":1030812,"stepId":103081,"localeId":11030811,"title":"汇报进展","objective":"和芳汀交谈"},
+            {"id":"Dialog103082_Chat","dialogId":1030822,"stepId":103082,"localeId":11030821,"title":"荧荧的建议","objective":"和荧荧交谈"},
+            {"id":"Dialog103083_End","dialogId":1030833,"stepId":103083,"localeId":11030831,"title":null,"objective":"拍摄咖啡厅的照片"},
+            {"id":"Dialog103084_End","dialogId":1030843,"stepId":103084,"localeId":11030841,"title":null,"objective":"拍摄喷泉的照片"},
+            {"id":"Dialog103085_End","dialogId":1030853,"stepId":103085,"localeId":11030851,"title":null,"objective":"拍摄小吃店的照片"},
+            {"id":"Dialog103086_End","dialogId":1030863,"stepId":103086,"localeId":11030861,"title":null,"objective":"拍摄公园的照片"},
+            {"id":"Dialog103087_End","dialogId":1030873,"stepId":103087,"localeId":11030871,"title":null,"objective":"拍摄海滩的照片"},
+            {"id":"Dialog103088_Chat","dialogId":1030882,"stepId":103088,"localeId":11030881,"title":"小憩","objective":"和梓交谈"},
+            {"id":"Dialog103089_End","dialogId":1030893,"stepId":103089,"localeId":11030891,"title":null,"objective":"记录阳光下的樱庭世界"}
+          ]
+        },
+        {
+          "id": 103091,
+          "storyId": 1000309,
+          "previousStoryId": 1000308,
+          "title": "询问进展",
+          "scenes": [
+            {"id":"Dialog103091_Chat","dialogId":1030912,"stepId":103091,"localeId":11030911,"title":"询问进展","objective":"和荧荧交谈"},
+            {"id":"Dialog103092_Chat","dialogId":1030922,"stepId":103092,"localeId":11030921,"title":null,"objective":"和直辉交谈"},
+            {"id":"Dialog103093_End","dialogId":1030933,"stepId":103093,"localeId":11030931,"title":null,"objective":"前往夜晚的樱庭"},
+            {"id":"Dialog103095_Chat","dialogId":1030952,"stepId":103095,"localeId":11030951,"title":null,"objective":"和神秘少女交谈"},
+            {"id":"Dialog103096_End","dialogId":1030963,"stepId":103096,"localeId":11030961,"title":null,"objective":"前往少女提到的地方"},
+            {"id":"Dialog103097_Chat","dialogId":1030972,"stepId":103097,"localeId":11030971,"title":null,"objective":"回到树下"},
+            {"id":"Dialog103098_End","dialogId":1030983,"stepId":103098,"localeId":11030981,"title":null,"objective":"排除灰物"}
+          ]
+        },
+        {
+          "id": 103101,
+          "storyId": 1000310,
+          "previousStoryId": 1000309,
+          "title": "新的委托",
+          "scenes": [
+            {"id":"Dialog103101_Chat","dialogId":1031012,"stepId":103101,"localeId":11031011,"title":"新的委托","objective":"和芳汀交谈"},
+            {"id":"Dialog103102_End","dialogId":1031023,"stepId":103102,"localeId":11031021,"title":null,"objective":"前去收集樱庭资料"},
+            {"id":"Dialog103103_End","dialogId":1031033,"stepId":103103,"localeId":11031031,"title":null,"objective":"收集樱庭空间的元素分布"},
+            {"id":"Dialog103104_End","dialogId":1031043,"stepId":103104,"localeId":11031041,"title":null,"objective":"收集樱庭空间的元素分布"},
+            {"id":"Dialog103105_End","dialogId":1031053,"stepId":103105,"localeId":11031051,"title":null,"objective":"前往樱花树下，收集元素分布数据"},
+            {"id":"Dialog103106_Chat","dialogId":1031062,"stepId":103106,"localeId":11031061,"title":null,"objective":"与神秘少女聊天"},
+            {"id":"Dialog103107_Chat","dialogId":1031072,"stepId":103107,"localeId":11031071,"title":null,"objective":"跟上神秘少女"},
+            {"id":"Dialog103108_End","dialogId":1031083,"stepId":103108,"localeId":11031081,"title":null,"objective":"前往不稳定的空间通路"}
+          ]
+        },
+        {
+          "id": 103111,
+          "storyId": 1000311,
+          "previousStoryId": 1000310,
+          "title": "接取委托",
+          "scenes": [
+            {"id":"Dialog103111_Chat","dialogId":1031112,"stepId":103111,"localeId":11031111,"title":"接取委托","objective":"和芳汀交谈"},
+            {"id":"Dialog103112_End","dialogId":1031123,"stepId":103112,"localeId":11031121,"title":null,"objective":"前往樱庭，安置特殊的检测装置"},
+            {"id":"Dialog103113_End","dialogId":1031133,"stepId":103113,"localeId":11031131,"title":null,"objective":"清理灰物"},
+            {"id":"Dialog103114_End","dialogId":1031143,"stepId":103114,"localeId":11031141,"title":null,"objective":"在制定地点安置检测装置"},
+            {"id":"Dialog103115_End","dialogId":1031153,"stepId":103115,"localeId":11031151,"title":null,"objective":"安置最后一处稳定锚"},
+            {"id":"Dialog103116_End","dialogId":1031163,"stepId":103116,"localeId":11031161,"title":null,"objective":"安置最后一处检测装置"},
+            {"id":"Dialog103117_End","dialogId":1031173,"stepId":103117,"localeId":11031171,"title":null,"objective":"探索附近区域"},
+            {"id":"Dialog103118_Chat","dialogId":1031182,"stepId":103118,"localeId":11031181,"title":"交付委托","objective":"和芳汀交谈"}
+          ]
+        },
+        {
+          "id": 103121,
+          "storyId": 1000312,
+          "previousStoryId": 1000311,
+          "title": "诗的建议",
+          "scenes": [
+            {"id":"Dialog103121_Chat","dialogId":1031212,"stepId":103121,"localeId":11031211,"title":null,"objective":"和直辉交谈"},
+            {"id":"Dialog103122_Chat","dialogId":1031222,"stepId":103122,"localeId":11031221,"title":"诗的建议","objective":"和芳汀交谈"},
+            {"id":"Dialog103123_End","dialogId":1031233,"stepId":103123,"localeId":11031231,"title":null,"objective":"进入【樱庭世界·夜】"},
+            {"id":"Dialog103124_End","dialogId":1031243,"stepId":103124,"localeId":11031241,"title":null,"objective":"前往稳定性变化的坐标"},
+            {"id":"Dialog103125_End","dialogId":1031253,"stepId":103125,"localeId":11031251,"title":null,"objective":"清理灰物"},
+            {"id":"Dialog103126_End","dialogId":1031263,"stepId":103126,"localeId":11031261,"title":null,"objective":"前往稳定性变化的坐标"},
+            {"id":"Dialog103127_End","dialogId":1031273,"stepId":103127,"localeId":11031271,"title":null,"objective":"前往稳定性变化的坐标"},
+            {"id":"Dialog103128_End","dialogId":1031283,"stepId":103128,"localeId":11031281,"title":null,"objective":"排除灰物"}
+          ]
+        },
+        {
+          "id": 103131,
+          "storyId": 1000313,
+          "previousStoryId": 1000312,
+          "title": null,
+          "scenes": [
+            {"id":"Dialog103131_End","dialogId":1031313,"stepId":103131,"localeId":11031311,"title":null,"objective":"跟随少女离开的方向"},
+            {"id":"Dialog103132_End","dialogId":1031323,"stepId":103132,"localeId":11031321,"title":null,"objective":"追寻少女的踪迹"},
+            {"id":"Dialog103133_End","dialogId":1031333,"stepId":103133,"localeId":11031331,"title":null,"objective":"追上神秘少女"},
+            {"id":"Dialog103134_End","dialogId":1031343,"stepId":103134,"localeId":11031341,"title":null,"objective":"击败异化灰物"},
+            {"id":"Dialog103135_Chat","dialogId":1031352,"stepId":103135,"localeId":11031351,"title":null,"objective":"和大家交谈"}
+          ]
+        },
+        {
+          "id": 103141,
+          "storyId": 1000314,
+          "previousStoryId": 1000313,
+          "title": "新的委托",
+          "scenes": [
+            {"id":"Dialog103141_Chat","dialogId":1031412,"stepId":103141,"localeId":11031411,"title":"新的委托","objective":"和芳汀交谈"},
+            {"id":"Dialog103142_End","dialogId":1031423,"stepId":103142,"localeId":11031421,"title":null,"objective":"前往夜晚樱庭收集水晶"},
+            {"id":"Dialog103143_End","dialogId":1031433,"stepId":103143,"localeId":11031431,"title":null,"objective":"收集水晶"},
+            {"id":"Dialog103144_End","dialogId":1031443,"stepId":103144,"localeId":11031441,"title":null,"objective":"收集水晶"},
+            {"id":"Dialog103145_Chat","dialogId":1031452,"stepId":103145,"localeId":11031451,"title":"交付委托","objective":"交付探索部的委托"},
+            {"id":"Dialog103146_Chat","dialogId":1031462,"stepId":103146,"localeId":11031461,"title":null,"objective":"和直辉交谈"}
+          ]
+        }
+      ]
+    },
+    "C04": {
+      "groups": [
+        {
+          "id": 104011,
+          "storyId": 1000401,
+          "previousStoryId": 1000607,
+          "title": "新的委托",
+          "scenes": [
+            {"id":"Dialog104011_Chat","dialogId":1040112,"stepId":104011,"localeId":11040111,"title":"新的委托","objective":"询问新的委托"},
+            {"id":"Dialog104012_End","dialogId":1040123,"stepId":104012,"localeId":11040121,"title":null,"objective":"进入【贝海姆世界·正】"},
+            {"id":"Dialog104013_End","dialogId":1040133,"stepId":104013,"localeId":11040131,"title":null,"objective":"到达任务地点"},
+            {"id":"Dialog104014_End","dialogId":1040143,"stepId":104014,"localeId":11040141,"title":null,"objective":"排除灰物"},
+            {"id":"Dialog104015_End","dialogId":1040153,"stepId":104015,"localeId":11040151,"title":null,"objective":"继续前进，排除灰物"},
+            {"id":"Dialog104017_Chat","dialogId":1040172,"stepId":104017,"localeId":11040171,"title":null,"objective":"和附近的调查员对话"},
+            {"id":"Dialog104018_Chat","dialogId":1040182,"stepId":104018,"localeId":11040181,"title":"返回探索部","objective":"将朵拉带回探索部"}
+          ]
+        },
+        {
+          "id": 104021,
+          "storyId": 1000402,
+          "previousStoryId": 1000401,
+          "title": "新的话题",
+          "scenes": [
+            {"id":"Dialog104021_Chat","dialogId":1040212,"stepId":104021,"localeId":11040211,"title":"新的话题","objective":"帮助大家整理档案"},
+            {"id":"Dialog104022_End","dialogId":1040223,"stepId":104022,"localeId":11040221,"title":null,"objective":"进入【贝海姆世界·正】"},
+            {"id":"Dialog104023_End","dialogId":1040233,"stepId":104023,"localeId":11040231,"title":null,"objective":"到达任务地点"},
+            {"id":"Dialog104024_End","dialogId":1040243,"stepId":104024,"localeId":11040241,"title":null,"objective":"排除灰物"},
+            {"id":"Dialog104025_End","dialogId":1040253,"stepId":104025,"localeId":11040251,"title":null,"objective":"到达任务地点"},
+            {"id":"Dialog104026_End","dialogId":1040263,"stepId":104026,"localeId":11040261,"title":null,"objective":"完成射线连接"},
+            {"id":"Dialog104027_Chat","dialogId":1040272,"stepId":104027,"localeId":11040271,"title":"找回袖扣","objective":"将袖扣带回探索部"}
+          ]
+        },
+        {
+          "id": 104031,
+          "storyId": 1000403,
+          "previousStoryId": 1000402,
+          "title": "麦塔的报道",
+          "scenes": [
+            {"id":"Dialog104031_Chat","dialogId":1040312,"stepId":104031,"localeId":11040311,"title":"麦塔的报道","objective":"询问麦塔的报道"},
+            {"id":"Dialog104032_End","dialogId":1040323,"stepId":104032,"localeId":11040321,"title":null,"objective":"进入【贝海姆世界·正】"},
+            {"id":"Dialog104033_End","dialogId":1040333,"stepId":104033,"localeId":11040331,"title":null,"objective":"到达任务地点"},
+            {"id":"Dialog104034_End","dialogId":1040343,"stepId":104034,"localeId":11040341,"title":null,"objective":"排除灰物"},
+            {"id":"Dialog104035_End","dialogId":1040353,"stepId":104035,"localeId":11040351,"title":null,"objective":"排除灰物"},
+            {"id":"Dialog104037_End","dialogId":1040373,"stepId":104037,"localeId":11040371,"title":null,"objective":"返回空间"}
+          ]
+        },
+        {
+          "id": 104041,
+          "storyId": 1000404,
+          "previousStoryId": 1000403,
+          "title": "朵拉的情况",
+          "scenes": [
+            {"id":"Dialog104041_Chat","dialogId":1040412,"stepId":104041,"localeId":11040411,"title":"朵拉的情况","objective":"询问朵拉的情况"},
+            {"id":"Dialog104042_End","dialogId":1040423,"stepId":104042,"localeId":11040421,"title":null,"objective":"进入【贝海姆世界·正】"},
+            {"id":"Dialog104043_End","dialogId":1040433,"stepId":104043,"localeId":11040431,"title":null,"objective":"到达任务地点"},
+            {"id":"Dialog104044_End","dialogId":1040443,"stepId":104044,"localeId":11040441,"title":null,"objective":"排除突然出现的灰物"},
+            {"id":"Dialog104045_End","dialogId":1040453,"stepId":104045,"localeId":11040451,"title":null,"objective":"排除灰物"},
+            {"id":"Dialog104046_End","dialogId":1040463,"stepId":104046,"localeId":11040461,"title":null,"objective":"拾取发光物"},
+            {"id":"Dialog104047_Chat","dialogId":1040472,"stepId":104047,"localeId":11040471,"title":"损坏的装置","objective":"返回罗塔"}
+          ]
+        },
+        {
+          "id": 104051,
+          "storyId": 1000405,
+          "previousStoryId": 1000404,
+          "title": "麦塔的工作",
+          "scenes": [
+            {"id":"Dialog104051_Chat","dialogId":1040512,"stepId":104051,"localeId":11040511,"title":"麦塔的工作","objective":"接取朵拉的委托"},
+            {"id":"Dialog104052_End","dialogId":1040523,"stepId":104052,"localeId":11040521,"title":null,"objective":"进入【贝海姆世界·正】"},
+            {"id":"Dialog104053_End","dialogId":1040533,"stepId":104053,"localeId":11040531,"title":null,"objective":"到达指定地点"},
+            {"id":"Dialog104054_End","dialogId":1040543,"stepId":104054,"localeId":11040541,"title":null,"objective":"收集音符"},
+            {"id":"Dialog104055_End","dialogId":1040553,"stepId":104055,"localeId":11040551,"title":null,"objective":"到达指定地点"},
+            {"id":"Dialog104056_End","dialogId":1040563,"stepId":104056,"localeId":11040561,"title":null,"objective":"到达指定地点，收集数据"},
+            {"id":"Dialog104057_End","dialogId":1040573,"stepId":104057,"localeId":11040571,"title":null,"objective":"排除灰物"},
+            {"id":"Dialog104058_Chat","dialogId":1040582,"stepId":104058,"localeId":11040581,"title":"委托完成","objective":"和朵拉进行交接"}
+          ]
+        },
+        {
+          "id": 104061,
+          "storyId": 1000406,
+          "previousStoryId": 1000405,
+          "title": "新的消息",
+          "scenes": [
+            {"id":"Dialog104061_Chat","dialogId":1040612,"stepId":104061,"localeId":11040611,"title":"新的消息","objective":"听听荧荧在说什么"},
+            {"id":"Dialog104062_End","dialogId":1040623,"stepId":104062,"localeId":11040621,"title":null,"objective":"进入【贝海姆世界·正】"},
+            {"id":"Dialog104063_End","dialogId":1040633,"stepId":104063,"localeId":11040631,"title":null,"objective":"前往任务地点"},
+            {"id":"Dialog104064_End","dialogId":1040643,"stepId":104064,"localeId":11040641,"title":null,"objective":"排除灰物"},
+            {"id":"Dialog104065_End","dialogId":1040653,"stepId":104065,"localeId":11040651,"title":null,"objective":"到达指定地点"},
+            {"id":"Dialog104066_End","dialogId":1040663,"stepId":104066,"localeId":11040661,"title":null,"objective":"射线连接"},
+            {"id":"Dialog104067_Chat","dialogId":1040672,"stepId":104067,"localeId":11040671,"title":"镜子","objective":"把镜子交给朵拉"},
+            {"id":"Dialog104068_End","dialogId":1040683,"stepId":104068,"localeId":11040681,"title":null,"objective":"把镜子交给朵拉CG"}
+          ]
+        },
+        {
+          "id": 104071,
+          "storyId": 1000407,
+          "previousStoryId": 1000406,
+          "title": "想进空间？",
+          "scenes": [
+            {"id":"Dialog104071_Chat","dialogId":1040712,"stepId":104071,"localeId":11040711,"title":"想进空间？","objective":"荧荧似乎很沮丧"},
+            {"id":"Dialog104072_End","dialogId":1040723,"stepId":104072,"localeId":11040721,"title":null,"objective":"进入【贝海姆世界·正】"},
+            {"id":"Dialog104073_End","dialogId":1040733,"stepId":104073,"localeId":11040731,"title":null,"objective":"到达不稳定区域"},
+            {"id":"Dialog104074_End","dialogId":1040743,"stepId":104074,"localeId":11040741,"title":null,"objective":"排除灰物"},
+            {"id":"Dialog104075_End","dialogId":1040753,"stepId":104075,"localeId":11040751,"title":null,"objective":"触碰标志进行探索"},
+            {"id":"Dialog104076_Chat","dialogId":1040762,"stepId":104076,"localeId":11040761,"title":"汇总数据","objective":"提交空间数据"}
+          ]
+        },
+        {
+          "id": 104081,
+          "storyId": 1000408,
+          "previousStoryId": 1000407,
+          "title": "新的委托",
+          "scenes": [
+            {"id":"Dialog104081_Chat","dialogId":1040812,"stepId":104081,"localeId":11040811,"title":"新的委托","objective":"找朵拉接取委托"},
+            {"id":"Dialog104082_End","dialogId":1040823,"stepId":104082,"localeId":11040821,"title":null,"objective":"进入【贝海姆世界·正】"},
+            {"id":"Dialog104083_End","dialogId":1040833,"stepId":104083,"localeId":11040831,"title":null,"objective":"到达第一个坐标"},
+            {"id":"Dialog104084_End","dialogId":1040843,"stepId":104084,"localeId":11040841,"title":null,"objective":"排除灰物"},
+            {"id":"Dialog104085_End","dialogId":1040853,"stepId":104085,"localeId":11040851,"title":null,"objective":"到达指定地点"},
+            {"id":"Dialog104086_End","dialogId":1040863,"stepId":104086,"localeId":11040861,"title":null,"objective":"完成追踪光球"},
+            {"id":"Dialog104087_Chat","dialogId":1040872,"stepId":104087,"localeId":11040871,"title":"遗失的手稿","objective":"把手稿交给朵拉"}
+          ]
+        },
+        {
+          "id": 104091,
+          "storyId": 1000409,
+          "previousStoryId": 1000408,
+          "title": "神秘装置",
+          "scenes": [
+            {"id":"Dialog104091_Chat","dialogId":1040912,"stepId":104091,"localeId":11040911,"title":"神秘装置","objective":"芳汀有话要告诉大家"},
+            {"id":"Dialog104092_End","dialogId":1040923,"stepId":104092,"localeId":11040921,"title":null,"objective":"进入【贝海姆世界·正】"},
+            {"id":"Dialog104093_End","dialogId":1040933,"stepId":104093,"localeId":11040931,"title":null,"objective":"到达指定坐标"},
+            {"id":"Dialog104094_End","dialogId":1040943,"stepId":104094,"localeId":11040941,"title":null,"objective":"前往新坐标"},
+            {"id":"Dialog104095_End","dialogId":1040953,"stepId":104095,"localeId":11040951,"title":null,"objective":"触碰标志进行探索"},
+            {"id":"Dialog104096_Chat","dialogId":1040962,"stepId":104096,"localeId":11040961,"title":"测试的情况","objective":"汇报测试情况"}
+          ]
+        },
+        {
+          "id": 104101,
+          "storyId": 1000410,
+          "previousStoryId": 1000409,
+          "title": "异化的原理",
+          "scenes": [
+            {"id":"Dialog104101_Chat","dialogId":1041012,"stepId":104101,"localeId":11041011,"title":"异化的原理","objective":"异化的原理"},
+            {"id":"Dialog104102_End","dialogId":1041023,"stepId":104102,"localeId":11041021,"title":null,"objective":"进入【贝海姆世界·正】"},
+            {"id":"Dialog104103_End","dialogId":1041033,"stepId":104103,"localeId":11041031,"title":null,"objective":"到达指定地点，收集数据"},
+            {"id":"Dialog104104_End","dialogId":1041043,"stepId":104104,"localeId":11041041,"title":null,"objective":"前往下一个坐标收集数据"},
+            {"id":"Dialog104105_End","dialogId":1041053,"stepId":104105,"localeId":11041051,"title":null,"objective":"击败灰物"},
+            {"id":"Dialog104106_Chat","dialogId":1041062,"stepId":104106,"localeId":11041061,"title":"另一项功能","objective":"返回罗塔"}
+          ]
+        },
+        {
+          "id": 104111,
+          "storyId": 1000411,
+          "previousStoryId": 1000410,
+          "title": "她来了",
+          "scenes": [
+            {"id":"Dialog104111_Chat","dialogId":1041112,"stepId":104111,"localeId":11041111,"title":"她来了","objective":"荧荧觉得不太对劲。"},
+            {"id":"Dialog104112_End","dialogId":1041123,"stepId":104112,"localeId":11041121,"title":null,"objective":"进入【贝海姆世界·正】"},
+            {"id":"Dialog104113_End","dialogId":1041133,"stepId":104113,"localeId":11041131,"title":null,"objective":"到达指定地点，收集数据"},
+            {"id":"Dialog104114_End","dialogId":1041143,"stepId":104114,"localeId":11041141,"title":null,"objective":"排除灰物"},
+            {"id":"Dialog104115_End","dialogId":1041153,"stepId":104115,"localeId":11041151,"title":null,"objective":"到达指定坐标"},
+            {"id":"Dialog104116_End","dialogId":1041163,"stepId":104116,"localeId":11041161,"title":null,"objective":"排除灰物"},
+            {"id":"Dialog104117_End","dialogId":1041173,"stepId":104117,"localeId":11041171,"title":null,"objective":"排除灰物"},
+            {"id":"Dialog104118_End","dialogId":1041183,"stepId":104118,"localeId":11041181,"title":null,"objective":"排除灰物"},
+            {"id":"Dialog104119_Chat","dialogId":1041192,"stepId":104119,"localeId":11041191,"title":"新的发现","objective":"荧荧有重大发现"}
+          ]
+        },
+        {
+          "id": 104121,
+          "storyId": 1000412,
+          "previousStoryId": 1000411,
+          "title": "朵拉的请求",
+          "scenes": [
+            {"id":"Dialog104121_Chat","dialogId":1041212,"stepId":104121,"localeId":11041211,"title":"朵拉的请求","objective":"荧荧似乎有所发现"},
+            {"id":"Dialog104122_End","dialogId":1041223,"stepId":104122,"localeId":11041221,"title":null,"objective":"进入【贝海姆世界·正】，按计划行动"},
+            {"id":"Dialog104123_End","dialogId":1041233,"stepId":104123,"localeId":11041231,"title":null,"objective":"前往诗选的坐标"},
+            {"id":"Dialog104124_End","dialogId":1041243,"stepId":104124,"localeId":11041241,"title":null,"objective":"排除突然出现的灰物"},
+            {"id":"Dialog104125_End","dialogId":1041253,"stepId":104125,"localeId":11041251,"title":null,"objective":"前往珂提供的坐标"},
+            {"id":"Dialog104126_End","dialogId":1041263,"stepId":104126,"localeId":11041261,"title":null,"objective":"排除突然出现的灰物"},
+            {"id":"Dialog104127_Chat","dialogId":1041272,"stepId":104127,"localeId":11041271,"title":"朵拉的要求","objective":"荧荧需要帮助"}
+          ]
+        },
+        {
+          "id": 104131,
+          "storyId": 1000413,
+          "previousStoryId": 1000412,
+          "title": "逼问朵拉",
+          "scenes": [
+            {"id":"Dialog104131_Chat","dialogId":1041312,"stepId":104131,"localeId":11041311,"title":"逼问朵拉","objective":"加入探索部的谈话"},
+            {"id":"Dialog104132_Chat","dialogId":1041322,"stepId":104132,"localeId":11041321,"title":"意外的展开","objective":"找到荧荧"},
+            {"id":"Dialog104133_End","dialogId":1041333,"stepId":104133,"localeId":11041331,"title":null,"objective":"进入【贝海姆世界·正】，继续追踪"},
+            {"id":"Dialog104134_End","dialogId":1041343,"stepId":104134,"localeId":11041341,"title":null,"objective":"前往珂提供的坐标"},
+            {"id":"Dialog104135_End","dialogId":1041353,"stepId":104135,"localeId":11041351,"title":null,"objective":"触碰标志进行探索"},
+            {"id":"Dialog104136_End","dialogId":1041363,"stepId":104136,"localeId":11041361,"title":null,"objective":"追上异化灰物"},
+            {"id":"Dialog104137_End","dialogId":1041373,"stepId":104137,"localeId":11041371,"title":null,"objective":"击败强敌"}
+          ]
+        },
+        {
+          "id": 104141,
+          "storyId": 1000414,
+          "previousStoryId": 1000413,
+          "title": "原本的计划",
+          "scenes": [
+            {"id":"Dialog104141_Chat","dialogId":1041412,"stepId":104141,"localeId":11041411,"title":"原本的计划","objective":"汇报最近的行动"},
+            {"id":"Dialog104142_End","dialogId":1041423,"stepId":104142,"localeId":11041421,"title":null,"objective":"进入【贝海姆世界·正】"},
+            {"id":"Dialog104143_End","dialogId":1041433,"stepId":104143,"localeId":11041431,"title":null,"objective":"到达不稳定区域"},
+            {"id":"Dialog104144_End","dialogId":1041443,"stepId":104144,"localeId":11041441,"title":null,"objective":"排除灰物"},
+            {"id":"Dialog104145_End","dialogId":1041453,"stepId":104145,"localeId":11041451,"title":null,"objective":"前往坐标最后出现的地点"},
+            {"id":"Dialog104146_End","dialogId":1041463,"stepId":104146,"localeId":11041461,"title":null,"objective":"排除灰物"},
+            {"id":"Dialog104147_Chat","dialogId":1041472,"stepId":104147,"localeId":11041471,"title":"收尾工作","objective":"查看这次事件的报告"}
+          ]
+        }
+      ]
+    },
+    "C05": {
+      "groups": [
+        {
+          "id": 105011,
+          "storyId": 1000501,
+          "previousStoryId": 1000314,
+          "title": "红红的孩子",
+          "scenes": [
+            {"id":"Dialog105011_Chat","dialogId":1050112,"stepId":105011,"localeId":11050111,"title":"红红的孩子","objective":"荧荧在着急一件事"},
+            {"id":"Dialog105012_End","dialogId":1050123,"stepId":105012,"localeId":11050121,"title":null,"objective":"前往【樱庭世界·昼】的标记点"},
+            {"id":"Dialog105013_End","dialogId":1050133,"stepId":105013,"localeId":11050131,"title":null,"objective":"前往任务地点"},
+            {"id":"Dialog105014_End","dialogId":1050143,"stepId":105014,"localeId":11050141,"title":null,"objective":"排除灰物"},
+            {"id":"Dialog105015_End","dialogId":1050153,"stepId":105015,"localeId":11050151,"title":null,"objective":"加速追赶"},
+            {"id":"Dialog105016_End","dialogId":1050163,"stepId":105016,"localeId":11050161,"title":null,"objective":"排除异化灰物"},
+            {"id":"Dialog105017_Chat","dialogId":1050172,"stepId":105017,"localeId":11050171,"title":"找回报告","objective":"告诉荧荧找到了兔"}
+          ]
+        },
+        {
+          "id": 105021,
+          "storyId": 1000502,
+          "previousStoryId": 1000501,
+          "title": "最强新人",
+          "scenes": [
+            {"id":"Dialog105021_Chat","dialogId":1050212,"stepId":105021,"localeId":11050211,"title":"最强新人","objective":"荧荧似乎又想起了什么"},
+            {"id":"Dialog105022_End","dialogId":1050223,"stepId":105022,"localeId":11050221,"title":null,"objective":"前往【樱庭世界·昼】"},
+            {"id":"Dialog105023_End","dialogId":1050233,"stepId":105023,"localeId":11050231,"title":null,"objective":"前往预定地点采集数据"},
+            {"id":"Dialog105024_End","dialogId":1050243,"stepId":105024,"localeId":11050241,"title":null,"objective":"排除灰物"},
+            {"id":"Dialog105025_End","dialogId":1050253,"stepId":105025,"localeId":11050251,"title":null,"objective":"前往指定坐标"},
+            {"id":"Dialog105026_End","dialogId":1050263,"stepId":105026,"localeId":11050261,"title":null,"objective":"寻找采集地"},
+            {"id":"Dialog105027_End","dialogId":1050273,"stepId":105027,"localeId":11050271,"title":null,"objective":"为植物浇水"}
+          ]
+        },
+        {
+          "id": 105031,
+          "storyId": 1000503,
+          "previousStoryId": 1000502,
+          "title": "报告委托完成",
+          "scenes": [
+            {"id":"Dialog105031_Chat","dialogId":1050312,"stepId":105031,"localeId":11050311,"title":"报告委托完成","objective":"向芳汀报告"},
+            {"id":"Dialog105032_End","dialogId":1050323,"stepId":105032,"localeId":11050321,"title":null,"objective":"前往【樱庭世界·昼】"},
+            {"id":"Dialog105033_End","dialogId":1050333,"stepId":105033,"localeId":11050331,"title":null,"objective":"确认坐标"},
+            {"id":"Dialog105034_End","dialogId":1050343,"stepId":105034,"localeId":11050341,"title":null,"objective":"清除灰物"},
+            {"id":"Dialog105035_End","dialogId":1050353,"stepId":105035,"localeId":11050351,"title":null,"objective":"去往兔指向的地点"},
+            {"id":"Dialog105036_End","dialogId":1050363,"stepId":105036,"localeId":11050361,"title":null,"objective":"清除灰物"},
+            {"id":"Dialog105037_End","dialogId":1050373,"stepId":105037,"localeId":11050371,"title":null,"objective":"排除异化灰物"}
+          ]
+        },
+        {
+          "id": 105041,
+          "storyId": 1000504,
+          "previousStoryId": 1000503,
+          "title": "提交任务结果",
+          "scenes": [
+            {"id":"Dialog105041_Chat","dialogId":1050412,"stepId":105041,"localeId":11050411,"title":"提交任务结果","objective":"向芳汀提交任务结果"},
+            {"id":"Dialog105042_End","dialogId":1050423,"stepId":105042,"localeId":11050421,"title":null,"objective":"前往【樱庭世界·昼】"},
+            {"id":"Dialog105043_End","dialogId":1050433,"stepId":105043,"localeId":11050431,"title":null,"objective":"到达指定地点"},
+            {"id":"Dialog105044_End","dialogId":1050443,"stepId":105044,"localeId":11050441,"title":null,"objective":"拾取水晶"},
+            {"id":"Dialog105045_End","dialogId":1050453,"stepId":105045,"localeId":11050451,"title":null,"objective":"清除灰物"},
+            {"id":"Dialog105046_End","dialogId":1050463,"stepId":105046,"localeId":11050461,"title":null,"objective":"到达指定地点，吸收水晶"}
+          ]
+        },
+        {
+          "id": 105051,
+          "storyId": 1000505,
+          "previousStoryId": 1000504,
+          "title": "散落的水晶",
+          "scenes": [
+            {"id":"Dialog105051_Chat","dialogId":1050512,"stepId":105051,"localeId":11050511,"title":"散落的水晶","objective":"询问荧荧"},
+            {"id":"Dialog105052_End","dialogId":1050523,"stepId":105052,"localeId":11050521,"title":null,"objective":"前往【樱庭世界·昼】"},
+            {"id":"Dialog105053_End","dialogId":1050533,"stepId":105053,"localeId":11050531,"title":null,"objective":"拾取大块水晶"},
+            {"id":"Dialog105054_End","dialogId":1050543,"stepId":105054,"localeId":11050541,"title":null,"objective":"清除灰物"},
+            {"id":"Dialog105055_End","dialogId":1050553,"stepId":105055,"localeId":11050551,"title":null,"objective":"击败异化灰物"},
+            {"id":"Dialog105056_End","dialogId":1050563,"stepId":105056,"localeId":11050561,"title":null,"objective":"根据兔的指引前往指定区域"}
+          ]
+        },
+        {
+          "id": 105061,
+          "storyId": 1000506,
+          "previousStoryId": 1000505,
+          "title": "应对措施",
+          "scenes": [
+            {"id":"Dialog105061_Chat","dialogId":1050612,"stepId":105061,"localeId":11050611,"title":"应对措施","objective":"荧荧在探索部焦急地等待"},
+            {"id":"Dialog105062_End","dialogId":1050623,"stepId":105062,"localeId":11050621,"title":null,"objective":"前往【樱庭世界·昼】"},
+            {"id":"Dialog105063_End","dialogId":1050633,"stepId":105063,"localeId":11050631,"title":null,"objective":"到达指定地点"},
+            {"id":"Dialog105065_End","dialogId":1050653,"stepId":105065,"localeId":11050651,"title":null,"objective":"安插装置"},
+            {"id":"Dialog105066_End","dialogId":1050663,"stepId":105066,"localeId":11050661,"title":null,"objective":"清除灰物"},
+            {"id":"Dialog105067_End","dialogId":1050673,"stepId":105067,"localeId":11050671,"title":null,"objective":"安插装置"},
+            {"id":"Dialog105068_End","dialogId":1050683,"stepId":105068,"localeId":11050681,"title":null,"objective":"清除灰物"},
+            {"id":"Dialog105069_Chat","dialogId":1050692,"stepId":105069,"localeId":11050691,"title":"芳汀的疑问","objective":"芳汀似乎有一些疑问"}
+          ]
+        },
+        {
+          "id": 105071,
+          "storyId": 1000507,
+          "previousStoryId": 1000506,
+          "title": "天车的信号",
+          "scenes": [
+            {"id":"Dialog105071_Chat","dialogId":1050712,"stepId":105071,"localeId":11050711,"title":"天车的信号","objective":"芳汀有一些事要交代"},
+            {"id":"Dialog105072_End","dialogId":1050723,"stepId":105072,"localeId":11050721,"title":null,"objective":"前往【樱庭世界·夜】"},
+            {"id":"Dialog105073_End","dialogId":1050733,"stepId":105073,"localeId":11050731,"title":null,"objective":"到达指定地点"},
+            {"id":"Dialog105075_End","dialogId":1050753,"stepId":105075,"localeId":11050751,"title":null,"objective":"安插装置"},
+            {"id":"Dialog105076_End","dialogId":1050763,"stepId":105076,"localeId":11050761,"title":null,"objective":"安插装置"},
+            {"id":"Dialog105077_End","dialogId":1050773,"stepId":105077,"localeId":11050771,"title":null,"objective":"清除灰物"},
+            {"id":"Dialog105078_End","dialogId":1050783,"stepId":105078,"localeId":11050781,"title":null,"objective":"根据兔的指引前往指定区域"}
+          ]
+        },
+        {
+          "id": 105081,
+          "storyId": 1000508,
+          "previousStoryId": 1000507,
+          "title": "菲的笔记",
+          "scenes": [
+            {"id":"Dialog105081_Chat","dialogId":1050812,"stepId":105081,"localeId":11050811,"title":"菲的笔记","objective":"荧荧有些好奇"},
+            {"id":"Dialog105082_Chat","dialogId":1050822,"stepId":105082,"localeId":11050821,"title":"天车的去向","objective":"询问芳汀"},
+            {"id":"Dialog105083_End","dialogId":1050833,"stepId":105083,"localeId":11050831,"title":null,"objective":"前往【樱庭世界·夜】"},
+            {"id":"Dialog105084_End","dialogId":1050843,"stepId":105084,"localeId":11050841,"title":null,"objective":"获取最新坐标"},
+            {"id":"Dialog105085_End","dialogId":1050853,"stepId":105085,"localeId":11050851,"title":null,"objective":"清除灰物"},
+            {"id":"Dialog105086_End","dialogId":1050863,"stepId":105086,"localeId":11050861,"title":null,"objective":"获取最新坐标"},
+            {"id":"Dialog105087_End","dialogId":1050873,"stepId":105087,"localeId":11050871,"title":null,"objective":"触碰标志"},
+            {"id":"Dialog105088_End","dialogId":1050883,"stepId":105088,"localeId":11050881,"title":null,"objective":"前往指定区域"}
+          ]
+        },
+        {
+          "id": 105091,
+          "storyId": 1000509,
+          "previousStoryId": null,
+          "title": "天车的情况",
+          "scenes": [
+            {"id":"Dialog105091_Chat","dialogId":1050912,"stepId":105091,"localeId":11050911,"title":"天车的情况","objective":"询问芳汀具体情况"},
+            {"id":"Dialog105092_End","dialogId":1050923,"stepId":105092,"localeId":11050921,"title":null,"objective":"前往【樱庭世界·夜】"},
+            {"id":"Dialog105094_End","dialogId":1050943,"stepId":105094,"localeId":11050941,"title":null,"objective":"清除灰物"},
+            {"id":"Dialog105095_End","dialogId":1050953,"stepId":105095,"localeId":11050951,"title":null,"objective":"清除灰物"},
+            {"id":"Dialog105096_Chat","dialogId":1050962,"stepId":105096,"localeId":11050961,"title":"荧荧的猜想","objective":"荧荧有一个大胆的想法"}
+          ]
+        },
+        {
+          "id": 105101,
+          "storyId": 1000510,
+          "previousStoryId": null,
+          "title": "新的消息",
+          "scenes": [
+            {"id":"Dialog105101_Chat","dialogId":1051012,"stepId":105101,"localeId":11051011,"title":"新的消息","objective":"芳汀带来了一些消息"},
+            {"id":"Dialog105102_End","dialogId":1051023,"stepId":105102,"localeId":11051021,"title":null,"objective":"前往【樱庭世界·夜】"},
+            {"id":"Dialog105103_End","dialogId":1051033,"stepId":105103,"localeId":11051031,"title":null,"objective":"到达采集地"},
+            {"id":"Dialog105104_End","dialogId":1051043,"stepId":105104,"localeId":11051041,"title":null,"objective":"到达采集地"},
+            {"id":"Dialog105105_End","dialogId":1051053,"stepId":105105,"localeId":11051051,"title":null,"objective":"清除灰物"},
+            {"id":"Dialog105106_Chat","dialogId":1051062,"stepId":105106,"localeId":11051061,"title":"诗的情况","objective":"荧荧有些疑惑"}
+          ]
+        },
+        {
+          "id": 105111,
+          "storyId": 1000511,
+          "previousStoryId": 1000508,
+          "title": "新的消息",
+          "scenes": [
+            {"id":"Dialog105111_Chat","dialogId":1051112,"stepId":105111,"localeId":11051111,"title":"新的消息","objective":"荧荧有些好奇"},
+            {"id":"Dialog105112_End","dialogId":1051123,"stepId":105112,"localeId":11051121,"title":null,"objective":"前往【樱庭世界·夜】"},
+            {"id":"Dialog105113_End","dialogId":1051133,"stepId":105113,"localeId":11051131,"title":null,"objective":"拾取水晶"},
+            {"id":"Dialog105114_End","dialogId":1051143,"stepId":105114,"localeId":11051141,"title":null,"objective":"清除灰物"},
+            {"id":"Dialog105115_End","dialogId":1051153,"stepId":105115,"localeId":11051151,"title":null,"objective":"排除异化灰物"},
+            {"id":"Dialog105116_End","dialogId":1051163,"stepId":105116,"localeId":11051161,"title":null,"objective":"跟随兔，吸收水晶"},
+            {"id":"Dialog105117_End","dialogId":1051173,"stepId":105117,"localeId":11051171,"title":null,"objective":"清除灰物"},
+            {"id":"Dialog105118_End","dialogId":1051183,"stepId":105118,"localeId":11051181,"title":null,"objective":"排除异化灰物"}
+          ]
+        },
+        {
+          "id": 105121,
+          "storyId": 1000512,
+          "previousStoryId": 1000511,
+          "title": "最新的消息",
+          "scenes": [
+            {"id":"Dialog105121_Chat","dialogId":1051212,"stepId":105121,"localeId":11051211,"title":"最新的消息","objective":"芳汀有话想对大家说"},
+            {"id":"Dialog105122_End","dialogId":1051223,"stepId":105122,"localeId":11051221,"title":null,"objective":"前往【樱庭世界·昼】"},
+            {"id":"Dialog105123_End","dialogId":1051233,"stepId":105123,"localeId":11051231,"title":null,"objective":"到达天车附近，进行破坏"},
+            {"id":"Dialog105124_End","dialogId":1051243,"stepId":105124,"localeId":11051241,"title":null,"objective":"到达天车附近，进行破坏"},
+            {"id":"Dialog105125_End","dialogId":1051253,"stepId":105125,"localeId":11051251,"title":null,"objective":"到达天车附近，进行破坏"},
+            {"id":"Dialog105126_Chat","dialogId":1051262,"stepId":105126,"localeId":11051261,"title":"暂时告别","objective":"芳汀正在公司等待"}
+          ]
+        }
+      ]
+    },
+    "C06": {
+      "groups": [
+        {
+          "id": 106011,
+          "storyId": 1000601,
+          "previousStoryId": 1000512,
+          "title": "美食节在哪？",
+          "scenes": [
+            {"id":"Dialog106011_Chat","dialogId":1060112,"stepId":106011,"localeId":11060111,"title":"美食节在哪？","objective":"直辉似乎在找什么"},
+            {"id":"Dialog106012_Chat","dialogId":1060122,"stepId":106012,"localeId":11060121,"title":"美食节在哪？","objective":"从小吃店传来了招呼大家过去的声音"},
+            {"id":"Dialog106013_End","dialogId":1060133,"stepId":106013,"localeId":11060131,"title":"美食节在哪？","objective":"拾取海鲜食材"},
+            {"id":"Dialog106014_Chat","dialogId":1060142,"stepId":106014,"localeId":11060141,"title":"美食节在哪？","objective":"将食材交给小吃店"},
+            {"id":"Dialog106015_Chat","dialogId":1060152,"stepId":106015,"localeId":11060151,"title":"美食节的情况","objective":"问问美食节的消息"},
+            {"id":"Dialog106016_Chat","dialogId":1060162,"stepId":106016,"localeId":11060161,"title":"美食节限定","objective":"品尝饮料"},
+            {"id":"Dialog106017_Chat","dialogId":1060172,"stepId":106017,"localeId":11060171,"title":"美食节的情况","objective":"杂货店的雪莉似乎关注着我们"}
+          ]
+        },
+        {
+          "id": 106021,
+          "storyId": 1000602,
+          "previousStoryId": 1000601,
+          "title": "美食节的情况",
+          "scenes": [
+            {"id":"Dialog106021_Chat","dialogId":1060212,"stepId":106021,"localeId":11060211,"title":"美食节的情况","objective":"荧荧在罗塔等我们"},
+            {"id":"Dialog106022_Chat","dialogId":1060222,"stepId":106022,"localeId":11060221,"title":"安排任务","objective":"荧荧正在安排任务"},
+            {"id":"Dialog106023_End","dialogId":1060233,"stepId":106023,"localeId":11060231,"title":null,"objective":"进入【鸳鸯锅】"},
+            {"id":"Dialog106024_End","dialogId":1060243,"stepId":106024,"localeId":11060241,"title":null,"objective":"获取稳定器"},
+            {"id":"Dialog106025_End","dialogId":1060253,"stepId":106025,"localeId":11060251,"title":null,"objective":"排除灰物"},
+            {"id":"Dialog106026_End","dialogId":1060263,"stepId":106026,"localeId":11060261,"title":null,"objective":"排除灰物"},
+            {"id":"Dialog106027_End","dialogId":1060273,"stepId":106027,"localeId":11060271,"title":null,"objective":"追上阿虎"}
+          ]
+        },
+        {
+          "id": 106031,
+          "storyId": 1000603,
+          "previousStoryId": 1000602,
+          "title": "为了美食节！",
+          "scenes": [
+            {"id":"Dialog106031_Chat","dialogId":1060312,"stepId":106031,"localeId":11060311,"title":"为了美食节！","objective":"荧荧带来了报告。"},
+            {"id":"Dialog106032_End","dialogId":1060323,"stepId":106032,"localeId":11060321,"title":null,"objective":"进入【鸳鸯锅】"},
+            {"id":"Dialog106033_End","dialogId":1060333,"stepId":106033,"localeId":11060331,"title":null,"objective":"限时赛跑"},
+            {"id":"Dialog106034_End","dialogId":1060343,"stepId":106034,"localeId":11060341,"title":null,"objective":"搜寻食材"},
+            {"id":"Dialog106035_End","dialogId":1060353,"stepId":106035,"localeId":11060351,"title":null,"objective":"排除灰物"},
+            {"id":"Dialog106036_End","dialogId":1060363,"stepId":106036,"localeId":11060361,"title":null,"objective":"搜寻食材"},
+            {"id":"Dialog106037_End","dialogId":1060373,"stepId":106037,"localeId":11060371,"title":null,"objective":"收集全部食材"},
+            {"id":"Dialog106038_End","dialogId":1060383,"stepId":106038,"localeId":11060381,"title":null,"objective":"排除灰物"}
+          ]
+        },
+        {
+          "id": 106041,
+          "storyId": 1000604,
+          "previousStoryId": 1000603,
+          "title": "找到了！",
+          "scenes": [
+            {"id":"Dialog106041_Chat","dialogId":1060412,"stepId":106041,"localeId":11060411,"title":"找到了！","objective":"把食材交给荧荧"},
+            {"id":"Dialog106042_End","dialogId":1060423,"stepId":106042,"localeId":11060421,"title":null,"objective":"进入【鸳鸯锅】"},
+            {"id":"Dialog106043_End","dialogId":1060433,"stepId":106043,"localeId":11060431,"title":null,"objective":"到达指定坐标"},
+            {"id":"Dialog106044_End","dialogId":1060443,"stepId":106044,"localeId":11060441,"title":null,"objective":"清除灰物"},
+            {"id":"Dialog106045_End","dialogId":1060453,"stepId":106045,"localeId":11060451,"title":null,"objective":"清除影响周围的灰物"},
+            {"id":"Dialog106046_End","dialogId":1060463,"stepId":106046,"localeId":11060461,"title":null,"objective":"四处搜索"},
+            {"id":"Dialog106047_End","dialogId":1060473,"stepId":106047,"localeId":11060471,"title":null,"objective":"搜寻食材"}
+          ]
+        },
+        {
+          "id": 106051,
+          "storyId": 1000605,
+          "previousStoryId": 1000604,
+          "title": "目前的情况",
+          "scenes": [
+            {"id":"Dialog106051_Chat","dialogId":1060512,"stepId":106051,"localeId":11060511,"title":"目前的情况","objective":"荧荧会告诉我们美食节的近况。"},
+            {"id":"Dialog106052_End","dialogId":1060523,"stepId":106052,"localeId":11060521,"title":null,"objective":"进入【鸳鸯锅】"},
+            {"id":"Dialog106053_End","dialogId":1060533,"stepId":106053,"localeId":11060531,"title":null,"objective":"到达指定坐标"},
+            {"id":"Dialog106054_End","dialogId":1060543,"stepId":106054,"localeId":11060541,"title":null,"objective":"清除灰物"},
+            {"id":"Dialog106055_End","dialogId":1060553,"stepId":106055,"localeId":11060551,"title":null,"objective":"收集散落的食材"},
+            {"id":"Dialog106056_End","dialogId":1060563,"stepId":106056,"localeId":11060561,"title":null,"objective":"清除灰物"},
+            {"id":"Dialog106058_End","dialogId":1060583,"stepId":106058,"localeId":11060581,"title":null,"objective":"搜寻食材"},
+            {"id":"Dialog106059_End","dialogId":1060593,"stepId":106059,"localeId":11060591,"title":null,"objective":"击败异化灰物"}
+          ]
+        },
+        {
+          "id": 106061,
+          "storyId": 1000606,
+          "previousStoryId": 1000605,
+          "title": "节日的高潮",
+          "scenes": [
+            {"id":"Dialog106061_Chat","dialogId":1060612,"stepId":106061,"localeId":11060611,"title":"节日的高潮","objective":"询问荧荧最新的情况"},
+            {"id":"Dialog106062_Chat","dialogId":1060622,"stepId":106062,"localeId":11060621,"title":"节日的高潮","objective":"美食节开始了"}
+          ]
+        },
+        {
+          "id": 106071,
+          "storyId": 1000607,
+          "previousStoryId": 1000606,
+          "title": "朱寅的心情",
+          "scenes": [
+            {"id":"Dialog106071_Chat","dialogId":1060712,"stepId":106071,"localeId":11060711,"title":"朱寅的心情","objective":"荧荧在感叹什么"},
+            {"id":"Dialog106072_End","dialogId":1060723,"stepId":106072,"localeId":11060721,"title":null,"objective":"进入【鸳鸯锅】"},
+            {"id":"Dialog106073_End","dialogId":1060733,"stepId":106073,"localeId":11060731,"title":null,"objective":"前往菲标注的坐标"},
+            {"id":"Dialog106074_End","dialogId":1060743,"stepId":106074,"localeId":11060741,"title":null,"objective":"清除灰物"},
+            {"id":"Dialog106075_End","dialogId":1060753,"stepId":106075,"localeId":11060751,"title":null,"objective":"更新装置的坐标"},
+            {"id":"Dialog106076_End","dialogId":1060763,"stepId":106076,"localeId":11060761,"title":null,"objective":"触发转盘"}
+          ]
+        },
+        {
+          "id": 106081,
+          "storyId": 1000608,
+          "previousStoryId": 1000607,
+          "title": "阿虎与狮",
+          "scenes": [
+            {"id":"Dialog106081_Chat","dialogId":1060812,"stepId":106081,"localeId":11060811,"title":"阿虎与狮","objective":"和寅一起把任务完成的报告交给荧荧。"}
+          ]
+        }
+      ]
+    },
+    "C07": {
+      "groups": [
+        {
+          "id": 107011,
+          "storyId": 1000701,
+          "previousStoryId": 1000608,
+          "title": "网络占卜",
+          "scenes": [
+            {"id":"Dialog107011_Chat","dialogId":1070112,"stepId":107011,"localeId":11070111,"title":"网络占卜","objective":"荧荧有事想和大家分享"},
+            {"id":"Dialog107012_Chat","dialogId":1070122,"stepId":107012,"localeId":11070121,"title":"网络占卜","objective":"荧荧给大家看在疯咖上的占卜记录"},
+            {"id":"Dialog107013_Chat","dialogId":1070132,"stepId":107013,"localeId":11070131,"title":"芳汀的介绍","objective":"芳汀似乎有什么事，她在等我们和荧荧聊完"},
+            {"id":"Dialog107014_Chat","dialogId":1070142,"stepId":107014,"localeId":11070141,"title":"芳汀的介绍","objective":"芳汀的身后出现了探索员琳"},
+            {"id":"Dialog107015_End","dialogId":1070153,"stepId":107015,"localeId":11070151,"title":null,"objective":"进入【水晶球】"}
+          ]
+        },
+        {
+          "id": 107021,
+          "storyId": 1000702,
+          "previousStoryId": 1000701,
+          "title": null,
+          "scenes": [
+            {"id":"Dialog107021_End","dialogId":1070213,"stepId":107021,"localeId":11070211,"title":null,"objective":"追上洛洛莓"},
+            {"id":"Dialog107022_End","dialogId":1070223,"stepId":107022,"localeId":11070221,"title":null,"objective":"追上洛洛莓"},
+            {"id":"Dialog107023_End","dialogId":1070233,"stepId":107023,"localeId":11070231,"title":null,"objective":"找到洛洛莓"}
+          ]
+        },
+        {
+          "id": 107031,
+          "storyId": 1000703,
+          "previousStoryId": 1000702,
+          "title": null,
+          "scenes": [
+            {"id":"Dialog107031_End","dialogId":1070313,"stepId":107031,"localeId":11070311,"title":null,"objective":"前往之前的地点"},
+            {"id":"Dialog107032_End","dialogId":1070323,"stepId":107032,"localeId":11070321,"title":null,"objective":"旋转神秘圆盘"},
+            {"id":"Dialog107033_End","dialogId":1070333,"stepId":107033,"localeId":11070331,"title":null,"objective":"前往礼物盒的上方"},
+            {"id":"Dialog107034_End","dialogId":1070343,"stepId":107034,"localeId":11070341,"title":null,"objective":"前往洛洛莓指出的位置"},
+            {"id":"Dialog107035_End","dialogId":1070353,"stepId":107035,"localeId":11070351,"title":null,"objective":"坐上火车"},
+            {"id":"Dialog107036_End","dialogId":1070363,"stepId":107036,"localeId":11070361,"title":null,"objective":"前往洛洛莓指出的位置"}
+          ]
+        },
+        {
+          "id": 107041,
+          "storyId": 1000704,
+          "previousStoryId": 1000703,
+          "title": null,
+          "scenes": [
+            {"id":"Dialog107041_End","dialogId":1070413,"stepId":107041,"localeId":11070411,"title":null,"objective":"前往指定坐标，清除灰物"},
+            {"id":"Dialog107043_End","dialogId":1070433,"stepId":107043,"localeId":11070431,"title":null,"objective":"前往指定坐标"},
+            {"id":"Dialog107044_End","dialogId":1070443,"stepId":107044,"localeId":11070441,"title":null,"objective":"把礼物堆到礼物树下"}
+          ]
+        },
+        {
+          "id": 107051,
+          "storyId": 1000705,
+          "previousStoryId": 1000704,
+          "title": "荧荧的帮助",
+          "scenes": [
+            {"id":"Dialog107051_Chat","dialogId":1070512,"stepId":107051,"localeId":11070511,"title":"荧荧的帮助","objective":"拜托荧荧帮忙"},
+            {"id":"Dialog107052_Chat","dialogId":1070522,"stepId":107052,"localeId":11070521,"title":"占卜结果","objective":"荧荧公布占卜结果"},
+            {"id":"Dialog107053_Chat","dialogId":1070532,"stepId":107053,"localeId":11070531,"title":"占卜师的身份","objective":"荧荧非常震惊"}
+          ]
+        },
+        {
+          "id": 107061,
+          "storyId": 1000706,
+          "previousStoryId": 1000705,
+          "title": null,
+          "scenes": [
+            {"id":"Dialog107061_End","dialogId":1070613,"stepId":107061,"localeId":11070611,"title":null,"objective":"进入【水晶球】"},
+            {"id":"Dialog107062_End","dialogId":1070623,"stepId":107062,"localeId":11070621,"title":null,"objective":"跟上洛洛莓"},
+            {"id":"Dialog107063_End","dialogId":1070633,"stepId":107063,"localeId":11070631,"title":null,"objective":"跟上洛洛莓"},
+            {"id":"Dialog107064_End","dialogId":1070643,"stepId":107064,"localeId":11070641,"title":null,"objective":"清除异化灰物"}
+          ]
+        },
+        {
+          "id": 107071,
+          "storyId": 1000707,
+          "previousStoryId": 1000706,
+          "title": null,
+          "scenes": [
+            {"id":"Dialog107071_End","dialogId":1070713,"stepId":107071,"localeId":11070711,"title":null,"objective":"登上云朵"},
+            {"id":"Dialog107072_End","dialogId":1070723,"stepId":107072,"localeId":11070721,"title":null,"objective":"跳上屋顶"},
+            {"id":"Dialog107074_End","dialogId":1070743,"stepId":107074,"localeId":11070741,"title":null,"objective":"移动到高处"}
+          ]
+        },
+        {
+          "id": 107081,
+          "storyId": 1000708,
+          "previousStoryId": 1000707,
+          "title": null,
+          "scenes": [
+            {"id":"Dialog107081_End","dialogId":1070813,"stepId":107081,"localeId":11070811,"title":null,"objective":"大家在公司门口等待洛洛莓"},
+            {"id":"Dialog107082_End","dialogId":1070823,"stepId":107082,"localeId":11070821,"title":null,"objective":"去找琳"}
+          ]
+        }
+      ]
+    },
+    "C08": {
+      "groups": [
+        {
+          "id": 108011,
+          "storyId": 1000801,
+          "previousStoryId": 1000708,
+          "title": "罗格斯的孩子们",
+          "scenes": [
+            {"id":"Dialog108011_Chat","dialogId":1080112,"stepId":108011,"localeId":11080111,"title":"罗格斯的孩子们","objective":"荧荧告诉我们孩子们的消息。"},
+            {"id":"Dialog108012_Chat","dialogId":1080122,"stepId":108012,"localeId":11080121,"title":null,"objective":"查看荧荧指向的地方。"},
+            {"id":"Dialog108013_Chat","dialogId":1080132,"stepId":108013,"localeId":11080131,"title":null,"objective":"查看莉指向的地方。"},
+            {"id":"Dialog108014_Chat","dialogId":1080142,"stepId":108014,"localeId":11080141,"title":null,"objective":"查看诗指向的地方。"},
+            {"id":"Dialog108015_Chat","dialogId":1080152,"stepId":108015,"localeId":11080151,"title":null,"objective":"去找莉指向的地方，那里有个女孩。"}
+          ]
+        },
+        {
+          "id": 108021,
+          "storyId": 1000802,
+          "previousStoryId": 1000801,
+          "title": "灵会学者的委托",
+          "scenes": [
+            {"id":"Dialog108021_Chat","dialogId":1080212,"stepId":108021,"localeId":11080211,"title":"灵会学者的委托","objective":"荧荧在和一位陌生的青年交谈。"},
+            {"id":"Dialog108022_Chat","dialogId":1080222,"stepId":108022,"localeId":11080221,"title":null,"objective":"莉的不舍，格的不满。"},
+            {"id":"Dialog108023_Chat","dialogId":1080232,"stepId":108023,"localeId":11080231,"title":null,"objective":"进入【谢尔盖蛋糕世界·蜜】。"},
+            {"id":"Dialog108024_Chat","dialogId":1080242,"stepId":108024,"localeId":11080241,"title":null,"objective":"到达指定坐标。"},
+            {"id":"Dialog108025_Chat","dialogId":1080252,"stepId":108025,"localeId":11080251,"title":null,"objective":"排除灰物。"},
+            {"id":"Dialog108026_Chat","dialogId":1080262,"stepId":108026,"localeId":11080261,"title":null,"objective":"寻找王冠。"}
+          ]
+        },
+        {
+          "id": 108031,
+          "storyId": 1000803,
+          "previousStoryId": 1000802,
+          "title": "交还星冠",
+          "scenes": [
+            {"id":"Dialog108031_Chat","dialogId":1080312,"stepId":108031,"localeId":11080311,"title":"交还星冠","objective":"和芳汀交接。"},
+            {"id":"Dialog108032_Chat","dialogId":1080322,"stepId":108032,"localeId":11080321,"title":null,"objective":"听赫美特讲述他的研究。"},
+            {"id":"Dialog108033_Chat","dialogId":1080332,"stepId":108033,"localeId":11080331,"title":"撕碎的故事","objective":"荧荧那边发出了吵闹声。"},
+            {"id":"Dialog108034_Chat","dialogId":1080342,"stepId":108034,"localeId":11080341,"title":"撕碎的抄本","objective":"询问情况。"}
+          ]
+        },
+        {
+          "id": 108041,
+          "storyId": 1000804,
+          "previousStoryId": 1000803,
+          "title": null,
+          "scenes": [
+            {"id":"Dialog108041_Chat","dialogId":1080412,"stepId":108041,"localeId":11080411,"title":null,"objective":"进入【谢尔盖蛋糕世界·蜜】。"},
+            {"id":"Dialog108042_Chat","dialogId":1080422,"stepId":108042,"localeId":11080421,"title":null,"objective":"询问莉和格在空间的原因。"},
+            {"id":"Dialog108043_Chat","dialogId":1080432,"stepId":108043,"localeId":11080431,"title":null,"objective":"前往指定坐标。"},
+            {"id":"Dialog108044_Chat","dialogId":1080442,"stepId":108044,"localeId":11080441,"title":null,"objective":"清除突然出现的灰物。"},
+            {"id":"Dialog108045_Chat","dialogId":1080452,"stepId":108045,"localeId":11080451,"title":null,"objective":"前往指定坐标。"}
+          ]
+        },
+        {
+          "id": 108051,
+          "storyId": 1000805,
+          "previousStoryId": 1000804,
+          "title": null,
+          "scenes": [
+            {"id":"Dialog108051_Chat","dialogId":1080512,"stepId":108051,"localeId":11080511,"title":null,"objective":"前往莉指出的方向。"},
+            {"id":"Dialog108052_Chat","dialogId":1080522,"stepId":108052,"localeId":11080521,"title":null,"objective":"跟着纸上的文字走。"},
+            {"id":"Dialog108053_Chat","dialogId":1080532,"stepId":108053,"localeId":11080531,"title":null,"objective":"跟着纸上的文字走。"},
+            {"id":"Dialog108054_Chat","dialogId":1080542,"stepId":108054,"localeId":11080541,"title":null,"objective":"询问莉关于格的事。"},
+            {"id":"Dialog108055_Chat","dialogId":1080552,"stepId":108055,"localeId":11080551,"title":null,"objective":"找到格。"}
+          ]
+        },
+        {
+          "id": 108061,
+          "storyId": 1000806,
+          "previousStoryId": 1000805,
+          "title": null,
+          "scenes": [
+            {"id":"Dialog108061_Chat","dialogId":1080612,"stepId":108061,"localeId":11080611,"title":null,"objective":"格有所发现。"},
+            {"id":"Dialog108062_Chat","dialogId":1080622,"stepId":108062,"localeId":11080621,"title":null,"objective":"找到奶油中的纸张。"},
+            {"id":"Dialog108063_Chat","dialogId":1080632,"stepId":108063,"localeId":11080631,"title":null,"objective":"到达指定地点。"},
+            {"id":"Dialog108064_Chat","dialogId":1080642,"stepId":108064,"localeId":11080641,"title":null,"objective":"巧克力跳房子。"},
+            {"id":"Dialog108065_Chat","dialogId":1080652,"stepId":108065,"localeId":11080651,"title":null,"objective":"加速跑酷。"},
+            {"id":"Dialog108066_Chat","dialogId":1080662,"stepId":108066,"localeId":11080661,"title":null,"objective":"射击气球。"},
+            {"id":"Dialog108067_Chat","dialogId":1080672,"stepId":108067,"localeId":11080671,"title":null,"objective":"向着白纸走。"}
+          ]
+        },
+        {
+          "id": 108071,
+          "storyId": 1000807,
+          "previousStoryId": 1000806,
+          "title": "归还手抄本书页",
+          "scenes": [
+            {"id":"Dialog108071_Chat","dialogId":1080712,"stepId":108071,"localeId":11080711,"title":"归还手抄本书页","objective":"把书页交给芳汀。"},
+            {"id":"Dialog108072_Chat","dialogId":1080722,"stepId":108072,"localeId":11080721,"title":null,"objective":"听赫美特讲述研究的结果。"},
+            {"id":"Dialog108073_Chat","dialogId":1080732,"stepId":108073,"localeId":11080731,"title":"魔女的名字","objective":"荧荧也想了解魔女。"},
+            {"id":"Dialog108074_Chat","dialogId":1080742,"stepId":108074,"localeId":11080741,"title":"困扰的问题","objective":"芳汀找我们。"}
+          ]
+        },
+        {
+          "id": 108081,
+          "storyId": 1000808,
+          "previousStoryId": 1000807,
+          "title": null,
+          "scenes": [
+            {"id":"Dialog108081_Chat","dialogId":1080812,"stepId":108081,"localeId":11080811,"title":null,"objective":"进入【谢尔盖蛋糕世界·蜜】。"},
+            {"id":"Dialog108082_Chat","dialogId":1080822,"stepId":108082,"localeId":11080821,"title":null,"objective":"拾取信封。"},
+            {"id":"Dialog108083_Chat","dialogId":1080832,"stepId":108083,"localeId":11080831,"title":null,"objective":"前往糖果屋。"},
+            {"id":"Dialog108084_Chat","dialogId":1080842,"stepId":108084,"localeId":11080841,"title":null,"objective":"格与魔女的见面。"}
+          ]
+        },
+        {
+          "id": 108091,
+          "storyId": 1000809,
+          "previousStoryId": 1000808,
+          "title": null,
+          "scenes": [
+            {"id":"Dialog108091_Chat","dialogId":1080912,"stepId":108091,"localeId":11080911,"title":null,"objective":"收集浓郁的巧克力。"},
+            {"id":"Dialog108092_Chat","dialogId":1080922,"stepId":108092,"localeId":11080921,"title":null,"objective":"收集香甜的牛奶。"},
+            {"id":"Dialog108093_Chat","dialogId":1080932,"stepId":108093,"localeId":11080931,"title":null,"objective":"收集鸡蛋布丁。"},
+            {"id":"Dialog108094_Chat","dialogId":1080942,"stepId":108094,"localeId":11080941,"title":null,"objective":"收集融化的冰淇淋。"},
+            {"id":"Dialog108095_Chat","dialogId":1080952,"stepId":108095,"localeId":11080951,"title":null,"objective":"收集清爽的茶水。"}
+          ]
+        },
+        {
+          "id": 108101,
+          "storyId": 1000810,
+          "previousStoryId": 1000809,
+          "title": null,
+          "scenes": [
+            {"id":"Dialog108101_Chat","dialogId":1081012,"stepId":108101,"localeId":11081011,"title":null,"objective":"前往茶会地点。"},
+            {"id":"Dialog108102_Chat","dialogId":1081022,"stepId":108102,"localeId":11081021,"title":null,"objective":"拾取发光物。"},
+            {"id":"Dialog108103_Chat","dialogId":1081032,"stepId":108103,"localeId":11081031,"title":null,"objective":"回去找魔女。"},
+            {"id":"Dialog108104_Chat","dialogId":1081042,"stepId":108104,"localeId":11081041,"title":null,"objective":"拾取发光物。"}
+          ]
+        },
+        {
+          "id": 108111,
+          "storyId": 1000811,
+          "previousStoryId": 1000810,
+          "title": "回到现实",
+          "scenes": [
+            {"id":"Dialog108111_Chat","dialogId":1081112,"stepId":108111,"localeId":11081111,"title":"回到现实","objective":"芳汀想问问大家的情况。"},
+            {"id":"Dialog108112_Chat","dialogId":1081122,"stepId":108112,"localeId":11081121,"title":"故事的后续","objective":"荧荧发出了哀嚎。"},
+            {"id":"Dialog108113_Chat","dialogId":1081132,"stepId":108113,"localeId":11081131,"title":null,"objective":"诗看到了格在门外。"}
+          ]
+        }
+      ]
+    },
+    "C09": {
+      "groups": [
+        {
+          "id": 109011,
+          "storyId": 1000901,
+          "previousStoryId": 1000811,
+          "title": null,
+          "scenes": [
+            {"id":"Dialog109011_Chat","dialogId":1090112,"stepId":109011,"localeId":11090111,"title":null,"objective":"诗在公告看板前。"},
+            {"id":"Dialog109012_Chat","dialogId":1090122,"stepId":109012,"localeId":11090121,"title":null,"objective":"诗来到了公司门口。"},
+            {"id":"Dialog109013_Chat","dialogId":1090132,"stepId":109013,"localeId":11090131,"title":null,"objective":"珂有事想拜托诗。"}
+          ]
+        },
+        {
+          "id": 109021,
+          "storyId": 1000902,
+          "previousStoryId": 1000901,
+          "title": "点心、服装、故事书",
+          "scenes": [
+            {"id":"Dialog109021_Chat","dialogId":1090212,"stepId":109021,"localeId":11090211,"title":null,"objective":"公司门口传来了问话声。"},
+            {"id":"Dialog109022_Chat","dialogId":1090222,"stepId":109022,"localeId":11090221,"title":"点心、服装、故事书","objective":"咖啡店传来了香味。"},
+            {"id":"Dialog109023_Chat","dialogId":1090232,"stepId":109023,"localeId":11090231,"title":null,"objective":"服装店传来了熟悉的声音。"},
+            {"id":"Dialog109024_Chat","dialogId":1090242,"stepId":109024,"localeId":11090241,"title":"点心、服装、故事书","objective":"兔似乎有想做的事。"}
+          ]
+        },
+        {
+          "id": 109031,
+          "storyId": 1000903,
+          "previousStoryId": 1000902,
+          "title": null,
+          "scenes": [
+            {"id":"Dialog109031_Chat","dialogId":1090312,"stepId":109031,"localeId":11090311,"title":null,"objective":"对面传来了白鸽的声音。"},
+            {"id":"Dialog109032_Chat","dialogId":1090322,"stepId":109032,"localeId":11090321,"title":null,"objective":"前往咖啡店门口"},
+            {"id":"Dialog109033_Chat","dialogId":1090332,"stepId":109033,"localeId":11090331,"title":null,"objective":"进入【星愿学园】。"},
+            {"id":"Dialog109034_Chat","dialogId":1090342,"stepId":109034,"localeId":11090341,"title":null,"objective":"探索员们在学园门口闲逛。"},
+            {"id":"Dialog109035_Chat","dialogId":1090352,"stepId":109035,"localeId":11090351,"title":null,"objective":"白鸽似乎在角落里记录着什么。"}
+          ]
+        },
+        {
+          "id": 109041,
+          "storyId": 1000904,
+          "previousStoryId": 1000903,
+          "title": null,
+          "scenes": [
+            {"id":"Dialog109041_Chat","dialogId":1090412,"stepId":109041,"localeId":11090411,"title":null,"objective":"教室里传来了孩子们的声音。"},
+            {"id":"Dialog109042_Chat","dialogId":1090422,"stepId":109042,"localeId":11090421,"title":null,"objective":"教室门口传来了声音。"},
+            {"id":"Dialog109043_Chat","dialogId":1090432,"stepId":109043,"localeId":11090431,"title":null,"objective":"莉似乎发现了什么。"},
+            {"id":"Dialog109044_Chat","dialogId":1090442,"stepId":109044,"localeId":11090441,"title":null,"objective":"兔在翻找一摞书本。"},
+            {"id":"Dialog109045_Chat","dialogId":1090452,"stepId":109045,"localeId":11090451,"title":null,"objective":"妙慌张地躲到了角落。"}
+          ]
+        },
+        {
+          "id": 109051,
+          "storyId": 1000905,
+          "previousStoryId": 1000904,
+          "title": null,
+          "scenes": [
+            {"id":"Dialog109051_Chat","dialogId":1090512,"stepId":109051,"localeId":11090511,"title":null,"objective":"莉仍能听见奇怪的声音。"},
+            {"id":"Dialog109052_Chat","dialogId":1090522,"stepId":109052,"localeId":11090521,"title":null,"objective":"珂有事想提醒大家。"},
+            {"id":"Dialog109053_Chat","dialogId":1090532,"stepId":109053,"localeId":11090531,"title":null,"objective":"进入【星愿学园】。"},
+            {"id":"Dialog109054_Chat","dialogId":1090542,"stepId":109054,"localeId":11090541,"title":null,"objective":"女孩的身影突然出现。"},
+            {"id":"Dialog109055_Chat","dialogId":1090552,"stepId":109055,"localeId":11090551,"title":null,"objective":"找到爱奥丽菈。"}
+          ]
+        },
+        {
+          "id": 109061,
+          "storyId": 1000906,
+          "previousStoryId": 1000905,
+          "title": null,
+          "scenes": [
+            {"id":"Dialog109061_Chat","dialogId":1090612,"stepId":109061,"localeId":11090611,"title":null,"objective":"黑暗中传来了少女的呢喃声。"},
+            {"id":"Dialog109062_Chat","dialogId":1090622,"stepId":109062,"localeId":11090621,"title":null,"objective":"直辉和咲出现在了不远处。"},
+            {"id":"Dialog109063_Chat","dialogId":1090632,"stepId":109063,"localeId":11090631,"title":null,"objective":"别处传来了慌张的声音。"},
+            {"id":"Dialog109064_Chat","dialogId":1090642,"stepId":109064,"localeId":11090641,"title":null,"objective":"咲有一些担心。"},
+            {"id":"Dialog109065_Chat","dialogId":1090652,"stepId":109065,"localeId":11090651,"title":null,"objective":"在教室的角落……"}
+          ]
+        },
+        {
+          "id": 109071,
+          "storyId": 1000907,
+          "previousStoryId": 1000906,
+          "title": null,
+          "scenes": [
+            {"id":"Dialog109071_Chat","dialogId":1090712,"stepId":109071,"localeId":11090711,"title":null,"objective":"兔遇见了一个陌生的少女。"},
+            {"id":"Dialog109072_Chat","dialogId":1090722,"stepId":109072,"localeId":11090721,"title":null,"objective":"进入【星愿学园】。"},
+            {"id":"Dialog109073_Chat","dialogId":1090732,"stepId":109073,"localeId":11090731,"title":null,"objective":"到达活动教室。"},
+            {"id":"Dialog109074_Chat","dialogId":1090742,"stepId":109074,"localeId":11090741,"title":null,"objective":"到舞台前观看表演。"},
+            {"id":"Dialog109075_Chat","dialogId":1090752,"stepId":109075,"localeId":11090751,"title":null,"objective":"一段时间后，庆典即将结束……"}
+          ]
+        }
+      ]
+    },
+    "S01": {
+      "groups": [
+        {
+          "id": 200001,
+          "storyId": null,
+          "previousStoryId": null,
+          "title": "新的委托",
+          "scenes": [
+            {"id":"Dialog200001_Chat","dialogId":2000012,"stepId":200001,"localeId":12000011,"title":"新的委托","objective":"荧荧拿到了新的委托"},
+            {"id":"Dialog200002_End","dialogId":2000023,"stepId":200002,"localeId":12000021,"title":null,"objective":"进入空间【鸳鸯锅】"},
+            {"id":"Dialog200003_End","dialogId":2000033,"stepId":200003,"localeId":12000031,"title":null,"objective":"收集数据"},
+            {"id":"Dialog200004_End","dialogId":2000043,"stepId":200004,"localeId":12000041,"title":null,"objective":"清除突然出现的灰物"},
+            {"id":"Dialog200005_End","dialogId":2000053,"stepId":200005,"localeId":12000051,"title":null,"objective":"更新坐标信息"},
+            {"id":"Dialog200006_End","dialogId":2000063,"stepId":200006,"localeId":12000061,"title":null,"objective":"回收报告"},
+            {"id":"Dialog200007_Chat","dialogId":2000072,"stepId":200007,"localeId":12000071,"title":"询问荧荧后续","objective":"询问荧荧后续"}
+          ]
+        },
+        {
+          "id": 200011,
+          "storyId": null,
+          "previousStoryId": null,
+          "title": "圣诞老人在哪里",
+          "scenes": [
+            {"id":"Dialog200011_Chat","dialogId":2000112,"stepId":200011,"localeId":12000111,"title":"圣诞老人在哪里","objective":"荧荧听到了很神奇的事"},
+            {"id":"Dialog200012_Chat","dialogId":2000122,"stepId":200012,"localeId":12000121,"title":null,"objective":"进入空间【水晶球】"},
+            {"id":"Dialog200012_End","dialogId":2000123,"stepId":200012,"localeId":12000121,"title":null,"objective":"进入空间【水晶球】"},
+            {"id":"Dialog200013_End","dialogId":2000133,"stepId":200013,"localeId":12000131,"title":null,"objective":"到达树顶"}
+          ]
+        },
+        {
+          "id": 200021,
+          "storyId": null,
+          "previousStoryId": null,
+          "title": "茶会前奏",
+          "scenes": [
+            {"id":"Dialog200021_Chat","dialogId":2000212,"stepId":200021,"localeId":12000211,"title":"茶会前奏","objective":"和珂对话"},
+            {"id":"Dialog200022_Chat","dialogId":2000222,"stepId":200022,"localeId":12000221,"title":null,"objective":"进入【谢尔盖蛋糕世界·昼】"}
+          ]
+        },
+        {
+          "id": 200031,
+          "storyId": null,
+          "previousStoryId": null,
+          "title": "月之岛",
+          "scenes": [
+            {"id":"Dialog200031_Chat","dialogId":2000312,"stepId":200031,"localeId":12000311,"title":"月之岛","objective":"去公司找荧荧"}
+          ]
+        },
+        {
+          "id": 200121,
+          "storyId": null,
+          "previousStoryId": null,
+          "title": "茶会前奏",
+          "scenes": [
+            {"id":"Dialog200121_Chat","dialogId":2001212,"stepId":200121,"localeId":12001211,"title":"茶会前奏","objective":"和珂对话"},
+            {"id":"Dialog200122_Chat","dialogId":2001222,"stepId":200122,"localeId":12001221,"title":null,"objective":"进入【谢尔盖蛋糕世界·昼】"}
+          ]
+        },
+        {
+          "id": 200131,
+          "storyId": null,
+          "previousStoryId": null,
+          "title": "庆典前夕",
+          "scenes": [
+            {"id":"Dialog200131_Chat","dialogId":2001312,"stepId":200131,"localeId":12001311,"title":"庆典前夕","objective":"罗塔公司格外热闹"},
+            {"id":"Dialog200132_Chat","dialogId":2001322,"stepId":200132,"localeId":12001321,"title":"庆典前夕","objective":"咲似乎有话想说"},
+            {"id":"Dialog200133_Chat","dialogId":2001332,"stepId":200133,"localeId":12001331,"title":"庆典前夕","objective":"部长提醒菲时间到了"}
+          ]
+        },
+        {
+          "id": 200141,
+          "storyId": null,
+          "previousStoryId": null,
+          "title": "颠倒的世界",
+          "scenes": [
+            {"id":"Dialog200141_Chat","dialogId":2001412,"stepId":200141,"localeId":12001411,"title":"颠倒的世界","objective":"和莹莹对话"},
+            {"id":"Dialog200142_Chat","dialogId":2001422,"stepId":200142,"localeId":12001421,"title":null,"objective":"进入【贝海姆世界·逆】"}
+          ]
+        }
+      ]
+    },
+    "S02": {
+      "groups": [
+        {
+          "id": 220011,
+          "storyId": null,
+          "previousStoryId": null,
+          "title": "月之岛",
+          "scenes": [
+            {"id":"Dialog220011_Chat","dialogId":2200112,"stepId":220011,"localeId":12200111,"title":"月之岛","objective":"荧荧正在探索部整理报告……"},
+            {"id":"Dialog220012_Chat","dialogId":2200122,"stepId":220012,"localeId":12200121,"title":"荧荧还有疑问","objective":"荧荧还有疑问。"}
+          ]
+        },
+        {
+          "id": 220021,
+          "storyId": null,
+          "previousStoryId": null,
+          "title": null,
+          "scenes": [
+            {"id":"Dialog220021_Chat","dialogId":2200212,"stepId":220021,"localeId":12200211,"title":null,"objective":"咲在海边安静地望着远方"},
+            {"id":"Dialog220022_Chat","dialogId":2200222,"stepId":220022,"localeId":12200221,"title":null,"objective":"询问咲的故乡"},
+            {"id":"Dialog220023_Chat","dialogId":2200232,"stepId":220023,"localeId":12200231,"title":null,"objective":"询问“那个”"}
+          ]
+        },
+        {
+          "id": 220031,
+          "storyId": null,
+          "previousStoryId": null,
+          "title": null,
+          "scenes": [
+            {"id":"Dialog220031_Chat","dialogId":2200312,"stepId":220031,"localeId":12200311,"title":null,"objective":"询问咲。"},
+            {"id":"Dialog220032_Chat","dialogId":2200322,"stepId":220032,"localeId":12200321,"title":null,"objective":"天目神社是？"}
+          ]
+        },
+        {
+          "id": 220041,
+          "storyId": null,
+          "previousStoryId": null,
+          "title": null,
+          "scenes": [
+            {"id":"Dialog220041_Chat","dialogId":2200412,"stepId":220041,"localeId":12200411,"title":null,"objective":"前往夜晚的樱庭"},
+            {"id":"Dialog220042_Chat","dialogId":2200422,"stepId":220042,"localeId":12200421,"title":null,"objective":"帮助清理掉附近的灰物"},
+            {"id":"Dialog220043_Chat","dialogId":2200432,"stepId":220043,"localeId":12200431,"title":null,"objective":"回到广场，和光交谈"},
+            {"id":"Dialog220044_Chat","dialogId":2200442,"stepId":220044,"localeId":12200441,"title":null,"objective":"向光介绍喷泉"},
+            {"id":"Dialog220045_Chat","dialogId":2200452,"stepId":220045,"localeId":12200451,"title":null,"objective":"让光试试秋千"},
+            {"id":"Dialog220046_Chat","dialogId":2200462,"stepId":220046,"localeId":12200461,"title":null,"objective":"到咖啡店看看"},
+            {"id":"Dialog220047_Chat","dialogId":2200472,"stepId":220047,"localeId":12200471,"title":null,"objective":"在海滩，和光聊聊天"}
+          ]
+        },
+        {
+          "id": 220051,
+          "storyId": null,
+          "previousStoryId": null,
+          "title": "不速之客",
+          "scenes": [
+            {"id":"Dialog220051_Chat","dialogId":2200512,"stepId":220051,"localeId":12200511,"title":null,"objective":"格和莉来到了罗塔门口……"},
+            {"id":"Dialog220052_Chat","dialogId":2200522,"stepId":220052,"localeId":12200521,"title":"不速之客","objective":"罗塔探索部里来了一位外来访客"},
+            {"id":"Dialog220053_Chat","dialogId":2200532,"stepId":220053,"localeId":12200531,"title":null,"objective":"格似乎认识这名访客"},
+            {"id":"Dialog220054_Chat","dialogId":2200542,"stepId":220054,"localeId":12200541,"title":null,"objective":"格躲到了门外"},
+            {"id":"Dialog220055_Chat","dialogId":2200552,"stepId":220055,"localeId":12200551,"title":null,"objective":"格走向自称是她父亲的男人"},
+            {"id":"Dialog220056_Chat","dialogId":2200562,"stepId":220056,"localeId":12200561,"title":"不速之客","objective":"荧荧也松了一口气"}
+          ]
+        },
+        {
+          "id": 220061,
+          "storyId": null,
+          "previousStoryId": null,
+          "title": null,
+          "scenes": [
+            {"id":"Dialog220061_Chat","dialogId":2200612,"stepId":220061,"localeId":12200611,"title":null,"objective":"诗还有疑问要询问赫美特……"}
+          ]
+        },
+        {
+          "id": 220071,
+          "storyId": null,
+          "previousStoryId": null,
+          "title": null,
+          "scenes": [
+            {"id":"Dialog220071_Chat","dialogId":2200712,"stepId":220071,"localeId":12200711,"title":null,"objective":"在谢尔盖蛋糕世界的角落，“魔女”遇见了……"}
+          ]
+        },
+        {
+          "id": 220081,
+          "storyId": null,
+          "previousStoryId": null,
+          "title": "久别重逢的朋友",
+          "scenes": [
+            {"id":"Dialog220081_Chat","dialogId":2200812,"stepId":220081,"localeId":12200811,"title":"久别重逢的朋友","objective":"小梓正在接待两位熟客"},
+            {"id":"Dialog220082_Chat","dialogId":2200822,"stepId":220082,"localeId":12200821,"title":"久别重逢的朋友","objective":"小绫好奇地看着两人"}
+          ]
+        },
+        {
+          "id": 220091,
+          "storyId": null,
+          "previousStoryId": null,
+          "title": "各自的前辈",
+          "scenes": [
+            {"id":"Dialog220091_Chat","dialogId":2200912,"stepId":220091,"localeId":12200911,"title":"各自的前辈","objective":"咖啡店来了一位不速之客。"},
+            {"id":"Dialog220092_Chat","dialogId":2200922,"stepId":220092,"localeId":12200921,"title":null,"objective":"小伏离开后，一个人影悄悄靠近……"},
+            {"id":"Dialog220093_Chat","dialogId":2200932,"stepId":220093,"localeId":12200931,"title":null,"objective":"他们来到了一个无人的角落。"}
+          ]
+        },
+        {
+          "id": 220101,
+          "storyId": null,
+          "previousStoryId": null,
+          "title": "看穿命运的眼",
+          "scenes": [
+            {"id":"Dialog220101_Chat","dialogId":2201012,"stepId":220101,"localeId":12201011,"title":null,"objective":"占卜结束后，洛洛莓回到了现实世界……"},
+            {"id":"Dialog220102_Chat","dialogId":2201022,"stepId":220102,"localeId":12201021,"title":"看穿命运的眼","objective":"洛洛莓决定去咖啡店等待。"}
+          ]
+        }
+      ]
+    },
+    "S03": {
+      "groups": [
+        {
+          "id": 230011,
+          "storyId": null,
+          "previousStoryId": null,
+          "title": null,
+          "scenes": [
+            {"id":"Dialog230011_End","dialogId":2300113,"stepId":230011,"localeId":12300111,"title":null,"objective":"获取氤元素读数"},
+            {"id":"Dialog230012_End","dialogId":2300123,"stepId":230012,"localeId":12300121,"title":null,"objective":"向着指定位置前进"},
+            {"id":"Dialog230013_End","dialogId":2300133,"stepId":230013,"localeId":12300131,"title":null,"objective":"到达含有丰富氤元素的位置"},
+            {"id":"Dialog230014_End","dialogId":2300143,"stepId":230014,"localeId":12300141,"title":null,"objective":"安装因结晶收集设备"},
+            {"id":"Dialog230015_End","dialogId":2300153,"stepId":230015,"localeId":12300151,"title":null,"objective":"清除灰物"},
+            {"id":"Dialog230016_End","dialogId":2300163,"stepId":230016,"localeId":12300161,"title":null,"objective":"前往前方较高的地方"},
+            {"id":"Dialog230017_End","dialogId":2300173,"stepId":230017,"localeId":12300171,"title":null,"objective":"前往更高的地方"},
+            {"id":"Dialog230018_End","dialogId":2300183,"stepId":230018,"localeId":12300181,"title":null,"objective":"拍摄阳光下樱庭的照片"},
+            {"id":"Dialog230019_End","dialogId":2300193,"stepId":230019,"localeId":12300191,"title":null,"objective":"博士在前面等着菲"}
+          ]
+        },
+        {
+          "id": 230021,
+          "storyId": null,
+          "previousStoryId": null,
+          "title": null,
+          "scenes": [
+            {"id":"Dialog230021_End","dialogId":2300213,"stepId":230021,"localeId":12300211,"title":null,"objective":"前往指定区域"},
+            {"id":"Dialog230022_End","dialogId":2300223,"stepId":230022,"localeId":12300221,"title":null,"objective":"前往发出声音的地方"},
+            {"id":"Dialog230023_End","dialogId":2300233,"stepId":230023,"localeId":12300231,"title":null,"objective":"从补给点取得药品和食物"},
+            {"id":"Dialog230024_End","dialogId":2300243,"stepId":230024,"localeId":12300241,"title":null,"objective":"回去救治小猫"},
+            {"id":"Dialog230025_End","dialogId":2300253,"stepId":230025,"localeId":12300251,"title":null,"objective":"带小猫前往温暖安全的新家"},
+            {"id":"Dialog230026_End","dialogId":2300263,"stepId":230026,"localeId":12300261,"title":null,"objective":"回到罗塔公司"},
+            {"id":"Dialog230027_End","dialogId":2300273,"stepId":230027,"localeId":12300271,"title":null,"objective":"看看小猫的近况"},
+            {"id":"Dialog230028_End","dialogId":2300283,"stepId":230028,"localeId":12300281,"title":null,"objective":"在周围寻找小猫的踪迹"}
+          ]
+        },
+        {
+          "id": 230031,
+          "storyId": null,
+          "previousStoryId": null,
+          "title": "回忆与祭典",
+          "scenes": [
+            {"id":"Dialog230031_End","dialogId":2300313,"stepId":230031,"localeId":12300311,"title":null,"objective":"前往【樱庭世界·昼】直辉的标记点"},
+            {"id":"Dialog230032_End","dialogId":2300323,"stepId":230032,"localeId":12300321,"title":null,"objective":"和咲打招呼"},
+            {"id":"Dialog230033_End","dialogId":2300333,"stepId":230033,"localeId":12300331,"title":null,"objective":"前往【樱庭世界·夜】直辉的标记点"},
+            {"id":"Dialog230034_Chat","dialogId":2300342,"stepId":230034,"localeId":12300341,"title":"回忆与祭典","objective":"前往小吃店，购买小吃"},
+            {"id":"Dialog230035_End","dialogId":2300353,"stepId":230035,"localeId":12300351,"title":null,"objective":"前往广场，看到咲在约好的地方"},
+            {"id":"Dialog230036_End","dialogId":2300363,"stepId":230036,"localeId":12300361,"title":null,"objective":"直辉回来看到了咲和光"}
+          ]
+        },
+        {
+          "id": 230041,
+          "storyId": null,
+          "previousStoryId": null,
+          "title": null,
+          "scenes": [
+            {"id":"Dialog230041_Chat","dialogId":2300412,"stepId":230041,"localeId":12300411,"title":null,"objective":"前往【樱庭世界·夜】白鸽的标记点"},
+            {"id":"Dialog230042_Chat","dialogId":2300422,"stepId":230042,"localeId":12300421,"title":null,"objective":"前往白鸽的标记点"},
+            {"id":"Dialog230043_Chat","dialogId":2300432,"stepId":230043,"localeId":12300431,"title":null,"objective":"前往白鸽的标记点"},
+            {"id":"Dialog230044_Chat","dialogId":2300442,"stepId":230044,"localeId":12300441,"title":null,"objective":"前往白鸽的标记点"},
+            {"id":"Dialog230045_Chat","dialogId":2300452,"stepId":230045,"localeId":12300451,"title":null,"objective":"前往白鸽的标记点"},
+            {"id":"Dialog230046_Chat","dialogId":2300462,"stepId":230046,"localeId":12300461,"title":null,"objective":"前往白鸽的标记点"}
+          ]
+        }
+      ]
+    },
+    "S04": {
+      "groups": [
+        {
+          "id": 240011,
+          "storyId": null,
+          "previousStoryId": null,
+          "title": "变，幸福的魔术",
+          "scenes": [
+            {"id":"Dialog240011_Chat","dialogId":2400112,"stepId":240011,"localeId":12400111,"title":null,"objective":"小伏找到了新来的孩子。"},
+            {"id":"Dialog240012_Chat","dialogId":2400122,"stepId":240012,"localeId":12400121,"title":null,"objective":"莉在罗塔门口等待。"},
+            {"id":"Dialog240013_Chat","dialogId":2400132,"stepId":240013,"localeId":12400131,"title":"变，幸福的魔术","objective":"小黑正在向芳汀抱怨。"},
+            {"id":"Dialog240014_Chat","dialogId":2400142,"stepId":240014,"localeId":12400141,"title":null,"objective":"兔在罗塔门口等待。"},
+            {"id":"Dialog240015_Chat","dialogId":2400152,"stepId":240015,"localeId":12400151,"title":null,"objective":"兔似乎迷路了。"},
+            {"id":"Dialog240016_Chat","dialogId":2400162,"stepId":240016,"localeId":12400161,"title":null,"objective":"格怪笑着冒了出来。"},
+            {"id":"Dialog240017_Chat","dialogId":2400172,"stepId":240017,"localeId":12400171,"title":null,"objective":"撞到了工作人员……"}
+          ]
+        },
+        {
+          "id": 240021,
+          "storyId": null,
+          "previousStoryId": null,
+          "title": "午后闲话",
+          "scenes": [
+            {"id":"Dialog240021_Chat","dialogId":2400212,"stepId":240021,"localeId":12400211,"title":"午后闲话","objective":"绫和往常一样在接待客人"},
+            {"id":"Dialog240022_Chat","dialogId":2400222,"stepId":240022,"localeId":12400221,"title":"绫有一点好奇","objective":"绫有一点好奇"},
+            {"id":"Dialog240023_Chat","dialogId":2400232,"stepId":240023,"localeId":12400231,"title":null,"objective":"神秘的研究员突然出现"},
+            {"id":"Dialog240024_Chat","dialogId":2400242,"stepId":240024,"localeId":12400241,"title":"绫正在和梓说着什么","objective":"绫正在和梓说着什么"},
+            {"id":"Dialog240025_Chat","dialogId":2400252,"stepId":240025,"localeId":12400251,"title":null,"objective":"刚才的研究员在小巷里。"}
+          ]
+        },
+        {
+          "id": 240031,
+          "storyId": null,
+          "previousStoryId": null,
+          "title": null,
+          "scenes": [
+            {"id":"Dialog240031_Chat","dialogId":2400312,"stepId":240031,"localeId":12400311,"title":null,"objective":"桃正在公司门口迎接一位朋友。"},
+            {"id":"Dialog240032_Chat","dialogId":2400322,"stepId":240032,"localeId":12400321,"title":null,"objective":"宁出现在广场的一角。"},
+            {"id":"Dialog240033_Chat","dialogId":2400332,"stepId":240033,"localeId":12400331,"title":null,"objective":"进入【谢尔盖蛋糕世界·蜜】，前往桃给出的坐标。"},
+            {"id":"Dialog240034_Chat","dialogId":2400342,"stepId":240034,"localeId":12400341,"title":null,"objective":"前往桃给出的坐标。"},
+            {"id":"Dialog240035_Chat","dialogId":2400352,"stepId":240035,"localeId":12400351,"title":null,"objective":"听完宁的歌。"}
+          ]
+        },
+        {
+          "id": 240041,
+          "storyId": null,
+          "previousStoryId": null,
+          "title": null,
+          "scenes": [
+            {"id":"Dialog240041_Chat","dialogId":2400412,"stepId":240041,"localeId":12400411,"title":null,"objective":"一名普通的研究员走出了技术部……"},
+            {"id":"Dialog240042_Chat","dialogId":2400422,"stepId":240042,"localeId":12400421,"title":null,"objective":"在长椅上休息一会。"},
+            {"id":"Dialog240043_Chat","dialogId":2400432,"stepId":240043,"localeId":12400431,"title":null,"objective":"几小时后，一个无人注意的地方……"}
+          ]
+        },
+        {
+          "id": 240051,
+          "storyId": null,
+          "previousStoryId": null,
+          "title": "给孩子们的糖果",
+          "scenes": [
+            {"id":"Dialog240051_Chat","dialogId":2400512,"stepId":240051,"localeId":12400511,"title":null,"objective":"乌娜躲在阴影里"},
+            {"id":"Dialog240052_Chat","dialogId":2400522,"stepId":240052,"localeId":12400521,"title":"给孩子们的糖果","objective":"前往咖啡店"},
+            {"id":"Dialog240053_Chat","dialogId":2400532,"stepId":240053,"localeId":12400531,"title":"给孩子们的糖果","objective":"前往杂货店"},
+            {"id":"Dialog240054_Chat","dialogId":2400542,"stepId":240054,"localeId":12400541,"title":"给孩子们的糖果","objective":"前往小吃店"},
+            {"id":"Dialog240055_Chat","dialogId":2400552,"stepId":240055,"localeId":12400551,"title":"给孩子们的糖果","objective":"前往罗塔公司"}
           ]
         }
       ]

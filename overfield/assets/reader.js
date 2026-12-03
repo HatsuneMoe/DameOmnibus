@@ -47,21 +47,10 @@ function offlineTexts() {
   }
   return offlineLoad;
 }
-async function readQuestGroups(key) {
-  if (key !== 'C02') return [];
-  try {
-    const embedded = el('quest-index');
-    let data;
-    if (embedded) data = JSON.parse(embedded.textContent);
-    else {
-      if (location.protocol === 'file:') return [];
-      const response = await fetch('data/quest-index.json');
-      if (!response.ok) return [];
-      data = await response.json();
-    }
-    const groups = data?.books?.[key]?.groups;
-    return data?.schema === 1 && Array.isArray(groups) ? groups : [];
-  } catch { return []; } // The original dialogue remains available without the index.
+function readQuestGroups(key) {
+  const data = window.overfieldQuestIndex;
+  const groups = data?.books?.[key]?.groups;
+  return data?.schema === 1 && Array.isArray(groups) ? groups : [];
 }
 function attachQuestGroups(parts, groups) {
   const byScene = new Map();
@@ -95,7 +84,7 @@ async function readSections(key) {
     text = await response.text();
   }
   const parts = parse(key, text);
-  attachQuestGroups(parts, await questGroups);
+  attachQuestGroups(parts, questGroups);
   cache.set(key, parts);
   return parts;
 }
@@ -118,8 +107,7 @@ function parse(key, text) {
     s.duplicate = seen.has(s.title);
     seen.add(s.title);
     s.text = [s.title, s.id, ...s.lines].join('\n');
-    const first = s.lines.find(l => l.trim()) || s.title;
-    s.caption = dialogue ? first.replace(/^[^：]{1,24}：/, '') : s.title;
+    s.caption = s.title;
     s.dialogue = dialogue;
   }
   return parts;
@@ -195,7 +183,9 @@ function renderCatalog() {
     }
     const link = make('a');
     link.href = '#' + withOrigin(hashFor(activeFile,i));
-    const caption = s.quest?.objective || s.caption;
+    // Text excerpts aren't titles. Preserve the scene ID if the task name is unknown.
+    const caption = s.quest?.objective
+      || (s.quest ? '场景记录 · ' + s.id : s.caption);
     link.append(make('span','num',String(i+1).padStart(2,'0')),make('span','peek',caption));
     link.title = caption;
     link.addEventListener('click', event => {
