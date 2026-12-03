@@ -241,7 +241,17 @@ function makePlate(plate, open) {
   const full = preview.cloneNode();
   full.className = 'plate-full';
   full.alt = plate.alt;
-  details.append(summary, full);
+  const zoom = make('a', 'game-image-link');
+  zoom.href = full.src;
+  zoom.dataset.imageTitle = plate.title;
+  zoom.setAttribute('aria-label', '查看大图：' + plate.title);
+  if (typeof HTMLDialogElement !== 'undefined' && HTMLDialogElement.prototype.showModal) {
+    zoom.setAttribute('aria-haspopup', 'dialog');
+  }
+  const badge = make('span', 'game-image-badge', '查看大图');
+  badge.setAttribute('aria-hidden', 'true');
+  zoom.append(full, badge);
+  details.append(summary, zoom);
   return details;
 }
 function showContent(requestedArt) {

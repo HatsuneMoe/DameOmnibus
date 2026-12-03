@@ -1,0 +1,43 @@
+
+.game-image-link { position: relative; display: block; cursor: zoom-in; }
+.game-image-link:focus-visible { outline: 2px solid #2e6b73; outline-offset: 3px; }
+.game-image-badge {
+  position: absolute; inset-inline-end: .35rem; inset-block-end: .35rem; z-index: 1;
+  border-radius: .35rem; padding: .15rem .45rem; background: #173039ed; color: #fffef4;
+  font: 650 .75rem/1.4 system-ui, sans-serif; pointer-events: none;
+}
+.game-image-viewing { overflow: hidden; }
+.game-image-viewer {
+  width: min(96vw, 96rem); max-width: none; max-height: calc(100% - 1rem);
+  border: 1px solid #bcd5cf; border-radius: 12px; padding: 0;
+  background: #fffdf6; color: #24454c; overflow: auto;
+  box-shadow: 0 16px 60px #0a22393d; font: 1rem/1.4 system-ui, sans-serif;
+}
+.game-image-viewer::backdrop { background: #11232ce0; }
+.game-image-frame { min-width: 0; }
+.game-image-toolbar,.game-image-tools {
+  display: flex; align-items: center; justify-content: space-between; gap: .5rem; padding: .25rem .75rem;
+}
+.game-image-toolbar h2 { margin: 0; color: inherit; font: 700 .98rem/1.35 system-ui, sans-serif; }
+.game-image-toolbar button,.game-image-tools button,.game-image-tools a {
+  display: inline-flex; align-items: center; min-height: 44px; padding: .25rem .65rem;
+  font: inherit; color: #254d55;
+}
+.game-image-toolbar button,.game-image-tools button {
+  border: 0; background: transparent; cursor: pointer;
+}
+.game-image-toolbar button { font-size: 1.45rem; min-width: 44px; justify-content: center; }
+.game-image-toolbar button:hover,.game-image-tools button:hover { background: #e5efeb; border-radius: .4rem; }
+.game-image-stage { overflow: auto; overscroll-behavior: contain; max-height: 71vh; max-height: 71dvh; background: #e7eeec; }
+.game-image-stage img {
+  display: block; width: auto; max-width: 100%; height: auto;
+  max-height: 71vh; max-height: 71dvh; margin: auto; object-fit: contain;
+}
+.game-image-stage.actual-size img { max-width: none; max-height: none; }
+.reader-plate .game-image-link { width: fit-content; max-width: 100%; margin-inline: auto; }
+.reader-plate .game-image-badge { position: static; display: block; width: fit-content; margin: .35rem auto; }
+@media (max-width: 600px) {
+  .game-image-viewer { width: calc(100% - .75rem); }
+}
+.cast-cover figure > .game-image-link { position: absolute; inset: 0; }
+.cast-cover .game-image-badge { inset-block: .35rem auto; }
