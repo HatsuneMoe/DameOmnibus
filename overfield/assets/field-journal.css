@@ -315,3 +315,42 @@
 @media (max-width: 650px) {
   .field-notebook-home #readingMenu summary::after { display: block; }
 }
+
+/* Pencil marks and slips live in the margins, never behind reading text. */
+.field-notebook-home .leaf-divider { position: relative; padding-inline-end: 4.2rem; }
+.field-notebook-home .margin-cat {
+  position: absolute; inset-inline-end: .25rem; bottom: -.24rem;
+  width: 3.8rem; height: auto; color: #517e8d; rotate: 7deg;
+  pointer-events: none;
+}
+.field-notebook-home .overview :is(#first-day,#people) .ruleTitle { width: fit-content; }
+.field-notebook-home .overview :is(#first-day,#people) .ruleTitle::after {
+  display: block; position: absolute; inset: auto 0 -3px; height: 5px;
+  background: none; border-top: 2px solid #91ccd3; border-radius: 50%; rotate: -1deg;
+}
+.field-notebook-home .overview :is(#first-day,#people) .ruleTitle { position: relative; }
+.field-notebook-home .overview #people .ruleTitle::after { border-color: #edb1a2; }
+.field-story .story-bookmarks a { position: relative; }
+.field-story .story-bookmarks a::before {
+  content: ""; width: .36rem; height: .36rem; margin-inline-end: .47rem;
+  border: 1px solid currentColor; border-radius: 50%;
+}
+.field-story .hero-art figcaption {
+  display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 .65rem;
+}
+.field-story .hero-art .margin-caption { color: #3e6a79; font-size: .75rem; rotate: -1.5deg; }
+.field-dossier .dossier-margin {
+  max-width: 28em; margin: 1.15rem 0 0; padding: .55rem .85rem;
+  background: #fff3d9; border: 1px solid #ecd9ad; border-radius: 3px 5px 8px 3px;
+  box-shadow: 2px 3px 0 #c6a97219; color: #514532;
+}
+.field-dossier .dossier-margin a {
+  display: block; width: fit-content; min-height: 28px; align-content: center;
+  color: #245d70; font-weight: 650; font-size: .9rem;
+}
+.field-dossier .dossier-margin span { display: block; color: #74583b; font-size: .72rem; }
+@media (max-width: 700px) {
+  .field-dossier .identity:has(.portrait-link) .dossier-margin { grid-column: 1/-1; max-width: none; margin: .5rem 0 0; }
+  .field-dossier .dossier-margin a { min-height: 44px; }
+}
+@media print { .field-notebook-home .margin-cat { display: none; } }

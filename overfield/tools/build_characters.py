@@ -96,7 +96,7 @@ def compact(text, limit):
 
 
 def head(title, up, *, field_leaf=False):
-    leaf_css = f'<link rel="stylesheet" href="{up}assets/field-journal.css?v=2">\n' if field_leaf else ""
+    leaf_css = f'<link rel="stylesheet" href="{up}assets/field-journal.css?v=3">\n' if field_leaf else ""
     leaf_classes = " field-notebook-leaf field-dossier" if field_leaf else ""
     brand = '<svg aria-hidden="true" viewBox="0 0 30 25" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M15 6c-3-2.7-7.5-3.6-12-2v14c4.5-1.2 8.9-.5 12 2 3.1-2.5 7.5-3.2 12-2V4c-4.5-1.6-9-.7-12 2Zm0 0v14M3 21c4.5-1 8.8-.6 12 1.7 3.2-2.3 7.5-2.7 12-1.7"/></svg>开放空间手记 <span>OVERFIELD</span>' if field_leaf else "OVERFIELD <b>／ 开放空间手记</b>"
     return f'''<!doctype html>
@@ -401,6 +401,8 @@ class Dossier:
         if aliases:
             out.append('<p class="aliases">也可查作　' + '、'.join(map(escape, aliases)) + '</p>')
         out.append(f'<p class="intro">{escape(p["intro"])}</p>{self.refs([p["source"]], "intro")}')
+        if p['id'] == 'fei':
+            out.append('<aside class="dossier-margin" aria-label="手记旁注"><span>手记旁注</span><a href="#clues">把樱庭的风景也带回来。</a></aside>')
         picture = p.get('portraitEvidence')
         if picture:
             references = [picture['reference'], *picture.get('also', [])]
