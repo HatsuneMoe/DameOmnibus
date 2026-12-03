@@ -875,3 +875,79 @@
   }
 }
 .field-notebook-home .observation-stack:not([data-enhanced]) [data-wrap-turn] { display: none; }
+
+/* A field note is a quick map first, a source folder second. */
+.field-notebook-home .case-notebook {
+  --case-ink: #304e55; --case-rule: #d3e4df;
+  padding: clamp(16px,3vw,30px); border: 1px solid #bbd6d0;
+  border-radius: 4px 11px 8px 4px; box-shadow: 3px 4px 0 #d6e8e4;
+  background: repeating-linear-gradient(0deg,#f8fcf8 0 24px,#e1eee7 24px 25px);
+  color: var(--case-ink);
+}
+.field-notebook-home .case-notebook .case-lede { margin: 0 0 1.2rem; }
+.field-notebook-home .case-map {
+  display: grid; grid-template-columns: 1fr .83fr 1fr 1fr; align-items: start; gap: .8rem;
+}
+.field-notebook-home .case-map > p { margin: 0; }
+.field-notebook-home .case-map .case-role {
+  display: grid; gap: .22rem; padding: .5rem .58rem .65rem; background: #edf5ed;
+  border: 1px solid #ceddcd; border-radius: 3px 6px 5px 3px; box-shadow: 1px 2px 0 #5365581a;
+  line-height: 1.48; rotate: -2deg;
+}
+.field-notebook-home .case-map .case-role--rota { background: #e5f2f5; border-color: #c5dce2; rotate: 1.75deg; }
+.field-notebook-home .case-map .case-role--logos { background: #f8eee5; border-color: #e8d9cb; rotate: -.7deg; }
+.field-notebook-home .case-role strong { font-size: 1.11rem; color: #204654; }
+.field-notebook-home .case-role span, .field-notebook-home .case-role small,
+.field-notebook-home .case-pencil span { font-size: .8rem; line-height: 1.5; }
+.field-notebook-home .case-map .case-pencil {
+  display: grid; align-content: start; justify-items: center; gap: .2rem;
+  text-align: center; color: #3e6471; padding-top: .4rem;
+}
+.field-notebook-home .case-pencil svg { width: min(100%,65px); height: 20px; }
+.field-notebook-home .case-notebook .case-margin {
+  margin: 1rem 0 .8rem; color: #486363; font-size: .86rem; border-inline-start: 2px solid #9fc3ba; padding-inline-start: .65rem;
+}
+.field-notebook-home .case-file { background: #fcfbf4; border: 1px solid var(--case-rule); border-radius: 4px 7px 7px 4px; }
+.field-notebook-home .case-file summary {
+  padding: .6rem .78rem; cursor: pointer; color: #2c5865; font-weight: 650;
+}
+.field-notebook-home .case-file-body { padding: .5rem .78rem .35rem; border-top: 1px dashed #c3d8d1; }
+.field-notebook-home .case-file-body > p:first-child { margin-top: .25rem; }
+.field-notebook-home .case-extra { font-size: .9rem; }
+.field-notebook-home .sakura-postcard {
+  display: grid; grid-template-columns: minmax(0,1.5fr) minmax(0,1fr);
+  position: relative; margin: 1.5rem 4px .2rem 2px; padding: clamp(17px,3.1vw,35px);
+  border: 1px solid #e3cfd0; border-radius: 4px; background: #fff8f4; color: #4b4954;
+  box-shadow: 4px 5px 0 #eadde0; scroll-margin-top: 5rem;
+}
+.field-notebook-home .sakura-message { padding-inline-end: 1.2rem; }
+.field-notebook-home .sakura-message h3 { margin: 0 0 .4rem; color: #794b60; font-size: clamp(1.55rem,3vw,2.3rem); }
+.field-notebook-home .sakura-message > p { margin: .45rem 0; }
+.field-notebook-home .sakura-links { display: flex; flex-wrap: wrap; gap: .2rem 1rem; font-size: .88rem; }
+.field-notebook-home .sakura-links a { color: #74465b; text-underline-offset: .2em; padding-block: .32rem; }
+.field-notebook-home .sakura-address {
+  border-inline-start: 1px dashed #dfbfc9; display: grid; gap: .25rem; align-content: start;
+  padding-inline-start: 1.15rem; color: #795766; font-size: .83rem;
+}
+.field-notebook-home .sakura-stamp {
+  justify-self: end; width: 69px; height: 62px; padding: 4px; margin: 0 .2rem .15rem;
+  border: 2px dotted #bd8c9b; border-radius: 3px; background: #f7e2e8; rotate: 7deg;
+}
+.field-notebook-home .sakura-stamp svg { display: block; width: 100%; height: 100%; }
+.field-notebook-home .sakura-petals { stroke: #a55a75; }
+.field-notebook-home .sakura-address > span { border-bottom: 1px solid #ead5db; padding-bottom: .24rem; }
+.field-notebook-home #story .chapter-shelf { border-inline-start: 2px solid #c7dedd; padding-inline-start: .8rem; }
+@media (max-width: 650px) {
+  .field-notebook-home .case-map { grid-template-columns: minmax(0,1fr); gap: .55rem; }
+  .field-notebook-home .case-map .case-role { rotate: 0deg; display: grid; grid-template-columns: 5.2rem 1fr; align-items: baseline; }
+  .field-notebook-home .case-role span { grid-column: 2; grid-row: 1; }
+  .field-notebook-home .case-role strong { grid-column: 1; grid-row: 1 / span 2; }
+  .field-notebook-home .case-role small { grid-column: 2; }
+  .field-notebook-home .case-map .case-pencil { display: flex; align-items: center; gap: .4rem; justify-content: center; padding: 0; }
+  .field-notebook-home .case-pencil svg { width: 32px; rotate: 90deg; }
+  .field-notebook-home .sakura-postcard { grid-template-columns: minmax(0,1fr) 49px; }
+  .field-notebook-home .sakura-message { padding-inline-end: .55rem; }
+  .field-notebook-home .sakura-address { padding: 0; border: 0; }
+  .field-notebook-home .sakura-stamp { width: 46px; height: 44px; margin: 0; }
+  .field-notebook-home .sakura-address > span { display: none; }
+}
