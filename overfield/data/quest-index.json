@@ -1,0 +1,197 @@
+{
+  "schema": 1,
+  "manifest": "2026-11-25-19-54-41",
+  "configBundle": "63fd83b3b51cecbc1d604f40f76db609",
+  "books": {
+    "C02": {
+      "groups": [
+        {
+          "id": 102011,
+          "storyId": 1000201,
+          "previousStoryId": 1000113,
+          "title": "荧荧的求助",
+          "scenes": [
+            {"id":"Dialog102011_Chat","dialogId":1020112,"stepId":102011,"localeId":11020111,"title":"荧荧的求助","objective":"荧荧整理报告遇到了难题。"},
+            {"id":"Dialog102012_End","dialogId":1020123,"stepId":102012,"localeId":11020121,"title":null,"objective":"进入空间"},
+            {"id":"Dialog102013_Talk","dialogId":1020134,"stepId":102013,"localeId":11020131,"title":null,"objective":"到达任务地点"},
+            {"id":"Dialog102014_End","dialogId":1020143,"stepId":102014,"localeId":11020141,"title":null,"objective":"排除灰物"},
+            {"id":"Dialog102015_End","dialogId":1020153,"stepId":102015,"localeId":11020151,"title":null,"objective":"珂的登场时机"}
+          ]
+        },
+        {
+          "id": 102021,
+          "storyId": 1000202,
+          "previousStoryId": 1000201,
+          "title": "汇报情况",
+          "scenes": [
+            {"id":"Dialog102021_Chat","dialogId":1020212,"stepId":102021,"localeId":11020211,"title":"汇报情况","objective":"向芳汀汇报任务情况"},
+            {"id":"Dialog102022_End","dialogId":1020223,"stepId":102022,"localeId":11020221,"title":null,"objective":"进入【贝海姆世界·正】"},
+            {"id":"Dialog102023_Talk","dialogId":1020234,"stepId":102023,"localeId":11020231,"title":null,"objective":"到达任务地点"},
+            {"id":"Dialog102024_End","dialogId":1020243,"stepId":102024,"localeId":11020241,"title":null,"objective":"采集材料"}
+          ]
+        },
+        {
+          "id": 102031,
+          "storyId": 1000203,
+          "previousStoryId": 1000202,
+          "title": "珂的委托",
+          "scenes": [
+            {"id":"Dialog102031_Chat","dialogId":1020312,"stepId":102031,"localeId":11020311,"title":"珂的委托","objective":"珂正在和荧荧交接任务"},
+            {"id":"Dialog102032_End","dialogId":1020323,"stepId":102032,"localeId":11020321,"title":null,"objective":"进入空间"},
+            {"id":"Dialog102033_Talk","dialogId":1020334,"stepId":102033,"localeId":11020331,"title":null,"objective":"到达任务地点"},
+            {"id":"Dialog102034_Talk","dialogId":1020344,"stepId":102034,"localeId":11020341,"title":null,"objective":"检查小齿轮"},
+            {"id":"Dialog102035_End","dialogId":1020353,"stepId":102035,"localeId":11020351,"title":null,"objective":"排除灰物"},
+            {"id":"Dialog102036_Talk","dialogId":1020364,"stepId":102036,"localeId":11020361,"title":null,"objective":"启动柄轴"},
+            {"id":"Dialog102037_Chat","dialogId":1020372,"stepId":102037,"localeId":11020371,"title":"探索部的情况","objective":"荧荧正在公司等待小队返回"}
+          ]
+        },
+        {
+          "id": 102041,
+          "storyId": 1000204,
+          "previousStoryId": 1000203,
+          "title": "探索转盘",
+          "scenes": [
+            {"id":"Dialog102041_Chat","dialogId":1020412,"stepId":102041,"localeId":11020411,"title":"探索转盘","objective":"和芳汀交接新的任务"},
+            {"id":"Dialog102042_End","dialogId":1020423,"stepId":102042,"localeId":11020421,"title":null,"objective":"进入空间"},
+            {"id":"Dialog102043_Talk","dialogId":1020434,"stepId":102043,"localeId":11020431,"title":null,"objective":"到达指定地点，收集数据"},
+            {"id":"Dialog102044_Talk","dialogId":1020444,"stepId":102044,"localeId":11020441,"title":null,"objective":"到达声音的位置"},
+            {"id":"Dialog102045_End","dialogId":1020453,"stepId":102045,"localeId":11020451,"title":null,"objective":"排除突然出现的灰物"}
+          ]
+        },
+        {
+          "id": 102051,
+          "storyId": 1000205,
+          "previousStoryId": 1000204,
+          "title": "神秘的旋律",
+          "scenes": [
+            {"id":"Dialog102051_Chat","dialogId":1020512,"stepId":102051,"localeId":11020511,"title":"神秘的旋律","objective":"询问芳汀有关神秘旋律的传闻"},
+            {"id":"Dialog102052_End","dialogId":1020523,"stepId":102052,"localeId":11020521,"title":null,"objective":"进入空间"},
+            {"id":"Dialog102053_Talk","dialogId":1020534,"stepId":102053,"localeId":11020531,"title":null,"objective":"到达指定地点，收集数据"},
+            {"id":"Dialog102054_Talk","dialogId":1020544,"stepId":102054,"localeId":11020541,"title":null,"objective":"前往下一地点，继续收集数据"},
+            {"id":"Dialog102055_End","dialogId":1020553,"stepId":102055,"localeId":11020551,"title":null,"objective":"排除灰物"},
+            {"id":"Dialog102056_Chat","dialogId":1020562,"stepId":102056,"localeId":11020561,"title":"荧荧的帮助","objective":"向荧荧打听消息"}
+          ]
+        },
+        {
+          "id": 102061,
+          "storyId": 1000206,
+          "previousStoryId": 1000205,
+          "title": "新的任务",
+          "scenes": [
+            {"id":"Dialog102061_Chat","dialogId":1020612,"stepId":102061,"localeId":11020611,"title":"新的任务","objective":"和芳汀交接任务"},
+            {"id":"Dialog102062_End","dialogId":1020623,"stepId":102062,"localeId":11020621,"title":null,"objective":"进入空间"},
+            {"id":"Dialog102063_Talk","dialogId":1020634,"stepId":102063,"localeId":11020631,"title":null,"objective":"到达齿轮附近"},
+            {"id":"Dialog102064_Talk","dialogId":1020644,"stepId":102064,"localeId":11020641,"title":null,"objective":"前往不稳定区域"},
+            {"id":"Dialog102065_End","dialogId":1020653,"stepId":102065,"localeId":11020651,"title":null,"objective":"排除灰物"},
+            {"id":"Dialog102066_End","dialogId":1020663,"stepId":102066,"localeId":11020661,"title":null,"objective":"击败突然出现的灰物"}
+          ]
+        },
+        {
+          "id": 102071,
+          "storyId": 1000207,
+          "previousStoryId": 1000206,
+          "title": "新的消息",
+          "scenes": [
+            {"id":"Dialog102071_Chat","dialogId":1020712,"stepId":102071,"localeId":11020711,"title":"新的消息","objective":"芳汀有话要告诉大家"},
+            {"id":"Dialog102072_End","dialogId":1020723,"stepId":102072,"localeId":11020721,"title":null,"objective":"进入空间"},
+            {"id":"Dialog102073_Talk","dialogId":1020734,"stepId":102073,"localeId":11020731,"title":null,"objective":"到达转盘附近的坐标"},
+            {"id":"Dialog102074_End","dialogId":1020743,"stepId":102074,"localeId":11020741,"title":null,"objective":"排除灰物"},
+            {"id":"Dialog102075_Talk","dialogId":1020754,"stepId":102075,"localeId":11020751,"title":null,"objective":"跟随声音，向上探索"},
+            {"id":"Dialog102076_End","dialogId":1020763,"stepId":102076,"localeId":11020761,"title":null,"objective":"排除灰物"}
+          ]
+        },
+        {
+          "id": 102081,
+          "storyId": 1000208,
+          "previousStoryId": 1000207,
+          "title": "新的消息",
+          "scenes": [
+            {"id":"Dialog102081_Chat","dialogId":1020812,"stepId":102081,"localeId":11020811,"title":"新的消息","objective":"荧荧带来了新的消息"},
+            {"id":"Dialog102082_End","dialogId":1020823,"stepId":102082,"localeId":11020821,"title":null,"objective":"进入空间"},
+            {"id":"Dialog102083_Talk","dialogId":1020834,"stepId":102083,"localeId":11020831,"title":null,"objective":"到达第一个坐标"},
+            {"id":"Dialog102084_End","dialogId":1020843,"stepId":102084,"localeId":11020841,"title":null,"objective":"排除灰物"}
+          ]
+        },
+        {
+          "id": 102091,
+          "storyId": 1000209,
+          "previousStoryId": 1000208,
+          "title": "陈年旧事",
+          "scenes": [
+            {"id":"Dialog102091_Chat","dialogId":1020912,"stepId":102091,"localeId":11020911,"title":"陈年旧事","objective":"芳汀有话要告诉大家"},
+            {"id":"Dialog102092_End","dialogId":1020923,"stepId":102092,"localeId":11020921,"title":null,"objective":"进入空间"},
+            {"id":"Dialog102093_End","dialogId":1020933,"stepId":102093,"localeId":11020931,"title":null,"objective":"触碰标志，进入异变空间"},
+            {"id":"Dialog102094_Talk","dialogId":1020944,"stepId":102094,"localeId":11020941,"title":null,"objective":"返回现实世界"},
+            {"id":"Dialog102095_Talk","dialogId":1020954,"stepId":null,"localeId":null,"title":null,"objective":null},
+            {"id":"Dialog102096_Talk","dialogId":1020964,"stepId":null,"localeId":null,"title":null,"objective":null},
+            {"id":"Dialog102097_Talk","dialogId":1020974,"stepId":null,"localeId":null,"title":null,"objective":null}
+          ]
+        },
+        {
+          "id": 102101,
+          "storyId": 1000210,
+          "previousStoryId": 1000209,
+          "title": "检查八音盒",
+          "scenes": [
+            {"id":"Dialog102101_Chat","dialogId":1021012,"stepId":102101,"localeId":11021011,"title":"检查八音盒","objective":"和荧荧讨论现在的情况"},
+            {"id":"Dialog102102_End","dialogId":1021023,"stepId":102102,"localeId":11021021,"title":null,"objective":"进入空间，完成接下来的任务"},
+            {"id":"Dialog102103_Talk","dialogId":1021034,"stepId":102103,"localeId":11021031,"title":null,"objective":"到达指定采集点"},
+            {"id":"Dialog102104_End","dialogId":1021043,"stepId":102104,"localeId":11021041,"title":null,"objective":"采集指定材料"},
+            {"id":"Dialog102105_End","dialogId":1021053,"stepId":102105,"localeId":11021051,"title":null,"objective":"采集另一种材料"},
+            {"id":"Dialog102106_Chat","dialogId":1021062,"stepId":102106,"localeId":11021061,"title":"荧荧的求救信号","objective":"探索部的荧荧发来了求救信号"}
+          ]
+        },
+        {
+          "id": 102111,
+          "storyId": 1000211,
+          "previousStoryId": 1000210,
+          "title": "检查结果",
+          "scenes": [
+            {"id":"Dialog102111_Chat","dialogId":1021112,"stepId":102111,"localeId":11021111,"title":"检查结果","objective":"芳汀带回了八音盒的检查结果"},
+            {"id":"Dialog102112_End","dialogId":1021123,"stepId":102112,"localeId":11021121,"title":null,"objective":"进入空间，寻找发条"},
+            {"id":"Dialog102113_Talk","dialogId":1021134,"stepId":102113,"localeId":11021131,"title":null,"objective":"到达第一个坐标"},
+            {"id":"Dialog102114_End","dialogId":1021143,"stepId":102114,"localeId":11021141,"title":null,"objective":"排除灰物"},
+            {"id":"Dialog102115_Chat","dialogId":1021152,"stepId":102115,"localeId":11021151,"title":"探索情况","objective":"向芳汀汇报情况"}
+          ]
+        },
+        {
+          "id": 102121,
+          "storyId": 1000212,
+          "previousStoryId": 1000211,
+          "title": "找回发条",
+          "scenes": [
+            {"id":"Dialog102121_Chat","dialogId":1021212,"stepId":102121,"localeId":11021211,"title":"找回发条","objective":"部长有话要告诉大家"},
+            {"id":"Dialog102122_End","dialogId":1021223,"stepId":102122,"localeId":11021221,"title":null,"objective":"进入空间"},
+            {"id":"Dialog102123_Talk","dialogId":1021234,"stepId":102123,"localeId":11021231,"title":null,"objective":"找到部长提供的坐标"},
+            {"id":"Dialog102124_Talk","dialogId":1021244,"stepId":102124,"localeId":11021241,"title":null,"objective":"浪漫片与恐怖片"},
+            {"id":"Dialog102125_Talk","dialogId":1021254,"stepId":102125,"localeId":11021251,"title":null,"objective":"触碰标志,完成探索"},
+            {"id":"Dialog102126_Talk","dialogId":1021264,"stepId":102126,"localeId":11021261,"title":null,"objective":"返回现实世界"},
+            {"id":"Dialog102127_Talk","dialogId":1021274,"stepId":null,"localeId":null,"title":null,"objective":null}
+          ]
+        },
+        {
+          "id": 102131,
+          "storyId": 1000213,
+          "previousStoryId": 1000212,
+          "title": "组装八音盒",
+          "scenes": [
+            {"id":"Dialog102131_Chat","dialogId":1021312,"stepId":102131,"localeId":11021311,"title":"组装八音盒","objective":"向芳汀汇报情况"},
+            {"id":"Dialog102132_End","dialogId":1021323,"stepId":102132,"localeId":11021321,"title":null,"objective":"进入空间，完成珂的委托"},
+            {"id":"Dialog102133_End","dialogId":1021333,"stepId":102133,"localeId":11021331,"title":null,"objective":"采集指定材料"},
+            {"id":"Dialog102134_End","dialogId":1021343,"stepId":102134,"localeId":11021341,"title":null,"objective":"排除灰物"},
+            {"id":"Dialog102135_Chat","dialogId":1021352,"stepId":102135,"localeId":11021351,"title":"新的发现","objective":"荧荧似乎有了新的发现"}
+          ]
+        },
+        {
+          "id": 102141,
+          "storyId": 1000214,
+          "previousStoryId": 1000213,
+          "title": null,
+          "scenes": [
+            {"id":"Dialog102141_Chat","dialogId":1021412,"stepId":102141,"localeId":11021411,"title":null,"objective":"神秘人"}
+          ]
+        }
+      ]
+    }
+  }
+}

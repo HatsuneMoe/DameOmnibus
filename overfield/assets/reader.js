@@ -47,7 +47,45 @@ function offlineTexts() {
   }
   return offlineLoad;
 }
+async function readQuestGroups(key) {
+  if (key !== 'C02') return [];
+  try {
+    const embedded = el('quest-index');
+    let data;
+    if (embedded) data = JSON.parse(embedded.textContent);
+    else {
+      if (location.protocol === 'file:') return [];
+      const response = await fetch('data/quest-index.json');
+      if (!response.ok) return [];
+      data = await response.json();
+    }
+    const groups = data?.books?.[key]?.groups;
+    return data?.schema === 1 && Array.isArray(groups) ? groups : [];
+  } catch { return []; } // The original dialogue remains available without the index.
+}
+function attachQuestGroups(parts, groups) {
+  const byScene = new Map();
+  for (const group of groups) {
+    if (!Number.isInteger(group?.id) || !Array.isArray(group.scenes)) continue;
+    const groupTitle = (typeof group.title === 'string' && group.title.trim()) || '任务 ' + group.id;
+    let title = groupTitle;
+    for (const step of group.scenes) {
+      if (typeof step?.id !== 'string' || byScene.has(step.id)) continue;
+      const nextTitle = typeof step.title === 'string' && step.title.trim();
+      if (nextTitle) title = nextTitle;
+      const objective = Number.isInteger(step.stepId) && typeof step.objective === 'string' ? step.objective.trim() : '';
+      byScene.set(step.id, {groupId: group.id, groupTitle, title, objective});
+    }
+  }
+  for (const s of parts) {
+    const quest = byScene.get(s.id);
+    if (!quest) continue;
+    s.quest = quest;
+    s.text += '\n' + [...new Set([quest.groupTitle, quest.title, quest.objective].filter(Boolean))].join('\n');
+  }
+}
 async function readSections(key) {
+  const questGroups = readQuestGroups(key);
   let text;
   if (location.protocol === 'file:') {
     text = (await offlineTexts())[key];
@@ -57,6 +95,7 @@ async function readSections(key) {
     text = await response.text();
   }
   const parts = parse(key, text);
+  attachQuestGroups(parts, await questGroups);
   cache.set(key, parts);
   return parts;
 }
@@ -135,12 +174,30 @@ function updateDirectory() {
 }
 function renderCatalog() {
   const items = document.createDocumentFragment();
+  let lastGroup, lastTitle;
   sections.forEach((s,i) => {
     const li = make('li');
+    if (s.quest) {
+      const {groupId, groupTitle, title} = s.quest;
+      if (groupId !== lastGroup) {
+        const groupLabel = make('span', 'quest-group-label', groupTitle);
+        groupLabel.setAttribute('role', 'heading');
+        groupLabel.setAttribute('aria-level', '3');
+        li.append(groupLabel);
+      }
+      if (title !== groupTitle && (title !== lastTitle || groupId !== lastGroup)) {
+        li.append(make('span', 'quest-step-title', title));
+      }
+      lastGroup = groupId;
+      lastTitle = title;
+    } else {
+      lastGroup = lastTitle = undefined;
+    }
     const link = make('a');
     link.href = '#' + withOrigin(hashFor(activeFile,i));
-    link.append(make('span','num',String(i+1).padStart(2,'0')),make('span','peek',s.caption));
-    link.title = s.caption;
+    const caption = s.quest?.objective || s.caption;
+    link.append(make('span','num',String(i+1).padStart(2,'0')),make('span','peek',caption));
+    link.title = caption;
     link.addEventListener('click', event => {
       if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       event.preventDefault(); navigate(activeFile,i);
@@ -266,7 +323,8 @@ function showContent(requestedArt) {
   }
   body.replaceChildren(frag);
   body.classList.toggle('archive-text',!s.dialogue);
-  const visibleTitle = s.dialogue ? ([...names].slice(0,4).join(' · ') || '场景记录') : s.title;
+  const visibleTitle = s.quest?.objective
+    || (s.dialogue ? ([...names].slice(0,4).join(' · ') || '场景记录') : s.title);
   const person = activeFile === '角色档案' && castIndex.profiles[s.title];
   const dossierLink = el('openPerson');
   dossierLink.hidden = !person;
@@ -279,6 +337,20 @@ function showContent(requestedArt) {
   const heading = make('span');
   withHighlight(heading,visibleTitle);
   el('passageTitle').append(heading);
+  let task = el('questContext');
+  if (s.quest) {
+    if (!task) {
+      task = make('p', 'quest-context');
+      task.id = 'questContext';
+      el('passageTitle').before(task);
+    }
+    const {groupTitle, title, objective} = s.quest;
+    const trail = title === groupTitle ? title : groupTitle + ' / ' + title;
+    task.replaceChildren();
+    withHighlight(task, trail + (objective ? '' : ' · 未匹配任务目标'));
+  } else {
+    task?.remove();
+  }
   el('sectionTitle').replaceChildren();
   withHighlight(el('sectionTitle'),s.id);
   return requestedLine;
@@ -295,7 +367,7 @@ function updateResults() {
     ++count;
     const btn=make('button');
     btn.type='button';
-    btn.append(make('strong','', '第 '+(i+1)+' 节 · '+(s.dialogue?s.title:s.caption)));
+    btn.append(make('strong','', '第 '+(i+1)+' 节 · '+(s.quest?.objective || (s.dialogue?s.title:s.caption))));
     const snippet=make('span');
     withHighlight(snippet,s.text.slice(Math.max(0,idx-15),idx+term.length+32).replace(/\s+/g,' '));
     btn.append(snippet);
@@ -367,7 +439,7 @@ async function loadLocation() {
   }
   const total=sections.length;
   for(const a of el('catalog').querySelectorAll('[aria-current]')) a.removeAttribute('aria-current');
-  const chosen=el('catalog').children[active].firstChild;
+  const chosen=el('catalog').children[active].querySelector('a');
   chosen.setAttribute('aria-current','location');
   const directory=el('directory');
   if (!directory.hidden) directory.scrollTop += chosen.getBoundingClientRect().top-directory.getBoundingClientRect().top-directory.clientHeight*.32;

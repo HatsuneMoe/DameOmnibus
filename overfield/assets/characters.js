@@ -150,7 +150,8 @@ function initializeDirectory() {
   document.fonts?.ready.then(drawLines);
   function view(move = false) {
     const hash = location.hash.slice(1);
-    const id = hash.startsWith('map-') ? hash.slice(4) : '';
+    const requestedId = hash.startsWith('map-') ? hash.slice(4) : '';
+    const id = Object.hasOwn(graph.aliases || {}, requestedId) ? graph.aliases[requestedId] : requestedId;
     const isMap = Object.hasOwn(graph.people, id);
     directory.hidden = isMap;
     map.hidden = !isMap;
@@ -171,7 +172,7 @@ function initializeDirectory() {
       search.focus({preventScroll:true});
     } else if (hash.startsWith('p-')) {
       const target = document.getElementById(hash);
-      if (target?.hidden) { search.value = ''; filter(); }
+      if (target?.closest('[data-search]')?.hidden) { search.value = ''; filter(); }
       if (target) target.scrollIntoView({block:'center'});
     }
   }

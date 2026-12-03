@@ -121,10 +121,23 @@ def prepare_people(data, volumes):
         people[slug] = p
     if {p['profile'] for p in people.values() if 'profile' in p} != set(profiles):
         raise ValueError('角色档案未全部收录')
+    for slug, p in people.items():
+        if 'directoryAliasOf' in p:
+            target = p['directoryAliasOf']
+            if target == slug or target not in people or 'directoryAliasOf' in people[target]:
+                raise ValueError(f'目录称呼指向无效：{slug} -> {target}')
     return people
 
 
 def directory(people, edges):
+    aliases = defaultdict(list)
+    visible = {}
+    for slug, p in people.items():
+        if 'directoryAliasOf' in p:
+            aliases[p['directoryAliasOf']].append(slug)
+        else:
+            visible[slug] = p
+    people = visible
     out = [head('人物关系', ''), '<main class="cast-directory" id="top">']
     out.append('''<section class="cast-cover"><div><h1>人物关系</h1><p>从一个名字出发，看这个人怎样来到罗塔、遇见了谁，以及谁留下了另一种说法。</p><small>含主线、外传与收集文本剧透</small></div>
 <figure><img src="assets/shis-friend.webp" alt="珂在蓝光中回过头"><figcaption>游戏映像《诗的朋友》</figcaption></figure></section>''')
@@ -166,12 +179,15 @@ def directory(people, edges):
             clues = [note['title'] for note in p.get('notes', [])]
             search = ' '.join([p['name'], p['role'], p.get('roman', ''), *p.get('aliases', []), *clues])
             exact = '|'.join([p['name'], *p.get('aliases', [])])
-            out.append(f'<li data-names="{escape(exact, quote=True)}" id="p-{p["id"]}" data-search="{escape(search, quote=True)}"><a href="characters/{p["id"]}.html">{avatar(p)}<div><strong>{escape(p["name"])}</strong><span>{escape(p["role"])}</span></div></a></li>')
+            old_anchors = ''.join(f'<span id="p-{slug}" aria-hidden="true"></span>' for slug in aliases[p['id']])
+            out.append(f'<li data-names="{escape(exact, quote=True)}" id="p-{p["id"]}" data-search="{escape(search, quote=True)}">{old_anchors}<a href="characters/{p["id"]}.html">{avatar(p)}<div><strong>{escape(p["name"])}</strong><span>{escape(p["role"])}</span></div></a></li>')
         out.append('</ul></section>')
     graph = {
         'people': {p['id']: p['name'] for p in people.values()},
         'avatars': {p['id']: p['avatar'] for p in people.values() if p.get('avatar')},
-        'edges': [[e['a'], e['b'], e['label'], e['text']] for e in edges]
+        'aliases': {old: slug for slug, old_ids in aliases.items() for old in old_ids},
+        'edges': [[e['a'], e['b'], e['label'], e['text']] for e in edges
+                  if e['a'] in people and (e['b'] in people or e['b'].startswith('*'))]
     }
     graph_json = json.dumps(graph, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
     out.append(f'</div><script type="application/json" id="map-data">{graph_json}</script></main></body></html>')
@@ -375,6 +391,9 @@ class Dossier:
         out.append(f'<a class="back-index" href="../characters.html#p-{p["id"]}">‹ 人物目录</a>')
         role = escape(p['role'])
         out.append(f'<section class="identity"><div><p class="dossier-group">{p["group"]}</p><h1>{name}</h1><p class="role-name">{role}</p>')
+        if 'directoryAliasOf' in p:
+            target = p['directoryAliasOf']
+            out.append(f'<p class="aliases">称呼索引 · 身份推定。人物目录归到 <a href="{target}.html#clues">{escape(self.people[target]["name"])}</a>；此页保留原文出处，不把署名或作品当作已确认归属。</p>')
         aliases = [a for a in p.get('aliases', []) if a != p['name']]
         if aliases:
             out.append('<p class="aliases">也可查作　' + '、'.join(map(escape, aliases)) + '</p>')
@@ -403,7 +422,8 @@ class Dossier:
         if library:
             out.append('<a href="#passages">查找原文</a>')
         out.append('</nav><section class="dossier-section" id="relations"><h2>人物关系</h2>')
-        out.append(f'<div class="relation-tree"><div class="tree-origin"><strong>{name}</strong><a class="interactive-map" hidden href="../characters.html#map-{p["id"]}">展开关系图 ›</a></div><ul class="tree-branches">')
+        graph_id = p.get('directoryAliasOf', p['id'])
+        out.append(f'<div class="relation-tree"><div class="tree-origin"><strong>{name}</strong><a class="interactive-map" hidden href="../characters.html#map-{graph_id}">展开关系图 ›</a></div><ul class="tree-branches">')
         for edge in edges:
             other = edge['b'] if edge['a'] == p['id'] else edge['a']
             peer = escape(other[1:]) if other.startswith('*') else f'<a class="peer" href="{other}.html">{avatar(self.people[other], "../")}{escape(self.people[other]["name"])} <span aria-hidden="true">›</span></a>'
