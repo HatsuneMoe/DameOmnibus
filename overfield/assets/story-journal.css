@@ -78,3 +78,29 @@
 .field-story .story-spoiler > summary:focus-visible { outline: 2px solid #6b5686; outline-offset: 3px; }
 .field-story .story-spoiler__body { padding: .05rem 0 .7rem; }
 .field-story .story-spoiler__body [id] { scroll-margin-top: 1.1rem; }
+
+/* A margin note marking the turn from the main story into side trips. */
+.field-story .story-detour {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) clamp(42px,10%,80px);
+  align-items: start;
+  gap: .6rem;
+  padding: .95rem clamp(.8rem,3vw,1.5rem);
+  margin: 1.5rem 0 1rem;
+  color: #28504f;
+  background: #eef7f2;
+  border-block: 1px dashed #9dbfb2;
+  scroll-margin-top: 1rem;
+}
+.field-story .story-detour__tab { margin: 0; color: #4f6963; font-size: .78rem; }
+.field-story .story-detour h2 { margin: .2rem 0 .45rem; font-size: clamp(1.22rem,2.7vw,1.55rem); }
+.field-story .story-detour p { max-width: 44em; line-height: 1.65; }
+.field-story .story-detour ul { margin: .35rem 0 0; padding-left: 1.05rem; }
+.field-story .story-detour li { padding: .08rem 0; }
+.field-story .story-detour li span { color: #4f6963; font-size: .86rem; margin-inline-start: .55rem; display: inline-block; }
+.field-story .story-detour a { display: inline-grid; align-items: center; min-height: 44px; color: #245c59; text-decoration: underline; text-underline-offset: .24em; }
+.field-story .story-detour a:focus-visible { outline: 2px solid #245c59; outline-offset: 3px; }
+.field-story .story-detour__sketch { width: 100%; max-width: 80px; }
+@media(max-width:560px) {
+  .field-story .story-detour li span { display: block; margin: -.25rem 0 .25rem; }
+}
