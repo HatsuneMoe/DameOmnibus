@@ -540,15 +540,45 @@
 .field-notebook-home .field-note-continuation {
   margin: 34px 0 0; padding: 0 clamp(0px, 2vw, 23px);
 }
-.field-notebook-home .field-note-continuation h4 {
-  font: 650 clamp(1.22rem, 2vw, 1.65rem)/1.5 var(--field-heading);
-  color: #294c5d; margin: 0 0 .65rem;
-}
-.field-notebook-home .field-note-continuation h4 > span {
-  display: inline-block; margin-right: .52em; color: #3e7180; font-size: .77em;
-}
-.field-notebook-home #space-embedding:target h4 > span { background: #f7dfc2; }
 @media (max-width: 650px) {
   .field-notebook-home .observation-sheet .observation-links a { min-height: 44px; }
   .field-notebook-home .observation-next { min-height: 44px; }
+}
+
+/* A two-leaf observation stack. Without JavaScript both leaves are readable. */
+.field-notebook-home .observation-stack { position: relative; isolation: isolate; margin: 0 8px 13px 0; }
+.field-notebook-home .observation-stack[data-enhanced]::before,
+.field-notebook-home .observation-stack[data-enhanced]::after {
+  content: ""; position: absolute; pointer-events: none; z-index: -1;
+  inset: 9px -7px -6px 7px; background: #e2f0f0;
+  border: 1px solid #bed9db; border-radius: 9px 14px 8px 8px;
+}
+.field-notebook-home .observation-stack[data-enhanced]::after {
+  inset: 15px -12px -11px 12px; z-index: -2; background: #f0f6ed;
+}
+.field-notebook-home .observation-stack[data-enhanced] .observation-sheet { box-shadow: none; }
+.field-notebook-home .observation-stack [hidden] { display: none !important; }
+.field-notebook-home .observation-stack .observation-sheet + .observation-sheet { margin-top: 1rem; }
+.field-notebook-home .observation-stack[data-enhanced] .observation-sheet { margin-top: 0; }
+.field-notebook-home .observation-sheet--embedding { background: #fffbf0; }
+.field-notebook-home .observation-sheet--embedding > .note-number { background: #e8eabf; color: #505629; }
+.field-notebook-home .observation-sheet--embedding .embedding-lede { max-width: 42em; font-size: 1rem; line-height: 1.9; }
+.field-notebook-home .observation-stack [data-note-heading]:focus-visible { outline-offset: .22rem; }
+.field-notebook-home .card-turn {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .12rem .8rem;
+  margin-top: .38rem;
+}
+.field-notebook-home .card-turn .observation-next { margin-top: 0; }
+.field-notebook-home .card-turn .card-count {
+  color: #486b73; border: 1px solid #c9dde0; border-radius: 9px 4px 7px 4px;
+  padding: .02rem .46rem; font: 650 .76rem/1.65 var(--field-heading); white-space: nowrap;
+}
+@media (max-width: 650px) {
+  .field-notebook-home .observation-stack { margin-right: 8px; }
+}
+@media print {
+  .field-notebook-home .observation-stack [hidden] { display: block !important; }
+  .field-notebook-home .observation-stack .card-turn,
+  .field-notebook-home .observation-stack::before,
+  .field-notebook-home .observation-stack::after { display: none; }
 }
