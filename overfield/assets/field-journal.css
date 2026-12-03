@@ -1593,3 +1593,41 @@
 @media (max-width: 385px) {
   #f07-case .f07-spool { grid-template-columns: 1.8rem minmax(0, 1fr); gap: .5rem; }
 }
+
+/* Auction tags sit side by side without implying an established chronology. */
+#pocket-watch .watch-date-tags { margin-block: .75rem 1.1rem; }
+#pocket-watch .watch-date-tags .watch-records {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .55rem 1rem;
+  margin-block: .4rem;
+}
+#pocket-watch .watch-date-tags .watch-records > div {
+  position: relative;
+  display: block;
+  padding: .68rem .86rem;
+  border: 1px solid #bba988;
+  border-radius: .13rem .75rem .7rem .18rem;
+  background: #fbf5e5;
+}
+#pocket-watch .watch-date-tags .watch-records > div + div { background: #f4edf7; border-color: #b8a9c5; }
+#pocket-watch .watch-date-tags .watch-records dt { color: #423843; }
+#pocket-watch .watch-date-tags .watch-records dt span {
+  display: block;
+  margin-block-end: .2rem;
+  padding-block-end: .22rem;
+  border-bottom: 1px dashed #ab958e;
+  font: 700 1.04rem/1.4 var(--serif);
+  color: #694f49;
+}
+#pocket-watch .watch-date-tags .watch-records dd { margin-inline: 0; }
+#pocket-watch .watch-date-tags__margin {
+  margin-block: .55rem 0;
+  border-inline-start: 2px solid #a47d8c;
+  padding-inline-start: .58rem;
+  color: #6c4558;
+  font-size: .86rem;
+}
+@media (max-width: 640px) {
+  #pocket-watch .watch-date-tags .watch-records { grid-template-columns: minmax(0, 1fr); }
+}
