@@ -1,0 +1,50 @@
+/* A short itinerary for first-time readers, scoped to the story guide. */
+.field-story .story-entry-route {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  list-style: none;
+  margin: .95rem 0 0;
+  padding: 0;
+  gap: .55rem 1.1rem;
+}
+.field-story .story-entry-route li { position: relative; min-width: 0; }
+.field-story .story-entry-route li:first-child::after {
+  content: "";
+  position: absolute;
+  inset: auto -.98rem 50% auto;
+  width: .85rem;
+  border-top: 1px dashed #7caaa9;
+}
+.field-story .hero .story-entry-route a {
+  display: grid;
+  grid-template-columns: auto minmax(0,1fr);
+  gap: .47rem;
+  align-items: center;
+  width: 100%;
+  min-height: 48px;
+  box-sizing: border-box;
+  border: 1px solid #91b9ba;
+  border-radius: .48rem .16rem .52rem .32rem;
+  padding: .38rem .49rem;
+  text-decoration: none;
+  color: #244d53;
+  background: #eff9f5;
+}
+.field-story .hero .story-entry-route li + li a { background: #fff4df; border-color: #c2ae86; }
+.field-story .story-entry-route a > span:first-child {
+  border-radius: 50%;
+  padding: .27rem;
+  background: #dceff0;
+  font: 700 .77rem/1 ui-monospace, monospace;
+}
+.field-story .story-entry-route li + li a > span:first-child { background: #f4e3bb; }
+.field-story .story-entry-route strong,.field-story .story-entry-route small { display: block; }
+.field-story .story-entry-route strong { line-height: 1.5; }
+.field-story .story-entry-route small { font-size: .74rem; line-height: 1.42; color: #435c59; }
+.field-story .hero .story-entry-route a:hover strong { text-decoration: underline; }
+.field-story .hero .story-entry-route a:focus-visible,.field-story .story-next-stop:focus-visible { outline: 2px solid #28615e; outline-offset: 3px; }
+.field-story .story-next-stop { text-decoration: underline; text-underline-offset: .2em; }
+@media(max-width: 560px) {
+  .field-story .story-entry-route { grid-template-columns: minmax(0, 1fr); gap: .44rem; }
+  .field-story .story-entry-route li:first-child::after { display: none; }
+}
