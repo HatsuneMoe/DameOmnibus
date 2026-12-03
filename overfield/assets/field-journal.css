@@ -537,9 +537,6 @@
   display: inline-flex; align-items: center; min-height: 42px; margin-top: .55rem;
   color: #245e75; font-weight: 700; text-decoration-thickness: 1.5px;
 }
-.field-notebook-home .field-note-continuation {
-  margin: 34px 0 0; padding: 0 clamp(0px, 2vw, 23px);
-}
 @media (max-width: 650px) {
   .field-notebook-home .observation-sheet .observation-links a { min-height: 44px; }
   .field-notebook-home .observation-next { min-height: 44px; }
@@ -582,3 +579,60 @@
   .field-notebook-home .observation-stack::before,
   .field-notebook-home .observation-stack::after { display: none; }
 }
+
+/* Exposed deck tabs stay clickable; only the backing paper and tabs are skewed. */
+.field-notebook-home .observation-stack {
+  margin-right: clamp(9px, 2.3vw, 33px);
+  touch-action: pan-y pinch-zoom;
+}
+.field-notebook-home .observation-stack:not([data-enhanced]) .stack-spread { display: none; }
+.field-notebook-home .stack-spread {
+  justify-content: space-between; align-items: flex-end; gap: .3rem 1rem;
+  margin: 0 0 -1px; padding: 0 clamp(4px, 1.6vw, 22px); position: relative; z-index: 2;
+}
+.field-notebook-home .stack-tabs { display: flex; flex-wrap: wrap; align-items: flex-end; gap: .5rem; }
+.field-notebook-home .stack-tabs a {
+  display: inline-flex; align-items: center; gap: .28em; min-height: 42px;
+  padding: .16rem .7rem; text-decoration: none; color: #2b5363;
+  background: #dcecf0; border: 1px solid #c0dadd; border-bottom: 0; border-radius: 8px 10px 0 0;
+  font: 650 .83rem/1.35 var(--field-heading); transform-origin: bottom left;
+}
+.field-notebook-home .stack-tabs a:nth-child(2) { rotate: -4deg; background: #f5e4ba; border-color: #e4d5af; }
+.field-notebook-home .stack-tabs a:nth-child(3) { rotate: 3deg; background: #f3dcd4; border-color: #e2c6bf; }
+.field-notebook-home .stack-tabs a[aria-current] {
+  rotate: 0deg; background: #fffdf8; border-color: #a9c9ce; color: #193e56; text-decoration: underline; text-underline-offset: .35em;
+}
+.field-notebook-home .stack-tabs a:hover { text-decoration: underline; }
+.field-notebook-home .stack-tabs a span { color: #526f77; font-size: .71rem; }
+.field-notebook-home .stack-grip {
+  display: flex; align-items: center; gap: .4rem; min-height: 39px;
+  font-size: .78rem; color: #4c6873; cursor: grab; user-select: none;
+}
+.field-notebook-home .stack-grip svg { width: 28px; height: 14px; }
+.field-notebook-home .observation-stack[data-dragging] :is(.stack-grip,.observation-sheet) { cursor: grabbing; user-select: none; }
+.field-notebook-home .observation-stack[data-enhanced] .observation-sheet { translate: var(--pull, 0px) 0; }
+.field-notebook-home .observation-stack[data-enhanced]::before,
+.field-notebook-home .observation-stack[data-enhanced]::after { top: 58px; transform-origin: 90% 15%; }
+.field-notebook-home .observation-stack[data-enhanced]::before {
+  right: -16px; bottom: -9px; background: #e8f3ea; rotate: 1.35deg;
+}
+.field-notebook-home .observation-stack[data-enhanced]::after {
+  right: -21px; bottom: -15px; background: #f4e8cb; rotate: -1.3deg;
+}
+.field-notebook-home .observation-stack[data-position="2"]::after { background: #f3ddd4; }
+.field-notebook-home .observation-stack[data-position="3"]::before { background: #dceef0; }
+.field-notebook-home .observation-sheet--time { background: #fff9f4; }
+.field-notebook-home .observation-sheet--time > .note-number { background: #f1d8df; color: #664c55; }
+.field-notebook-home .observation-sheet--time .time-picture { width: min(100%, 33rem); margin: 1.1rem 0 .9rem; }
+.field-notebook-home .observation-sheet--time .time-picture img { max-height: 300px; object-fit: contain; background: #f5eee5; }
+@media (max-width: 650px) {
+  .field-notebook-home .stack-spread { display: grid; grid-template-columns: minmax(0,1fr); gap: .1rem; padding-left: 3px; }
+  .field-notebook-home .stack-tabs { gap: .36rem; }
+  .field-notebook-home .stack-tabs a { padding-inline: .49rem; min-height: 44px; }
+  .field-notebook-home .stack-grip { grid-row: 1; min-height: 32px; justify-content: center; white-space: nowrap; }
+  .field-notebook-home .observation-stack[data-enhanced]::before,
+  .field-notebook-home .observation-stack[data-enhanced]::after { top: 91px; }
+  .field-notebook-home .observation-stack[data-enhanced]::before { right: -7px; rotate: .65deg; }
+  .field-notebook-home .observation-stack[data-enhanced]::after { right: -10px; rotate: -.7deg; }
+}
+@media print { .field-notebook-home .stack-spread { display: none; } }

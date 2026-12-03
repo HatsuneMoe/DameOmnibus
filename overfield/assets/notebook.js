@@ -13,7 +13,7 @@ function updateTopic() {
   if (!mobile.matches) return;
   // A section link leaves room for the sticky menu and the section’s top padding.
   const boundary = menu.querySelector('summary').offsetHeight + 84;
-  const heading = headings.findLast(item => item.getBoundingClientRect().top <= boundary);
+  const heading = headings.findLast(item => item.getClientRects().length && item.getBoundingClientRect().top <= boundary);
   const title = heading?.textContent || '';
   if (currentTopic.textContent !== title) currentTopic.textContent = title;
 }
@@ -32,4 +32,5 @@ menu.addEventListener('click', event => {
 mobile.addEventListener('change', positionMenu);
 window.addEventListener('scroll', queueUpdate, {passive:true});
 window.addEventListener('pageshow', queueUpdate);
+window.addEventListener('hashchange', queueUpdate);
 positionMenu();
