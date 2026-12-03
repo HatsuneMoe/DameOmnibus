@@ -354,3 +354,77 @@
   .field-dossier .dossier-margin a { min-height: 44px; }
 }
 @media print { .field-notebook-home .margin-cat { display: none; } }
+
+/* Two different leaves: a photo tipped into a journal, then a diagram on a scrap. */
+.field-notebook-home .overview {
+  grid-template-columns: minmax(0, 2.38fr) minmax(0, 1fr);
+  background: #fffaf1;
+}
+.field-notebook-home #first-day {
+  display: grid; grid-template-columns: minmax(0,1fr) minmax(0,.94fr);
+  gap: clamp(12px, 2vw, 28px); align-items: center;
+}
+.field-notebook-home #first-day .arrival-copy > p:not(.refs) { max-width: 37em; font-family: var(--serif); }
+.field-notebook-home #first-day .arrival-next { grid-column: 1/-1; align-self: end; }
+.field-notebook-home #people { background: #f4fbfa; border-radius: 0 12px 0 0; }
+.field-notebook-home .overview #menuSlot {
+  grid-column: 1/-1; border: 0; border-top: 1px dashed #aac9ce; background: var(--field-paper);
+  border-radius: 0 0 12px 12px;
+}
+.field-notebook-home .overview #readingMenu .contents {
+  grid-template-columns: minmax(0,1fr) minmax(0,1fr) minmax(0,1.45fr);
+  gap: 15px clamp(.7rem, 2.4vw, 2.2rem);
+}
+.field-notebook-home .overview #readingMenu .menu-group:last-child {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 0 .8rem;
+}
+.field-notebook-home .overview #readingMenu .menu-group:last-child p { grid-column: 1/-1; }
+.field-notebook-home .welcome-print { margin: 14px 7px 10px; min-width: 0; text-align: left; }
+.field-notebook-home .welcome-print__paper {
+  position: relative; padding: 8px 8px 14px;
+  rotate: -4deg; background: #fffefa; border: 1px solid #d5ddda;
+  box-shadow: 3px 7px 13px #25475226;
+}
+.field-notebook-home .welcome-print__paper::before, .field-notebook-home .welcome-print__paper::after {
+  content: ""; position: absolute; z-index: 1; pointer-events: none;
+  background: repeating-linear-gradient(125deg,#ffffff30 0 3px,transparent 3px 7px),#a3d9dfd6;
+  width: 38%; height: 19px; top: -8px; left: -6px; rotate: -9deg;
+}
+.field-notebook-home .welcome-print__paper::after {
+  background-color: #efa797c9; bottom: -5px; right: -9px; top: auto; left: auto;
+  width: 24%; height: 15px; rotate: 12deg;
+}
+.field-notebook-home .welcome-print img { display: block; width: 100%; height: auto; }
+.field-notebook-home .welcome-print figcaption {
+  margin-top: 14px; padding: .15rem .2rem; color: #486877; font-size: .82rem; line-height: 1.7;
+}
+.field-notebook-home .welcome-print figcaption b { display: block; color: var(--field-ink); font-weight: 650; }
+
+.field-notebook-home .space-sketch {
+  display: grid; grid-template-columns: minmax(0,1.46fr) minmax(0,1fr);
+  gap: 12px 25px; align-items: center; margin: 20px 0 27px;
+  padding: clamp(14px,2.3vw,30px); position: relative;
+  background: repeating-linear-gradient(#fffdf7 0 23px,#dbe9e7 23px 24px);
+  border: 1px solid #c9dfdf; border-radius: 3px 12px 10px 3px;
+  box-shadow: 3px 5px 0 #d9eeee;
+}
+.field-notebook-home .space-sketch::before {
+  content: ""; position: absolute; width: 67px; height: 16px; top: -7px; right: 23px;
+  rotate: 8deg; background: #edce89a8; pointer-events: none;
+}
+.field-notebook-home .space-sketch img { display: block; width: 100%; height: auto; }
+.field-notebook-home .space-sketch figcaption { font: .9rem/1.85 var(--field-heading); color: #24465a; }
+.field-notebook-home .space-sketch figcaption strong { display: block; width: fit-content; margin-bottom: .55rem; font-size: 1.1rem; border-bottom: 2px solid #91ccd3; }
+.field-notebook-home .space-sketch figcaption span { display: block; margin: .2rem 0 0; }
+.field-notebook-home .space-sketch figcaption i { display: inline-block; width: .68em; height: .68em; margin-inline-end: .45rem; border-radius: 43% 48% 39% 45%; background: #70becd; }
+.field-notebook-home .space-sketch figcaption .sketch-space i { background: #dea890; }
+.field-notebook-home .space-sketch figcaption small { display: block; margin-top: .5rem; color: #526b72; font-size: .76rem; }
+@media (max-width: 1000px) {
+  .field-notebook-home #first-day { grid-template-columns: minmax(0,1fr); gap: .1rem; }
+  .field-notebook-home .welcome-print { width: min(88%,360px); margin: 13px auto .8rem; }
+}
+@media (max-width: 650px) {
+  .field-notebook-home .overview { grid-template-columns: minmax(0,1fr); }
+  .field-notebook-home #people { border-radius: 0 0 12px 12px; }
+  .field-notebook-home .space-sketch { grid-template-columns: minmax(0,1fr); }
+}
