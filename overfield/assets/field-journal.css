@@ -505,3 +505,50 @@
   .field-notebook-home #readingMenu .menu-group p { margin-bottom: 0; }
   .field-notebook-home #readingMenu .menu-group a { font-size: .81rem; }
 }
+
+/* The postcard opens into a question-led observation, then longer notes. */
+.field-notebook-home #observation .postcard-return {
+  display: block; width: fit-content; margin: .5rem auto 0; font: .86rem/1.65 var(--field-heading);
+  color: #496773; padding: .2rem .3rem;
+}
+.field-notebook-home .observation-sheet {
+  position: relative; padding: clamp(19px, 3.25vw, 45px);
+  background: #fffdf8; border: 1px solid #c0dadd;
+  border-radius: 7px 14px 8px 8px; box-shadow: 4px 5px 0 #d5e9e8;
+}
+.field-notebook-home .observation-sheet > .note-number {
+  width: fit-content; margin: 0 0 .6rem; padding: .16rem .55rem;
+  background: #f5d8cbbd; color: #674d43; border-radius: 2px 5px 5px 2px; rotate: -2deg;
+  font: 650 .78rem/1.5 var(--field-heading);
+}
+.field-notebook-home .observation-sheet h3 {
+  font-size: clamp(1.56rem, 3.05vw, 2.65rem); line-height: 1.28; text-wrap: balance;
+  margin: 0 0 .9rem; color: #193e56;
+}
+.field-notebook-home .observation-sheet .observation-lede { max-width: 38em; font-size: 1rem; line-height: 1.9; }
+.field-notebook-home .observation-sheet .space-sketch { margin: 1.15rem 0; padding: clamp(10px,1.7vw,22px); }
+.field-notebook-home .observation-sheet .observation-background { color: #526b70; font-size: .86rem; }
+.field-notebook-home .observation-sheet .observation-links {
+  border: 0; padding: .53rem 0 0; border-top: 1px dashed #bbd5d6; gap: .15rem 1.05rem; margin: 0;
+}
+.field-notebook-home .observation-sheet .observation-links a { min-height: 36px; }
+.field-notebook-home .observation-sheet .observation-links a:first-child { color: #245e75; font-weight: 650; }
+.field-notebook-home .observation-next {
+  display: inline-flex; align-items: center; min-height: 42px; margin-top: .55rem;
+  color: #245e75; font-weight: 700; text-decoration-thickness: 1.5px;
+}
+.field-notebook-home .field-note-continuation {
+  margin: 34px 0 0; padding: 0 clamp(0px, 2vw, 23px);
+}
+.field-notebook-home .field-note-continuation h4 {
+  font: 650 clamp(1.22rem, 2vw, 1.65rem)/1.5 var(--field-heading);
+  color: #294c5d; margin: 0 0 .65rem;
+}
+.field-notebook-home .field-note-continuation h4 > span {
+  display: inline-block; margin-right: .52em; color: #3e7180; font-size: .77em;
+}
+.field-notebook-home #space-embedding:target h4 > span { background: #f7dfc2; }
+@media (max-width: 650px) {
+  .field-notebook-home .observation-sheet .observation-links a { min-height: 44px; }
+  .field-notebook-home .observation-next { min-height: 44px; }
+}
