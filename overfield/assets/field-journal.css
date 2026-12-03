@@ -428,3 +428,42 @@
   .field-notebook-home #people { border-radius: 0 0 12px 12px; }
   .field-notebook-home .space-sketch { grid-template-columns: minmax(0,1fr); }
 }
+
+/* Wax-pencil margin marks and paper index slips. */
+.field-notebook-home .welcome-print figcaption {
+  display: flex; align-items: flex-start; justify-content: space-between; gap: .35rem .65rem;
+}
+.field-notebook-home .welcome-fireworks {
+  display: block; flex: 0 1 8.9rem; width: 41%; min-width: 0; height: auto;
+  margin: -.6rem -.1rem -.6rem 0; rotate: -7deg; pointer-events: none;
+}
+.field-notebook-home #readingMenu .menu-group {
+  --index-paper: #eef8f9; --index-edge: #b9d9df; --index-tab: #c5e6eb;
+  position: relative; min-width: 0; padding: 1.05rem .86rem .66rem; margin-top: .55rem;
+  background: var(--index-paper); border: 1px solid var(--index-edge); border-radius: 2px 8px 8px 6px;
+}
+.field-notebook-home #readingMenu .menu-group:nth-child(2) {
+  --index-paper: #fff0e9; --index-edge: #ead1c8; --index-tab: #f3cfc1;
+}
+.field-notebook-home #readingMenu .menu-group:nth-child(3) {
+  --index-paper: #fff6df; --index-edge: #eadab3; --index-tab: #f2dfad;
+}
+.field-notebook-home #readingMenu .menu-group p {
+  position: relative; top: -.43rem; margin: -.76rem 0 .14rem -.32rem; padding: .18rem .48rem;
+  width: fit-content; max-width: 100%; border-radius: 3px 7px 2px 3px;
+  background: var(--index-tab); color: #304a52; rotate: -2deg;
+  font: 700 .82rem/1.45 var(--field-heading);
+}
+.field-notebook-home #readingMenu .menu-group:nth-child(2) p { rotate: 1deg; }
+.field-notebook-home #readingMenu .menu-group:nth-child(3) p { rotate: -1deg; }
+.field-notebook-home #readingMenu .menu-group a {
+  min-width: 0; border-color: var(--index-edge); text-wrap: pretty; overflow-wrap: anywhere;
+}
+.field-notebook-home #readingMenu .menu-group a:last-child { border-bottom-color: transparent; }
+.field-notebook-home #readingMenu .menu-group a:hover { background: transparent; text-decoration: underline; }
+@media (max-width: 650px) {
+  .field-notebook-home .welcome-fireworks { flex-basis: 6.4rem; margin-top: -.35rem; }
+  .field-notebook-home #readingMenu .menu-group { margin-top: .48rem; padding: .9rem .55rem .22rem; gap: 0 8px; }
+  .field-notebook-home #readingMenu .menu-group p { top: -.3rem; }
+}
+.field-notebook-home .welcome-print figcaption a { white-space: nowrap; }
