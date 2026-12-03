@@ -277,3 +277,10 @@
 .cast-cover-links a:focus-visible,.cast-cover-return a:focus-visible { outline: 2px solid #245b56; outline-offset: 2px; }
 .cast-directory .cast-cover-return { margin: .1rem 0; font-size: .9rem; }
 .cast-directory #cast-story-routes { margin-top: 2.25rem; scroll-margin-top: 1rem; }
+
+/* Swatches stay legible without motion or color. */
+.cast-directory .map-legend { display: flex; flex-wrap: wrap; gap: .45rem 1.1rem; margin: .65rem 0 0; padding: 0; list-style: none; }
+.cast-directory .map-legend li { display: inline-flex; align-items: center; gap: .4rem; color: #335c56; font-size: .84rem; }
+.cast-directory .map-legend i { width: 1.45rem; border-top: 2px solid #527e73; }
+.cast-directory .map-legend li + li i { border-top-style: dashed; }
+.cast-directory .map-branch.tentative { background: #f6eff8; }
