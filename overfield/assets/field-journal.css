@@ -951,3 +951,43 @@
   .field-notebook-home .sakura-stamp { width: 46px; height: 44px; margin: 0; }
   .field-notebook-home .sakura-address > span { display: none; }
 }
+
+/* Two small marks in the margins, not a patterned backdrop. */
+.field-notebook-home #f25-crystal { display: flow-root; }
+.field-notebook-home #f25-crystal .f25-doodle {
+  float: right; position: relative; width: min(32%, 218px); margin: .35rem .4rem .6rem 1.45rem;
+  padding: .83rem .67rem .55rem; rotate: 2.5deg; color: #4d666a;
+  background:
+    repeating-linear-gradient(90deg,transparent 0 12px,#dcebe7 12px 13px),
+    repeating-linear-gradient(0deg,#fffcf1 0 12px,#dcebe7 12px 13px);
+  border: 1px solid #dedacc; border-radius: 1px 4px 12px 3px; box-shadow: 2px 3px 0 #9cae971f;
+}
+.field-notebook-home .f25-doodle::before {
+  content: ""; position: absolute; width: 50px; height: 12px; left: 30%; top: -7px; rotate: -9deg;
+  background: repeating-linear-gradient(117deg,#99c9c899 0 2px,#add9d2b8 2px 4px); pointer-events: none;
+}
+.field-notebook-home .f25-doodle figcaption { font-size: .73rem; letter-spacing: .02em; color: #4d666a; }
+.field-notebook-home .f25-doodle svg { display: block; width: 100%; height: auto; margin: .1rem auto; }
+.field-notebook-home .f25-pencil-note {
+  display: block; width: fit-content; margin-inline: auto .1rem; rotate: -4deg;
+  color: #884f65; font: italic 650 .88rem/1.35 var(--field-heading);
+  text-decoration: underline wavy #d2a1b2; text-underline-offset: .21em;
+}
+.field-notebook-home .sakura-address { position: relative; }
+.field-notebook-home .sakura-address .sakura-postmark {
+  pointer-events: none; position: absolute; right: 23px; top: 22px;
+  width: 105px; height: auto; rotate: -12deg; color: #93627b; opacity: .74;
+}
+.field-notebook-home .sakura-fallen-petals {
+  pointer-events: none; position: absolute; right: 5px; bottom: 0;
+  width: 45px; height: auto; rotate: -8deg; opacity: .75;
+}
+@media (max-width: 760px) {
+  .field-notebook-home #f25-crystal .f25-doodle {
+    float: none; width: min(74%, 210px); margin: 1.1rem .45rem 1.25rem auto;
+  }
+}
+@media (max-width: 650px) {
+  .field-notebook-home .sakura-address .sakura-postmark { width: 67px; right: -3px; top: 25px; }
+  .field-notebook-home .sakura-fallen-petals { width: 31px; right: 1px; bottom: .25rem; }
+}
