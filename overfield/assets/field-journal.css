@@ -1631,3 +1631,37 @@
 @media (max-width: 640px) {
   #pocket-watch .watch-date-tags .watch-records { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Postmark and ruled telegram slip: dates stay attached to their sources. */
+#kentucky-69 .kentucky-postmark {
+  display: flex;
+  align-items: center;
+  gap: .48rem;
+  color: #695581;
+  margin: 0 .5rem .58rem;
+  inline-size: max-content;
+  transform: rotate(-5deg);
+}
+#kentucky-69 .kentucky-postmark span {
+  display: grid;
+  place-content: center;
+  text-align: center;
+  inline-size: 3.2rem;
+  aspect-ratio: 1;
+  border: 3px double currentColor;
+  border-radius: 50%;
+  font: 700 .69rem/1.25 ui-monospace, monospace;
+}
+#kentucky-69 .kentucky-postmark svg { inline-size: 3.4rem; }
+#kentucky-69 .kentucky-wire {
+  margin: .66rem 0 .95rem;
+  padding: .53rem clamp(.73rem, 2vw, 1.1rem);
+  background: #f9f4e7;
+  border-block: 2px dotted #ac9580;
+  color: #3b383b;
+}
+#kentucky-69 .kentucky-wire > div { padding: .38rem 0; }
+#kentucky-69 .kentucky-wire > div + div { border-block-start: 1px dashed #c0ad97; }
+#kentucky-69 .kentucky-wire dt { font-size: .77rem; color: #6a5647; }
+#kentucky-69 .kentucky-wire dd { margin: .12rem 0 0; font: .96rem/1.58 var(--serif); overflow-wrap: anywhere; }
+#kentucky-69 .kentucky-wire b { color: #654466; }
