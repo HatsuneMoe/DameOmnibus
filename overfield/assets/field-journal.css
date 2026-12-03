@@ -1184,3 +1184,41 @@
   .field-notebook-home .topic-decisions { grid-template-columns: minmax(0,1fr); }
   .field-notebook-home .topic-decisions > div + div { border-inline-start: 0; border-block-start: 1px dashed #d9cfb6; padding: .6rem 0 0; }
 }
+
+/* This opening is a spread: the photo keeps its own page, the copy keeps its own ink. */
+.field-notebook-home #pair.reading-topic { display: block; }
+.field-notebook-home .pair-opening-spread {
+  display: grid; grid-template-columns: minmax(0,1.28fr) minmax(0,1fr);
+  align-items: stretch; gap: clamp(12px,3vw,40px); margin: 0 0 clamp(1.75rem,4vw,3.2rem);
+}
+.field-notebook-home #pair .topic-photo--pair {
+  width: 100%; margin: 0; padding: clamp(7px,1.15vw,14px); rotate: -1deg;
+  border-radius: 3px 7px 6px 3px; box-shadow: 3px 5px 0 #c0d8d1;
+}
+.field-notebook-home #pair .topic-photo--pair img {
+  width: 100%; height: auto; aspect-ratio: 800 / 565; object-fit: contain;
+}
+.field-notebook-home #pair .topic-photo--pair figcaption { font-size: .77rem; margin-top: .3rem; }
+.field-notebook-home #pair .topic-photo--pair::before { width: 78px; height: 15px; top: -7px; }
+.field-notebook-home #pair .pair-opening-paper {
+  align-self: center; min-width: 0; padding: clamp(16px,3vw,36px);
+  background: #fffdf5; border: 1px solid #dedbc5; border-radius: 3px 12px 9px 3px;
+  box-shadow: 2px 4px 0 #bdc9a82d;
+}
+.field-notebook-home #pair .pair-opening-paper > p {
+  font-size: clamp(.95rem,1.28vw,1.07rem); color: #375963; margin: .7rem 0;
+}
+.field-notebook-home #pair .pair-opening-paper .topic-back { margin-inline: 0; }
+.field-notebook-home #pair > .body { max-width: 51rem; margin-inline: auto; }
+.field-notebook-home #pair .pair-letter-note {
+  border-top: 1px dashed #adcac7; padding-top: 1.65rem;
+  scroll-margin-top: 5rem;
+}
+.field-notebook-home #pair .pair-letter-note h3 {
+  text-decoration: underline wavy #96b6b1; text-decoration-thickness: 1.35px; text-underline-offset: .25em;
+}
+@media (max-width: 650px) {
+  .field-notebook-home .pair-opening-spread { grid-template-columns: minmax(0,1fr); gap: .95rem; }
+  .field-notebook-home #pair .topic-photo--pair { width: calc(100% - 8px); margin-inline: auto; }
+  .field-notebook-home #pair .pair-opening-paper { padding: .95rem 1.05rem; }
+}
