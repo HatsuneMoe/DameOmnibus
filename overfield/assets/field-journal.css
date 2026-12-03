@@ -991,3 +991,9 @@
   .field-notebook-home .sakura-address .sakura-postmark { width: 67px; right: -3px; top: 25px; }
   .field-notebook-home .sakura-fallen-petals { width: 31px; right: 1px; bottom: .25rem; }
 }
+
+.field-notebook-home .f25-crayon-line {
+  text-decoration: underline wavy #c990a3;
+  text-underline-offset: .22em; text-decoration-thickness: 1.35px;
+}
+.field-notebook-home #f25-crystal .f25-followup { color: #4f6b72; font-size: .9rem; }
