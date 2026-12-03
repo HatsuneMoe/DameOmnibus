@@ -11,10 +11,10 @@
 
 | 范围 | 导出场景 | 已有引用 | 已分拣 | 待证 | 未登记 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| **主线** | 627 | 74 | 74/627 | 0 | 553 |
+| **主线** | 627 | 75 | 74/627 | 0 | 553 |
 | [C00](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C00) | 51 | 4 | 0/51 | 0 | 51 |
 | [C01](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C01) | 66 | 7 | 0/66 | 0 | 66 |
-| [C02](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C02) | 74 | 11 | 74/74 | 0 | 0 |
+| [C02](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C02) | 74 | 12 | 74/74 | 0 | 0 |
 | [C03](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03) | 98 | 5 | 0/98 | 0 | 98 |
 | [C04](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04) | 98 | 5 | 0/98 | 0 | 98 |
 | [C05](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05) | 81 | 4 | 0/81 | 0 | 81 |
@@ -46,7 +46,7 @@
 | [Dialog102022_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C02&scene=Dialog102022_End) | 补充 |  | 菲介绍 F07 的编号与名称；当前可见部分并不等于整个贝海姆世界。 |
 | [Dialog102023_Talk](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C02&scene=Dialog102023_Talk) | 补充 |  | 菲介绍贝海姆世界的名称来历，并提示采集目标就在前面。 |
 | [Dialog102024_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C02&scene=Dialog102024_End) | 补充 |  | 诗平时会摆弄怀表和八音盒，也用缩进怀表的比喻描述探索。 |
-| [Dialog102031_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C02&scene=Dialog102031_Chat) | 关键 |  | 珂请诗启动 F07 中央最大的齿轮；研究部准备观测齿轮转动时氤元素的流向。 |
+| [Dialog102031_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C02&scene=Dialog102031_Chat) | 关键 | 是 | 珂请诗启动 F07 中央最大的齿轮；研究部准备观测齿轮转动时氤元素的流向。 |
 | [Dialog102032_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C02&scene=Dialog102032_End) | 补充 |  | 菲转述 F07 约在百年前稳定，自己没有见过大齿轮转动。 |
 | [Dialog102033_Talk](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C02&scene=Dialog102033_Talk) | 补充 |  | 珂让诗实地判断；诗先检查附近的小齿轮。 |
 | [Dialog102034_Talk](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C02&scene=Dialog102034_Talk) | 补充 |  | 诗从可转的小齿轮推测上条拨针结构，菲提醒灰物聚集。 |

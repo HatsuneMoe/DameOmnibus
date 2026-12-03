@@ -1,0 +1,122 @@
+/* The homepage opening only; the reading pages keep their own typography. */
+.field-notebook-home {
+  --field-ink: #24465a;
+  --field-blue: #258099;
+  --field-paper: #fffdf8;
+  --field-rule: #bbdce3;
+  --field-grid: #6aadc029;
+  background: linear-gradient(#e7f7fa 0 46rem, #f7f1e5 64rem);
+}
+.field-notebook-home > header {
+  color: var(--field-ink);
+  background: #e7f7fa;
+  border: 0;
+}
+.field-notebook-home > header > div {
+  width: min(1190px, 92%);
+  min-height: 73px;
+  border-bottom: 1px solid #72aebb;
+}
+.field-notebook-home > header .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font: 700 clamp(17px, 2vw, 23px)/1.35 "Microsoft YaHei", "PingFang SC", sans-serif;
+  letter-spacing: .06em;
+}
+.field-notebook-home > header .brand span { color: #437589; font: 600 10px/1.4 sans-serif; letter-spacing: .15em; }
+.field-notebook-home > header .brand svg { width: 29px; height: 24px; flex: none; }
+.field-notebook-home > header a:hover { color: #196780; }
+.field-notebook-home > header nav a { color: #2d5365; font-family: inherit; }
+.field-notebook-home .wrap { width: min(1190px, 92%); }
+.field-journal {
+  position: relative;
+  margin: 24px 0 28px 17px;
+  padding: clamp(28px, 4.5vw, 64px) clamp(24px, 5vw, 76px) clamp(22px, 3vw, 40px);
+  color: var(--field-ink);
+  background-color: var(--field-paper);
+  background-image: linear-gradient(var(--field-grid) 1px, transparent 1px),
+                    linear-gradient(90deg, var(--field-grid) 1px, transparent 1px);
+  background-size: 22px 22px;
+  border: 1px solid #c8e0e3;
+  border-radius: 18px 20px 13px 13px;
+  box-shadow: 6px 7px 0 #b8e4e9, 9px 12px 24px #1a596823;
+}
+.field-journal::before {
+  content: "";
+  position: absolute; top: 31px; bottom: 0; left: -16px; width: 32px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='49' viewBox='0 0 32 49'%3E%3Ccircle cx='26' cy='11' r='4' fill='%23d1e5e5' stroke='%23a5bdc4'/%3E%3Cpath d='M28 8C-4 1-7 18 27 13M27 10C-1 5-5 19 28 16' fill='none' stroke='%23577885' stroke-opacity='.72' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") repeat-y;
+  pointer-events: none;
+}
+.field-journal__opening {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.02fr);
+  align-items: center; gap: clamp(30px, 6vw, 84px);
+}
+.field-journal__copy { min-width: 0; }
+.field-journal h1 {
+  width: fit-content;
+  position: relative;
+  margin: 0 0 17px;
+  color: #193e56;
+  font: 800 clamp(2.4rem, 4.8vw, 4.5rem)/1.14 "Microsoft YaHei", "PingFang SC", sans-serif;
+  letter-spacing: -.045em;
+}
+.field-journal h1::after {
+  content: ""; position: absolute; bottom: -.24em; left: -2%; width: 95%; height: .20em;
+  border-top: .075em solid #65b7cd; opacity: .9; border-radius: 50%;
+  transform: rotate(-1.5deg);
+}
+.field-journal__motto {
+  font: 650 clamp(1.05rem, 2.1vw, 1.48rem)/1.65 "Microsoft YaHei", "PingFang SC", sans-serif;
+  margin: 24px 0 11px;
+}
+.field-journal__lede { margin: 0; max-width: 27em; color: #416174; line-height: 1.85; }
+.field-journal__links { display: flex; align-items: baseline; flex-wrap: wrap; gap: .15rem 1.2rem; margin-top: 21px; }
+.field-journal__links a, .field-note__link { color: #1e657d; font-weight: 700; text-decoration-thickness: 1.5px; }
+.field-journal__links a { min-height: 44px; display: inline-flex; align-items: center; }
+.field-journal a:hover { color: #983f3e; }
+.field-journal__cover {
+  position: relative; margin: 4px 5px 6px 0; transform: rotate(3.2deg);
+  padding: 10px; background: #fffefa;
+  border: 1px solid #d5e5e3;
+  border-radius: 3px; box-shadow: 0 10px 20px #183f5327;
+}
+.field-journal__cover::before, .field-note::before {
+  content: ""; position: absolute; pointer-events: none;
+  background: repeating-linear-gradient(125deg,#ffffff1a 0 4px,transparent 4px 8px), #96d7e3d4;
+  width: 109px; height: 29px; left: 37%; top: -14px; transform: rotate(-7deg);
+}
+.field-journal__cover img { width: 100%; height: auto; display: block; aspect-ratio: 4/3; object-fit: cover; }
+.field-note {
+  position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto;
+  gap: 2px 30px; align-items: end; margin: clamp(30px, 4.5vw, 59px) 0 0;
+  padding: clamp(18px, 2.4vw, 31px) clamp(18px, 3vw, 40px);
+  border: 1px solid #d3e4e4; border-radius: 4px 7px 5px 3px;
+  background: #fffff7e8; box-shadow: 0 4px 11px #224d5516;
+}
+.field-note::before { left: 18px; top: -9px; transform: rotate(-15deg); width: 46px; height: 16px; background-color: #efad9bb8; }
+.field-note h2 { width: fit-content; font-size: clamp(1.35rem, 2.4vw, 2rem); margin: 0 0 .34rem; line-height: 1.35; border-bottom: 3px solid #a5dce4; }
+.field-note p { margin: 0; max-width: 50ch; line-height: 1.9; }
+.field-note__quote { white-space: nowrap; }
+.field-note__link { white-space: nowrap; justify-self: end; padding-block: 8px; }
+.field-notebook-home .original-cover-heading { font: 600 clamp(25px, 3vw, 45px)/1.4 var(--serif); margin: 12px 0; }
+.field-notebook-home #observation { margin-top: 42px; }
+@media (max-width: 760px) {
+  .field-notebook-home > header > div { min-height: 0; }
+  .field-notebook-home > header .brand span { display: none; }
+  .field-journal { margin: 16px 4px 24px 10px; padding: 27px 20px 22px 22px; }
+  .field-journal::before { opacity: .72; left: -12px; width: 28px; }
+  .field-journal__opening { grid-template-columns: minmax(0,1fr); gap: 14px; }
+  .field-journal h1 { font-size: clamp(1.95rem, 7.7vw, 3.1rem); }
+  .field-journal__motto { margin-top: 20px; }
+  .field-journal__links { margin-top: 9px; }
+  .field-journal__cover { width: min(340px, 93%); margin: 0 auto; padding: 7px; transform: rotate(2deg); }
+  .field-journal__cover::before { width: 72px; height: 18px; top: -8px; }
+  .field-note { grid-template-columns: minmax(0,1fr); }
+  .field-note__link { justify-self: start; }
+}
+@media print {
+  .field-notebook-home { background: white; }
+  .field-journal { margin-inline: 0; box-shadow: none; }
+  .field-journal::before, .field-journal__cover::before, .field-note::before { display:none; }
+}
