@@ -1067,3 +1067,73 @@
   }
   .field-notebook-home #story .shelf-tabs a { min-height: 44px; }
 }
+
+/* A photo spread after the chapter index, with room for one folded margin note. */
+.field-notebook-home .reading-photo-spread {
+  padding-block: clamp(26px, 4.3vw, 54px);
+  scroll-margin-top: 4rem;
+}
+.field-notebook-home .photo-margin-note {
+  width: min(100%, 225px); position: relative;
+  margin: 1.85rem 0 .8rem .25rem; padding: .85rem .9rem .65rem;
+  color: #4a5e65; background: #fdf5df;
+  background-image: repeating-linear-gradient(0deg, transparent 0 23px, #e6d9bc55 23px 24px);
+  border: 1px solid #e8d9b4; border-radius: 3px 5px 12px 3px;
+  box-shadow: 2px 4px 0 #bfac7929; rotate: -2.75deg;
+}
+.field-notebook-home .photo-margin-note::before {
+  content: ""; position: absolute; width: 65px; height: 14px;
+  top: -7px; left: 22%; rotate: 7deg; pointer-events: none;
+  background: repeating-linear-gradient(115deg, #b6d9d5c9 0 3px, #c9e5dfb9 3px 6px);
+}
+.field-notebook-home .photo-margin-note svg {
+  float: right; width: 36px; height: 30px; color: #a67e5f; margin: -.1rem -.2rem .1rem .2rem;
+}
+.field-notebook-home .photo-margin-note .photo-margin-title {
+  margin: 0 0 .7rem; color: #714b3e; font: 700 .94rem/1.5 var(--field-heading);
+}
+.field-notebook-home .photo-margin-note ul {
+  margin: 0; padding: 0 0 0 1.2em; font-size: .84rem; line-height: 1.65;
+}
+.field-notebook-home .photo-margin-note li + li { margin-top: .46rem; }
+.field-notebook-home .photo-margin-note .photo-margin-sign {
+  margin: .7rem 0 0; color: #705b49; text-align: right; font-size: .72rem; rotate: 2deg;
+}
+.field-notebook-home .character-photo-pair {
+  display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); align-items: start;
+  gap: clamp(16px,3vw,40px); padding: .65rem .5rem .7rem;
+}
+.field-notebook-home .journal-character-photo {
+  --photo-paper: #fffdf6; --photo-edge: #d4dfd9; --tape: #b4d8d3bd;
+  position: relative; display: block; min-width: 0; padding: .58rem;
+  background: var(--photo-paper); border: 1px solid var(--photo-edge);
+  box-shadow: 1px 3px 0 #879e9627; border-radius: 2px 3px 4px 3px;
+  color: #284755; text-decoration: none; rotate: -2deg;
+}
+.field-notebook-home .journal-character-photo--captain {
+  --photo-paper: #fdf8f2; --photo-edge: #e5d8cf; --tape: #ecc5ccbe;
+  rotate: 2.5deg; margin-top: 1.3rem;
+}
+.field-notebook-home .journal-character-photo::before {
+  content: ""; position: absolute; z-index: 1; width: 67px; height: 17px;
+  top: -8px; left: 24%; rotate: 10deg; pointer-events: none;
+  background: repeating-linear-gradient(135deg, transparent 0 3px, #ffffff50 3px 5px),var(--tape);
+}
+.field-notebook-home .journal-character-photo--captain::before { left: auto; right: 18%; rotate: -12deg; }
+.field-notebook-home .journal-character-photo img {
+  display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover;
+  background: #e1ece8;
+}
+.field-notebook-home .journal-photo-caption { display: grid; gap: .25rem; padding: .5rem .25rem .15rem; }
+.field-notebook-home .journal-photo-caption strong { font: 700 1.06rem/1.5 var(--field-heading); }
+.field-notebook-home .journal-photo-caption > span { font-size: .84rem; line-height: 1.6; }
+.field-notebook-home .journal-photo-caption small {
+  justify-self: start; color: #446974; font-size: .8rem; text-decoration: underline; text-underline-offset: .22em;
+}
+.field-notebook-home .journal-character-photo:hover strong { text-decoration: underline; text-underline-offset: .22em; }
+@media (max-width: 650px) {
+  .field-notebook-home .photo-margin-note { margin: 1.1rem 1rem 1.35rem .25rem; }
+  .field-notebook-home .character-photo-pair { grid-template-columns: minmax(0,1fr); padding: .5rem .55rem .25rem; gap: 1.15rem; }
+  .field-notebook-home .journal-character-photo { rotate: -1.2deg; }
+  .field-notebook-home .journal-character-photo--captain { margin-top: 0; rotate: 1.2deg; }
+}
