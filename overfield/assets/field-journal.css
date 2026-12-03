@@ -997,3 +997,73 @@
   text-underline-offset: .22em; text-decoration-thickness: 1.35px;
 }
 .field-notebook-home #f25-crystal .f25-followup { color: #4f6b72; font-size: .9rem; }
+
+/* The illustrations have a complete static state, even without scripts. */
+.field-notebook-home .sakura-paper-plane {
+  position: absolute; width: 46px; height: auto; right: 22px; bottom: 25px;
+  rotate: -6deg; pointer-events: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .f25-doodle.journal-moment-played .doodle-track {
+    transform-origin: 69px 72px; animation: journal-track 290ms ease-out both;
+  }
+  .f25-doodle.journal-moment-played .doodle-train :is(path,circle) {
+    stroke-dasharray: 1; animation: journal-train 570ms 220ms ease-out both;
+  }
+  .f25-doodle.journal-moment-played .doodle-smoke { animation: journal-smoke 420ms 700ms ease-out both; }
+  .sakura-postcard.journal-moment-played .sakura-paper-plane {
+    animation: journal-plane 930ms cubic-bezier(.22,.68,.26,1) both;
+  }
+  .sakura-postcard.journal-moment-played .sakura-fallen-petals {
+    animation: journal-petals 500ms 370ms ease-out both;
+  }
+}
+@keyframes journal-track { from { opacity: 0; transform: scaleX(.08); } }
+@keyframes journal-train { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes journal-smoke { from { opacity: 0; transform: translate(0,5px); } }
+@keyframes journal-plane {
+  0% { opacity: 0; transform: translate(var(--plane-start,-88px),-35px) rotate(-20deg); }
+  24% { opacity: 1; }
+  72% { transform: translate(4px,-5px) rotate(8deg); }
+  100% { opacity: 1; transform: none; }
+}
+@keyframes journal-petals {
+  0%,100% { transform: none; }
+  54% { transform: translate(-3px,-9px) rotate(18deg); }
+}
+.field-notebook-home #story .shelf-tabs {
+  display: flex; flex-wrap: wrap; gap: .55rem .7rem; margin: .9rem 0 1.15rem;
+}
+.field-notebook-home #story .shelf-tabs a {
+  display: inline-flex; align-items: center; gap: .3em; min-height: 38px;
+  padding: .1rem .45rem; border: 1px solid #c5deda; border-radius: 4px 8px 5px 3px;
+  background: #dceeea; color: #305964; text-decoration: none; rotate: -3deg;
+}
+.field-notebook-home #story .shelf-tabs a:nth-child(2) { rotate: 2deg; background: #f9ecd6; border-color: #ebdabb; }
+.field-notebook-home #story .shelf-tabs a:nth-child(3) { rotate: -1deg; background: #f6e6ec; border-color: #ebd3dd; }
+.field-notebook-home #story .shelf-tabs a:hover { text-decoration: underline; }
+.field-notebook-home #story .shelf-tabs span { font-size: .68em; }
+.field-notebook-home #story .shelf-paper {
+  --shelf-edge: #c7dedd; --shelf-paper: #fcfdf8; --shelf-tab: #dfefea;
+  margin-bottom: 1.3rem; padding: .85rem clamp(12px,2.35vw,26px) .4rem;
+  background: var(--shelf-paper); border: 1px solid var(--shelf-edge);
+  border-radius: 3px 10px 7px 4px; box-shadow: 3px 4px 0 #c3d9d536;
+  scroll-margin-top: 5rem;
+}
+.field-notebook-home #story .shelf-paper--side { --shelf-edge: #eadcc1; --shelf-paper: #fffbf2; --shelf-tab: #f5e6c9; }
+.field-notebook-home #story .shelf-paper--events { --shelf-edge: #ebd7de; --shelf-paper: #fef9f9; --shelf-tab: #f4e3e9; }
+.field-notebook-home #story .shelf-paper .shelf-heading {
+  width: fit-content; margin: 0 0 .4rem; padding: .05rem .54rem;
+  background: var(--shelf-tab); border-radius: 2px 5px 4px 2px; rotate: -2deg;
+}
+.field-notebook-home #story .shelf-paper .chapter-shelf { border: 0; padding: 0; }
+.field-notebook-home #story .shelf-paper .chapter-shelf li {
+  border-bottom: 1px dashed var(--shelf-edge); gap: .65rem; scroll-margin-top: 5rem;
+}
+.field-notebook-home #story .shelf-paper .chapter-shelf li:last-child { border-bottom: 0; }
+@media (max-width: 650px) {
+  .field-notebook-home .sakura-paper-plane {
+    --plane-start: -16px; width: 31px; right: 0; top: 78px; bottom: auto;
+  }
+  .field-notebook-home #story .shelf-tabs a { min-height: 44px; }
+}
