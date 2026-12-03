@@ -1557,3 +1557,39 @@
     to { stroke-dashoffset: 0; }
   }
 }
+
+/* The log stages make the long F07 dossier easier to resume. */
+#f07-case .f07-log-label {
+  display: flex;
+  align-items: baseline;
+  gap: .48em;
+  color: #35556a;
+  margin-block: 1.28rem .43rem;
+}
+#f07-case .f07-log-label span {
+  color: #475e73;
+  font: 700 .77rem/1.55 ui-monospace, monospace;
+  padding-inline: .36em;
+  background: #e2ecf4;
+  border-radius: .24rem .14rem .25rem .16rem;
+}
+#f07-case .f07-spool {
+  display: grid;
+  grid-template-columns: 2.9rem minmax(0, 1fr);
+  gap: .7rem;
+  margin-block: .7rem;
+  padding: clamp(.72rem, 2vw, 1rem);
+  color: #373e56;
+  background: #f1eff8;
+  border: 1px solid #c7bfd9;
+  border-radius: .6rem .32rem .42rem .63rem;
+}
+#f07-case .f07-spool svg { width: 100%; transform: rotate(-7deg); color: #625281; }
+#f07-case .f07-spool dl { margin: 0; font: .91rem/1.58 var(--serif); }
+#f07-case .f07-spool dl > div { display: flex; flex-wrap: wrap; column-gap: .55rem; }
+#f07-case .f07-spool dl > div + div { margin-top: .34rem; padding-top: .34rem; border-top: 1px dashed #bbb1cf; }
+#f07-case .f07-spool dt { font-weight: 700; }
+#f07-case .f07-spool dd { margin: 0; }
+@media (max-width: 385px) {
+  #f07-case .f07-spool { grid-template-columns: 1.8rem minmax(0, 1fr); gap: .5rem; }
+}
