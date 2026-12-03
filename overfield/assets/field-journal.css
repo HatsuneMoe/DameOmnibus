@@ -1426,3 +1426,19 @@
   64% { transform: translateY(1px) scale(.97); }
   to { transform: none; }
 }
+
+/* A route slip before the cards makes the research optional, not a prerequisite. */
+.field-notebook-home .world-route-slip {
+  margin: .15rem 0 1.05rem; padding: .8rem .95rem .65rem;
+  border: 1px solid #c8ddd4; border-left: 4px solid #8fbbb1;
+  border-radius: 3px 9px 6px 3px; background: #fcfdf4; color: #33585c;
+}
+.field-notebook-home .world-route-slip p { margin: .17rem 0; }
+.field-notebook-home .world-route-slip strong { color: #2e5359; }
+.field-notebook-home .world-route-slip nav { display: flex; flex-wrap: wrap; gap: .15rem 1rem; margin: .32rem 0 0; }
+.field-notebook-home .world-route-slip a {
+  display: inline-flex; align-items: center; min-height: 44px; color: #305a66;
+  text-decoration: underline; text-underline-offset: .22em;
+}
+.field-notebook-home .world-route-slip .route-primary { font-weight: 700; }
+.field-notebook-home .observation-sheet .observation-evidence { color: #506e71; font-size: .88rem; }
