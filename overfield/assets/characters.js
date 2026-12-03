@@ -170,6 +170,10 @@ function initializeDirectory() {
     } else if (move && hash === 'directory') {
       switcher.scrollIntoView({block:'start'});
       search.focus({preventScroll:true});
+    } else if (move && hash === 'cast-story-routes') {
+      const heading = directory.querySelector('#cast-story-routes h2');
+      heading?.focus({preventScroll:true});
+      heading?.scrollIntoView({block:'start'});
     } else if (hash.startsWith('p-')) {
       const target = document.getElementById(hash);
       if (target?.closest('[data-search]')?.hidden) { search.value = ''; filter(); }

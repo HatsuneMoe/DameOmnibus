@@ -141,12 +141,30 @@ def directory(people, edges):
         else:
             visible[slug] = p
     people = visible
-    out = [head('人物关系', '').replace('</head>', '<link rel="stylesheet" href="assets/game-image-viewer.css?v=2"><script defer src="assets/game-image-viewer.js?v=2"></script>' + '</head>'), '<main class="cast-directory" id="top">']
-    out.append('''<section class="cast-cover"><div><h1>人物关系</h1><p>从一个名字出发，看这个人怎样来到罗塔、遇见了谁，以及谁留下了另一种说法。</p><small>含主线、外传与收集文本剧透</small></div>
+    out = [head('人物关系', '').replace('assets/characters.css','assets/characters.css?v=desk1').replace('assets/characters.js','assets/characters.js?v=desk1').replace('</head>', '<link rel="stylesheet" href="assets/game-image-viewer.css?v=2"><script defer src="assets/game-image-viewer.js?v=2"></script>' + '</head>'), '<main class="cast-directory" id="top">']
+    out.append('''<section class="cast-cover cast-cover--desk"><div><p class="cast-cover-tab">罗塔手记 · 人物页</p><h1>人物关系</h1><p>刚遇到一个名字？先翻人物目录。想知道两个人怎么认识的，再看关系图里的出处。</p><div class="cast-cover-links"><a href="#directory">翻人物目录 ↓</a><a href="#cast-story-routes">沿剧情找人 ↓</a></div><p class="cast-cover-return">没读过剧情？<a href="story.html#C00">先读报到第一天 ›</a></p><small>档案与关系图含主线、外传和收集文本剧透。</small></div>
 <figure><img src="assets/shis-friend.webp" alt="珂在蓝光中回过头"><figcaption>游戏映像《诗的朋友》</figcaption></figure></section>''')
     out.append('''<nav class="view-switch" aria-label="浏览方式" hidden><a href="#directory" data-view="directory">人物目录</a><a href="#map-shi" data-view="map">看关系图</a></nav>
 <section id="cast-map" hidden><div class="map-tools"><div><h2>人物关系图</h2><p>选一个人做起点，点人名旁的「出处」查证，点人名继续看对方的关系。</p></div><label>图中人物 <select id="map-person"></select></label></div><div id="map-chart"></div><div id="map-ties" hidden></div></section><div id="directory">''')
-    out.append('<section class="story-routes"><h2>沿剧情看关系</h2><div class="route-grid">')
+    out.append('''<div class="cast-finder"><div class="cast-search" hidden><label for="cast-query">查找人物</label>
+<div><input id="cast-query" type="search" autocomplete="off" placeholder="输入姓名或称呼，如「阿虎」"><button type="button" id="clear-query" hidden>清除</button></div></div>
+<nav class="group-nav" aria-label="人物目录分组">''')
+    for index, group in enumerate(GROUPS):
+        out.append(f'<a href="#group-{index}">{group}</a>')
+    out.append('</nav><p id="search-status" role="status" hidden></p></div>')
+    for index, group in enumerate(GROUPS):
+        group_people = [p for p in people.values() if p['group'] == group]
+        if index == 0:
+            group_people.sort(key=lambda p: STARTERS.index(p['id']))
+        out.append(f'<section class="cast-group" id="group-{index}"><h2>{group} <small>{len(group_people)} 人</small></h2><ul class="cast-grid">')
+        for p in group_people:
+            clues = [note['title'] for note in p.get('notes', [])]
+            search = ' '.join([p['name'], p['role'], p.get('roman', ''), *p.get('aliases', []), *clues])
+            exact = '|'.join([p['name'], *p.get('aliases', [])])
+            old_anchors = ''.join(f'<span id="p-{slug}" aria-hidden="true"></span>' for slug in aliases[p['id']])
+            out.append(f'<li data-names="{escape(exact, quote=True)}" id="p-{p["id"]}" data-search="{escape(search, quote=True)}">{old_anchors}<a href="characters/{p["id"]}.html">{avatar(p)}<div><strong>{escape(p["name"])}</strong><span>{escape(p["role"])}</span></div></a></li>')
+        out.append('</ul></section>')
+    out.append('<section class="story-routes" id="cast-story-routes"><h2 tabindex="-1">沿剧情看关系</h2><div class="route-grid">')
     for slug, title, image, clue in [
         ('ke', '诗与珂重逢', 'shis-friend', '从一份推荐读到异变空间里的并肩作战'),
         ('naseqi', 'F07 的失踪者', 'cast/beihaim', '跟随奈赛琪、碧娜与波特留下的记录'),
@@ -167,24 +185,6 @@ def directory(people, edges):
         links = '、'.join(f'<a href="characters/{p["id"]}.html">{escape(p["name"])}</a>' for p in members)
         out.append(f'<p><strong>{title}（{len(members)} 人）</strong><br>{links}</p>')
     out.append('</details>')
-    out.append('''<div class="cast-finder"><div class="cast-search" hidden><label for="cast-query">查找人物</label>
-<div><input id="cast-query" type="search" autocomplete="off" placeholder="输入姓名或称呼，如「阿虎」"><button type="button" id="clear-query" hidden>清除</button></div></div>
-<nav class="group-nav" aria-label="人物目录分组">''')
-    for index, group in enumerate(GROUPS):
-        out.append(f'<a href="#group-{index}">{group}</a>')
-    out.append('</nav><p id="search-status" role="status" hidden></p></div>')
-    for index, group in enumerate(GROUPS):
-        group_people = [p for p in people.values() if p['group'] == group]
-        if index == 0:
-            group_people.sort(key=lambda p: STARTERS.index(p['id']))
-        out.append(f'<section class="cast-group" id="group-{index}"><h2>{group} <small>{len(group_people)} 人</small></h2><ul class="cast-grid">')
-        for p in group_people:
-            clues = [note['title'] for note in p.get('notes', [])]
-            search = ' '.join([p['name'], p['role'], p.get('roman', ''), *p.get('aliases', []), *clues])
-            exact = '|'.join([p['name'], *p.get('aliases', [])])
-            old_anchors = ''.join(f'<span id="p-{slug}" aria-hidden="true"></span>' for slug in aliases[p['id']])
-            out.append(f'<li data-names="{escape(exact, quote=True)}" id="p-{p["id"]}" data-search="{escape(search, quote=True)}">{old_anchors}<a href="characters/{p["id"]}.html">{avatar(p)}<div><strong>{escape(p["name"])}</strong><span>{escape(p["role"])}</span></div></a></li>')
-        out.append('</ul></section>')
     graph = {
         'people': {p['id']: p['name'] for p in people.values()},
         'avatars': {p['id']: p['avatar'] for p in people.values() if p.get('avatar')},
