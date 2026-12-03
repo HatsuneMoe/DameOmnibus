@@ -95,14 +95,17 @@ def compact(text, limit):
     return text if len(text) <= limit else text[:limit].rstrip() + '…'
 
 
-def head(title, up):
+def head(title, up, *, field_leaf=False):
+    leaf_css = f'<link rel="stylesheet" href="{up}assets/field-journal.css?v=2">\n' if field_leaf else ""
+    leaf_classes = " field-notebook-leaf field-dossier" if field_leaf else ""
+    brand = '<svg aria-hidden="true" viewBox="0 0 30 25" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M15 6c-3-2.7-7.5-3.6-12-2v14c4.5-1.2 8.9-.5 12 2 3.1-2.5 7.5-3.2 12-2V4c-4.5-1.6-9-.7-12 2Zm0 0v14M3 21c4.5-1 8.8-.6 12 1.7 3.2-2.3 7.5-2.7 12-1.7"/></svg>开放空间手记 <span>OVERFIELD</span>' if field_leaf else "OVERFIELD <b>／ 开放空间手记</b>"
     return f'''<!doctype html>
 {GENERATED}
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{escape(title)} · OverField 开放空间手记</title>
 <link rel="stylesheet" href="{up}assets/reading.css"><link rel="stylesheet" href="{up}assets/characters.css">
-<script defer src="{up}assets/characters.js"></script></head><body class="cast-page">
-<header><a class="brand" href="{up}index.html">OVERFIELD <b>／ 开放空间手记</b></a>
+{leaf_css}<script defer src="{up}assets/characters.js"></script></head><body class="cast-page{leaf_classes}">
+<header><a class="brand" href="{up}index.html">{brand}</a>
 <nav aria-label="站点导航"><a href="{up}index.html">手记首页</a><a href="{up}characters.html" aria-current="page">人物关系</a><a href="{up}story.html">剧情导览</a><a href="{up}reader.html">原文阅读器</a></nav></header>
 '''
 
@@ -387,7 +390,7 @@ class Dossier:
     def page(self, edges):
         p = self.p
         name = escape(p['name'])
-        out = [head(name + ' · 人物关系', '../'), '<main class="dossier" id="top">']
+        out = [head(name + ' · 人物关系', '../', field_leaf=self.p['id'] == 'fei'), '<main class="dossier" id="top">']
         out.append(f'<a class="back-index" href="../characters.html#p-{p["id"]}">‹ 人物目录</a>')
         role = escape(p['role'])
         out.append(f'<section class="identity"><div><p class="dossier-group">{p["group"]}</p><h1>{name}</h1><p class="role-name">{role}</p>')
