@@ -353,14 +353,34 @@
 }
 @media print {.map-card-hit {display:none}}
 
-/* Use the same quiet blue paper as the story guide; keep the map's edge contrast. */
-.cast-directory .cast-cover--desk {background:linear-gradient(115deg,#f5fbfc,#eaf5f6 65%,#f2edf7);border-color:#b7cfd5}
-.cast-directory .cast-cover-tab,.cast-directory .view-switch a[aria-current],
-.cast-directory .cast-group h2 {background:#dceff1;color:#31575f}
-.cast-directory .cast-group:nth-of-type(2n) h2 {background:#eee8f6}
-.cast-directory .cast-finder {background:#f4fafb;border-color:#c5dce1}
-.cast-page #cast-map .map-tools {background:linear-gradient(105deg,#f3fafb,#f4eff7);border-color:#c4d9df}
-.cast-page #cast-map #map-chart {background-color:#edf6f7;background-image:radial-gradient(#739bab48 .8px,transparent .8px);border-color:#bad4db}
+/* Share the guide's blue-grey ink and ivory paper. Lavender marks only uncertain links. */
+.field-cast .cast-directory {
+  --ink:var(--field-ink);--leaf:var(--field-link);--line:var(--field-rule);
+  --muted:#496773;--wash:var(--field-wash)
+}
+.field-cast .cast-directory .cast-cover--desk {
+  background:linear-gradient(#6aadc012 1px,transparent 1px),linear-gradient(90deg,#6aadc012 1px,transparent 1px),var(--field-paper);
+  background-size:22px 22px;border-color:var(--field-rule);box-shadow:4px 5px 0 #c9e8ec
+}
+.field-cast .cast-cover--desk h1 {color:#193e56}
+.field-cast .cast-directory .cast-cover--desk figure::before {background:#bfdee1dc}
+.field-cast .cast-directory .cast-cover-tab,.field-cast .cast-directory .view-switch a[aria-current],
+.field-cast .cast-directory .cast-group h2 {background:#dceff1;color:#31575f}
+.field-cast .cast-directory .view-switch {border-color:var(--field-rule)}
+.field-cast .cast-directory .view-switch a[aria-current] {border-color:#afcfd7;box-shadow:inset 0 -2px #80adbb}
+.field-cast .cast-directory .cast-finder {background:#f8fcfb;border-color:var(--field-rule)}
+.field-cast .cast-directory .sheet-entry {background:var(--field-wash);border-color:#8ab6c2}
+.field-cast .cast-directory .cast-grid li {background:var(--field-paper);border-color:#c8dce0}
+.field-cast .cast-directory .cast-grid a:is(:hover,:focus-visible),.field-cast .cast-directory .cast-grid li:target {background:#e5f3f4}
+.field-cast #cast-map .map-tools {background:#f8fcfb;border-color:var(--field-rule)}
+.field-cast #cast-map #map-chart {background-color:#edf6f7;background-image:radial-gradient(#739bab48 .8px,transparent .8px);border-color:#bad4db}
+.field-cast #map-chart .map-center,.field-cast #map-chart .map-branch {background:var(--field-paper);border-color:#b8cfd4}
+.field-cast #map-chart .map-center:hover {background:#e2f1f3;color:#24465a}
+.field-cast #map-chart .map-branch.thread-picked {background:#fff6e8}
+.field-cast #map-chart .map-lines path {stroke:#597f8b}
+.field-cast #map-chart .map-lines .map-active-thread {stroke:#a64d36}
+.field-cast #map-ties {background:var(--field-wash)}
+
 .cast-directory .cast-search {width:min(100%,24rem)}
 .cast-directory .cast-search > div {display:flex;align-items:center;gap:.45rem}
 .cast-directory .cast-search input {flex:1;min-width:0;width:100%;box-sizing:border-box;padding-inline:.7rem}

@@ -41,8 +41,9 @@
 }
 .journal-foldout__leaf--fei::before {background:#dbc8e8dd;left:62%;transform:rotate(-6deg)}
 @media (prefers-reduced-motion:no-preference) {
-  .journal-foldout__hinge.is-folded .journal-foldout__leaf {transform:translateY(.75rem) rotateX(58deg);opacity:.58}
-  .journal-foldout__hinge.is-rising .journal-foldout__leaf {transition:transform .72s cubic-bezier(.22,.72,.26,1),opacity .47s ease}
+  .journal-foldout__hinge.is-folded:not(:focus-within) .journal-foldout__leaf {transform:translateY(.75rem) rotateX(58deg);opacity:.58}
+  .journal-foldout__hinge.is-ready .journal-foldout__leaf {transition:transform .70s cubic-bezier(.22,.72,.26,1),opacity .47s ease}
+  .journal-foldout__hinge.is-ready.is-folded .journal-foldout__leaf {transition-duration:.48s,.38s}
 }
 @media(max-width:670px) {
   .journal-foldout__spread {grid-template-columns:1fr;background:#faf5eb}
