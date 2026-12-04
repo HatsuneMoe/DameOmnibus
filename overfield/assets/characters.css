@@ -284,3 +284,18 @@
 .cast-directory .map-legend i { width: 1.45rem; border-top: 2px solid #527e73; }
 .cast-directory .map-legend li + li i { border-top-style: dashed; }
 .cast-directory .map-branch.tentative { background: #f6eff8; }
+
+/* Notebook pinboard: the added spool only highlights an existing edge. */
+.cast-page #map-chart .map-lines .map-active-thread {stroke:#b45137;stroke-width:2.8}
+.cast-page #map-chart .map-lines .map-active-thread[pathLength] {stroke-dasharray:1;animation:cast-thread-in .45s ease-out both}
+@keyframes cast-thread-in {from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.cast-page #map-chart .map-branch.thread-picked {outline:2px solid #a76045;outline-offset:2px}
+.cast-page #map-chart .map-branch.tentative.thread-picked {outline-style:dashed}
+#map-chart .map-thread-button {flex:none;min-width:44px;min-height:44px;border:1px solid #bfcfc4;border-radius:47% 53% 46% 51%;background:#f5faf3;color:#386653;font-size:1.33rem;line-height:1;cursor:pointer}
+#map-chart .map-thread-button:hover,#map-chart .map-thread-button[aria-pressed="true"] {background:#f8e8d5;border-color:#a46144;color:#8a4530}
+#map-chart .map-thread-button:focus-visible {outline:2px solid #426b59;outline-offset:2px}
+#map-chart .map-edge-label {flex:1;min-width:0;overflow-wrap:anywhere}
+#map-chart .map-evidence {white-space:nowrap}
+#map-thread-note {min-height:1.55em;margin:.45em 0;font-size:.85rem;color:#47665b}
+@media (prefers-reduced-motion:reduce){.cast-page #map-chart .map-lines .map-active-thread[pathLength]{animation:none}}
+@media print {#map-chart .map-thread-button,#map-thread-note {display:none}}

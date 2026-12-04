@@ -290,8 +290,10 @@ function showContent(requestedArt) {
       const [,speaker,words] = speech;
       if (speaker !== lastSpeaker || !group) {
         group = make('div','speech');
-        const person = sceneSpeakers[speaker] || (inPlayback ? castIndex.playback[speaker]
-          : castIndex.books[activeFile]?.[speaker] || castIndex.voices[speaker]);
+        // Keep names that are intentionally withheld in the dialogue anonymous.
+        const anonymous = activeFile === 'C03' && speaker === '神秘少女';
+        const person = anonymous ? null : (sceneSpeakers[speaker] || (inPlayback ? castIndex.playback[speaker]
+          : castIndex.books[activeFile]?.[speaker] || castIndex.voices[speaker]));
         const tag = make(person ? 'a' : 'span', 'speaker');
         if (person) {
           tag.href = 'characters/' + person + '.html';
@@ -443,13 +445,16 @@ function updateRibbon() {
   ribbon.hidden = false;
   button.toggleAttribute('data-pinned', here);
   button.querySelector('span').textContent = here ? '取下这枚书签' : '夹在这一节';
-  jump.hidden = !pagePin || here;
+  const pinnedQuote = pagePin && new URLSearchParams(pagePin.hash).get('quote');
+  const currentQuote = new URLSearchParams(location.hash.slice(1)).get('quote');
+  const exactHere = here && (!pinnedQuote || (currentQuote === pinnedQuote && !!el('content').querySelector('.cited-line')));
+  jump.hidden = !pagePin || exactHere;
   if (pagePin) {
     jump.href = '#' + pagePin.hash;
-    jump.textContent = '翻回：' + pagePin.label;
+    jump.textContent = here && pinnedQuote ? '翻到书签那句' : '翻回：' + pagePin.label;
     jump.title = pagePin.label;
   }
-  el('ribbonNote').textContent = here ? '书签夹在这里。' : pagePin ? '再夹一处会替换它。' : '只留一枚，下次还在。';
+  el('ribbonNote').textContent = exactHere ? '书签夹在这里。' : here ? '这一节还有一句书签。' : pagePin ? '再夹一处会替换它。' : '只留一枚，下次还在。';
 }
 el('pinScene').addEventListener('click', () => {
   if (active < 0) return;

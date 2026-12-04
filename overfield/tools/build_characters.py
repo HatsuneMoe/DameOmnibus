@@ -142,12 +142,12 @@ def directory(people, edges):
         else:
             visible[slug] = p
     people = visible
-    out = [head('人物关系', '').replace('assets/characters.css','assets/characters.css?v=desk2').replace('assets/characters.js','assets/characters.js?v=walk2').replace('</head>', '<link rel="stylesheet" href="assets/walk-notebook.css?v=2"><link rel="stylesheet" href="assets/game-image-viewer.css?v=2"><script defer src="assets/game-image-viewer.js?v=2"></script>' + '</head>'), '<main class="cast-directory" id="top">']
+    out = [head('人物关系', '').replace('assets/characters.css','assets/characters.css?v=thread1').replace('assets/characters.js','assets/characters.js?v=thread1').replace('</head>', '<link rel="stylesheet" href="assets/walk-notebook.css?v=2"><link rel="stylesheet" href="assets/game-image-viewer.css?v=2"><script defer src="assets/game-image-viewer.js?v=2"></script>' + '</head>'), '<main class="cast-directory" id="top">']
     out.append('''<section class="cast-cover cast-cover--desk"><div><p class="cast-cover-tab">罗塔手记 · 人物页</p><h1>人物关系</h1><p>刚遇到一个名字？先翻人物目录。想知道两个人怎么认识的，再看关系图里的出处。</p><div class="cast-cover-links"><a href="#directory">翻人物目录 ↓</a><a href="#cast-story-routes">沿剧情找人 ↓</a></div><p class="cast-cover-return">没读过剧情？<a href="story.html#C00">先读报到第一天 ›</a></p><small>档案与关系图含主线、外传和收集文本剧透。</small></div>
 <figure><img src="assets/shis-friend.webp" alt="珂在蓝光中回过头"><figcaption>游戏映像《诗的朋友》</figcaption></figure></section>''')
     out.append('''<nav class="view-switch" aria-label="浏览方式" hidden><a href="#directory" data-view="directory">人物目录</a><a href="#map-shi" data-view="map">看关系图</a></nav>
-<section id="cast-map" hidden><div class="map-tools"><div><span class="map-board-tag">罗塔手记 · 人物夹</span><h2>把认识的人摊开看看</h2><p>点名字把那个人换到中间，点「出处」核对故事。虚线旁的便签是还有待确认的线索。</p><a class="walk-map-back" hidden>回到散步地图 ↩</a>
-<ul class="map-legend" aria-label="线条说明"><li><i aria-hidden="true"></i>人物关系</li><li><i aria-hidden="true"></i>身份或肖像待考</li></ul></div><label>图中人物 <select id="map-person"></select></label></div><div id="map-chart"></div><div id="map-ties" hidden></div></section><div id="directory">''')
+<section id="cast-map" hidden><div class="map-tools"><div><span class="map-board-tag">罗塔手记 · 人物夹</span><h2>把认识的人摊开看看</h2><p>点名字换人，点关系旁的小线轴单独看一条线。虚线还是待考，点「出处」可核对原文。</p><a class="walk-map-back" hidden>回到散步地图 ↩</a>
+<ul class="map-legend" aria-label="线条说明"><li><i aria-hidden="true"></i>人物关系</li><li><i aria-hidden="true"></i>身份或肖像待考</li></ul></div><label>图中人物 <select id="map-person"></select></label></div><div id="map-chart"></div><p id="map-thread-note" role="status"></p><div id="map-ties" hidden></div></section><div id="directory">''')
     out.append('''<div class="cast-finder"><div class="cast-search" hidden><label for="cast-query">查找人物</label>
 <div><input id="cast-query" type="search" autocomplete="off" placeholder="输入姓名或称呼，如「阿虎」"><button type="button" id="clear-query" hidden>清除</button></div></div>
 <nav class="group-nav" aria-label="人物目录分组">''')
