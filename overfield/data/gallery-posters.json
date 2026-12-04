@@ -2,6 +2,81 @@
   "source": "Windows client 2026-11-25-19-54-41; Poster and String_Simplified",
   "posters": [
     {
+      "poster": 1,
+      "localeId": 10010,
+      "title": "暖冬早茶",
+      "caption": "冬日的清晨，早茶时间一如平常，蓝玫瑰也一如既往，静静绽放。",
+      "asset": "gallery/poster-001.webp",
+      "width": 1600,
+      "height": 1131,
+      "provenance": {
+        "texture": "poster1_1",
+        "bundle": "assets_development_arts_ui_atlas_cn_resbundle_texture_poster_1.bundle",
+        "bundleHash": "f61b190dfc24e19e92425d023feeaa5e",
+        "originalDimensions": [
+          2048,
+          2048
+        ],
+        "alphaCropLtrb": [
+          0,
+          300,
+          2048,
+          1748
+        ],
+        "sha256": "9828e19a2a8beb0bbbd176b39654548f89026d7533a68c29132e3d54be9926f5"
+      }
+    },
+    {
+      "poster": 2,
+      "localeId": 10020,
+      "title": "画室绿荫",
+      "caption": "他坐在画室常坐的位置上，忽然发现头顶一直存在着一抹绿荫。",
+      "asset": "gallery/poster-002.webp",
+      "width": 1600,
+      "height": 1131,
+      "provenance": {
+        "texture": "poster2_1",
+        "bundle": "assets_development_arts_ui_atlas_cn_resbundle_texture_poster_2.bundle",
+        "bundleHash": "d3998d027a2be867ce60b764d5230ccb",
+        "originalDimensions": [
+          2048,
+          2048
+        ],
+        "alphaCropLtrb": [
+          0,
+          300,
+          2048,
+          1748
+        ],
+        "sha256": "df0208ce0d929f57cc48ac53272ba0c465b1e474cbd3e2015211bfa1cea6467c"
+      }
+    },
+    {
+      "poster": 3,
+      "localeId": 10030,
+      "title": "可可的休息日",
+      "caption": "作为客人品尝咖啡，是另一种别样的香味。",
+      "asset": "gallery/poster-003.webp",
+      "width": 1600,
+      "height": 1131,
+      "provenance": {
+        "texture": "poster3_1",
+        "bundle": "assets_development_arts_ui_atlas_cn_resbundle_texture_poster_3.bundle",
+        "bundleHash": "39a018edcf43f17240badc64483e7fa6",
+        "originalDimensions": [
+          2048,
+          2048
+        ],
+        "alphaCropLtrb": [
+          0,
+          300,
+          2048,
+          1748
+        ],
+        "sha256": "fe334c0ca01706b1f34c55c74d53e8f1d06ab62848fc5fa0a3ca2418eb9c69fe"
+      }
+    },
+    {
       "poster": 4,
       "localeId": 10040,
       "title": "妙与喵",
@@ -11,11 +86,86 @@
       "height": 1131
     },
     {
+      "poster": 7,
+      "localeId": 10070,
+      "title": "像姐姐一样",
+      "caption": "“别乱动哦，等姐姐帮你扎一个饭团形状的马尾辫！”“好，别忘了蝴蝶结！”",
+      "asset": "gallery/poster-007.webp",
+      "width": 1600,
+      "height": 1131,
+      "provenance": {
+        "texture": "poster7_1",
+        "bundle": "assets_development_arts_ui_atlas_cn_resbundle_texture_poster_7.bundle",
+        "bundleHash": "d72cf395fb915e3bd2f2a3d28e186ca9",
+        "originalDimensions": [
+          2048,
+          2048
+        ],
+        "alphaCropLtrb": [
+          0,
+          300,
+          2048,
+          1748
+        ],
+        "sha256": "935774902a6f7612594e857328db7d9826a53cb9b884f2312e8daa453b495cd9"
+      }
+    },
+    {
       "poster": 11,
       "localeId": 10110,
       "title": "行程",
       "caption": "“行程已经订好了，可不能让下一位采访对象等得太久。”",
       "asset": "cast/connie-itinerary.webp"
+    },
+    {
+      "poster": 14,
+      "localeId": 10140,
+      "title": "避雨",
+      "caption": "一场骤雨，有人在店内休憩，有人在檐下等待。路边的小猫，你也在躲雨吗？",
+      "asset": "gallery/poster-014.webp",
+      "width": 1600,
+      "height": 1131,
+      "provenance": {
+        "texture": "poster14_1",
+        "bundle": "assets_development_arts_ui_atlas_cn_resbundle_texture_poster_14.bundle",
+        "bundleHash": "c722b4cd9b83d9939cf6c6c382d6e96c",
+        "originalDimensions": [
+          2048,
+          2048
+        ],
+        "alphaCropLtrb": [
+          0,
+          300,
+          2048,
+          1748
+        ],
+        "sha256": "56a8ba45924c64c6e754d2f3591ac96dd9d5db57435174632e146dada6e7804e"
+      }
+    },
+    {
+      "poster": 16,
+      "localeId": 10160,
+      "title": "小吃街",
+      "caption": "“下一家！下一家！”“莉也要吃！”",
+      "asset": "gallery/poster-016.webp",
+      "width": 1600,
+      "height": 1131,
+      "provenance": {
+        "texture": "poster16_1",
+        "bundle": "assets_development_arts_ui_atlas_cn_resbundle_texture_poster_16.bundle",
+        "bundleHash": "9eb653ac69777cbbd378f2cae7a57d21",
+        "originalDimensions": [
+          2048,
+          2048
+        ],
+        "alphaCropLtrb": [
+          0,
+          300,
+          2048,
+          1748
+        ],
+        "sha256": "3542f13ce9e4d57fb6d102b1ef8a40f0a815d5cd49fafd3a8a2b4fc084c037ca"
+      }
     },
     {
       "poster": 21,
@@ -27,6 +177,106 @@
       "height": 1131
     },
     {
+      "poster": 24,
+      "localeId": 10240,
+      "title": "快餐时间",
+      "caption": "“啊——我的汉堡！我的薯条！我的可乐！”“希望人没事……”",
+      "asset": "gallery/poster-024.webp",
+      "width": 1600,
+      "height": 1131,
+      "provenance": {
+        "texture": "poster24_1",
+        "bundle": "assets_development_arts_ui_atlas_cn_resbundle_texture_poster_24.bundle",
+        "bundleHash": "2ccf7d9f4b998c3ab85a7e450a9bfcdf",
+        "originalDimensions": [
+          2048,
+          2048
+        ],
+        "alphaCropLtrb": [
+          0,
+          300,
+          2048,
+          1748
+        ],
+        "sha256": "a12270cb9f55f7ee280934cc9bb5a3712468d1b44d3947afedecd4fe029ccd9c"
+      }
+    },
+    {
+      "poster": 26,
+      "localeId": 10260,
+      "title": "停泊",
+      "caption": "晒着日光的下午茶，散发着海水和绿植的香气。在港湾停摆一日。",
+      "asset": "gallery/poster-026.webp",
+      "width": 1600,
+      "height": 1132,
+      "provenance": {
+        "texture": "poster26_1",
+        "bundle": "assets_development_arts_ui_atlas_cn_resbundle_texture_poster_26.bundle",
+        "bundleHash": "bb453765837d2c1a5bd06406304233e8",
+        "originalDimensions": [
+          2048,
+          2048
+        ],
+        "alphaCropLtrb": [
+          0,
+          300,
+          2048,
+          1749
+        ],
+        "sha256": "53e6910050d0118351e53e0b78de2c2a070ec98d3e6cd13c4122cd74ad91b307"
+      }
+    },
+    {
+      "poster": 28,
+      "localeId": 10280,
+      "title": "温室",
+      "caption": "为无法独自存活的植物延续生命，是植物所愿吗？",
+      "asset": "gallery/poster-028.webp",
+      "width": 1600,
+      "height": 1131,
+      "provenance": {
+        "texture": "poster28_1",
+        "bundle": "assets_development_arts_ui_atlas_cn_resbundle_texture_poster_28.bundle",
+        "bundleHash": "61717785fee67b3cfa1df36ece14f8e6",
+        "originalDimensions": [
+          2048,
+          2048
+        ],
+        "alphaCropLtrb": [
+          0,
+          300,
+          2048,
+          1748
+        ],
+        "sha256": "8506be4514be2ffa9b2485f78fdf8358d5e1074e7dd6aeab6cec8f546fb92a09"
+      }
+    },
+    {
+      "poster": 29,
+      "localeId": 10290,
+      "title": "设计图",
+      "caption": "金色的阳光铺满工作台，照亮了一份崭新的设计图。",
+      "asset": "gallery/poster-029.webp",
+      "width": 1600,
+      "height": 1132,
+      "provenance": {
+        "texture": "poster29_1",
+        "bundle": "assets_development_arts_ui_atlas_cn_resbundle_texture_poster_29.bundle",
+        "bundleHash": "fc0e46ec037e5bb7c71e9f8ad28d1574",
+        "originalDimensions": [
+          2048,
+          2048
+        ],
+        "alphaCropLtrb": [
+          0,
+          300,
+          2048,
+          1749
+        ],
+        "sha256": "b6548da88e30212e09e971621ca59d415fba76634873a040951775d601038f48"
+      }
+    },
+    {
       "poster": 31,
       "localeId": 10310,
       "title": "吃播",
@@ -34,11 +284,61 @@
       "asset": "cast/qiqi-broadcast.webp"
     },
     {
+      "poster": 32,
+      "localeId": 10320,
+      "title": "玫瑰庭院",
+      "caption": "芙坐在蓝色的玫瑰庭院中，静静享受沁入茶水中的淡淡花香。",
+      "asset": "gallery/poster-032.webp",
+      "width": 1600,
+      "height": 1131,
+      "provenance": {
+        "texture": "poster32_1",
+        "bundle": "assets_development_arts_ui_atlas_cn_resbundle_texture_poster_32.bundle",
+        "bundleHash": "148fd6636af4d4c0ec1b18d4de1d71f9",
+        "originalDimensions": [
+          2048,
+          2048
+        ],
+        "alphaCropLtrb": [
+          0,
+          300,
+          2048,
+          1748
+        ],
+        "sha256": "1b9b4f119ed0259bb7208a28866862bd44381ad7661408fd66e87ebe03caf41a"
+      }
+    },
+    {
       "poster": 37,
       "localeId": 10370,
       "title": "照料花草",
       "caption": "不想画画的时候，帕也会找点别的事情来做，比如照料花草。",
       "asset": "cast/parsifal-garden.webp"
+    },
+    {
+      "poster": 38,
+      "localeId": 10380,
+      "title": "吹吹风",
+      "caption": "琳决定把丽菈拽出去透透气，来一场开开心心的短途旅行。",
+      "asset": "gallery/poster-038.webp",
+      "width": 1600,
+      "height": 1131,
+      "provenance": {
+        "texture": "poster38_1",
+        "bundle": "assets_development_arts_ui_atlas_cn_resbundle_texture_poster_38.bundle",
+        "bundleHash": "183606b58aba098cc660784171d9e4e3",
+        "originalDimensions": [
+          2048,
+          2048
+        ],
+        "alphaCropLtrb": [
+          0,
+          300,
+          2048,
+          1748
+        ],
+        "sha256": "91f7195ffb9ed98d2195d8df4afd5958a8704cdffb44797f391407e99cd73481"
+      }
     },
     {
       "poster": 40,
@@ -67,6 +367,56 @@
       "note": "index.html#fei-first-photo-title"
     },
     {
+      "poster": 53,
+      "localeId": 10530,
+      "title": "小雏菊",
+      "caption": "草坪上的小雏菊开了，兔似乎闻见了一股淡淡的清香。",
+      "asset": "gallery/poster-053.webp",
+      "width": 1600,
+      "height": 1131,
+      "provenance": {
+        "texture": "poster53_1",
+        "bundle": "assets_development_arts_ui_atlas_cn_resbundle_texture_poster_53.bundle",
+        "bundleHash": "b6754214bd8fed1cd5f1d8689e338556",
+        "originalDimensions": [
+          2048,
+          2048
+        ],
+        "alphaCropLtrb": [
+          0,
+          300,
+          2048,
+          1748
+        ],
+        "sha256": "29f96d4dc0bb12b34e2c406131e9760c0acd8add1df54da70688e249dcf437bd"
+      }
+    },
+    {
+      "poster": 56,
+      "localeId": 10560,
+      "title": "花间手作",
+      "caption": "蔷薇花开了，丹小姐为模特量身定制的裙子也印上了春天的色彩。",
+      "asset": "gallery/poster-056.webp",
+      "width": 1600,
+      "height": 1131,
+      "provenance": {
+        "texture": "poster56_1",
+        "bundle": "assets_development_arts_ui_atlas_cn_resbundle_texture_poster_56.bundle",
+        "bundleHash": "2717c94d2b9a565834155b445ae68c0c",
+        "originalDimensions": [
+          2048,
+          2048
+        ],
+        "alphaCropLtrb": [
+          0,
+          300,
+          2048,
+          1748
+        ],
+        "sha256": "4a2604e3b98e777c88974dde1a1475962e36c7339fc1ade46bdf8601bf5d06d0"
+      }
+    },
+    {
       "poster": 62,
       "localeId": 10620,
       "title": "咖啡座",
@@ -76,6 +426,56 @@
       "height": 1131,
       "reader": "reader.html#file=C00&scene=Dialog100091_Chat&art=poster-062",
       "linkNote": "同场活动配图"
+    },
+    {
+      "poster": 65,
+      "localeId": 10650,
+      "title": "拉花",
+      "caption": "“欢迎光临。”可可站在柜台后，将奶油缓缓倒入煮好的咖啡中。",
+      "asset": "gallery/poster-065.webp",
+      "width": 1600,
+      "height": 1131,
+      "provenance": {
+        "texture": "poster65_1",
+        "bundle": "assets_development_arts_ui_atlas_cn_resbundle_texture_poster_65.bundle",
+        "bundleHash": "0f6b97ba5d16232f24ad1c501432985d",
+        "originalDimensions": [
+          2048,
+          2048
+        ],
+        "alphaCropLtrb": [
+          0,
+          300,
+          2048,
+          1748
+        ],
+        "sha256": "2bffdfe03044c19d208d63362c3036fbbf69d873a74f24c913a0fe9f3b589f31"
+      }
+    },
+    {
+      "poster": 72,
+      "localeId": 10720,
+      "title": "俯瞰城市",
+      "caption": "清晨，覆盖着稀薄雾气的城市，正在她的眼中悄然苏醒。",
+      "asset": "gallery/poster-072.webp",
+      "width": 1600,
+      "height": 1131,
+      "provenance": {
+        "texture": "poster72_1",
+        "bundle": "assets_development_arts_ui_atlas_cn_resbundle_texture_poster_72.bundle",
+        "bundleHash": "56a0d663aeaa79e0195d90625e11080a",
+        "originalDimensions": [
+          2048,
+          2048
+        ],
+        "alphaCropLtrb": [
+          0,
+          300,
+          2048,
+          1748
+        ],
+        "sha256": "05c3949f7516ee752f619c588947acd099ec2ceb8bb1fa310d3e862724f4b2ff"
+      }
     },
     {
       "poster": 80,
@@ -97,6 +497,31 @@
       "title": "欢迎光临",
       "caption": "“欢迎光临Star Buster咖啡厅！”",
       "asset": "episode-085.webp"
+    },
+    {
+      "poster": 86,
+      "localeId": 10860,
+      "title": "培育",
+      "caption": "沐浴在清澈透明的水与阳光之中，一株株植物正在静静地生长。",
+      "asset": "gallery/poster-086.webp",
+      "width": 1600,
+      "height": 1131,
+      "provenance": {
+        "texture": "poster86_1",
+        "bundle": "assets_development_arts_ui_atlas_cn_resbundle_texture_poster_86.bundle",
+        "bundleHash": "07cbb128ba157ba8e689429ea6a358df",
+        "originalDimensions": [
+          2048,
+          2048
+        ],
+        "alphaCropLtrb": [
+          0,
+          300,
+          2048,
+          1748
+        ],
+        "sha256": "7ab5bd650bfa5bc246a2f2000ca18a2c5fe40f2425161acf782f97ea650526d7"
+      }
     },
     {
       "poster": 87,
@@ -164,6 +589,31 @@
       "caption": "从雨后镜面般的积水中，菲看见了她所熟悉的另一个世界。",
       "asset": "mirror-world.webp",
       "note": "index.html#fei-first-photo-title"
+    },
+    {
+      "poster": 109,
+      "localeId": 11090,
+      "title": "时钟书塔",
+      "caption": "穿过空间与时间，登上知识的阶梯。",
+      "asset": "gallery/poster-109.webp",
+      "width": 1600,
+      "height": 1130,
+      "provenance": {
+        "texture": "poster109_1",
+        "bundle": "assets_development_arts_ui_atlas_cn_resbundle_texture_poster_109.bundle",
+        "bundleHash": "a3f386e6b5199e2e958b3016949e44fa",
+        "originalDimensions": [
+          2048,
+          2048
+        ],
+        "alphaCropLtrb": [
+          0,
+          301,
+          2048,
+          1748
+        ],
+        "sha256": "bc2f838ae8f7981b58ab4d8c00e7690fc5157c17b7e751e468972d8573b061b9"
+      }
     },
     {
       "poster": 110,
@@ -390,5 +840,25 @@
       "caption": "小小吸血鬼，抱着糖果准备入睡。愿她在万圣节，做一个糖果般甜蜜的梦。",
       "asset": "episode-203.webp"
     }
+  ],
+  "latestBatch": [
+    1,
+    2,
+    3,
+    7,
+    14,
+    16,
+    24,
+    26,
+    28,
+    29,
+    32,
+    38,
+    53,
+    56,
+    65,
+    72,
+    86,
+    109
   ]
 }

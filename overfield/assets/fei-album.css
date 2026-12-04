@@ -1,0 +1,45 @@
+:root{--ink:#304e55;--plum:#735268;--edge:#b9ccc2;--paper:#fffaf0;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 88% 1%,#fff3e3,transparent 37rem),#e5efed;color:var(--ink);font:16px/1.65 system-ui,sans-serif}
+a{color:var(--plum);text-underline-offset:.22em}
+:focus-visible{outline:2px solid #8c617a;outline-offset:3px}
+.fei-top{border-bottom:1px solid #bacfc9;background:#f8faf2a8}
+.fei-top nav{max-width:64rem;margin:auto;padding:.75rem clamp(1rem,4vw,2.4rem);display:flex;gap:1.25rem;flex-wrap:wrap;font-size:.89rem}
+main{max-width:64rem;margin:auto;padding:clamp(1rem,4vw,2.4rem)}
+.fei-cover{display:flex;align-items:center;justify-content:space-between;gap:.7rem;border-bottom:1px solid #c0d0c7;padding:.15rem 0 .7rem}
+.fei-cover h1{font-size:clamp(2rem,6.8vw,3.75rem);line-height:1.1;letter-spacing:.055em;margin:.2em 0}
+.fei-cover p:last-child{margin:.55rem 0}
+.fei-cover svg{width:clamp(3.25rem,12vw,8rem);flex-shrink:0;transform:rotate(8deg)}
+.leaf-kicker{font-size:.77rem;letter-spacing:.135em;font-weight:750;color:var(--plum);margin:.2em 0}
+.fei-tabs{display:flex;flex-wrap:wrap;gap:.32rem;margin:1.15rem .2rem -.17rem;position:relative;z-index:2}
+.fei-tabs a{border:1px solid #afc1b8;border-radius:8px 8px 0 0;display:inline-flex;align-items:center;gap:.35rem;min-height:44px;padding:.25rem .68rem;background:#f8f9ec;color:#31585d;text-decoration:none;font-size:.9rem}
+.fei-tabs a span{color:#816174;font-size:.68rem}
+.fei-tabs a[aria-current],.fei-tabs a:hover{background:#f4e3e9;color:#644156;border-color:#a87d96}
+.fei-pages{display:grid;gap:.7rem}
+.fei-enhanced .fei-pages{gap:0;touch-action:pan-y pinch-zoom}
+.fei-leaf{--tint:#f5e4e9;--stamp:#b58ea2;min-width:0;scroll-margin-top:1rem;display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,1fr);align-items:center;gap:clamp(.65rem,3vw,2rem);padding:clamp(.9rem,3vw,1.85rem);border:1px solid var(--edge);border-radius:8px 15px 12px 9px;background:linear-gradient(130deg,var(--tint),var(--paper) 58%);box-shadow:4px 6px 0 #b5ccc3a0}
+.fei-enhanced .fei-leaf{grid-area:1/1}
+.fei-leaf[aria-hidden=true]{visibility:hidden;pointer-events:none}
+.fei-leaf[data-tone=mint]{--tint:#dcece3;--stamp:#8cb4a7}
+.fei-leaf[data-tone=gold]{--tint:#f4ead0;--stamp:#c7aa78}
+.fei-leaf[data-tone=blue]{--tint:#e0ecf2;--stamp:#91aebd}
+.fei-leaf .fei-print{position:relative;background:#fffdf0;margin:.2rem 0;padding:.38rem .38rem .28rem;border:1px solid #bac9bd;border-radius:4px;box-shadow:2px 4px 0 #a6bcb150;transform:rotate(-1.5deg);min-width:0}
+.fei-leaf:nth-child(even) .fei-print{transform:rotate(1deg)}
+.fei-print::before{content:"";position:absolute;z-index:2;width:23%;height:.86rem;left:38%;top:-.5rem;background:var(--stamp);opacity:.72;clip-path:polygon(2% 5%,100% 0,96% 100%,0 90%);transform:rotate(-3deg);pointer-events:none}
+.fei-print img{display:block;width:100%;height:auto;aspect-ratio:1.415;object-fit:contain;background:#e5efe7;border-radius:2px}
+.fei-print figcaption{font-size:.78rem;margin:.4rem .28rem .2rem;display:flex;flex-wrap:wrap;gap:0 .35rem}
+.fei-print figcaption a{margin-left:auto}
+.fei-leaf h2{font-size:clamp(1.3rem,3.4vw,2.02rem);line-height:1.33;margin:.14em 0 .4em}
+.fei-leaf-copy p:not(.leaf-kicker){margin:.4rem 0;font-size:.95rem}
+.fei-leaf blockquote{border-left:2px solid var(--stamp);padding:.43rem .65rem;margin:.8rem 0;background:#fffdf2a5;color:#455e65;font-size:.92rem}
+.leaf-links{display:flex;flex-wrap:wrap;gap:.45rem .85rem;font-size:.84rem;color:#4a6c70}
+.trail-link{font-weight:750}
+.fei-turners{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin:.9rem .15rem .28rem}
+.fei-turners[hidden]{display:none}
+.fei-turners button{border:1px solid #a4bcb4;min-height:44px;border-radius:6px 9px 5px 9px;background:#fbfaee;color:var(--ink);font:inherit;font-size:.9rem;cursor:pointer;padding:.32rem .7rem}
+.fei-turners button:hover{background:#f6e4eb}
+.fei-turners button[aria-disabled=true]{opacity:.48;cursor:default}
+.fei-turners p{color:#55737a;font-size:.79rem;margin:0}
+.fei-footer{font-size:.8rem;color:#516c70;margin:.85rem .14rem}
+@media(max-width:620px){.fei-leaf{grid-template-columns:minmax(0,1fr);align-content:start}.fei-leaf-copy p:not(.leaf-kicker){font-size:.90rem}.fei-tabs a{flex:1 0 20%;justify-content:center;padding-inline:.24rem}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}

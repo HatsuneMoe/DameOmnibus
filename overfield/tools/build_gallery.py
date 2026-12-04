@@ -14,7 +14,9 @@ OTHER_GROUP = ('other', '日常与其他')
 
 
 def render():
-    catalog = json.loads((BASE/'data'/'gallery-posters.json').read_text(encoding='utf-8'))['posters']
+    album = json.loads((BASE/'data'/'gallery-posters.json').read_text(encoding='utf-8'))
+    catalog=album['posters']
+    latest=set(album.get('latestBatch', []))
     with (BASE/'data'/'client-art.csv').open(encoding='utf-8-sig', newline='') as source:
         files = {row[0]: (row[1], row[2], row[3]) for row in list(csv.reader(source))[1:] if len(row) == 4}
     story = (BASE/'story.html').read_text(encoding='utf-8')
@@ -74,7 +76,8 @@ def render():
             links='<span>映像与配文</span>'
         image = 'assets/'+asset
         thumb = 'assets/eye-over-sakura-480.webp' if n==123 else image
-        card = f'''<li id="poster-{n:03}" data-group="{groupid}" class="album-card">
+        flag=" data-new" if n in latest else ""
+        card = f'''<li id="poster-{n:03}" data-group="{groupid}" class="album-card"{flag}>
   <a class="game-image-link" href="{image}" data-album-image data-image-title="{title}" data-image-official="{caption}" aria-haspopup="dialog" aria-label="{label}">
     <img src="{thumb}" loading="lazy" decoding="async" width="{entry.get('width',1080)}" height="{entry.get('height',763)}" alt="{title}"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -83,6 +86,7 @@ def render():
   <p class="album-links">{links}</p>
 </li>'''
         posters.append(card)
+    assert latest <= found, 'New-batch poster missing'
     return '\n'.join(posters)+'\n'
 
 

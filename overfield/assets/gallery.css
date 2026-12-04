@@ -38,3 +38,5 @@ h1{font-size:clamp(2.2rem,7vw,4.2rem);line-height:1.08;margin:.12em 0 .2em;lette
 @media(max-width:790px){.album-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.album-hero{grid-template-columns:1fr;gap:.7rem}.album-hero figure{max-width:19rem}.album-grid{gap:.56rem}.album-card{padding:.36rem .35rem .52rem}.album-card h2{font-size:.98rem}.album-meta{font-size:.67rem}.album-links{font-size:.75rem}.game-image-tools{justify-content:space-between;gap:.25rem;padding-inline:.4rem}.game-image-tools button,.game-image-tools a{padding-inline:.43rem}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+.album-feature a{display:inline-block;padding:.23rem .6rem;background:#f6e5eb;border:1px solid #d6abbc;border-radius:4px 9px 7px 5px;font-size:.87rem;font-weight:720}
