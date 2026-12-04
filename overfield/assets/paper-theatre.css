@@ -1,0 +1,36 @@
+/* A small, reversible pop-up scene. Only the illustration moves. */
+.paper-theatre {
+  margin:1.35rem 0 1.5rem;padding:.7rem clamp(.65rem,2.5vw,1.65rem) .9rem;
+  border:1px solid #cabbd3;border-radius:.85rem 1.4rem .75rem 1.15rem;
+  background:#fcf7f3;box-shadow:0 7px 0 -4px #e4d8df;color:#493b51;
+}
+.paper-stage {
+  position:relative;overflow:hidden;isolation:isolate;max-width:34rem;margin:auto;
+  aspect-ratio:460/240;border-radius:.65rem 1rem .8rem .9rem;
+  background:radial-gradient(ellipse at 50% 78%,#f2e0dd85,transparent 62%);
+  perspective:650px;
+}
+.paper-stage svg {position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.paper-stage .paper-layer {transform-origin:50% var(--hinge);transform:rotateX(var(--fold,0deg))}
+.paper-layer--back {--hinge:76%}
+.paper-layer--lanterns {--hinge:72%}
+.paper-layer--crystals {--hinge:83%}
+.paper-theatre figcaption {display:flex;align-items:center;flex-wrap:wrap;gap:.35rem .7rem;line-height:1.55}
+.paper-stamp {
+  display:inline-block;padding:.12rem .42rem;border:1px dashed #846c91;border-radius:.36rem .54rem .3rem .48rem;
+  color:#674b78;background:#f0e6f6;font-size:.78rem;transform:rotate(-3deg)
+}
+.paper-caption-note {color:#6a5367;font-size:.82rem}
+.paper-pin {
+  margin-inline-start:auto;padding:0 .65rem;min-height:44px;
+  border:1px solid #c8b2ce;border-radius:.65rem .45rem .55rem .7rem;
+  background:#fffaf5;color:#624972;font:inherit;font-size:.84rem;cursor:pointer
+}
+.paper-pin[hidden] {display:none}
+.paper-pin:is(:hover,[aria-pressed="true"]) {background:#f0e5f4}
+.paper-pin:focus-visible {outline:2px solid #654b79;outline-offset:3px}
+@media(max-width:420px) {.paper-pin{margin-inline-start:0}.paper-theatre figcaption{gap:.35rem .48rem}}
+@media (prefers-reduced-motion:reduce),print {
+  .paper-stage .paper-layer {transform:none}
+  .paper-pin {display:none}
+}
