@@ -12,10 +12,11 @@
    stage.classList.toggle('is-peeking',n>.47);
    stage.dataset.view=n>.47?'back':n<-.47?'left':'front';
  };
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)');
  let pointer=null, x=0, y=0, horizontal=false, paint=0, target=0, ripples=0;
  function angleFrame(){paint=0;set(target);}
  surface.addEventListener('pointerdown',e=>{
-   if(pointer!==null||!e.isPrimary||e.button!==0) return;
+   if(reduced.matches||pointer!==null||!e.isPrimary||e.button!==0) return;
    pointer=e.pointerId;x=e.clientX;y=e.clientY;horizontal=false;
 
  });
@@ -41,6 +42,7 @@
  }
  ['pointerup','pointercancel'].forEach(name=>window.addEventListener(name,stop));
  window.addEventListener('blur',()=>stop());
+ reduced.addEventListener('change',()=>stop());
  bar.querySelectorAll('[data-angle]').forEach(b=>b.addEventListener('click',()=>set(Number(b.dataset.angle))));
  stage.querySelector('[data-stop="1"]')?.addEventListener('click',()=>{
    scene.classList.remove('sk-is-rippling');clearTimeout(ripples);

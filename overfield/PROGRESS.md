@@ -22,10 +22,10 @@
 | [C07](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07) | 29 | 3 | 0/29 | 0 | 29 |
 | [C08](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08) | 52 | 23 | 0/52 | 0 | 52 |
 | [C09](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09) | 32 | 11 | 0/32 | 0 | 32 |
-| **外传** | 122 | 24 | 0/122 | 0 | 122 |
+| **外传** | 122 | 25 | 0/122 | 0 | 122 |
 | [S01](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01) | 39 | 3 | 0/39 | 0 | 39 |
 | [S02](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02) | 29 | 12 | 0/29 | 0 | 29 |
-| [S03](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03) | 29 | 6 | 0/29 | 0 | 29 |
+| [S03](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03) | 29 | 7 | 0/29 | 0 | 29 |
 | [S04](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04) | 25 | 3 | 0/25 | 0 | 25 |
 | **活动与玩法** | 12 | 3 | 0/12 | 0 | 12 |
 | [Activity](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Activity) | 10 | 3 | 0/10 | 0 | 10 |

@@ -7,9 +7,9 @@
   const jumpButton=root.querySelector('.sk-umbrella-entry'), jumpLabel=jumpButton.querySelector('span');
   const status=root.querySelector('.sk-umbrella-status');
   const reduced=matchMedia('(prefers-reduced-motion: reduce)'), total=path.getTotalLength(), stops=[.25,.90,.99];
-  const umbrellas=[{x:479,y:184},{x:364,y:151},{x:619,y:159}];
-  const labels=['踩第一把纸伞 ↗','踩第二把纸伞 ↖','踩第三把纸伞 ↗','下来留张纸条 ↘'];
-  const reports=['纸伞也能当跳台，点一把试试。','第一把踩稳了！青纸伞在左上方。','青纸伞亮起来了。再往右跳一把！','三把都踩到了！可以下来留张纸条。'];
+  const umbrellas=[{x:389,y:220},{x:495,y:174},{x:617,y:132}];
+  const labels=['踩第一把纸伞 ↗','踩第二把纸伞 ↗','踩第三把纸伞 ↗','下来留张纸条 ↘'];
+  const reports=['第一把花伞在红桥下面，点它试试。','从粉伞上看，竹台前还有一把蓝伞。','蓝伞上再抬头，树梢边那把是下一站。','三把都踩到了，可以下来留张纸条。'];
   let current=0, point=null, index=0, jumpStep=0, open=false, frame=0, visibilityFrame=0, timer=0, hasEntered=false, airborne=false, finishMotion=null;
 
   const pathPoint=t=>path.getPointAtLength(t*total);
@@ -136,7 +136,7 @@
     const next=jumpStep;
     clearMove();
     jumpButton.setAttribute('aria-disabled','true');
-    leap(umbrellas[next],next===0?52:next===1?45:56,()=>setJumpUI(next+1));
+    leap(umbrellas[next],next===0?36:next===1?25:18,()=>setJumpUI(next+1));
   });
   book.addEventListener('focusout',schedule);
   reduced.addEventListener('change',()=>{
