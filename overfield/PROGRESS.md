@@ -2,7 +2,7 @@
 
 <!-- 由 tools/story_progress.py 生成；别手改。 -->
 
-**最近复核：S01。**
+**最近复核：S02。**
 
 这里量的是当前仓库的对白导出，不是原游戏完整度。
 「已有引用」只数首页、剧情导览中能定位的场景；不代表已经分拣。
@@ -22,16 +22,16 @@
 | [C07](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07) | 29 | 3 | 29/29 | 0 | 0 |
 | [C08](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08) | 52 | 24 | 52/52 | 0 | 0 |
 | [C09](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09) | 32 | 12 | 32/32 | 0 | 0 |
-| **外传** | 122 | 26 | 39/122 | 0 | 83 |
+| **外传** | 122 | 26 | 68/122 | 0 | 54 |
 | [S01](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01) | 39 | 4 | 39/39 | 0 | 0 |
-| [S02](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02) | 29 | 12 | 0/29 | 0 | 29 |
+| [S02](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02) | 29 | 12 | 29/29 | 0 | 0 |
 | [S03](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03) | 29 | 7 | 0/29 | 0 | 29 |
 | [S04](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04) | 25 | 3 | 0/25 | 0 | 25 |
 | **活动与玩法** | 12 | 3 | 0/12 | 0 | 12 |
 | [Activity](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Activity) | 10 | 3 | 0/10 | 0 | 10 |
 | [Gameplay](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Gameplay) | 2 | 0 | 0/2 | 0 | 2 |
 
-逐段台账：[C00](#c00逐段台账) · [C01](#c01逐段台账) · [C02](#c02逐段台账) · [C03](#c03逐段台账) · [C04](#c04逐段台账) · [C05](#c05逐段台账) · [C06](#c06逐段台账) · [C07](#c07逐段台账) · [C08](#c08逐段台账) · [C09](#c09逐段台账) · [S01](#s01逐段台账)
+逐段台账：[C00](#c00逐段台账) · [C01](#c01逐段台账) · [C02](#c02逐段台账) · [C03](#c03逐段台账) · [C04](#c04逐段台账) · [C05](#c05逐段台账) · [C06](#c06逐段台账) · [C07](#c07逐段台账) · [C08](#c08逐段台账) · [C09](#c09逐段台账) · [S01](#s01逐段台账) · [S02](#s02逐段台账)
 
 ## C00：逐段台账
 
@@ -775,6 +775,42 @@
 | [Dialog200133_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200133_Chat) | 关键 |  | 菲说第一次担任主持，可能无法陪队长逛M03，请队长到场，没提前透露全部惊喜。 |
 | [Dialog200141_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200141_Chat) | 关键 |  | F07x上层在风险降到可进入后解封，研究部准备重绘地图，仍要留意安全。 |
 | [Dialog200142_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200142_Chat) | 补充 |  | 抵达F07x后菲请大家跟紧，诗先跑去招呼大家看颠倒的风景。 |
+
+## S02：逐段台账
+
+原文顺序不等于游戏中的解锁或触发顺序。
+
+| 场景 | 分拣 | 被引用 | 说明 |
+| --- | --- | --- | --- |
+| [Dialog220011_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02&scene=Dialog220011_Chat) | 关键 | 是 | 荧荧从调查报告读到反复失踪；芳汀区分麦塔对外处置与罗塔能否介入。 |
+| [Dialog220012_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02&scene=Dialog220012_Chat) | 关键 | 是 | 芳汀确认罗塔、麦塔、灵会定期联合调查；荧荧猜测当地组织阻挠，尚未获证。 |
+| [Dialog220021_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02&scene=Dialog220021_Chat) | 补充 |  | 咲指出天根岛方向；她与诗都强调樱庭归队并非单靠一人。 |
+| [Dialog220022_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02&scene=Dialog220022_Chat) | 补充 |  | 咲说岛民各有被安排的位置；父亲在改信后对姐姐失踪的态度使她不解。 |
+| [Dialog220023_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02&scene=Dialog220023_Chat) | 关键 | 是 | 咲讲藤壶公引资和把祭仪变成旅游项目；失踪与报道消失是她的讲述。 |
+| [Dialog220031_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02&scene=Dialog220031_Chat) | 关键 |  | 咲确认字谜答案为月；藤守以目称月，遮眼是旧俗，不表示每次眼现象都会致人失踪。 |
+| [Dialog220032_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02&scene=Dialog220032_Chat) | 关键 |  | 天根家相传藤守种山茶等少女回来；岛外网络作家把罗塔夫人手稿的话告诉咲。 |
+| [Dialog220041_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02&scene=Dialog220041_Chat) | 补充 |  | 诗猜光会回夜樱庭等弟弟，并在采集前被光提醒背后有危险。 |
+| [Dialog220042_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02&scene=Dialog220042_Chat) | 补充 | 是 | 光为试探索选择熟悉的空间，并采到芳汀交办的花；诗认作她第一次完成任务。 |
+| [Dialog220043_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02&scene=Dialog220043_Chat) | 关键 | 是 | 诗转述光的病已治愈，但斯坦因素仍让身体呈发病外观并妨碍修复其他衰弱问题。 |
+| [Dialog220044_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02&scene=Dialog220044_Chat) | 补充 |  | 诗带光看照片里的喷泉，光留意风里的水与天光。 |
+| [Dialog220045_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02&scene=Dialog220045_Chat) | 补充 |  | 光试坐秋千，觉得下落和摆动不可思议。 |
+| [Dialog220046_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02&scene=Dialog220046_Chat) | 补充 |  | 光闻见咖啡店许多没闻过的气味；诗想请菲帮忙想点单。 |
+| [Dialog220047_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02&scene=Dialog220047_Chat) | 关键 |  | 光第一次见海，谈比加里、逐渐忘却的语言和反复做的梦；诗见她笑了。 |
+| [Dialog220051_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02&scene=Dialog220051_Chat) | 补充 |  | 格说医生要她归还钻石；莉把她叫作怪盗G，两人见到访客。 |
+| [Dialog220052_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02&scene=Dialog220052_Chat) | 补充 |  | 访客要找捡到贵重物的女孩并自称父亲；芳汀追问其进入办公室的许可。 |
+| [Dialog220053_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02&scene=Dialog220053_Chat) | 关键 |  | 男子称拿到捐款并要带格转去七月；格说除了最后一句，别的听来都不像谎话。 |
+| [Dialog220054_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02&scene=Dialog220054_Chat) | 补充 |  | 格不相信男子变好，莉相信搭档的判断，提议去揭穿他。 |
+| [Dialog220055_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02&scene=Dialog220055_Chat) | 关键 |  | 男子亲口把钻石与定期进款联系起来，并拉扯格；莉制止，荧荧报警，男子离开。 |
+| [Dialog220056_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02&scene=Dialog220056_Chat) | 关键 | 是 | 芳汀同意暂留星冠钻石，幕后煽动者只列可能人选；莉与格重回玩笑。 |
+| [Dialog220061_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02&scene=Dialog220061_Chat) | 关键 | 是 | 赫美特讲述艾娜的家族期待；诗主张不强行带她回来，两人对她的选择看法不同。 |
+| [Dialog220071_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02&scene=Dialog220071_Chat) | 关键 | 是 | 艾娜选择不追求永生；自称莉莉图的人来见证她最后的时间，尊重其决定。 |
+| [Dialog220081_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02&scene=Dialog220081_Chat) | 关键 | 是 | 梓以为两人不认识；诗和珂谈分别后的旅行、研究及日后的同行。 |
+| [Dialog220082_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02&scene=Dialog220082_Chat) | 补充 |  | 梓和绫说两位旧友相处像家人，把多出的一份甜品送给她们。 |
+| [Dialog220091_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02&scene=Dialog220091_Chat) | 补充 |  | 莱克西向小伏说素乃和旧上司卢克合作调查，并明确这个队长非探索队长。 |
+| [Dialog220092_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02&scene=Dialog220092_Chat) | 补充 |  | 小伏离开后，潘恩递给莱克西落在柜台的砂糖，两人换地方说话。 |
+| [Dialog220093_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02&scene=Dialog220093_Chat) | 关键 | 是 | 潘恩说素乃已不在，提及卢克也同样；莱克西承认对小伏隐瞒，想借公开谈话诱出对手。 |
+| [Dialog220101_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02&scene=Dialog220101_Chat) | 关键 | 是 | 洛洛莓发布过去、现在、未来三张牌的解读；C.A 私信约见，她抽到愚者后赴约。 |
+| [Dialog220102_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02&scene=Dialog220102_Chat) | 关键 | 是 | C.A 借牌提出猜测，洛洛莓用茶叶否定死神指队长，仍看不清未来，并提醒C.A身边的危险。 |
 
 ## 怎么更新
 
