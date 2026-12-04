@@ -48,6 +48,12 @@ function initializeDirectory() {
   const select = document.getElementById('map-person');
   const chart = document.getElementById('map-chart');
   const map = document.getElementById('cast-map');
+  const stop = new URLSearchParams(location.search).get('walk');
+  const walkBack = map.querySelector('.walk-map-back');
+  if (walkBack && (stop === '00' || stop === '01')) {
+    walkBack.href = 'story.html#walk-' + stop;
+    walkBack.hidden = false;
+  }
   const switcher = document.querySelector('.view-switch');
   const mapLink = switcher.querySelector('[data-view="map"]');
   for (const link of directory.querySelectorAll('.story-route')) link.href = '#map-' + link.dataset.map;
@@ -101,6 +107,15 @@ function initializeDirectory() {
     }
     const center = element('a', 'map-center', '');
     center.href = 'characters/' + id + '.html';
+    if (stop === '00' || stop === '01') {
+      const mapSource = element('a', 'walk-map-source', '看这一站的原文 ↗');
+      const citations = {'00': 'file=C00&scene=Dialog100043_End&from=story-00abcde12340', '01': 'file=C01&scene=Dialog101132_Chat&from=story-00abcde12341'};
+      mapSource.href = 'reader.html#' + citations[stop];
+      if (stop === '00') mapSource.href += '&quote=' + encodeURIComponent('菲：【回溯】是【管理环组】的功能。通过同步观测位');
+      else mapSource.href += '&quote=' + encodeURIComponent('咲：虽然这一次没有姐姐的消息，但我见到了“夜晚”');
+      map.querySelector('.walk-map-source')?.remove();
+      walkBack.after(mapSource);
+    }
     center.append(element('strong', 'map-focus', graph.people[id]), element('small', '', '读人物条目 ›'));
     addAvatar(center, id);
     const branches = element('ul', 'map-branches', '');

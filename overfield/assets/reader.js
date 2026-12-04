@@ -404,6 +404,12 @@ function updateCitation(params, kind) {
       back.textContent = '返回人物出处';
       return;
     }
+    const walk = /^story-00abcde1234([01])$/.exec(origin);
+    if (walk) {
+      back.href = 'story.html#walk-0' + walk[1];
+      back.textContent = '回到散步地图 · 第 0' + walk[1] + ' 站';
+      return;
+    }
     const story = origin.startsWith('story-');
     back.href = (story ? 'story.html#' : 'index.html#') + origin;
     back.textContent = story ? '返回剧情导览' : '返回手记出处';
