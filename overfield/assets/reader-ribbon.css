@@ -1,0 +1,25 @@
+.archive .desk {border-radius:.6rem 1.4rem 1.4rem .6rem;box-shadow:0 9px 32px #24453a11}
+.archive .volume {border-radius:0 1.4rem 1.4rem 0}
+.archive .frontispiece {border-start-end-radius:inherit}
+.archive .front-text {position:relative;padding-block:1.1rem}
+.archive .front-text::before {content:"";position:absolute;inset:0 0 0 .7rem;z-index:-1;background:var(--paper);opacity:.91;clip-path:polygon(0 4%,96% 0,99% 94%,1% 100%)}
+.archive #volumeKind {display:inline-block;border-bottom:1px dashed var(--accent);padding-bottom:.13rem}
+.archive .tools {flex-wrap:wrap}
+.archive .quest-group-label {border-inline-start:3px solid var(--green);border-top:1px solid var(--rule);border-radius:.2rem .65rem .2rem .2rem;margin-top:.35rem}
+.archive .reader-ribbon {display:flex;align-items:center;gap:.65rem;min-width:0;margin:0 var(--gutter);padding:.42rem 0;border-bottom:1px dashed var(--rule)}
+.archive #pinScene {display:inline-flex;align-items:center;justify-content:center;gap:.37rem;min-height:44px;padding:0 .68rem;color:var(--green);font-size:.84rem;white-space:nowrap;border:1px solid var(--rule);border-radius:.36rem .65rem .48rem .3rem}
+.archive #pinScene:hover,.archive #pinScene[data-pinned] {background:var(--tint)}
+.archive #pinScene[data-pinned] {border-color:var(--green)}
+.archive .reader-ribbon a {display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--green);font-size:.85rem;text-underline-offset:.2em;min-height:25px;line-height:25px}
+.archive .reader-ribbon small {display:block;color:var(--sub);font-size:.75rem;line-height:1.45}
+.archive .reader-ribbon :is(a,button):focus-visible {outline:2px solid var(--green);outline-offset:2px}
+.archive .ribbon-destination {min-width:0}
+.archive .ribbon-bounce svg {animation:ribbon-settle .52s ease-out}
+@keyframes ribbon-settle {0%,100%{transform:translateY(0) rotate(0)}35%{transform:translateY(-6px) rotate(-13deg)}70%{transform:translateY(1px) rotate(4deg)}}
+@media(prefers-reduced-motion:reduce){.archive .ribbon-bounce svg {animation:none}}
+@media(max-width:760px){
+ .archive :is(.desk,.volume,.frontispiece) {border-radius:0}
+ .archive .front-text {max-width:77%}
+ .archive .front-text::before {inset-inline-start:.3rem}
+ .archive .reader-ribbon a {min-height:44px;line-height:44px}
+}

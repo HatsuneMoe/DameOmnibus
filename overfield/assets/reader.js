@@ -422,6 +422,62 @@ function updateCitation(params, kind) {
     back.textContent = story ? '返回剧情导览' : '返回手记出处';
   }
 }
+let pagePin;
+try { pagePin = JSON.parse(recall('pagePin') || 'null'); } catch { pagePin = null; }
+function validPin(pin) {
+  if (typeof pin?.hash !== 'string' || typeof pin.label !== 'string') return false;
+  const params = new URLSearchParams(pin.hash);
+  return Object.hasOwn(paths, params.get('file')) && !!params.get('scene');
+}
+if (!validPin(pagePin)) pagePin = null;
+function pinKey(hash) {
+  const p = new URLSearchParams(hash);
+  return JSON.stringify([p.get('file'), p.get('scene'), p.get('entry')]);
+}
+function updateRibbon() {
+  if (active < 0) return;
+  const ribbon = el('readerRibbon');
+  const button = el('pinScene');
+  const jump = el('jumpToPin');
+  const here = !!pagePin && pinKey(pagePin.hash) === pinKey(hashFor(activeFile, active));
+  ribbon.hidden = false;
+  button.toggleAttribute('data-pinned', here);
+  button.querySelector('span').textContent = here ? '取下这枚书签' : '夹在这一节';
+  jump.hidden = !pagePin || here;
+  if (pagePin) {
+    jump.href = '#' + pagePin.hash;
+    jump.textContent = '翻回：' + pagePin.label;
+    jump.title = pagePin.label;
+  }
+  el('ribbonNote').textContent = here ? '书签夹在这里。' : pagePin ? '再夹一处会替换它。' : '只留一枚，下次还在。';
+}
+el('pinScene').addEventListener('click', () => {
+  if (active < 0) return;
+  const button = el('pinScene');
+  if (button.hasAttribute('data-pinned')) {
+    pagePin = null;
+  } else {
+    const params = new URLSearchParams(hashFor(activeFile, active));
+    const current = new URLSearchParams(location.hash.slice(1));
+    if (current.get('quote') && el('content').querySelector('.cited-line')) {
+      params.set('quote', current.get('quote'));
+    }
+    const heading = el('passageTitle').textContent.trim();
+    pagePin = { hash: params.toString(), label: el('volumeTitle').textContent + ' · ' + (heading || '第 ' + (active + 1) + ' 节') };
+  }
+  save('pagePin', JSON.stringify(pagePin));
+  updateRibbon();
+  button.classList.remove('ribbon-bounce');
+  if (pagePin && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    void button.offsetWidth;
+    button.classList.add('ribbon-bounce');
+  }
+});
+el('jumpToPin').addEventListener('click', e => {
+  if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+  scrollOnNavigate = true;
+});
+
 async function loadLocation() {
   const version = ++navigationVersion;
   let params = new URLSearchParams(location.hash.slice(1));
@@ -469,6 +525,7 @@ async function loadLocation() {
   updateCitation(params, label[0]);
   const requestedLine = showContent(params.get('art'));
   save('place',hashFor(key,active));
+  updateRibbon();
   if (requestedLine) {
     requestedLine.tabIndex = -1;
     requestedLine.focus({preventScroll:true});
