@@ -11,8 +11,8 @@
 
 | 范围 | 导出场景 | 已有引用 | 已分拣 | 待证 | 未登记 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| **主线** | 627 | 79 | 74/627 | 0 | 553 |
-| [C00](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C00) | 51 | 5 | 0/51 | 0 | 51 |
+| **主线** | 627 | 80 | 74/627 | 0 | 553 |
+| [C00](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C00) | 51 | 6 | 0/51 | 0 | 51 |
 | [C01](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C01) | 66 | 7 | 0/66 | 0 | 66 |
 | [C02](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C02) | 74 | 12 | 74/74 | 0 | 0 |
 | [C03](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03) | 98 | 6 | 0/98 | 0 | 98 |

@@ -19,6 +19,7 @@ def render():
     latest=set(album.get('latestBatch', []))
     sources=json.loads((BASE/'data'/'gallery-sources.json').read_text(encoding='utf-8'))['entries']
     reader=(BASE/'reader.html').read_text(encoding='utf-8')
+    plates=json.loads(re.search(r'id="plate-data">([\s\S]*?)</script>',reader)[1])
     books=json.loads(re.search(r'id="source-data">(.*?)</script>',reader,re.S)[1])
     sections={}
     for key, path in books.items():
@@ -93,7 +94,11 @@ def render():
             if context := clue.get('context'):
                 key, section=context['book'], context['section']
                 assert sections[key].count(section)==1,(n,key,section)
-                href='reader.html#'+urlencode(dict(file=key,scene=section,album=f'poster-{n:03}'))
+                params=dict(file=key,scene=section,album=f'poster-{n:03}')
+                if art := context.get('art'):
+                    assert sum(p['id']==art for p in plates[key][section])==1,(n, art)
+                    params['art']=art
+                href='reader.html#'+urlencode(params)
                 label=html.escape(context['label'])
                 rows.append(f'<li><a href="{html.escape(href,quote=True)}">{label} ↗</a><br>{html.escape(context["basis"])}</li>')
             assert rows, n

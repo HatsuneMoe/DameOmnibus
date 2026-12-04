@@ -38,3 +38,9 @@
 .sakura-book[data-open=true].is-angle-ready .sk-umbrella-entry{left:calc(var(--sk-jump-x,46.31%) + var(--sk-portal-shift,0px))}
 .sk-umbrella-status{display:none}.sakura-book.is-active .sk-umbrella-status{display:block;text-align:center;min-height:2.8em;margin:0 auto;color:#624d63;font-size:.82rem;line-height:1.4}
 .sakura-pop-credit a{color:inherit;text-underline-offset:.2em}
+
+.sk-reference-print{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);align-items:center;gap:clamp(.7rem,3vw,1.6rem);max-width:45rem;margin:1.8rem auto .8rem;padding:clamp(.65rem,2vw,1.1rem);border:1px solid #c5c9b8;border-radius:5px 12px 7px 9px;background:#fffbef;color:#3b5151;box-shadow:3px 4px 0 #aebeae44}
+.sk-reference-print>.game-image-link{display:block;min-width:0;background:#fffef8;padding:.28rem;transform:rotate(-2deg);border:1px solid #cfc9b5;border-radius:3px;box-shadow:2px 3px 0 #a7b8a775}
+.sk-reference-print img{display:block;width:100%;height:auto;border-radius:2px}
+.sk-reference-print small,.sk-reference-print strong{display:block}.sk-reference-print small{color:#526a63;font-size:.76rem;letter-spacing:.08em}.sk-reference-print strong{font-size:1.25rem}.sk-reference-print p{margin:.4rem 0;font-size:.92rem}.sk-reference-print .source{scroll-margin:6rem}
+@media(max-width:560px){.sk-reference-print{grid-template-columns:minmax(0,1fr);gap:.5rem;margin:1.35rem .25rem .7rem}.sk-reference-print>.game-image-link{transform:none}.sk-reference-print figcaption{padding:0 .22rem .2rem}}

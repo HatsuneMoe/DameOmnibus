@@ -251,6 +251,10 @@ function makePlate(plate, open) {
   const zoom = make('a', 'game-image-link');
   zoom.href = full.src;
   zoom.dataset.imageTitle = plate.title;
+  if (plate.officialTitle && plate.officialCaption) {
+    zoom.dataset.imageTitle = plate.officialTitle;
+    zoom.dataset.imageOfficial = plate.officialCaption;
+  }
   if (plate.alt) zoom.dataset.imageEditorial = plate.alt;
   zoom.setAttribute('aria-label', '查看大图：' + plate.title);
   if (typeof HTMLDialogElement !== 'undefined' && HTMLDialogElement.prototype.showModal) {
