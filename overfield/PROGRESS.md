@@ -11,12 +11,12 @@
 
 | 范围 | 导出场景 | 已有引用 | 已分拣 | 待证 | 未登记 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| **主线** | 627 | 83 | 321/627 | 0 | 306 |
+| **主线** | 627 | 84 | 387/627 | 0 | 240 |
 | [C00](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C00) | 51 | 8 | 51/51 | 0 | 0 |
 | [C01](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C01) | 66 | 8 | 66/66 | 0 | 0 |
 | [C02](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C02) | 74 | 12 | 74/74 | 0 | 0 |
 | [C03](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03) | 98 | 6 | 98/98 | 0 | 0 |
-| [C04](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04) | 98 | 5 | 32/98 | 0 | 66 |
+| [C04](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04) | 98 | 6 | 98/98 | 0 | 0 |
 | [C05](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05) | 81 | 4 | 0/81 | 0 | 81 |
 | [C06](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06) | 46 | 3 | 0/46 | 0 | 46 |
 | [C07](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07) | 29 | 3 | 0/29 | 0 | 29 |
@@ -388,6 +388,72 @@
 | [Dialog104053_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104053_End) | 补充 |  | 原路线没找到回收目标，诗提议另走一条。 |
 | [Dialog104054_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104054_End) | 补充 |  | 找回了与报告单相符的 G 先生商品，此处没有把它辨认为命运之轮。 |
 | [Dialog104055_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104055_End) | 补充 |  | 圆桌俱乐部也委托回收；现实出现游戏技能是疯咖话题，先不当作验证结果。 |
+| [Dialog104056_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104056_End) | 补充 |  | 菲发现稳定值波动；诗怀疑灰物受待回收物件影响，尚未找到物件。 |
+| [Dialog104057_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104057_End) | 补充 |  | 从灰物身上掉出一颗有数字的骰子状小东西，菲核对到委托描述。 |
+| [Dialog104058_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104058_Chat) | 补充 |  | 朵拉表扬进度；芳汀拿变灰物开玩笑，荧荧急忙声明自己人。 |
+| [Dialog104061_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104061_Chat) | 关键 |  | 荧荧和朵拉介绍瞅瞅团，带出下一件委托棱镜屋。 |
+| [Dialog104062_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104062_End) | 关键 |  | 菲解释棱镜屋是镜面游乐设施；听见异界声音属于转述，任务是找镜子。 |
+| [Dialog104063_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104063_End) | 补充 |  | 氤元素聚集并有灰物；镜子是原因只是诗的推测。 |
+| [Dialog104064_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104064_End) | 补充 |  | 战斗后继续寻找，诗有了辨别目标的办法。 |
+| [Dialog104065_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104065_End) | 补充 |  | 诗借灯和折射尝试找镜子，事前并不确定能奏效。 |
+| [Dialog104066_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104066_End) | 补充 |  | 小队找到目标碎片，返回公司。 |
+| [Dialog104067_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104067_Chat) | 关键 |  | 荧荧把碎片与瞅瞅团记录的缺镜对上，朵拉准备交给麦塔。 |
+| [Dialog104068_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104068_End) | 补充 |  | 朵拉说瞅瞅团帮寻亲女孩找到了家人；棱镜屋能传来思念之声仍是传说。 |
+| [Dialog104071_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104071_Chat) | 关键 |  | 珂请小队帮助处理故障的流克电梯，周边空间不稳定。 |
+| [Dialog104072_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104072_End) | 补充 |  | 菲说明研究员所叫的 ER 箱就是流克电梯。 |
+| [Dialog104073_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104073_End) | 补充 |  | 珂判断附近灰物干扰运行，小队先清理。 |
+| [Dialog104074_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104074_End) | 关键 |  | 两次发现自称朵拉的人都在附近；珂见因素集中，怀疑有衍生空间。 |
+| [Dialog104075_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104075_End) | 补充 |  | 现场确有衍生空间；菲回述第二次救援，芳汀另外索取监测数据。 |
+| [Dialog104076_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104076_Chat) | 补充 |  | 芳汀要数据以继续检测残骸；珂对装置来历还不确定。 |
+| [Dialog104081_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104081_Chat) | 补充 |  | 麦塔再来委托；荧荧安慰因工作挨训的朵拉。 |
+| [Dialog104082_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104082_End) | 补充 |  | 荧荧推测手稿随朵拉进入空间，小队先到周边调查。 |
+| [Dialog104083_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104083_End) | 补充 |  | 诗留意到眼前朵拉和以往印象不同；她也知道名字可能重合。 |
+| [Dialog104084_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104084_End) | 关键 |  | 诗向珂坦白怀疑看到两个朵拉；当时仍没弄清缘由。 |
+| [Dialog104085_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104085_End) | 补充 |  | 珂把古钟楼另一位幽灵与以前小女孩区别开，并放出探测器。 |
+| [Dialog104086_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104086_End) | 补充 |  | 小队找到真正的手稿；这是之后交麦塔调查的物件，不等于前面的空表。 |
+| [Dialog104087_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104087_Chat) | 补充 |  | 朵拉收回手稿，诗按珂的意思暂不急下结论。 |
+| [Dialog104091_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104091_Chat) | 关键 |  | 技术部检查完 F07 残骸；小队决定协助下一步，诗想到救援现场。 |
+| [Dialog104092_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104092_End) | 补充 |  | 诗试着把装置和第二位朵拉曾呈灰物外形联系起来，尚未证实。 |
+| [Dialog104093_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104093_End) | 关键 |  | 首个坐标不是现场；诗重申两人判断，菲收到现场出险的新坐标。 |
+| [Dialog104094_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104094_End) | 关键 |  | 真正测试区已撤离，扩张的异常仍可能波及人员，出现衍生空间。 |
+| [Dialog104095_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104095_End) | 补充 |  | 诗怀疑改装装置造成异常，菲先把装置带离。 |
+| [Dialog104096_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104096_Chat) | 关键 |  | 报告无人受伤；菲称改装放大了稳定器的吸收效果，聚集大量氤元素。 |
+| [Dialog104101_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104101_Chat) | 补充 |  | 技术部研讨支持珂的猜想，小队接下回收监测数据的工作。 |
+| [Dialog104102_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104102_End) | 补充 |  | 回收坐标靠近异化器试验处；是否上次数据需再核对。 |
+| [Dialog104103_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104103_End) | 补充 |  | 珂以规模解释区域装置和稳定环的差异；影响整片空间是她的假设例子。 |
+| [Dialog104104_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104104_End) | 关键 |  | 珂区分被稳定器看作灰物的外形与仍然是人的本质；不要说人真的成了普通灰物。 |
+| [Dialog104105_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104105_End) | 补充 |  | 诗把朵拉的灰物外形与异化器更紧地联系，珂提出再试另一功能。 |
+| [Dialog104106_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104106_Chat) | 关键 |  | 珂说少量斯坦因素可扭曲光线，从视觉上模仿别人；两人判断因此有了可检验的解释。 |
+| [Dialog104111_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104111_Chat) | 补充 |  | 菲整理报告交给珂，诗和荧荧继续做现场工作。 |
+| [Dialog104112_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104112_End) | 补充 |  | 进度到最后一个回收坐标。 |
+| [Dialog104113_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104113_End) | 补充 |  | 监测资料已齐；诗看到的活动物体是灰物，不是珂。 |
+| [Dialog104114_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104114_End) | 补充 |  | 清理后收到珂的新坐标，前去碰头。 |
+| [Dialog104115_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104115_End) | 关键 |  | 珂要测异化器一次能聚集多少氤元素，预告灰物可能涌来。 |
+| [Dialog104116_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104116_End) | 补充 |  | 测试中多只灰物冲向小队。 |
+| [Dialog104117_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104117_End) | 补充 |  | 出现异化灰物，珂观察到仪器读数已停止增长。 |
+| [Dialog104118_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104118_End) | 关键 |  | 实测聚集量可解释灰物蜂拥；珂预计改装者会回来取仪器。 |
+| [Dialog104119_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104119_Chat) | 关键 | 是 | 荧荧凭参观记忆和性格差别也推到有两个人，把先来的叫小朵、从灰物外形复原的叫小拉。 |
+| [Dialog104121_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104121_Chat) | 补充 |  | 自称想起变成灰物前经过的朵拉来询问装置，小队让她稍候。 |
+| [Dialog104122_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104122_End) | 补充 |  | 小队借回收数据让等待延长，菲确认通讯已连上。 |
+| [Dialog104123_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104123_End) | 补充 |  | 来访者从技术部测试推断仪器已复原，想自行去看。 |
+| [Dialog104124_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104124_End) | 补充 |  | 珂发来找装置的消息；小队继续请她稍等。 |
+| [Dialog104125_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104125_End) | 补充 |  | 诗留意到消息说珂在技术部，觉得真正要去的可能是那里。 |
+| [Dialog104126_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104126_End) | 补充 |  | 菲通报任务已完成、即将返回，来访者同意等候。 |
+| [Dialog104127_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104127_Chat) | 补充 |  | 先用游戏拖住来访者；菲开始给荧荧讲诗当初怎么登上水车。 |
+| [Dialog104131_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104131_Chat) | 关键 |  | 复原的异化器被抢走，小朵逃进空间；珂说她可能还有另一件。 |
+| [Dialog104132_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104132_Chat) | 关键 |  | 真正的朵拉假扮荧荧配合，拆穿计划没拦住对方；珂已另装定位器。 |
+| [Dialog104133_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104133_End) | 补充 |  | 定位显示小朵停下，但原因不明，众人小心接近。 |
+| [Dialog104134_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104134_End) | 关键 |  | 诗叫破绵贯蝶子的名字，菲追问改装缘由；蝶子没有回答，衍生空间出现。 |
+| [Dialog104135_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104135_End) | 补充 |  | 小队离开衍生空间，仍能循异化器位置追踪。 |
+| [Dialog104136_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104136_End) | 关键 |  | 多只异化灰物出现，其中一只先不攻击，随后离开；谁使浓度下降未确定。 |
+| [Dialog104137_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104137_End) | 补充 |  | 菲对灰物行为困惑；诗随口提好灰物，此处没有确认身份。 |
+| [Dialog104141_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104141_Chat) | 补充 |  | 芳汀回顾查案；发现同区域有异化灰物，下一步找装置和蝶子。 |
+| [Dialog104142_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104142_End) | 补充 |  | 定位与芳汀给的地点近乎重合，表明设备在同一不稳定区。 |
+| [Dialog104143_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104143_End) | 补充 |  | F07 的稳定性下降，诗怀疑与蝶子来过有关，暂先迎战。 |
+| [Dialog104144_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104144_End) | 补充 |  | 坐标消失；珂提出可能拆过定位装置，先回最后地点查看。 |
+| [Dialog104145_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104145_End) | 关键 |  | 只找到坏掉的异化器，不能确定蝶子已经离开或真的受困。 |
+| [Dialog104146_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104146_End) | 补充 |  | 珂说可由他人用设备救出；若有备用装置也能自救，蝶子仍可能在空间。 |
+| [Dialog104147_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104147_Chat) | 关键 | 是 | 荧荧写事件报告；诗推测异化器可能保护无稳定器的朵拉，动机未证。麦塔通知真正朵拉还会来委托。 |
 
 ## 怎么更新
 
