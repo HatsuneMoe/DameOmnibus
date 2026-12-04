@@ -8,6 +8,7 @@
    const n=Math.max(-1,Math.min(1,v));
    scene.style.setProperty('--sk-yaw',(n*17).toFixed(2)+'deg');
    scene.style.setProperty('--sk-shift',(n*33).toFixed(2)+'px');
+   stage.style.setProperty('--sk-portal-shift',(n*8).toFixed(1)+'px');
    stage.classList.toggle('is-peeking',n>.47);
    stage.dataset.view=n>.47?'back':n<-.47?'left':'front';
  };
