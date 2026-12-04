@@ -124,3 +124,37 @@
   .walk-souvenir[open] .souvenir-inside {animation:souvenir-unfold .22s ease-out}
   @keyframes souvenir-unfold {from {opacity:.45;transform:translateY(-.25rem)}}
 }
+
+/* A small sign at the edge of the walk, not another stop or postcard. */
+.field-story .walk-crossing {
+  margin:1.5rem 0 .2rem; padding:1rem .4rem .25rem; display:grid;
+  grid-template-columns:clamp(2.8rem,10%,5.4rem) minmax(0,1fr); gap:clamp(.6rem,2.5vw,1.4rem);
+  align-items:start; border-top:1px dashed #98b7ab; scroll-margin-top:5rem;
+}
+.crossing-doodle {width:100%;height:auto;margin-top:.3rem;transform:rotate(-4deg)}
+.crossing-body {min-width:0}
+.field-story .crossing-kicker {margin:0;font-size:.75rem;color:#45665d;font-weight:700;letter-spacing:.08em}
+.field-story .crossing-body h3 {margin:.15rem 0 .65rem;color:#254b42;font-size:1.15rem}
+.crossing-routes {display:grid;gap:.35rem}
+.field-story .crossing-routes a {
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.6rem;align-items:center;
+  min-height:2.75rem;padding:.55rem .75rem;color:#244b41;text-decoration:none;
+}
+.field-story .crossing-routes strong {display:block;text-decoration:underline;text-underline-offset:.2em}
+.field-story .crossing-routes small {display:block;font-weight:400;font-size:.8rem;color:#405951;margin-top:.15rem;line-height:1.6}
+.field-story .crossing-main {
+  max-width:38rem;border:1px solid #a5cabe;border-left:4px solid #70a897;
+  background:#dceee5;border-radius:.22rem .65rem .55rem .24rem;
+}
+.field-story .crossing-main:hover {background:#cde6db}
+.field-story .crossing-side {justify-self:start;border-radius:.45rem}
+.field-story .crossing-side:hover {background:#f8efda}
+.crossing-arrow {font-size:1.15rem}
+@media(max-width:450px) {
+  .field-story .walk-crossing {grid-template-columns:2.6rem minmax(0,1fr);padding-inline:0}
+  .crossing-routes a {overflow-wrap:anywhere}
+}
+@media(prefers-reduced-motion:no-preference) {
+  .walk-crossing:target .crossing-doodle {animation:crossing-wiggle .42s ease-out}
+  @keyframes crossing-wiggle {45% {transform:rotate(3deg)}}
+}
