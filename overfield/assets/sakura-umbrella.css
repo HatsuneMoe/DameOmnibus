@@ -11,3 +11,11 @@
 .sup-body .sup-credit{font-size:.76rem;color:#527178}.sakura-umbrella :focus-visible{outline:2px solid #4f657e;outline-offset:2px}
 @media(max-width:430px){.sakura-umbrella{padding-inline:.55rem}.sup-actions p{font-size:.8rem}}
 @media(prefers-reduced-motion:no-preference){.sup-canopy.is-landed>path:nth-of-type(n+2){animation:sup-ruffle .38s ease-out;transform-box:fill-box;transform-origin:center}@keyframes sup-ruffle{32%{transform:scaleY(.87) translateY(2px)}}}
+
+@media(max-width:480px){
+  .sup-stage .sup-landing{margin-top:7px;isolation:isolate}
+  .sup-stage .sup-landing:is([aria-disabled],[aria-current]){background:none;border:0;box-shadow:none}
+  .sup-landing::before{content:"";position:absolute;z-index:-1;inset:50% auto auto 50%;width:24px;height:24px;transform:translate(-50%,-50%);border-radius:50%;background:#fdfcf0;border:1px solid #779a9a}
+  .sup-landing:not([aria-disabled="true"])::before{background:#f8f0c7;border-color:#796e41}
+  .sup-landing[aria-current="step"]::before{background:#d9ebdc}
+}
