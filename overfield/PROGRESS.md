@@ -2,7 +2,7 @@
 
 <!-- 由 tools/story_progress.py 生成；别手改。 -->
 
-**最近复核：C06。**
+**最近复核：C07。**
 
 这里量的是当前仓库的对白导出，不是原游戏完整度。
 「已有引用」只数首页、剧情导览中能定位的场景；不代表已经分拣。
@@ -11,7 +11,7 @@
 
 | 范围 | 导出场景 | 已有引用 | 已分拣 | 待证 | 未登记 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| **主线** | 627 | 85 | 514/627 | 0 | 113 |
+| **主线** | 627 | 85 | 543/627 | 0 | 84 |
 | [C00](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C00) | 51 | 8 | 51/51 | 0 | 0 |
 | [C01](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C01) | 66 | 8 | 66/66 | 0 | 0 |
 | [C02](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C02) | 74 | 12 | 74/74 | 0 | 0 |
@@ -19,7 +19,7 @@
 | [C04](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04) | 98 | 6 | 98/98 | 0 | 0 |
 | [C05](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05) | 81 | 5 | 81/81 | 0 | 0 |
 | [C06](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06) | 46 | 3 | 46/46 | 0 | 0 |
-| [C07](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07) | 29 | 3 | 0/29 | 0 | 29 |
+| [C07](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07) | 29 | 3 | 29/29 | 0 | 0 |
 | [C08](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08) | 52 | 23 | 0/52 | 0 | 52 |
 | [C09](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09) | 32 | 11 | 0/32 | 0 | 32 |
 | **外传** | 122 | 25 | 0/122 | 0 | 122 |
@@ -31,7 +31,7 @@
 | [Activity](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Activity) | 10 | 3 | 0/10 | 0 | 10 |
 | [Gameplay](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Gameplay) | 2 | 0 | 0/2 | 0 | 2 |
 
-逐段台账：[C00](#c00逐段台账) · [C01](#c01逐段台账) · [C02](#c02逐段台账) · [C03](#c03逐段台账) · [C04](#c04逐段台账) · [C05](#c05逐段台账) · [C06](#c06逐段台账)
+逐段台账：[C00](#c00逐段台账) · [C01](#c01逐段台账) · [C02](#c02逐段台账) · [C03](#c03逐段台账) · [C04](#c04逐段台账) · [C05](#c05逐段台账) · [C06](#c06逐段台账) · [C07](#c07逐段台账)
 
 ## C00：逐段台账
 
@@ -595,6 +595,42 @@
 | [Dialog106075_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106075_End) | 补充 |  | 众人准备启动转盘；菲和诗借罗塔名字谈命运与相遇。 |
 | [Dialog106076_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106076_End) | 关键 |  | 转盘上的食物让阿虎回忆旅行、食物和队友，也让她承认离散后迷茫。 |
 | [Dialog106081_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106081_Chat) | 关键 | 是 | 糖葫芦勾起阿虎迁居记忆；狮队给她小狮头，她想存探索薪水请原班人马再演。 |
+
+## C07：逐段台账
+
+原文顺序不等于游戏中的解锁或触发顺序。
+
+| 场景 | 分拣 | 被引用 | 说明 |
+| --- | --- | --- | --- |
+| [Dialog107011_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07&scene=Dialog107011_Chat) | 补充 |  | 荧荧要介绍疯咖的“命运占卜师”；菲把占卜与观测类比，提到灵会曾研究空间占卜。 |
+| [Dialog107012_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07&scene=Dialog107012_Chat) | 补充 |  | 荧荧用三个回答推测占卜师是罗塔的人，菲和诗指出措辞并不能坐实。 |
+| [Dialog107013_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07&scene=Dialog107013_Chat) | 关键 |  | 芳汀请小队带F25久未联系的新人回去，校准新人稳定值；琳在带她。 |
+| [Dialog107014_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07&scene=Dialog107014_Chat) | 补充 |  | 琳和诗是同期；技术部确认洛洛莓的环仍能收发请求，琳推测她只是舍不得离开水晶球。 |
+| [Dialog107015_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07&scene=Dialog107015_End) | 补充 |  | 定位由荧荧实时转报，并非菲的环能独立查询；琳认出朋友洛洛莓。 |
+| [Dialog107021_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07&scene=Dialog107021_End) | 关键 |  | 琳说临近洛洛莓生日，室友丽菈已答应布置寝室派对。 |
+| [Dialog107022_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07&scene=Dialog107022_End) | 补充 |  | 新空间或有信号延迟；菲建议琳准备礼物，琳想先借逛贝海姆了解朋友喜欢什么。 |
+| [Dialog107023_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07&scene=Dialog107023_End) | 关键 |  | 找到洛洛莓后，琳用庆祝丽菈连载当掩护；菲说明丽菈是爱奥丽菈的笔名。 |
+| [Dialog107031_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07&scene=Dialog107031_End) | 关键 |  | 洛洛莓觉得丽菈更喜欢水母般的梦幻而非暗黑；她在F25想到儿童文学《一颗水晶球》。 |
+| [Dialog107032_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07&scene=Dialog107032_End) | 补充 |  | 转对方向后掉下礼物盒；琳去看看更大的盒子。 |
+| [Dialog107033_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07&scene=Dialog107033_End) | 补充 |  | 菲说空间似乎会把稳定后的元素化成资源，当前解释有限；洛洛莓用《战车》提示沿铁轨走。 |
+| [Dialog107034_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07&scene=Dialog107034_End) | 补充 |  | 洛洛莓的谜语和脚下铁轨指向玩具火车。 |
+| [Dialog107035_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07&scene=Dialog107035_End) | 补充 |  | 众人坐上敞篷小火车，占卜指向穿过冰封的地方。 |
+| [Dialog107036_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07&scene=Dialog107036_End) | 补充 |  | 洞里找到企鹅；洛洛莓既不感兴趣，也担心它和丽菈喜欢的水母不合适。 |
+| [Dialog107041_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07&scene=Dialog107041_End) | 补充 |  | 琳见到掉下的礼物盒便叫痛，随即承认其实没感觉；大家继续收集。 |
+| [Dialog107043_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07&scene=Dialog107043_End) | 补充 |  | 从武器、材料等找不到合适礼物；琳据自家圣诞习惯提议去树下看看。 |
+| [Dialog107044_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07&scene=Dialog107044_End) | 关键 |  | 琳想要装满回忆的礼物，菲想要可随身带的小本子；洛洛莓的牌暂时看不见，菲怀疑观测偏移。 |
+| [Dialog107051_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07&scene=Dialog107051_Chat) | 补充 |  | 荧荧把送礼问题发给网上的“命运占卜师”，洛洛莓悄悄离开。 |
+| [Dialog107052_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07&scene=Dialog107052_Chat) | 关键 |  | 荧荧当众朗读占卜回复，琳揭穿占卜师就是洛洛莓。 |
+| [Dialog107053_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07&scene=Dialog107053_Chat) | 关键 |  | 洛洛莓提议带丽菈来F25，送她灵感和回忆；伙伴决定先踩点。 |
+| [Dialog107061_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07&scene=Dialog107061_End) | 关键 |  | 洛洛莓复得牌并抽出《女皇》；菲称她借空间占卜有研究依据，但原理未明。 |
+| [Dialog107062_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07&scene=Dialog107062_End) | 关键 |  | 逆位《死神》让众人聊到解读和选择；洛洛莓说占卜指向的实际结果并非唯一，接着《力量》指向高处。 |
+| [Dialog107063_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07&scene=Dialog107063_End) | 补充 |  | 众人在高处发现报告未提到的异化灰物，把《力量》视作应对挑战。 |
+| [Dialog107064_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07&scene=Dialog107064_End) | 关键 | 是 | 洛洛莓抽到《塔》后担心伙伴遇险，主动再抽；《星》使她决定去天上找希望。 |
+| [Dialog107071_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07&scene=Dialog107071_End) | 补充 |  | 众人踏上云端，遇到飞来的雪橇。 |
+| [Dialog107072_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07&scene=Dialog107072_End) | 补充 |  | 菲说明大炮状装置用于快速上升；琳请队长发射。 |
+| [Dialog107074_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07&scene=Dialog107074_End) | 关键 | 是 | 洛洛莓用倒转的字母顺序解释TARO/ROTA，也在不靠占卜给答案时想到了礼物。 |
+| [Dialog107081_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07&scene=Dialog107081_End) | 关键 |  | 琳担心惊喜暴露，回想F25冒险后去杂货店买礼物；菲诗也想搭把手。 |
+| [Dialog107082_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07&scene=Dialog107082_End) | 关键 | 是 | 洛洛莓给丽菈的是F25探险故事；琳给生日主角洛洛莓的是杂货店买的雪景球。 |
 
 ## 怎么更新
 
