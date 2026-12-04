@@ -1,5 +1,5 @@
 {
-  "focus": "S04",
+  "focus": "Activity",
   "reviews": {
     "C00/Dialog100011_Begin": {
       "kind": "key",
@@ -3745,6 +3745,66 @@
       "kind": "key",
       "note": "孩子们让黑布影子出现在办公室；菲交给乌娜哥哥申请的定制环，乌娜说声音消失，不解释其来源。",
       "anchor": "荧荧：今天是万圣节诶！大家的造型都好酷啊！好像电影里的“百鬼夜行”！"
+    },
+    "Activity/Activity100021_Chat": {
+      "kind": "key",
+      "note": "菲说F25未找到圣诞老人，诗仍想亲自探索。",
+      "anchor": "菲：这里就是飘雪的“水晶球”——是不是很有圣诞氛围？"
+    },
+    "Activity/Christmas_2025_Begin": {
+      "kind": "key",
+      "note": "程橙橙来报到；这次去的是类似F25的模拟空间，雪带回现实仍不变，菲以此想到回忆。",
+      "anchor": "荧荧：菲前辈，探索部又来新人了，就是这家伙！我介绍一下啊，她是我的后辈，是——"
+    },
+    "Activity/Dialog100001_Chat": {
+      "kind": "key",
+      "note": "芳汀说玩具库存经空间异常散落，探索部接下回收委托，荧荧负责奖励。",
+      "anchor": "诗：菲！找你好久了~！"
+    },
+    "Activity/Activity100011_Chat": {
+      "kind": "context",
+      "note": "菲介绍F07附近的破落庭园和清理委托，幽灵只是目击报告。",
+      "anchor": "菲：研究部在F07附近观测到的一个新的空间，好像已经能进去探索了。"
+    },
+    "Activity/Activity100012_Chat": {
+      "kind": "key",
+      "note": "菲说拍照可让幽灵消失并留下应付灰物的道具，诗请它们看镜头。",
+      "anchor": "诗：好破旧的庭园啊。那边还有蜘蛛网，不过蜘蛛好像不在。"
+    },
+    "Activity/Dialog_HuoGuo_1017_Chat": {
+      "kind": "key",
+      "note": "F20影响仓库，食材多落在衍生空间；后勤请探索员回收，烹制有额外奖励。",
+      "anchor": "芳汀：公司后勤部那边最近遇到了一些麻烦，他们希望探索部能够帮忙处理一下。"
+    },
+    "Activity/Dialog_HuoGuo_1018_Chat": {
+      "kind": "context",
+      "note": "蒸笼里菲自比小笼包；两人猜让狮头灰物碰机关可解除稳定波动，准备验证。",
+      "anchor": "菲：好大的蒸笼，居然能让我们都躲进来！嗯……感觉自己变成了小笼包。"
+    },
+    "Activity/Dialog_Sakura_1011_Chat": {
+      "kind": "key",
+      "note": "爱在咖啡厅与小队会合；委托测试用空间素材制成的营养液对现实樱树的影响。",
+      "anchor": "爱：咖啡厅的门口，距离命运的邂逅还有3、2、1……还没来吗？"
+    },
+    "Activity/Dialog_Sakura_1021_Chat": {
+      "kind": "key",
+      "note": "爱用浪漫名字称呼材料，菲查到实际是泥土、种子、清水，介绍逐日浇灌。",
+      "anchor": "诗：哇，好漂亮——阳光好像也变成粉色的了！"
+    },
+    "Activity/Dialog_Sakura_1031_Chat": {
+      "kind": "context",
+      "note": "夜樱色彩被诗比作爱的发色与毛衣，菲联想到荧荧桌上的漫画。",
+      "anchor": "菲：原来晚上看到的樱花是这样的……"
+    },
+    "Gameplay/DialogSchoolPhoto_Collected": {
+      "kind": "key",
+      "note": "拍照后仍可在可疑地点找其他尚未观测到的东西。",
+      "anchor": "应该还有其他观测不到的东西……"
+    },
+    "Gameplay/DialogSchoolPhoto_Uncollected": {
+      "kind": "key",
+      "note": "庆典后模拟空间不稳，提示用拍照稳定观测并寻找可收集物。",
+      "anchor": "由于之前的庆典事件，这片模拟空间似乎不太稳定……"
     }
   }
 }

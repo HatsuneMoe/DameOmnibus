@@ -2,7 +2,7 @@
 
 <!-- 由 tools/story_progress.py 生成；别手改。 -->
 
-**最近复核：S04。**
+**最近复核：Activity。**
 
 这里量的是当前仓库的对白导出，不是原游戏完整度。
 「已有引用」只数首页、剧情导览中能定位的场景；不代表已经分拣。
@@ -11,9 +11,9 @@
 
 | 范围 | 导出场景 | 已有引用 | 已分拣 | 待证 | 未登记 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| **主线** | 627 | 87 | 627/627 | 0 | 0 |
+| **主线** | 627 | 88 | 627/627 | 0 | 0 |
 | [C00](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C00) | 51 | 8 | 51/51 | 0 | 0 |
-| [C01](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C01) | 66 | 8 | 66/66 | 0 | 0 |
+| [C01](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C01) | 66 | 9 | 66/66 | 0 | 0 |
 | [C02](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C02) | 74 | 12 | 74/74 | 0 | 0 |
 | [C03](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03) | 98 | 6 | 98/98 | 0 | 0 |
 | [C04](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04) | 98 | 6 | 98/98 | 0 | 0 |
@@ -22,16 +22,16 @@
 | [C07](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07) | 29 | 3 | 29/29 | 0 | 0 |
 | [C08](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08) | 52 | 24 | 52/52 | 0 | 0 |
 | [C09](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09) | 32 | 12 | 32/32 | 0 | 0 |
-| **外传** | 122 | 29 | 122/122 | 0 | 0 |
-| [S01](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01) | 39 | 4 | 39/39 | 0 | 0 |
+| **外传** | 122 | 30 | 122/122 | 0 | 0 |
+| [S01](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01) | 39 | 5 | 39/39 | 0 | 0 |
 | [S02](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02) | 29 | 12 | 29/29 | 0 | 0 |
 | [S03](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03) | 29 | 9 | 29/29 | 0 | 0 |
 | [S04](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04) | 25 | 4 | 25/25 | 0 | 0 |
-| **活动与玩法** | 12 | 3 | 0/12 | 0 | 12 |
-| [Activity](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Activity) | 10 | 3 | 0/10 | 0 | 10 |
-| [Gameplay](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Gameplay) | 2 | 0 | 0/2 | 0 | 2 |
+| **活动与玩法** | 12 | 3 | 12/12 | 0 | 0 |
+| [Activity](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Activity) | 10 | 3 | 10/10 | 0 | 0 |
+| [Gameplay](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Gameplay) | 2 | 0 | 2/2 | 0 | 0 |
 
-逐段台账：[C00](#c00逐段台账) · [C01](#c01逐段台账) · [C02](#c02逐段台账) · [C03](#c03逐段台账) · [C04](#c04逐段台账) · [C05](#c05逐段台账) · [C06](#c06逐段台账) · [C07](#c07逐段台账) · [C08](#c08逐段台账) · [C09](#c09逐段台账) · [S01](#s01逐段台账) · [S02](#s02逐段台账) · [S03](#s03逐段台账) · [S04](#s04逐段台账)
+逐段台账：[C00](#c00逐段台账) · [C01](#c01逐段台账) · [C02](#c02逐段台账) · [C03](#c03逐段台账) · [C04](#c04逐段台账) · [C05](#c05逐段台账) · [C06](#c06逐段台账) · [C07](#c07逐段台账) · [C08](#c08逐段台账) · [C09](#c09逐段台账) · [S01](#s01逐段台账) · [S02](#s02逐段台账) · [S03](#s03逐段台账) · [S04](#s04逐段台账) · [Activity](#activity逐段台账) · [Gameplay](#gameplay逐段台账)
 
 ## C00：逐段台账
 
@@ -102,7 +102,7 @@
 | [Dialog101013_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C01&scene=Dialog101013_End) | 补充 |  | 诗听见附近有人和灰物交手，提议过去帮忙。 |
 | [Dialog101015_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C01&scene=Dialog101015_Chat) | 关键 |  | 小队与天根咲会合；咲认得过去开会时站在博士身边的菲。 |
 | [Dialog101016_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C01&scene=Dialog101016_End) | 补充 |  | 咲建议用回溯躲避攻击；小队的回溯由队长操作。 |
-| [Dialog101018_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C01&scene=Dialog101018_End) | 关键 |  | 诗找到木片，咲大致猜出是什么，但先请大家回探索部。 |
+| [Dialog101018_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C01&scene=Dialog101018_End) | 关键 | 是 | 诗找到木片，咲大致猜出是什么，但先请大家回探索部。 |
 | [Dialog101021_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C01&scene=Dialog101021_Chat) | 补充 |  | 研究部不能只凭送来的那块木片辨认物件；荧荧想给大家看照片。 |
 | [Dialog101022_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C01&scene=Dialog101022_End) | 补充 |  | 诗继续找木片；咲希望多找到一些再确定。 |
 | [Dialog101023_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C01&scene=Dialog101023_Chat) | 关键 |  | 研究部以已有两块的稳定值圈定搜索范围；咲发现疑似木片附近有灰物。 |
@@ -746,7 +746,7 @@
 | [Dialog200011_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200011_Chat) | 补充 |  | 众人聊罗塔的圣诞礼物和研究部争论；诗和菲决定去实地F25看看。 |
 | [Dialog200012_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200012_Chat) | 补充 | 是 | 绫接待黑川的浓咖啡，黑川给周送饮品；不知名研究员在旁记下关于队长的二手印象。 |
 | [Dialog200012_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200012_End) | 补充 |  | 首次来到飘雪的F25；诗主张即使没找到圣诞老人也值得探索，提议登树顶。 |
-| [Dialog200013_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200013_End) | 关键 |  | 树顶看见无人雪橇；菲谈原计划造模拟空间却同步到真实空间，并想把回忆作为礼物送给孩子们。 |
+| [Dialog200013_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200013_End) | 关键 | 是 | 树顶看见无人雪橇；菲谈原计划造模拟空间却同步到真实空间，并想把回忆作为礼物送给孩子们。 |
 | [Dialog200021_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200021_Chat) | 关键 |  | 珂替同名古学者的现代后人登记新增灵会课题，提到茶会要结束，建议先去F10；与200121原文相同。 |
 | [Dialog200021_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200021_End) | 补充 |  | 妙为茶会来樱庭采花，网购干花香味不足，便打算到更开阔处找。 |
 | [Dialog200022_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200022_Chat) | 补充 |  | F10感觉像甜点；菲把气味和触感解释为氤元素保留的信息；200122只修正此段一处字误。 |
@@ -879,6 +879,32 @@
 | [Dialog240053_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04&scene=Dialog240053_Chat) | 补充 |  | 乌娜没吓到睡着的雪莉，却和伙伴分到糖；雪莉将误混的躲猫猫药水一并送给她们。 |
 | [Dialog240054_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04&scene=Dialog240054_Chat) | 关键 |  | 乌娜的碎碎念吓到苏苏；大家分烤串，乌娜借走旧围裙准备新恶作剧。 |
 | [Dialog240055_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04&scene=Dialog240055_Chat) | 关键 | 是 | 孩子们让黑布影子出现在办公室；菲交给乌娜哥哥申请的定制环，乌娜说声音消失，不解释其来源。 |
+
+## Activity：逐段台账
+
+原文顺序不等于游戏中的解锁或触发顺序。
+
+| 场景 | 分拣 | 被引用 | 说明 |
+| --- | --- | --- | --- |
+| [Activity100021_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Activity&scene=Activity100021_Chat) | 关键 |  | 菲说F25未找到圣诞老人，诗仍想亲自探索。 |
+| [Christmas_2025_Begin](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Activity&scene=Christmas_2025_Begin) | 关键 | 是 | 程橙橙来报到；这次去的是类似F25的模拟空间，雪带回现实仍不变，菲以此想到回忆。 |
+| [Dialog100001_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Activity&scene=Dialog100001_Chat) | 关键 | 是 | 芳汀说玩具库存经空间异常散落，探索部接下回收委托，荧荧负责奖励。 |
+| [Activity100011_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Activity&scene=Activity100011_Chat) | 补充 |  | 菲介绍F07附近的破落庭园和清理委托，幽灵只是目击报告。 |
+| [Activity100012_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Activity&scene=Activity100012_Chat) | 关键 |  | 菲说拍照可让幽灵消失并留下应付灰物的道具，诗请它们看镜头。 |
+| [Dialog_HuoGuo_1017_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Activity&scene=Dialog_HuoGuo_1017_Chat) | 关键 |  | F20影响仓库，食材多落在衍生空间；后勤请探索员回收，烹制有额外奖励。 |
+| [Dialog_HuoGuo_1018_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Activity&scene=Dialog_HuoGuo_1018_Chat) | 补充 |  | 蒸笼里菲自比小笼包；两人猜让狮头灰物碰机关可解除稳定波动，准备验证。 |
+| [Dialog_Sakura_1011_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Activity&scene=Dialog_Sakura_1011_Chat) | 关键 |  | 爱在咖啡厅与小队会合；委托测试用空间素材制成的营养液对现实樱树的影响。 |
+| [Dialog_Sakura_1021_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Activity&scene=Dialog_Sakura_1021_Chat) | 关键 |  | 爱用浪漫名字称呼材料，菲查到实际是泥土、种子、清水，介绍逐日浇灌。 |
+| [Dialog_Sakura_1031_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Activity&scene=Dialog_Sakura_1031_Chat) | 补充 | 是 | 夜樱色彩被诗比作爱的发色与毛衣，菲联想到荧荧桌上的漫画。 |
+
+## Gameplay：逐段台账
+
+原文顺序不等于游戏中的解锁或触发顺序。
+
+| 场景 | 分拣 | 被引用 | 说明 |
+| --- | --- | --- | --- |
+| [DialogSchoolPhoto_Collected](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Gameplay&scene=DialogSchoolPhoto_Collected) | 关键 |  | 拍照后仍可在可疑地点找其他尚未观测到的东西。 |
+| [DialogSchoolPhoto_Uncollected](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Gameplay&scene=DialogSchoolPhoto_Uncollected) | 关键 |  | 庆典后模拟空间不稳，提示用拍照稳定观测并寻找可收集物。 |
 
 ## 怎么更新
 
