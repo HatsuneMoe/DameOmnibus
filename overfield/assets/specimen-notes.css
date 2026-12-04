@@ -15,3 +15,24 @@
 #space-limits > h4:target .specimen-no{background:#f0dce5;color:#71445c;border-color:#c193a9}
 @media(max-width:560px){#space-limits .specimen-margin-note{padding:.7rem;grid-template-columns:1.2rem minmax(0,1fr)}#space-limits .specimen-margin-note svg{width:1.12rem}#white-field .specimen-tabs a{min-height:2.55rem}}
 @media print{#white-field .specimen-tabs{display:none}}
+
+#space-limits .specimen-thread mark{color:#69485a;background:#f8e2e9;border-radius:.18em;padding:0 .18em}
+#space-limits .specimen-fold{margin:.8rem 0 1.2rem;border:1px solid #d7c4b4;border-radius:10px 17px 10px 8px;background:#fff8ec;min-width:0}
+#space-limits .specimen-fold > summary{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:.65rem;padding:.65rem .85rem;min-height:44px;list-style:none;cursor:pointer}
+#space-limits .specimen-fold > summary::-webkit-details-marker{display:none}
+#space-limits .specimen-fold--flower{background:linear-gradient(112deg,#f7ecd9,#fff7ec 45%,#f7e8ed);box-shadow:2px 3px 0 #b792752e}
+#space-limits .specimen-fold--flower > summary{grid-template-columns:clamp(2.7rem,11vw,4.8rem) minmax(0,1fr) auto}
+#space-limits .specimen-fold > summary:hover{background:#a66a7910;border-radius:inherit}
+#space-limits .specimen-tag-flower{width:100%;height:auto;transform:rotate(-9deg)}
+#space-limits .specimen-fold > summary small,#space-limits .specimen-fold > summary strong,#space-limits .specimen-action{display:block}
+#space-limits .specimen-fold > summary small{color:#775467;font-size:.72rem;letter-spacing:.09em}
+#space-limits .specimen-fold > summary strong{color:#574253;font-size:1.02rem;line-height:1.32;margin:.16rem 0}
+#space-limits .specimen-action{color:#6c555f;font-size:.8rem}
+#space-limits .specimen-fold-icon{width:1.65rem;height:1.65rem;display:grid;place-items:center;border-radius:50%;background:#fbf3f3;color:#744c63}
+#space-limits .specimen-fold-icon::before{content:"+";line-height:1}
+#space-limits .specimen-fold[open] .specimen-fold-icon::before{content:"−"}
+#space-limits .specimen-fold:not([open]) .specimen-close-label,#space-limits .specimen-fold[open] .specimen-open-label{display:none}
+#space-limits .specimen-fold-body{padding:.35rem .85rem .85rem;border-top:1px dashed #d9c4be}
+#space-limits .specimen-fold--notes{background:#f9f5ec}
+#space-limits .specimen-fold-body a[id]{scroll-margin-top:6rem}
+@media (max-width:480px){#white-field .specimen-fold .white-field-specimens{grid-template-columns:minmax(0,1fr)}#white-field .specimen-fold .white-field-specimens svg{display:none}}
