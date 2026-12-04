@@ -2,7 +2,7 @@
 
 <!-- 由 tools/story_progress.py 生成；别手改。 -->
 
-**最近复核：C08。**
+**最近复核：C09。**
 
 这里量的是当前仓库的对白导出，不是原游戏完整度。
 「已有引用」只数首页、剧情导览中能定位的场景；不代表已经分拣。
@@ -11,7 +11,7 @@
 
 | 范围 | 导出场景 | 已有引用 | 已分拣 | 待证 | 未登记 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| **主线** | 627 | 86 | 595/627 | 0 | 32 |
+| **主线** | 627 | 87 | 627/627 | 0 | 0 |
 | [C00](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C00) | 51 | 8 | 51/51 | 0 | 0 |
 | [C01](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C01) | 66 | 8 | 66/66 | 0 | 0 |
 | [C02](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C02) | 74 | 12 | 74/74 | 0 | 0 |
@@ -21,7 +21,7 @@
 | [C06](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06) | 46 | 3 | 46/46 | 0 | 0 |
 | [C07](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07) | 29 | 3 | 29/29 | 0 | 0 |
 | [C08](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08) | 52 | 24 | 52/52 | 0 | 0 |
-| [C09](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09) | 32 | 11 | 0/32 | 0 | 32 |
+| [C09](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09) | 32 | 12 | 32/32 | 0 | 0 |
 | **外传** | 122 | 25 | 0/122 | 0 | 122 |
 | [S01](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01) | 39 | 3 | 0/39 | 0 | 39 |
 | [S02](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02) | 29 | 12 | 0/29 | 0 | 29 |
@@ -31,7 +31,7 @@
 | [Activity](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Activity) | 10 | 3 | 0/10 | 0 | 10 |
 | [Gameplay](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Gameplay) | 2 | 0 | 0/2 | 0 | 2 |
 
-逐段台账：[C00](#c00逐段台账) · [C01](#c01逐段台账) · [C02](#c02逐段台账) · [C03](#c03逐段台账) · [C04](#c04逐段台账) · [C05](#c05逐段台账) · [C06](#c06逐段台账) · [C07](#c07逐段台账) · [C08](#c08逐段台账)
+逐段台账：[C00](#c00逐段台账) · [C01](#c01逐段台账) · [C02](#c02逐段台账) · [C03](#c03逐段台账) · [C04](#c04逐段台账) · [C05](#c05逐段台账) · [C06](#c06逐段台账) · [C07](#c07逐段台账) · [C08](#c08逐段台账) · [C09](#c09逐段台账)
 
 ## C00：逐段台账
 
@@ -690,6 +690,45 @@
 | [Dialog108111_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108111_Chat) | 补充 |  | 芳汀送孩子回罗格斯，已登记为探索员；她未听完菲想说的事就被荧荧吸引注意。 |
 | [Dialog108112_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108112_Chat) | 关键 | 是 | 荧荧转述艾娜两次失踪的档案；诗推断艾娜就是魔女，菲提出回字同步进过去的假说，未见死亡证实。 |
 | [Dialog108113_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108113_Chat) | 关键 | 是 | 格持有石头并索要信；“等了60年”“很幸福”是她报告听到的声音，不是信面逐字内容。 |
+
+## C09：逐段台账
+
+原文顺序不等于游戏中的解锁或触发顺序。
+
+| 场景 | 分拣 | 被引用 | 说明 |
+| --- | --- | --- | --- |
+| [Dialog109011_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109011_Chat) | 补充 |  | 诗没见到咲提到的通知，打算先请假，也想让队长歇歇。 |
+| [Dialog109012_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109012_Chat) | 关键 | 是 | 诗介绍庆典与可自由进出的模拟空间；她猜队长没听过可能和时间顺序有关，没有给出结论。 |
+| [Dialog109013_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109013_Chat) | 关键 |  | 诗珂在办公室碰头，约去M03找菲并相约庆典见队长。 |
+| [Dialog109021_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109021_Chat) | 补充 |  | 兔跟莉、格、蓝希走散；小伏提议随队长走，又教兔迷路就快跑、饿了就吃。 |
+| [Dialog109022_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109022_Chat) | 补充 |  | 妙、可可与梓准备庆典餐饮，在熟悉口味与有惊喜的新品之间做取舍。 |
+| [Dialog109023_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109023_Chat) | 补充 |  | 奈茜芙蕾从礼服讨论转来协助；兔认真记下大家给她带路的人情。 |
+| [Dialog109024_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109024_Chat) | 关键 |  | 试吃后定下免费小份自助，兔和小伏自愿帮忙；兔讲的学堂怪谈署名不是白鸽。 |
+| [Dialog109031_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109031_Chat) | 关键 |  | 白鸽请大家以笔名称呼自己；莱克西质疑现登记年龄与旧网文年表，他没有给出确定解释。 |
+| [Dialog109032_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109032_Chat) | 补充 | 是 | 莱克西与奈茜称是表亲；大家决定去M03，白鸽想找校园怪谈素材。 |
+| [Dialog109033_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109033_Chat) | 关键 |  | 桃与宁在学园排练；两人不是同校，却都想一起参加轻音部。 |
+| [Dialog109034_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109034_Chat) | 补充 |  | 众人比较不同学校；小伏说车祸救人让她领会武术能保护人，学园可自由进出。 |
+| [Dialog109035_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109035_Chat) | 补充 |  | 白鸽收集校园经历当素材；可可和芙谈学习、旅行让自己的世界变大。 |
+| [Dialog109041_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109041_Chat) | 补充 |  | 莉扮魔法老师，蓝希带糖和蛙蛙，格被安排扮坏学生；兔赶来提醒别撕书。 |
+| [Dialog109042_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109042_Chat) | 补充 |  | 蓝希分糖让格与莱克西和解；莉想要警长徽章，众人玩起调查队游戏。 |
+| [Dialog109043_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109043_Chat) | 关键 |  | 学园书籍模型取自研究部资料；诗说学园为孩子们做，随后让队长去看珂与兔。 |
+| [Dialog109044_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109044_Chat) | 关键 | 是 | 格听到怪谈从“假”变了；珂介绍空间接触后遗症，强调尚有很多没有定论。白鸽读到教室入夜。 |
+| [Dialog109045_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109045_Chat) | 关键 |  | 众人见天黑、听见女孩声音；罗格斯几名同校学生有相似说法，警方档案待查，于是先回罗塔。 |
+| [Dialog109051_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109051_Chat) | 关键 | 是 | 莉无意中带出书，格发现故事又像是假的；奈茜辨出蓝希蛙蛙是已闭园的红蛙乐园吉祥物。 |
+| [Dialog109052_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109052_Chat) | 关键 | 是 | 队员在广场讨论惊喜时陆续睡着；M03没有持续观测数据，珂记住设计模型再入内调查。 |
+| [Dialog109053_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109053_Chat) | 关键 | 是 | 珂说明M03刻意模拟昼夜变化；诗想到夜樱庭，还没说完就注意到有人。 |
+| [Dialog109054_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109054_Chat) | 关键 |  | 洛洛莓的牌像普通纸牌掉落，多人忽然到场并感到特殊能力不再；珂推测这里也许不是原M03。 |
+| [Dialog109055_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109055_Chat) | 补充 |  | 艺术教室找到爱奥丽菈，她回忆短暂出现的肖像或镜子；珂对照模型认为是额外出现的东西。 |
+| [Dialog109061_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109061_Chat) | 补充 | 是 | 光跟咲和直辉走散，依稳定环见到队长信号；诗请队长呼叫直辉。 |
+| [Dialog109062_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109062_Chat) | 补充 | 是 | 直辉和咲沿信号找到人；咲说明自己是独立探索员，并用庆典名单纠正小队人数。 |
+| [Dialog109063_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109063_Chat) | 关键 | 是 | 阿虎加入；珂结合困倦与能力暂失推断此处是意识同步的梦，而非实体学园。 |
+| [Dialog109064_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109064_Chat) | 关键 |  | 莱克西认作案例66，与受催眠圈作用的学生往事对应；珂与诗准备先回广场唤醒大家。 |
+| [Dialog109065_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109065_Chat) | 关键 | 是 | 梦境中的梦纱说研究部认为连接队长可控制能力，请队长接环后叫醒她。 |
+| [Dialog109071_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109071_Chat) | 关键 |  | 醒来后白鸽带来梦境主人梦纱；她在现实正式介绍自己并受邀同逛庆典。 |
+| [Dialog109072_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109072_Chat) | 补充 |  | 荧荧展示手环，说诗托办的事已完成，邀请队长去学园寻宝；珂也同行。 |
+| [Dialog109073_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109073_Chat) | 关键 |  | 荧荧说大家一起布置了学园；诗提议演出前先找给队长的祝福和回忆。 |
+| [Dialog109074_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109074_Chat) | 关键 | 是 | 苏打汽水登台；桃安抚紧张的宁，两人合唱，宁把它当作属于两人的歌。 |
+| [Dialog109075_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109075_Chat) | 关键 | 是 | 菲谢队长与伙伴；部长说不必道歉，芳汀说她也应放松，最后队长亲口欢迎菲回来。 |
 
 ## 怎么更新
 
