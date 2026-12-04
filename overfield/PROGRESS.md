@@ -2,7 +2,7 @@
 
 <!-- 由 tools/story_progress.py 生成；别手改。 -->
 
-**最近复核：C01。**
+**最近复核：C03。**
 
 这里量的是当前仓库的对白导出，不是原游戏完整度。
 「已有引用」只数首页、剧情导览中能定位的场景；不代表已经分拣。
@@ -11,11 +11,11 @@
 
 | 范围 | 导出场景 | 已有引用 | 已分拣 | 待证 | 未登记 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| **主线** | 627 | 83 | 191/627 | 0 | 436 |
+| **主线** | 627 | 83 | 289/627 | 0 | 338 |
 | [C00](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C00) | 51 | 8 | 51/51 | 0 | 0 |
 | [C01](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C01) | 66 | 8 | 66/66 | 0 | 0 |
 | [C02](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C02) | 74 | 12 | 74/74 | 0 | 0 |
-| [C03](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03) | 98 | 6 | 0/98 | 0 | 98 |
+| [C03](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03) | 98 | 6 | 98/98 | 0 | 0 |
 | [C04](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04) | 98 | 5 | 0/98 | 0 | 98 |
 | [C05](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05) | 81 | 4 | 0/81 | 0 | 81 |
 | [C06](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06) | 46 | 3 | 0/46 | 0 | 46 |
@@ -31,7 +31,7 @@
 | [Activity](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Activity) | 10 | 3 | 0/10 | 0 | 10 |
 | [Gameplay](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Gameplay) | 2 | 0 | 0/2 | 0 | 2 |
 
-逐段台账：[C00](#c00逐段台账) · [C01](#c01逐段台账) · [C02](#c02逐段台账)
+逐段台账：[C00](#c00逐段台账) · [C01](#c01逐段台账) · [C02](#c02逐段台账) · [C03](#c03逐段台账)
 
 ## C00：逐段台账
 
@@ -244,6 +244,111 @@
 | [Dialog102134_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C02&scene=Dialog102134_End) | 关键 | 是 | 珂说明八音盒可以复现当时的海伦。这一段没有据此确认奈赛琪的下落。 |
 | [Dialog102135_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C02&scene=Dialog102135_Chat) | 关键 | 是 | 小队将复现理解为珂对菲的安慰；荧荧转述波特的电话，那个地方及后续计划仍未证实。 |
 | [Dialog102141_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C02&scene=Dialog102141_Chat) | 关键 | 是 | 未具名对话者请珂审判，珂明确拒绝。这里只记录双方说了什么，不把称呼当作身份定论。 |
+
+## C03：逐段台账
+
+原文顺序不等于游戏中的解锁或触发顺序。
+
+| 场景 | 分拣 | 被引用 | 说明 |
+| --- | --- | --- | --- |
+| [Dialog103011_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103011_Chat) | 关键 | 是 | 夜间樱庭现可进入；咲请小队去查她曾听到的少女哭声。 |
+| [Dialog103012_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103012_End) | 补充 |  | 咲标出此前听声的区域。 |
+| [Dialog103013_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103013_Chat) | 关键 |  | 诗和菲也听见哭声；诗循方向寻找。 |
+| [Dialog103014_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103014_End) | 补充 |  | 声音在同一带再次消失，附近出现灰物。 |
+| [Dialog103015_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103015_End) | 补充 |  | 菲推测声音传不过来与流动变化有关；咲决定再找目击者。 |
+| [Dialog103016_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103016_Chat) | 补充 |  | 诗想起芳汀今天会见灵会。 |
+| [Dialog103021_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103021_Chat) | 关键 |  | 灵会委托与少女哭声相关；诗猜与夜樱庭听到的是同一件事。 |
+| [Dialog103022_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103022_End) | 补充 |  | 芳汀发来接下来要去的坐标。 |
+| [Dialog103023_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103023_End) | 补充 |  | 小队看见咲与另一人，灰物打断会合。 |
+| [Dialog103024_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103024_End) | 关键 |  | 和咲搭档的是直辉；他的视力或能帮忙找哭声源头。 |
+| [Dialog103025_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103025_End) | 补充 |  | 直辉回忆遇过一堆气球，附近也出现不寻常机关。 |
+| [Dialog103027_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103027_End) | 补充 |  | 直辉触发机关后道歉，大家先处理附近危险。 |
+| [Dialog103029_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103029_End) | 关键 |  | 直辉说雾之山就在家乡旁，不起雾时日出很好看。 |
+| [Dialog103031_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103031_Chat) | 补充 |  | 直辉交完自己的任务，愿加入灵会委托。 |
+| [Dialog103032_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103032_End) | 补充 |  | 直辉在夜樱庭认出像白雾山的风景，先标了几处，尚未确定联系。 |
+| [Dialog103033_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103033_End) | 补充 |  | 祭典鼓让直辉想到童年翻鼓的玩法，给诗解机关的灵感。 |
+| [Dialog103034_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103034_End) | 补充 |  | 翻完鼓后诗又听见哭声；未确定翻鼓与哭声有因果。 |
+| [Dialog103035_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103035_End) | 补充 |  | 众人循声而至，哭声消失，雾和灰物出现。 |
+| [Dialog103036_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103036_End) | 关键 |  | 直辉和诗在雾里见到人影，不确定是否就是哭声来源。 |
+| [Dialog103041_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103041_Chat) | 关键 |  | 芳汀拿出神社文献；直辉回忆自己曾受白衣人影指引出雾。 |
+| [Dialog103042_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103042_End) | 补充 |  | 众人回旧地点，打算在周边找少女。 |
+| [Dialog103043_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103043_End) | 补充 |  | 直辉发现白衣少女躲在附近。 |
+| [Dialog103044_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103044_End) | 关键 | 是 | 众人追上少女，她不回答；是不是误入者或失踪探索员还不清楚。 |
+| [Dialog103045_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103045_End) | 补充 |  | 少女离开，诗注意到灰物随后出现。 |
+| [Dialog103047_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103047_End) | 补充 |  | 菲说探索员也要救援迷失者；诗在寻找时发现地上东西。 |
+| [Dialog103049_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103049_End) | 关键 |  | 找到红山茶；少女身上有相似的花，是否是她所留仍是猜测。 |
+| [Dialog103051_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103051_Chat) | 补充 | 是 | 芳汀把红花交给研究部，等待它能否补强白雾山和 F11 的联系。 |
+| [Dialog103052_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103052_Chat) | 补充 |  | 荧荧随口联想到恐怖游戏，诗还是想回空间看看。 |
+| [Dialog103053_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103053_End) | 补充 |  | 回到附近时未见大雾，两人继续搜索。 |
+| [Dialog103054_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103054_End) | 关键 |  | 直辉说现实白雾山原来只有鸟居；他经历大雾后才出现神社。 |
+| [Dialog103055_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103055_End) | 补充 |  | 菲在附近注意到疑似雕像。 |
+| [Dialog103057_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103057_End) | 补充 |  | 诗循雕像所指方向，菲发现一处疑似隐藏的空间。 |
+| [Dialog103058_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103058_End) | 关键 |  | 小队找到《下原风土记》，经芳汀交灵会释读。 |
+| [Dialog103061_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103061_Chat) | 关键 |  | 山茶花遗传信息很原始；芳汀强调不能据此判定少女年代。 |
+| [Dialog103062_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103062_Chat) | 关键 |  | 咲转述灵会初读：比加里的人祭、黑雾和后来封山；毒气是推测。 |
+| [Dialog103063_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103063_End) | 补充 |  | 直辉想到故乡老人说法，先办芳汀交代的任务。 |
+| [Dialog103064_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103064_End) | 补充 |  | 边放仪器边谈三角纹；登山品牌让直辉想起自己的护身物。 |
+| [Dialog103066_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103066_End) | 补充 |  | 直辉记得神社符纸四个三角形；菲试画并猜像山与三个太阳。 |
+| [Dialog103067_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103067_End) | 补充 |  | 在初见少女处再测空间分布；直辉疑似见雾，并再次看见她。 |
+| [Dialog103068_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103068_Chat) | 关键 |  | 少女开口提醒要小心雾，随即消失。 |
+| [Dialog103069_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103069_End) | 补充 |  | 少女拒人千里是否源于害怕尚难判断；仪器已放好。 |
+| [Dialog103071_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103071_Chat) | 补充 |  | 荧荧读的是椿的故事，不能把故事角色当白衣少女本名。 |
+| [Dialog103072_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103072_Chat) | 补充 |  | 直辉要查家乡旧事，芳汀同意按工作处理。 |
+| [Dialog103073_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103073_End) | 补充 |  | 诗打算去上次分开的地方找她，路上顺带做委托。 |
+| [Dialog103076_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103076_End) | 补充 |  | 晴朗的夜樱庭再次遇到少女；她是否一直在等还不清楚。 |
+| [Dialog103077_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103077_Chat) | 补充 |  | 少女请求她们回去，菲探测到剧烈的稳定性变化。 |
+| [Dialog103078_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103078_End) | 补充 |  | 小队被卷进异变空间，出来时少女不见；先回去交报告。 |
+| [Dialog103081_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103081_Chat) | 补充 |  | 暂时没法带她回来；芳汀让众人等研究部方案。 |
+| [Dialog103082_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103082_Chat) | 关键 |  | 荧荧提议用外面风景的照片与少女打开话题。 |
+| [Dialog103083_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103083_End) | 补充 |  | 咖啡店第一站拍完，诗想哪天带她吃下午茶。 |
+| [Dialog103084_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103084_End) | 补充 |  | 从喷泉取景拍广场，菲觉得这里比空间里安心。 |
+| [Dialog103085_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103085_End) | 补充 |  | 常爷爷说会把钓来的海藻做味增汤，诗选它入镜。 |
+| [Dialog103086_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103086_End) | 补充 |  | 菲提议拍秋千，诗想以后问少女喜不喜欢。 |
+| [Dialog103087_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103087_End) | 补充 |  | 诗想起迎新的海边烟花，希望也带她来看。 |
+| [Dialog103088_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103088_Chat) | 关键 |  | 小梓请两人先休息；诗想到该给少女看看白天樱庭。 |
+| [Dialog103089_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103089_End) | 补充 |  | 拍樱花与鸟居时诗听见稳定器观测不到的声音；她在等谁未明。 |
+| [Dialog103091_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103091_Chat) | 补充 |  | 荧荧把咲送来的古书研究交给两人。 |
+| [Dialog103092_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103092_Chat) | 关键 |  | 祭祀记录写巫女被献给神木；直辉会回乡参与灵会调查。 |
+| [Dialog103093_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103093_End) | 补充 |  | 众人再去旧地点，诗仍在想少女等的是谁。 |
+| [Dialog103095_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103095_Chat) | 关键 |  | 诗以照片作见面礼，尊重少女不希望靠太近的距离。 |
+| [Dialog103096_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103096_End) | 关键 | 是 | 少女说雾中有危险，所以目送误入的人离开。 |
+| [Dialog103097_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103097_Chat) | 补充 |  | 少女想让别人回家；她口中的邪祟是小队认得的灰物。 |
+| [Dialog103098_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103098_End) | 补充 |  | 菲问及故乡往事，少女明显抗拒，不愿意离开。 |
+| [Dialog103101_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103101_Chat) | 补充 |  | 菲决定道歉，芳汀给小队一项有望帮助少女的工作。 |
+| [Dialog103102_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103102_End) | 补充 |  | 任务表面是采集数据，为天车规划夜间 F11 的开采路线。 |
+| [Dialog103103_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103103_End) | 补充 |  | 诗想让少女看现在的山和花；新开采路线的用处稍后才揭晓。 |
+| [Dialog103104_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103104_End) | 补充 |  | 水车顶端已采样，下一站在樱花树脚；两人琢磨怎么道歉。 |
+| [Dialog103105_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103105_End) | 补充 |  | 樱花树下采样完成，少女重新出现。 |
+| [Dialog103106_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103106_Chat) | 关键 |  | 菲道歉；诗和菲请少女相信罗塔有办法帮她。 |
+| [Dialog103107_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103107_Chat) | 补充 |  | 诗请少女自己想要不要走，先去应付将出现的异变空间。 |
+| [Dialog103108_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103108_End) | 关键 |  | 解决异变后少女第一次在小队面前叫菲和诗的名字，双方约好再见。 |
+| [Dialog103111_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103111_Chat) | 关键 |  | 芳汀发现夜樱庭的异常波动，布置新一轮检测；把灰物与交叠联系起来。 |
+| [Dialog103112_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103112_End) | 补充 |  | 第一处装置装好，菲没认出用途；诗先清掉附近灰物。 |
+| [Dialog103113_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103113_End) | 补充 |  | 诗又听到断续声音，怀疑与少女有关。 |
+| [Dialog103114_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103114_End) | 补充 |  | 第二处检测装置安置完成。 |
+| [Dialog103115_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103115_End) | 补充 |  | 装置放完，小队回约定地；诗仍听到断断续续的声音。 |
+| [Dialog103116_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103116_End) | 补充 |  | 少女没有出现；两人不确定她是在回避，还是尚未到来。 |
+| [Dialog103117_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103117_End) | 关键 |  | 诗听得到却看不到；菲怀疑是空间波动干扰了观测。 |
+| [Dialog103118_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103118_Chat) | 关键 |  | 病菌已有现代药剂可治，但长期留在空间造成的信息错位，返还时如何复原未知。 |
+| [Dialog103121_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103121_Chat) | 补充 |  | 直辉回归，白雾山交叠的雾气让诗想到斯坦因素。 |
+| [Dialog103122_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103122_Chat) | 关键 |  | 新路线是为储备斯坦因素；菲提议用稳定环维持少女状态，不让她依赖持续外部供给。 |
+| [Dialog103123_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103123_End) | 补充 |  | 小队领取坐标，沿路观察环境变化。 |
+| [Dialog103124_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103124_End) | 补充 |  | 首个坐标聚集了灰物。 |
+| [Dialog103125_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103125_End) | 补充 |  | 菲希望清理溢出因素后，能靠装置和日常巡查维持稳定。 |
+| [Dialog103126_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103126_End) | 补充 |  | 一处可用稳定器调整，仍未见少女。 |
+| [Dialog103127_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103127_End) | 补充 |  | 小队在最后坐标发现疑似被困的白色身影。 |
+| [Dialog103128_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103128_End) | 关键 |  | 少女说相信众人，却不愿他们受伤，于是冲向敌群。 |
+| [Dialog103131_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103131_End) | 补充 |  | 她引开了灰物；直辉和诗决定不能让她单独冒险。 |
+| [Dialog103132_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103132_End) | 补充 |  | 直辉在灰物包围中找到了她的位置。 |
+| [Dialog103133_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103133_End) | 补充 |  | 诗说明同伴也会为她担心，请她接受帮助。 |
+| [Dialog103134_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103134_End) | 关键 | 是 | 少女发现自己也能战斗；临到说名字前，绣带牵出比加里的回忆。 |
+| [Dialog103135_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103135_Chat) | 关键 | 是 | 她亲见亲人陆续病倒，不能证明自己带来瘟疫；绣带工艺比她记得的更晚，弟弟是否幸存仍不明。天亮时说出名字。 |
+| [Dialog103141_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103141_Chat) | 关键 |  | 人在罗格斯治疗，委托小队采集杂合氤元素的特殊水晶。 |
+| [Dialog103142_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103142_End) | 补充 |  | 雾气基本散去；菲只推测与光离开后空间变稳定有关。 |
+| [Dialog103143_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103143_End) | 补充 |  | 在疑似目标水晶中检测到强氤元素，小队开始采集。 |
+| [Dialog103144_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103144_End) | 补充 |  | 小队估计已采够，带回给芳汀。 |
+| [Dialog103145_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103145_Chat) | 关键 |  | 芳汀说可以去探望，光每天在看小队先前给的照片。 |
+| [Dialog103146_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03&scene=Dialog103146_Chat) | 关键 |  | 直辉准备带白雾山的新视频去探望，让她看看故乡现在的样子；没有在本段交代她已看过。 |
 
 ## 怎么更新
 
