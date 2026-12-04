@@ -2,7 +2,7 @@
 
 <!-- 由 tools/story_progress.py 生成；别手改。 -->
 
-**最近复核：S03。**
+**最近复核：S04。**
 
 这里量的是当前仓库的对白导出，不是原游戏完整度。
 「已有引用」只数首页、剧情导览中能定位的场景；不代表已经分拣。
@@ -22,16 +22,16 @@
 | [C07](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07) | 29 | 3 | 29/29 | 0 | 0 |
 | [C08](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08) | 52 | 24 | 52/52 | 0 | 0 |
 | [C09](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09) | 32 | 12 | 32/32 | 0 | 0 |
-| **外传** | 122 | 28 | 97/122 | 0 | 25 |
+| **外传** | 122 | 29 | 122/122 | 0 | 0 |
 | [S01](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01) | 39 | 4 | 39/39 | 0 | 0 |
 | [S02](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02) | 29 | 12 | 29/29 | 0 | 0 |
 | [S03](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03) | 29 | 9 | 29/29 | 0 | 0 |
-| [S04](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04) | 25 | 3 | 0/25 | 0 | 25 |
+| [S04](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04) | 25 | 4 | 25/25 | 0 | 0 |
 | **活动与玩法** | 12 | 3 | 0/12 | 0 | 12 |
 | [Activity](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Activity) | 10 | 3 | 0/10 | 0 | 10 |
 | [Gameplay](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Gameplay) | 2 | 0 | 0/2 | 0 | 2 |
 
-逐段台账：[C00](#c00逐段台账) · [C01](#c01逐段台账) · [C02](#c02逐段台账) · [C03](#c03逐段台账) · [C04](#c04逐段台账) · [C05](#c05逐段台账) · [C06](#c06逐段台账) · [C07](#c07逐段台账) · [C08](#c08逐段台账) · [C09](#c09逐段台账) · [S01](#s01逐段台账) · [S02](#s02逐段台账) · [S03](#s03逐段台账)
+逐段台账：[C00](#c00逐段台账) · [C01](#c01逐段台账) · [C02](#c02逐段台账) · [C03](#c03逐段台账) · [C04](#c04逐段台账) · [C05](#c05逐段台账) · [C06](#c06逐段台账) · [C07](#c07逐段台账) · [C08](#c08逐段台账) · [C09](#c09逐段台账) · [S01](#s01逐段台账) · [S02](#s02逐段台账) · [S03](#s03逐段台账) · [S04](#s04逐段台账)
 
 ## C00：逐段台账
 
@@ -847,6 +847,38 @@
 | [Dialog230044_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03&scene=Dialog230044_Chat) | 关键 | 是 | 白鸽讲天根岛经历和母亲胧的信，推测久远入罗塔与父亲秘密有关。 |
 | [Dialog230045_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03&scene=Dialog230045_Chat) | 关键 | 是 | 白鸽将未知男探索员的六盘录音归给小鸟游久远，称他是自己的老师。 |
 | [Dialog230046_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03&scene=Dialog230046_Chat) | 关键 | 是 | 学生回述2017年6月报案、橄榄枝的寓意，解释为不让老师被忘记而继承笔名。 |
+
+## S04：逐段台账
+
+原文顺序不等于游戏中的解锁或触发顺序。
+
+| 场景 | 分拣 | 被引用 | 说明 |
+| --- | --- | --- | --- |
+| [Dialog240011_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04&scene=Dialog240011_Chat) | 关键 |  | 小伏受托去找蓝希参加音乐节；蓝希看她饿了，用魔术变出糖。 |
+| [Dialog240012_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04&scene=Dialog240012_Chat) | 补充 |  | 莉接过护送任务；蓝希注意到有人不开心，想和蛙蛙帮忙。 |
+| [Dialog240013_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04&scene=Dialog240013_Chat) | 关键 |  | 黑川的整副牌不见；蓝希变错了牌，但夹在牌里的糖让两位大人开心。 |
+| [Dialog240014_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04&scene=Dialog240014_Chat) | 补充 |  | 莉猜格拿牌防止赌博，并未证实；蓝希从她帽子变出糖，兔接手护送。 |
+| [Dialog240015_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04&scene=Dialog240015_Chat) | 补充 |  | 兔以为自己又带错路，蓝希送她草莓糖，格在一旁鼓掌。 |
+| [Dialog240016_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04&scene=Dialog240016_Chat) | 补充 |  | 格解释障眼法，蓝希坚持蛙蛙是搭档；莉和小伏赶来追格。 |
+| [Dialog240017_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04&scene=Dialog240017_Chat) | 关键 | 是 | 工作人员按主办方吩咐让蓝希和朋友进场；孩子们组摇滚乐队，蓝希开场。 |
+| [Dialog240021_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04&scene=Dialog240021_Chat) | 补充 |  | 玛丽帮同事调查广场异常；周漆园把触手解释为武器，将跳海与稳定环故障联系。 |
+| [Dialog240022_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04&scene=Dialog240022_Chat) | 关键 |  | 周漆园讲飞行方块与偏移传送；人和物件合在一起只是玛丽记下的小说素材。 |
+| [Dialog240023_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04&scene=Dialog240023_Chat) | 补充 |  | 潘恩代送咖啡，确认是他请玛丽调查；此行还要为研究部取二十杯咖啡。 |
+| [Dialog240024_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04&scene=Dialog240024_Chat) | 补充 |  | 梓担心咖啡洒，绫说见过提九十九份番茄酱的人。 |
+| [Dialog240025_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04&scene=Dialog240025_Chat) | 关键 |  | 潘恩没在咖啡店找到前辈，考虑借技术部接触探索部。 |
+| [Dialog240031_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04&scene=Dialog240031_Chat) | 关键 |  | 桃说她与宁在罗格斯相识，歌声的影响互相抵消，因此组成苏打汽水。 |
+| [Dialog240032_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04&scene=Dialog240032_Chat) | 关键 |  | 宁说自己曾拒绝疗效不确定的封闭治疗；桃问如果能在那里唱歌呢。 |
+| [Dialog240033_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04&scene=Dialog240033_Chat) | 补充 |  | 桃带宁去谢尔盖蛋糕世界；宁追问如何进入，想看说明。 |
+| [Dialog240034_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04&scene=Dialog240034_Chat) | 关键 |  | 宁解释名字来自父母姓氏，并说是自己想唱歌；两人在汽水池边合唱。 |
+| [Dialog240035_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04&scene=Dialog240035_Chat) | 关键 | 是 | 桃拿出为宁准备的稳定环；宁先读资料，确认能独唱仍愿与桃组团，也向队长问好。 |
+| [Dialog240041_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04&scene=Dialog240041_Chat) | 关键 |  | 潘恩借改进装置接触技术部，询问天车外壳数字7及记录。 |
+| [Dialog240042_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04&scene=Dialog240042_Chat) | 关键 |  | 潘恩把7与七月的献血及基因项目联系为疑问；读报告后请周带他看稳定器维修。 |
+| [Dialog240043_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04&scene=Dialog240043_Chat) | 关键 |  | 潘恩私下取了刚修好未交接的稳定器，自称只是借用；用途未见于该段。 |
+| [Dialog240051_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04&scene=Dialog240051_Chat) | 关键 |  | 乌娜原想躲进阴影；莉邀她入万圣节小分队，蓝希送她一颗入队糖。 |
+| [Dialog240052_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04&scene=Dialog240052_Chat) | 补充 | 是 | 梓给孩子们糖和南瓜饮料；乌娜自备特殊番茄汁，蓝希又分她一颗糖。 |
+| [Dialog240053_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04&scene=Dialog240053_Chat) | 补充 |  | 乌娜没吓到睡着的雪莉，却和伙伴分到糖；雪莉将误混的躲猫猫药水一并送给她们。 |
+| [Dialog240054_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04&scene=Dialog240054_Chat) | 关键 |  | 乌娜的碎碎念吓到苏苏；大家分烤串，乌娜借走旧围裙准备新恶作剧。 |
+| [Dialog240055_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04&scene=Dialog240055_Chat) | 关键 | 是 | 孩子们让黑布影子出现在办公室；菲交给乌娜哥哥申请的定制环，乌娜说声音消失，不解释其来源。 |
 
 ## 怎么更新
 
