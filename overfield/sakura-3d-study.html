@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>纸伞之间 · 樱庭空间试摆</title>
+<style>
+:root{color-scheme:light;--ink:#294d55;--muted:#4e6970;--leaf:#cee2d8}*{box-sizing:border-box}body{margin:0;color:var(--ink);font:16px/1.65 system-ui,sans-serif;background:radial-gradient(ellipse at 72% 2%,#fbf7ed,transparent 56%),#e2eee9}main{max-width:62rem;margin:auto;padding:clamp(1rem,4vw,3rem)}a{color:#805367;text-underline-offset:3px}.eyebrow{font-size:.78rem;letter-spacing:.16em;color:#526c73;margin:1.25rem 0 .1rem}h1{font-family:Georgia,serif;font-size:clamp(2rem,6vw,3.5rem);line-height:1.15;margin:.15rem 0 .55rem}.intro{margin:0 0 1.1rem;max-width:38rem}.board{border:1px solid #b6cfc6;border-radius:1.2rem;background:#fdfaf0;box-shadow:5px 6px 0 #cbdfd5;padding:.6rem}.canvas-wrap{border-radius:.8rem;overflow:hidden;background:#eaf3ee}canvas{display:block;width:100%;height:clamp(280px,55vw,465px);touch-action:pan-y;cursor:grab}canvas.drag{cursor:grabbing}.trail{margin:.65rem .25rem .3rem;display:flex;flex-wrap:wrap;gap:.45rem}.trail button{min-height:44px;border:1px solid #8baea7;border-radius:.7rem;padding:.3rem .75rem;background:#fbfaf0;color:var(--ink);font:inherit;cursor:pointer}.trail button[aria-pressed=true]{background:#d5eadf;border-color:#4e7b76}.trail .jump{background:#f8edd0;border-color:#8e774e}.trail .jump:disabled{opacity:.65;cursor:default}:focus-visible{outline:2px solid #81556d;outline-offset:2px}.status,.hint{margin:.25rem .3rem;color:var(--muted);font-size:.88rem}.note{margin-top:1rem;color:var(--muted);font-size:.9rem}#paper-def{position:absolute;width:0;height:0}.scene{position:relative}.paper{position:absolute;width:31px;height:42px;pointer-events:none;transform:translate(-50%,-100%);left:0;top:0}.back{display:inline-block;min-height:36px}
+</style></head><body><main><a class="back" href="./?rev=87a30ca#sakura-umbrella">‹ 回到纸伞手记</a><p class="eyebrow">樱庭 · 空间试摆 / 01</p><h1>纸伞之间</h1><p class="intro">在远处看像一串纸伞。换到菲的高度，才看见下一把原来在头顶。</p>
+<section class="board" aria-label="樱庭可旋转空间试摆"><div class="canvas-wrap scene"><canvas aria-label="樱庭四座纸伞跳台。可用下方按钮换角度或跳伞。">樱庭四座纸伞跳台。可用下方按钮换角度。</canvas><svg aria-hidden="true" class="paper" viewBox="0 0 72 91"><use href="#sk-paper-fei" width="72" height="91"/></svg></div>
+<div class="trail" role="group" aria-label="观察角度与跳伞"><button type="button" data-view="low" aria-pressed="true">菲的高度</button><button type="button" data-view="high" aria-pressed="false">从上往下看</button><button type="button" class="jump">跳到下一把</button><button type="button" data-reset>重来</button></div>
+<p class="status" role="status">现在站在第 1 把伞上。</p><p class="hint">也可以在画面上向左或向右拖，看看纸伞在前面还是后面。</p></section>
+<p class="note">四把伞的相对位置和高度取自樱庭白天场景。模型是手绘简化形状，颜色、镜头和跳跃顺序是演示用的，不是游戏任务路线。</p></main>
+<svg aria-hidden="true" id="paper-def"><defs><symbol id="sk-paper-fei" viewBox="0 0 108 136">
+<path d="M21 53C13 31 25 8 48 6c29-4 45 12 47 31 14-4 12 17-1 22L84 76l11 27-15 4-5 23c-2 7-14 6-14-1l-1-13-7 1-5 14c-4 6-16 2-15-5l1-17-19-6 8-23C6 78 4 66 21 53Z" fill="#fffbea" stroke="#fffbea" stroke-width="7" stroke-linejoin="round"/>
+<g stroke="#536c7a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M35 42C29 57 15 69 18 89q5 16 17 17-4-15 4-27l10-19M76 46c7 13 17 25 17 43 0 13-9 17-15 18 3-15-6-25-12-34l-2-19" fill="url(#sk-fei-hair-tips)" stroke="#8799a1" stroke-width="1.7"/>
+<path d="m38 97-3 28q0 6 9 5l8-25m8-7 4 30q4 6 11 0l1-29" fill="#fff6e8"/>
+<path d="m35 117 11 3m16 0 13-2M34 125l11 2m19 0 11-3" stroke="#66a5b1"/>
+<path d="M41 65q13-8 27-2l10 9 1 13 12 16q-20 12-36 11-22-1-35-11l11-18-2-10Z" fill="#f9f8eb"/>
+<path d="m50 81-3 30 17-1-1-29-7-8" fill="#97c7cd"/>
+<path d="m28 74 9-4 1 15-8 7-7-4Z" fill="#e9eee6"/>
+<path class="sk-paper-wave-arm" d="m74 69 9 8 8-16-2-4 3-5 4 4 4-5 4 4-3 11q-6 20-17 25l-8-5Z" fill="#eff1e5"/>
+<path d="M30 43q-2-23 16-27c22-6 38 10 37 30-1 20-13 27-27 27-16 0-26-12-26-30Z" fill="#fff0dd"/>
+<path d="M27 49C14 19 34 5 53 7c24-3 42 11 36 39l-5 13-8-4c4-8 3-16 2-24-3 10-10 11-17 14 2-6 1-10 1-16-3 9-9 14-16 16l3-14c-6 12-10 15-14 17l1 8-7 4Z" fill="#fffefa" stroke="#7d909b" stroke-width="1.8"/>
+<path d="M36 26q8-10 18-10m12-1q12 4 16 13M24 62q-6 12-3 19m67-8 2 12" stroke="#a6b0b5" stroke-width="1.5" fill="none"/>
+<path d="m82 42 6 2m-7 3 7 2" stroke="#59a8ac" stroke-width="3"/>
+<path d="M42 49q3-4 8 0m13-1q5-4 9-1" fill="none"/>
+<ellipse cx="47" cy="53" rx="2.6" ry="4.5" fill="#468f98" stroke="none"/><ellipse cx="68" cy="52" rx="2.6" ry="4.5" fill="#468f98" stroke="none"/>
+<path d="M54 60q4 4 8-1" fill="none" stroke="#855e69" stroke-width="1.6"/>
+<path d="m40 59 4 1m26-2 4-1" fill="none" stroke="#d99197" stroke-width="1.5"/>
+<path d="m56 73-7 5 6 5 8-8-5-4Z" fill="#96c7c9"/>
+<path d="m28 83 15-6 7 19-15 5Z" fill="#dfb3bb" stroke="#9b7280"/><path d="m34 86 7-3m-6 7 7-3" stroke="#fff4e3" stroke-width="1.5"/>
+</g></symbol></defs></svg>
+<script src="assets/sakura-3d-study.js?v=1"></script></body></html>
