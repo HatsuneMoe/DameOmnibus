@@ -48,7 +48,8 @@
           "id": 100041,
           "storyId": 1000004,
           "previousStoryId": 1000003,
-          "title": null,
+          "title": "采集是种工作",
+          "titleSource": "quest-group-localization",
           "scenes": [
             {"id":"Dialog100041_Chat","dialogId":1000412,"stepId":100041,"localeId":11000411,"title":null,"objective":"前往【樱庭世界】寻找采集地"},
             {"id":"Dialog100042_End","dialogId":1000423,"stepId":100042,"localeId":11000421,"title":null,"objective":"前往目标地点"},
@@ -487,7 +488,8 @@
           "id": 102141,
           "storyId": 1000214,
           "previousStoryId": 1000213,
-          "title": null,
+          "title": "神秘人",
+          "titleSource": "quest-group-localization",
           "scenes": [
             {"id":"Dialog102141_Chat","dialogId":1021412,"stepId":102141,"localeId":11021411,"title":null,"objective":"神秘人"}
           ]
@@ -683,7 +685,8 @@
           "id": 103131,
           "storyId": 1000313,
           "previousStoryId": 1000312,
-          "title": null,
+          "title": "等待与希望",
+          "titleSource": "quest-group-localization",
           "scenes": [
             {"id":"Dialog103131_End","dialogId":1031313,"stepId":103131,"localeId":11031311,"title":null,"objective":"跟随少女离开的方向"},
             {"id":"Dialog103132_End","dialogId":1031323,"stepId":103132,"localeId":11031321,"title":null,"objective":"追寻少女的踪迹"},
@@ -1236,7 +1239,8 @@
           "id": 107021,
           "storyId": 1000702,
           "previousStoryId": 1000701,
-          "title": null,
+          "title": "琳的朋友",
+          "titleSource": "quest-group-localization",
           "scenes": [
             {"id":"Dialog107021_End","dialogId":1070213,"stepId":107021,"localeId":11070211,"title":null,"objective":"追上洛洛莓"},
             {"id":"Dialog107022_End","dialogId":1070223,"stepId":107022,"localeId":11070221,"title":null,"objective":"追上洛洛莓"},
@@ -1247,7 +1251,8 @@
           "id": 107031,
           "storyId": 1000703,
           "previousStoryId": 1000702,
-          "title": null,
+          "title": "送礼计划",
+          "titleSource": "quest-group-localization",
           "scenes": [
             {"id":"Dialog107031_End","dialogId":1070313,"stepId":107031,"localeId":11070311,"title":null,"objective":"前往之前的地点"},
             {"id":"Dialog107032_End","dialogId":1070323,"stepId":107032,"localeId":11070321,"title":null,"objective":"旋转神秘圆盘"},
@@ -1261,7 +1266,8 @@
           "id": 107041,
           "storyId": 1000704,
           "previousStoryId": 1000703,
-          "title": null,
+          "title": "合适的礼物",
+          "titleSource": "quest-group-localization",
           "scenes": [
             {"id":"Dialog107041_End","dialogId":1070413,"stepId":107041,"localeId":11070411,"title":null,"objective":"前往指定坐标，清除灰物"},
             {"id":"Dialog107043_End","dialogId":1070433,"stepId":107043,"localeId":11070431,"title":null,"objective":"前往指定坐标"},
@@ -1283,7 +1289,8 @@
           "id": 107061,
           "storyId": 1000706,
           "previousStoryId": 1000705,
-          "title": null,
+          "title": "命运占卜（一）",
+          "titleSource": "quest-group-localization",
           "scenes": [
             {"id":"Dialog107061_End","dialogId":1070613,"stepId":107061,"localeId":11070611,"title":null,"objective":"进入【水晶球】"},
             {"id":"Dialog107062_End","dialogId":1070623,"stepId":107062,"localeId":11070621,"title":null,"objective":"跟上洛洛莓"},
@@ -1295,7 +1302,8 @@
           "id": 107071,
           "storyId": 1000707,
           "previousStoryId": 1000706,
-          "title": null,
+          "title": "命运占卜（二）",
+          "titleSource": "quest-group-localization",
           "scenes": [
             {"id":"Dialog107071_End","dialogId":1070713,"stepId":107071,"localeId":11070711,"title":null,"objective":"登上云朵"},
             {"id":"Dialog107072_End","dialogId":1070723,"stepId":107072,"localeId":11070721,"title":null,"objective":"跳上屋顶"},
@@ -1306,7 +1314,8 @@
           "id": 107081,
           "storyId": 1000708,
           "previousStoryId": 1000707,
-          "title": null,
+          "title": "占卜不到的礼物",
+          "titleSource": "quest-group-localization",
           "scenes": [
             {"id":"Dialog107081_End","dialogId":1070813,"stepId":107081,"localeId":11070811,"title":null,"objective":"大家在公司门口等待洛洛莓"},
             {"id":"Dialog107082_End","dialogId":1070823,"stepId":107082,"localeId":11070821,"title":null,"objective":"去找琳"}
@@ -1359,7 +1368,8 @@
           "id": 108041,
           "storyId": 1000804,
           "previousStoryId": 1000803,
-          "title": null,
+          "title": "魔女之书",
+          "titleSource": "quest-group-localization",
           "scenes": [
             {"id":"Dialog108041_Chat","dialogId":1080412,"stepId":108041,"localeId":11080411,"title":null,"objective":"进入【谢尔盖蛋糕世界·蜜】。"},
             {"id":"Dialog108042_Chat","dialogId":1080422,"stepId":108042,"localeId":11080421,"title":null,"objective":"询问莉和格在空间的原因。"},
@@ -1372,7 +1382,8 @@
           "id": 108051,
           "storyId": 1000805,
           "previousStoryId": 1000804,
-          "title": null,
+          "title": "神秘书页",
+          "titleSource": "quest-group-localization",
           "scenes": [
             {"id":"Dialog108051_Chat","dialogId":1080512,"stepId":108051,"localeId":11080511,"title":null,"objective":"前往莉指出的方向。"},
             {"id":"Dialog108052_Chat","dialogId":1080522,"stepId":108052,"localeId":11080521,"title":null,"objective":"跟着纸上的文字走。"},
@@ -1385,7 +1396,8 @@
           "id": 108061,
           "storyId": 1000806,
           "previousStoryId": 1000805,
-          "title": null,
+          "title": "小孩子的游戏",
+          "titleSource": "quest-group-localization",
           "scenes": [
             {"id":"Dialog108061_Chat","dialogId":1080612,"stepId":108061,"localeId":11080611,"title":null,"objective":"格有所发现。"},
             {"id":"Dialog108062_Chat","dialogId":1080622,"stepId":108062,"localeId":11080621,"title":null,"objective":"找到奶油中的纸张。"},
@@ -1412,7 +1424,8 @@
           "id": 108081,
           "storyId": 1000808,
           "previousStoryId": 1000807,
-          "title": null,
+          "title": "茶会邀请函",
+          "titleSource": "quest-group-localization",
           "scenes": [
             {"id":"Dialog108081_Chat","dialogId":1080812,"stepId":108081,"localeId":11080811,"title":null,"objective":"进入【谢尔盖蛋糕世界·蜜】。"},
             {"id":"Dialog108082_Chat","dialogId":1080822,"stepId":108082,"localeId":11080821,"title":null,"objective":"拾取信封。"},
@@ -1424,7 +1437,8 @@
           "id": 108091,
           "storyId": 1000809,
           "previousStoryId": 1000808,
-          "title": null,
+          "title": "茶会前的准备",
+          "titleSource": "quest-group-localization",
           "scenes": [
             {"id":"Dialog108091_Chat","dialogId":1080912,"stepId":108091,"localeId":11080911,"title":null,"objective":"收集浓郁的巧克力。"},
             {"id":"Dialog108092_Chat","dialogId":1080922,"stepId":108092,"localeId":11080921,"title":null,"objective":"收集香甜的牛奶。"},
@@ -1437,7 +1451,8 @@
           "id": 108101,
           "storyId": 1000810,
           "previousStoryId": 1000809,
-          "title": null,
+          "title": "魔女的茶会",
+          "titleSource": "quest-group-localization",
           "scenes": [
             {"id":"Dialog108101_Chat","dialogId":1081012,"stepId":108101,"localeId":11081011,"title":null,"objective":"前往茶会地点。"},
             {"id":"Dialog108102_Chat","dialogId":1081022,"stepId":108102,"localeId":11081021,"title":null,"objective":"拾取发光物。"},
@@ -1464,7 +1479,8 @@
           "id": 109011,
           "storyId": 1000901,
           "previousStoryId": 1000811,
-          "title": null,
+          "title": "庆典即将开始",
+          "titleSource": "quest-group-localization",
           "scenes": [
             {"id":"Dialog109011_Chat","dialogId":1090112,"stepId":109011,"localeId":11090111,"title":null,"objective":"诗在公告看板前。"},
             {"id":"Dialog109012_Chat","dialogId":1090122,"stepId":109012,"localeId":11090121,"title":null,"objective":"诗来到了公司门口。"},
@@ -1487,7 +1503,8 @@
           "id": 109031,
           "storyId": 1000903,
           "previousStoryId": 1000902,
-          "title": null,
+          "title": "各自的故事，心中的学园",
+          "titleSource": "quest-group-localization",
           "scenes": [
             {"id":"Dialog109031_Chat","dialogId":1090312,"stepId":109031,"localeId":11090311,"title":null,"objective":"对面传来了白鸽的声音。"},
             {"id":"Dialog109032_Chat","dialogId":1090322,"stepId":109032,"localeId":11090321,"title":null,"objective":"前往咖啡店门口"},
@@ -1500,7 +1517,8 @@
           "id": 109041,
           "storyId": 1000904,
           "previousStoryId": 1000903,
-          "title": null,
+          "title": "学园里的孩子们",
+          "titleSource": "quest-group-localization",
           "scenes": [
             {"id":"Dialog109041_Chat","dialogId":1090412,"stepId":109041,"localeId":11090411,"title":null,"objective":"教室里传来了孩子们的声音。"},
             {"id":"Dialog109042_Chat","dialogId":1090422,"stepId":109042,"localeId":11090421,"title":null,"objective":"教室门口传来了声音。"},
@@ -1513,7 +1531,8 @@
           "id": 109051,
           "storyId": 1000905,
           "previousStoryId": 1000904,
-          "title": null,
+          "title": "探秘学园",
+          "titleSource": "quest-group-localization",
           "scenes": [
             {"id":"Dialog109051_Chat","dialogId":1090512,"stepId":109051,"localeId":11090511,"title":null,"objective":"莉仍能听见奇怪的声音。"},
             {"id":"Dialog109052_Chat","dialogId":1090522,"stepId":109052,"localeId":11090521,"title":null,"objective":"珂有事想提醒大家。"},
@@ -1526,7 +1545,8 @@
           "id": 109061,
           "storyId": 1000906,
           "previousStoryId": 1000905,
-          "title": null,
+          "title": "齐聚一堂",
+          "titleSource": "quest-group-localization",
           "scenes": [
             {"id":"Dialog109061_Chat","dialogId":1090612,"stepId":109061,"localeId":11090611,"title":null,"objective":"黑暗中传来了少女的呢喃声。"},
             {"id":"Dialog109062_Chat","dialogId":1090622,"stepId":109062,"localeId":11090621,"title":null,"objective":"直辉和咲出现在了不远处。"},
@@ -1539,7 +1559,8 @@
           "id": 109071,
           "storyId": 1000907,
           "previousStoryId": 1000906,
-          "title": null,
+          "title": "实现心愿的庆典",
+          "titleSource": "quest-group-localization",
           "scenes": [
             {"id":"Dialog109071_Chat","dialogId":1090712,"stepId":109071,"localeId":11090711,"title":null,"objective":"兔遇见了一个陌生的少女。"},
             {"id":"Dialog109072_Chat","dialogId":1090722,"stepId":109072,"localeId":11090721,"title":null,"objective":"进入【星愿学园】。"},
@@ -1647,7 +1668,8 @@
           "id": 220021,
           "storyId": null,
           "previousStoryId": null,
-          "title": null,
+          "title": "岛的藤壶",
+          "titleSource": "quest-group-localization",
           "scenes": [
             {"id":"Dialog220021_Chat","dialogId":2200212,"stepId":220021,"localeId":12200211,"title":null,"objective":"咲在海边安静地望着远方"},
             {"id":"Dialog220022_Chat","dialogId":2200222,"stepId":220022,"localeId":12200221,"title":null,"objective":"询问咲的故乡"},
@@ -1658,7 +1680,8 @@
           "id": 220031,
           "storyId": null,
           "previousStoryId": null,
-          "title": null,
+          "title": "月与山茶花",
+          "titleSource": "quest-group-localization",
           "scenes": [
             {"id":"Dialog220031_Chat","dialogId":2200312,"stepId":220031,"localeId":12200311,"title":null,"objective":"询问咲。"},
             {"id":"Dialog220032_Chat","dialogId":2200322,"stepId":220032,"localeId":12200321,"title":null,"objective":"天目神社是？"}
@@ -1668,7 +1691,8 @@
           "id": 220041,
           "storyId": null,
           "previousStoryId": null,
-          "title": null,
+          "title": "与光同行",
+          "titleSource": "quest-group-localization",
           "scenes": [
             {"id":"Dialog220041_Chat","dialogId":2200412,"stepId":220041,"localeId":12200411,"title":null,"objective":"前往夜晚的樱庭"},
             {"id":"Dialog220042_Chat","dialogId":2200422,"stepId":220042,"localeId":12200421,"title":null,"objective":"帮助清理掉附近的灰物"},
@@ -1697,7 +1721,8 @@
           "id": 220061,
           "storyId": null,
           "previousStoryId": null,
-          "title": null,
+          "title": "魔女的过去",
+          "titleSource": "quest-group-localization",
           "scenes": [
             {"id":"Dialog220061_Chat","dialogId":2200612,"stepId":220061,"localeId":12200611,"title":null,"objective":"诗还有疑问要询问赫美特……"}
           ]
@@ -1706,7 +1731,8 @@
           "id": 220071,
           "storyId": null,
           "previousStoryId": null,
-          "title": null,
+          "title": "然后魔女选择了死亡",
+          "titleSource": "quest-group-localization",
           "scenes": [
             {"id":"Dialog220071_Chat","dialogId":2200712,"stepId":220071,"localeId":12200711,"title":null,"objective":"在谢尔盖蛋糕世界的角落，“魔女”遇见了……"}
           ]
@@ -1750,7 +1776,8 @@
           "id": 230011,
           "storyId": null,
           "previousStoryId": null,
-          "title": null,
+          "title": "菲的首次探索",
+          "titleSource": "quest-group-localization",
           "scenes": [
             {"id":"Dialog230011_End","dialogId":2300113,"stepId":230011,"localeId":12300111,"title":null,"objective":"获取氤元素读数"},
             {"id":"Dialog230012_End","dialogId":2300123,"stepId":230012,"localeId":12300121,"title":null,"objective":"向着指定位置前进"},
@@ -1767,7 +1794,8 @@
           "id": 230021,
           "storyId": null,
           "previousStoryId": null,
-          "title": null,
+          "title": "迷路的猫",
+          "titleSource": "quest-group-localization",
           "scenes": [
             {"id":"Dialog230021_End","dialogId":2300213,"stepId":230021,"localeId":12300211,"title":null,"objective":"前往指定区域"},
             {"id":"Dialog230022_End","dialogId":2300223,"stepId":230022,"localeId":12300221,"title":null,"objective":"前往发出声音的地方"},
@@ -1797,7 +1825,8 @@
           "id": 230041,
           "storyId": null,
           "previousStoryId": null,
-          "title": null,
+          "title": "另一个人",
+          "titleSource": "quest-group-localization",
           "scenes": [
             {"id":"Dialog230041_Chat","dialogId":2300412,"stepId":230041,"localeId":12300411,"title":null,"objective":"前往【樱庭世界·夜】白鸽的标记点"},
             {"id":"Dialog230042_Chat","dialogId":2300422,"stepId":230042,"localeId":12300421,"title":null,"objective":"前往白鸽的标记点"},
@@ -1843,7 +1872,8 @@
           "id": 240031,
           "storyId": null,
           "previousStoryId": null,
-          "title": null,
+          "title": "歌声依然",
+          "titleSource": "quest-group-localization",
           "scenes": [
             {"id":"Dialog240031_Chat","dialogId":2400312,"stepId":240031,"localeId":12400311,"title":null,"objective":"桃正在公司门口迎接一位朋友。"},
             {"id":"Dialog240032_Chat","dialogId":2400322,"stepId":240032,"localeId":12400321,"title":null,"objective":"宁出现在广场的一角。"},
@@ -1856,7 +1886,8 @@
           "id": 240041,
           "storyId": null,
           "previousStoryId": null,
-          "title": null,
+          "title": "线索交汇",
+          "titleSource": "quest-group-localization",
           "scenes": [
             {"id":"Dialog240041_Chat","dialogId":2400412,"stepId":240041,"localeId":12400411,"title":null,"objective":"一名普通的研究员走出了技术部……"},
             {"id":"Dialog240042_Chat","dialogId":2400422,"stepId":240042,"localeId":12400421,"title":null,"objective":"在长椅上休息一会。"},

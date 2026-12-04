@@ -101,6 +101,7 @@
 阅读器的[任务索引](data/quest-index.json)覆盖主线 C00–C09 与外传 S01–S04，来源是 Amadeus 上 Windows 客户端 DefaultPackage 清单 `2026-11-25-19-54-41`（配置包 `63fd83b3b51cecbc1d604f40f76db609`）。原始对白、阅读顺序和旧链接不变。
 
 - `Dialog` 的资源路径提供所属任务组；`Story` 只在有对应记录时补充主线故事组和前置组。
+- 任务组名与步骤目标分开。缺的 31 个目录组名，用 `Quest` 任务组 ID 直接匹配 `String_Simplified` 的任务组名称（第 14 组），在索引里标记为 `quest-group-localization`。
 - `Quest` 归组一致、且任务目标明确引用 `String_Simplified` 时才显示游戏文本。任务步骤目标不是玩家存档里的完成度。
 - 已归组 731 个场景，725 个有目标。外传 01 另有 18 个场景不在当前客户端的 `Dialog` 表里；无目标时保留场景记录或原场景名，不把第一句台词当标题，也不补猜任务名。
 - 修改索引后运行 `python overfield/tools/build_quest_index.py`，再用 `--check` 校验。同一份生成的索引同时用于网站和双击本地阅读器。
