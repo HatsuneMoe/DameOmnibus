@@ -2,7 +2,7 @@
 
 <!-- 由 tools/story_progress.py 生成；别手改。 -->
 
-**最近复核：C09。**
+**最近复核：S01。**
 
 这里量的是当前仓库的对白导出，不是原游戏完整度。
 「已有引用」只数首页、剧情导览中能定位的场景；不代表已经分拣。
@@ -22,8 +22,8 @@
 | [C07](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07) | 29 | 3 | 29/29 | 0 | 0 |
 | [C08](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08) | 52 | 24 | 52/52 | 0 | 0 |
 | [C09](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09) | 32 | 12 | 32/32 | 0 | 0 |
-| **外传** | 122 | 25 | 0/122 | 0 | 122 |
-| [S01](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01) | 39 | 3 | 0/39 | 0 | 39 |
+| **外传** | 122 | 26 | 39/122 | 0 | 83 |
+| [S01](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01) | 39 | 4 | 39/39 | 0 | 0 |
 | [S02](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02) | 29 | 12 | 0/29 | 0 | 29 |
 | [S03](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03) | 29 | 7 | 0/29 | 0 | 29 |
 | [S04](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04) | 25 | 3 | 0/25 | 0 | 25 |
@@ -31,7 +31,7 @@
 | [Activity](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Activity) | 10 | 3 | 0/10 | 0 | 10 |
 | [Gameplay](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Gameplay) | 2 | 0 | 0/2 | 0 | 2 |
 
-逐段台账：[C00](#c00逐段台账) · [C01](#c01逐段台账) · [C02](#c02逐段台账) · [C03](#c03逐段台账) · [C04](#c04逐段台账) · [C05](#c05逐段台账) · [C06](#c06逐段台账) · [C07](#c07逐段台账) · [C08](#c08逐段台账) · [C09](#c09逐段台账)
+逐段台账：[C00](#c00逐段台账) · [C01](#c01逐段台账) · [C02](#c02逐段台账) · [C03](#c03逐段台账) · [C04](#c04逐段台账) · [C05](#c05逐段台账) · [C06](#c06逐段台账) · [C07](#c07逐段台账) · [C08](#c08逐段台账) · [C09](#c09逐段台账) · [S01](#s01逐段台账)
 
 ## C00：逐段台账
 
@@ -729,6 +729,52 @@
 | [Dialog109073_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109073_Chat) | 关键 |  | 荧荧说大家一起布置了学园；诗提议演出前先找给队长的祝福和回忆。 |
 | [Dialog109074_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109074_Chat) | 关键 | 是 | 苏打汽水登台；桃安抚紧张的宁，两人合唱，宁把它当作属于两人的歌。 |
 | [Dialog109075_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109075_Chat) | 关键 | 是 | 菲谢队长与伙伴；部长说不必道歉，芳汀说她也应放松，最后队长亲口欢迎菲回来。 |
+
+## S01：逐段台账
+
+原文顺序不等于游戏中的解锁或触发顺序。
+
+| 场景 | 分拣 | 被引用 | 说明 |
+| --- | --- | --- | --- |
+| [Dialog200001_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200001_Chat) | 关键 |  | 荧荧喜欢的火锅店因交叠停业，请队长和诗去F20找证据。 |
+| [Dialog200002_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200002_End) | 补充 |  | 菲首次实地到F20，按若干稳定值波动坐标调查。 |
+| [Dialog200003_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200003_End) | 补充 |  | 菲在首个坐标取数据并清理可能影响稳定性的灰物。 |
+| [Dialog200004_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200004_End) | 补充 |  | 首处波动可归于灰物；现场同事提取店内资料，菲说明取证要赶在交叠稳定前。 |
+| [Dialog200005_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200005_End) | 补充 |  | 新坐标在较低的亭子；曾到店调查的同事弄丢报告，诗发现一份纸件。 |
+| [Dialog200006_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200006_End) | 关键 |  | 报告编号与电子稿一致；菲说保存元素记录后即使交叠结束仍可研究。 |
+| [Dialog200007_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200007_Chat) | 关键 |  | 荧荧说交叠已结束、麦塔确认店没问题；芳汀因美食节另叫走菲。 |
+| [Dialog200011_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200011_Chat) | 补充 |  | 众人聊罗塔的圣诞礼物和研究部争论；诗和菲决定去实地F25看看。 |
+| [Dialog200012_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200012_Chat) | 补充 | 是 | 绫接待黑川的浓咖啡，黑川给周送饮品；不知名研究员在旁记下关于队长的二手印象。 |
+| [Dialog200012_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200012_End) | 补充 |  | 首次来到飘雪的F25；诗主张即使没找到圣诞老人也值得探索，提议登树顶。 |
+| [Dialog200013_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200013_End) | 关键 |  | 树顶看见无人雪橇；菲谈原计划造模拟空间却同步到真实空间，并想把回忆作为礼物送给孩子们。 |
+| [Dialog200021_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200021_Chat) | 关键 |  | 珂替同名古学者的现代后人登记新增灵会课题，提到茶会要结束，建议先去F10；与200121原文相同。 |
+| [Dialog200021_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200021_End) | 补充 |  | 妙为茶会来樱庭采花，网购干花香味不足，便打算到更开阔处找。 |
+| [Dialog200022_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200022_Chat) | 补充 |  | F10感觉像甜点；菲把气味和触感解释为氤元素保留的信息；200122只修正此段一处字误。 |
+| [Dialog200022_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200022_End) | 补充 |  | 妙从高处找花，先看到草丛里的可可。 |
+| [Dialog200023_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200023_Chat) | 补充 |  | 可可知道哪里还有花，想和妙边找边聊，也顺路找自己丢的东西。 |
+| [Dialog200024_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200024_End) | 补充 |  | 可可提议自己做花瓣，或加蜂蜜；妙想用盐腌配淡红茶，并答应帮可可找东西。 |
+| [Dialog200025_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200025_End) | 补充 |  | 可可在找棕色咖啡拉花笔记本，宿舍受空间现象影响后掉进樱庭。 |
+| [Dialog200026_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200026_End) | 补充 |  | 可可看到笔记本在灰物脚边，妙与她准备取回。 |
+| [Dialog200027_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200027_End) | 关键 |  | 妙未翻开就归还本子；可可说里面是客人的故事，不打算发表，妙答应茶会上说一段自己的。 |
+| [Dialog200031_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200031_Chat) | 关键 |  | 荧荧读月之岛报告；芳汀说罗塔、麦塔和灵会定期调查，仍有阻力；咲的特殊情况推动了独立探索改良草案。 |
+| [Dialog200041_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200041_Chat) | 关键 |  | 咲指出海对面是天根岛，讲藤壶公带来投资、仪式旅游化与失踪报道消失的经过；这是她对故乡的叙述。 |
+| [Dialog200051_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200051_Chat) | 关键 |  | 咲给出字谜“月”的答案，将遮目、天根藤守与山茶花传说串起；据她说，岛外写怪谈的人告诉过她罗塔夫人的说法。 |
+| [Dialog200061_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200061_End) | 补充 |  | 诗独自探索时从背景杂音中听到微弱猫叫。 |
+| [Dialog200062_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200062_End) | 补充 |  | 诗发现小猫的前腿有伤、没流血，猜测可能和空间有关；来源未知。 |
+| [Dialog200063_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200063_End) | 补充 |  | 诗在资源部补给中取药，担心小猫没有稳定器不能直接出空间。 |
+| [Dialog200064_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200064_End) | 关键 | 是 | 诗包扎喂食；人用环太重，准备先把小猫转移到安全的地点。 |
+| [Dialog200065_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200065_End) | 补充 |  | 诗把小猫安置在稳定、少灰物的旧休息处，想问研究部与张贴寻主布告。 |
+| [Dialog200066_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200066_End) | 关键 |  | 诗取名小时；她转述无法同步观测可能让离开时的伤势变成真实伤势，故等伤好了再走。 |
+| [Dialog200067_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200067_End) | 补充 |  | 一周多后伤势好转，布告仍没回应；诗的跨时代猜想没有证据。 |
+| [Dialog200068_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200068_End) | 补充 |  | 诗已向探索部报备可以接回，回来时却发现小时不在。 |
+| [Dialog200069_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200069_End) | 关键 | 是 | 脚印和此前跳隔档让诗猜小时伤好后自行离开，归处未知。 |
+| [Dialog200121_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200121_Chat) | 补充 |  | 与200021逐行相同，是同一段珂登记课题和F10引子，保留独立导出编号。 |
+| [Dialog200122_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200122_Chat) | 补充 |  | 与200022是同一段F10开场，唯一区别为“无论诗气味”修成“无论是气味”。 |
+| [Dialog200131_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200131_Chat) | 关键 |  | 芳汀准许庆典那天休假或暂停部分委托，办公室仍有人值守；菲有特别工作。 |
+| [Dialog200132_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200132_Chat) | 关键 | 是 | 咲从公告问起，菲解释M03和庆典；当天可自由出入，以休息、体验替代通常探索。 |
+| [Dialog200133_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200133_Chat) | 关键 |  | 菲说第一次担任主持，可能无法陪队长逛M03，请队长到场，没提前透露全部惊喜。 |
+| [Dialog200141_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200141_Chat) | 关键 |  | F07x上层在风险降到可进入后解封，研究部准备重绘地图，仍要留意安全。 |
+| [Dialog200142_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200142_Chat) | 补充 |  | 抵达F07x后菲请大家跟紧，诗先跑去招呼大家看颠倒的风景。 |
 
 ## 怎么更新
 
