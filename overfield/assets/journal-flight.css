@@ -1,0 +1,58 @@
+
+/* A short, two-part handoff between the notebook and the chapter. */
+.journal-flight {
+  position:fixed;
+  inset:0;
+  z-index:50;
+  overflow:hidden;
+  pointer-events:none;
+}
+.journal-flight__plane {
+  position:absolute;
+  top:0;
+  left:0;
+  width:3.65rem;
+  height:3.65rem;
+  margin:-1.825rem;
+  filter:drop-shadow(2px 5px 2px #36536b3d);
+}
+.journal-flight__plane svg {display:block;width:100%;height:100%}
+.journal-flight__trail {position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.journal-flight__trail path {
+  fill:none;
+  stroke:#7aadb9;
+  stroke-width:2.5;
+  stroke-dasharray:1;
+  stroke-linecap:round;
+  opacity:.74;
+}
+[data-flight-landing] {
+  position:absolute;
+  right:.3rem;
+  top:-1.4rem;
+  display:block;
+  width:2rem;
+  height:2.5rem;
+  pointer-events:none;
+  opacity:0;
+}
+.flight-opening {position:relative}
+[data-flight-landing]::before {
+  content:"";
+  position:absolute;
+  inset:0;
+  background:#a4cdd6;
+  clip-path:polygon(1% 3%,100% 0,96% 100%,50% 80%,4% 100%);
+  box-shadow:inset 0 0 0 2px #6d9bae;
+}
+[data-flight-landing] svg {position:relative;display:block;width:1.3rem;margin:.35rem auto}
+[data-flight-landing].journal-flight-landed {animation:journal-flight-bookmark 2.6s ease both}
+@keyframes journal-flight-bookmark {
+  0% {transform:translateY(-.8rem) rotate(-16deg);opacity:0}
+  16% {transform:translateY(0) rotate(7deg);opacity:1}
+  79% {transform:translateY(0) rotate(7deg);opacity:1}
+  100% {transform:translateY(0) rotate(7deg);opacity:0}
+}
+@media(prefers-reduced-motion:reduce) {
+  .journal-flight,[data-flight-landing] {display:none}
+}

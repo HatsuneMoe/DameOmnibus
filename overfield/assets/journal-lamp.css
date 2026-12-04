@@ -1,0 +1,24 @@
+/* Photograph lamp: the original game art stays available without script. */
+.journal-lamp{position:relative;isolation:isolate;margin:0;min-width:0;padding:.68rem .68rem .85rem;border:1px solid #b8b5d6;border-radius:8px 13px 10px 6px;background:linear-gradient(135deg,#f0e8f4,#fdf7e9 68%);box-shadow:0 12px 30px #55446828;color:#3c3a54}
+.journal-lamp__label{display:flex;align-items:center;gap:.45em;padding:.12rem .4rem .52rem;font-size:.76rem;font-weight:750;letter-spacing:.12em;color:#585170}
+.journal-lamp__label>span{color:#8e526f;}
+.journal-lamp__stage{--lamp-x:50%;--lamp-y:59%;--lamp-size:clamp(4.8rem,17vw,8rem);position:relative;overflow:hidden;isolation:isolate;border-radius:5px;aspect-ratio:1080/763;background:#34304f;}
+.journal-lamp__stage img{display:block;width:100%;height:100%;object-fit:cover;margin:0;border:0;border-radius:0;box-shadow:none;pointer-events:none;}
+.journal-lamp__shade,.journal-lamp__handle{display:none;position:absolute;pointer-events:none}
+.journal-lamp.lamp-ready:not(.lamp-lit) .journal-lamp__stage{cursor:grab;touch-action:pan-y pinch-zoom;}
+.journal-lamp.lamp-dragging .journal-lamp__stage{cursor:grabbing!important;}
+.journal-lamp.lamp-ready .journal-lamp__shade{display:block;inset:0;background:radial-gradient(circle var(--lamp-size) at var(--lamp-x) var(--lamp-y),transparent 0 59%,#ffe3a94d 72%,#261f4894 94%,#19152ad2 116%);transition:opacity .45s ease;}
+.journal-lamp.lamp-ready[data-lamp-found] .journal-lamp__shade{background:radial-gradient(circle var(--lamp-size) at var(--lamp-x) var(--lamp-y),transparent 0 59%,#ffe3a977 74%,#261f4894 95%,#19152ad2 116%);}
+.journal-lamp.lamp-ready .journal-lamp__handle{display:grid;place-items:center;width:3.2rem;height:3.2rem;left:clamp(1.8rem,var(--lamp-x),100% - 1.8rem);top:clamp(1.8rem,var(--lamp-y),100% - 1.8rem);transform:translate(-50%,-50%) translate(-.5rem,.9rem) rotate(10deg);filter:drop-shadow(0 2px 2px #2018378c) drop-shadow(0 0 6px #ffd99480);transition:opacity .38s;}
+.journal-lamp.lamp-ready.lamp-lit .journal-lamp__shade,.journal-lamp.lamp-ready.lamp-lit .journal-lamp__handle{opacity:0;}
+.journal-lamp__note{padding:.65rem .33rem .1rem;color:#47425b;line-height:1.65;font-size:.88rem;}
+.journal-lamp__note p{margin:.32rem 0 .43rem;}
+.journal-lamp__note a{color:#634765;text-decoration:underline;text-underline-offset:.22em;}
+.journal-lamp__note strong{color:#423c64;font-size:1.02rem;}
+.journal-lamp__controls{display:none;}
+.journal-lamp.lamp-ready .journal-lamp__controls{display:flex;flex-wrap:wrap;align-items:center;gap:.32rem .6rem;justify-content:space-between;margin:0 0 .55rem;}
+.journal-lamp__hint{font-size:.78rem;color:#575170;}
+.journal-lamp__controls button{appearance:none;min-height:44px;line-height:1.25;font-family:inherit;font-size:.83rem;font-weight:700;padding:.35rem .75rem;color:#43385d;border:1px solid #a497bd;border-radius:999px;background:#fff7e8;cursor:pointer;}
+.journal-lamp__controls button:hover{background:#f5e9f2;}
+.journal-lamp__controls button:focus-visible,.journal-lamp__note a:focus-visible{outline:3px solid #a05c37;outline-offset:2px;}
+@media(prefers-reduced-motion:reduce){.journal-lamp *, .journal-lamp.lamp-ready .journal-lamp__handle,.journal-lamp.lamp-ready .journal-lamp__shade{transition:none!important;}}
