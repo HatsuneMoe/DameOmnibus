@@ -95,7 +95,6 @@ function initializeDirectory() {
       if (branch.classList.contains('thread-picked')) {
         const thread = path.cloneNode();
         thread.classList.add('map-active-thread');
-        if (!branch.classList.contains('tentative')) thread.setAttribute('pathLength', '1');
         highlighted.push(thread);
       }
     }
@@ -131,8 +130,15 @@ function initializeDirectory() {
     addAvatar(center, id);
     const branches = element('ul', 'map-branches', '');
     const adjacent = new Set();
-    const threadNote = document.getElementById('map-thread-note');
-    if (threadNote) threadNote.textContent = '';
+    let pinned = null, hovered = null, focused = null, shown = null;
+    function refreshThread() {
+      const next = hovered || focused || pinned;
+      if (next === shown) return;
+      shown?.classList.remove('thread-picked');
+      shown = next;
+      shown?.classList.add('thread-picked');
+      drawLines();
+    }
     for (const [a, b, label, description] of graph.edges) {
       if (a !== id && b !== id) continue;
       const peer = a === id ? b : a;
@@ -148,21 +154,36 @@ function initializeDirectory() {
       evidence.setAttribute('aria-label', '查看“' + label + '”的出处');
       const edge = element('div', 'map-edge', '');
       const tag = element('small', 'map-edge-label', label);
-      const thread = element('button', 'map-thread-button', '◎');
+      const thread = element('button', 'map-card-hit', '');
       thread.type = 'button';
-      thread.setAttribute('aria-label', '单独看这条线：' + (isContact ? peer.slice(1) : graph.people[peer]) + ' · ' + label);
+      thread.setAttribute('aria-label', '高亮关系：' + (isContact ? peer.slice(1) : graph.people[peer]) + ' · ' + label);
       thread.setAttribute('aria-pressed', 'false');
-      thread.addEventListener('click', () => {
-        const on = thread.getAttribute('aria-pressed') !== 'true';
-        for (const other of branches.querySelectorAll('.map-thread-button')) {
-          other.setAttribute('aria-pressed', String(on && other === thread));
-          other.closest('.map-branch').classList.toggle('thread-picked', on && other === thread);
-        }
-        if (threadNote) threadNote.textContent = on ? graph.people[id] + ' / ' + (isContact ? peer.slice(1) : graph.people[peer]) + '：' + label : '';
-        drawLines();
+      row.addEventListener('pointerenter', event => {
+        if (event.pointerType !== 'mouse') return;
+        hovered = row;
+        refreshThread();
       });
-      edge.append(thread, tag, evidence);
-      row.append(destination, edge, element('p','map-description', description));
+      row.addEventListener('pointerleave', () => {
+        if (hovered === row) hovered = null;
+        refreshThread();
+      });
+      thread.addEventListener('focus', () => {
+        if (!thread.matches(':focus-visible')) return;
+        focused = row;
+        refreshThread();
+      });
+      thread.addEventListener('blur', () => {
+        if (focused === row) focused = null;
+        refreshThread();
+      });
+      thread.addEventListener('click', () => {
+        pinned?.querySelector('.map-card-hit').setAttribute('aria-pressed', 'false');
+        pinned = pinned === row ? null : row;
+        thread.setAttribute('aria-pressed', String(pinned === row));
+        refreshThread();
+      });
+      edge.append(tag, evidence);
+      row.append(thread, destination, edge, element('p','map-description', description));
       branches.append(row);
     }
     const rows = Math.max(1, Math.ceil(branches.children.length / 2));
