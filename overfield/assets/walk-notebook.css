@@ -44,3 +44,31 @@
 .walk-next span {transition:none}
 .walk-next:is(:hover,:focus-visible) span {transform:rotate(-20deg)}
 }
+
+/* The reverse side of the map: three small cards paper-clipped into a pocket. */
+.walk-pocket {margin:1.7rem 0 .3rem;padding-top:1.05rem;border-top:1px dashed #a0bcb0}
+.field-story .walk-pocket-label,.field-story .walk-slip {position:static;display:flex;justify-content:initial;align-items:center;background:none;box-shadow:none;border:0;padding:0;min-width:0}
+.field-story .walk-pocket-label {display:block;margin:0 0 .95rem}
+.walk-pocket-label p {margin:0;color:#45625a;font-size:.86rem}
+.walk-pocket-label p:first-child {font-weight:700;color:#35675c;letter-spacing:.12em}
+.walk-pocket-label h3 {margin:.12rem 0 .25rem;font-size:1.24rem}
+.walk-posts {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem}
+.walk-posts .walk-post {position:relative;display:flex;flex-direction:column;gap:0;padding:.95rem;min-width:0;background:#fffaf0;border-color:#d9cbb0}
+.walk-posts .walk-post:nth-child(2) {background:#f3f8fc;border-color:#c2d4e1}
+.walk-posts .walk-post:nth-child(3) {background:#fcf5f7;border-color:#e3cdd5}
+.walk-posts .walk-post::after {content:"";position:absolute;top:-.36rem;right:1.35rem;width:1.95rem;height:.65rem;background:#cee3dbd6;transform:rotate(9deg);clip-path:polygon(0 0,96% 0,100% 30%,96% 60%,100% 100%,2% 100%,6% 67%,0 41%);pointer-events:none}
+.walk-slip {gap:.45rem;padding-right:2rem!important}
+.walk-slip svg {position:absolute;right:.45rem;top:.6rem;width:2.1rem;height:2.1rem;color:#826b50;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round;transform:rotate(6deg)}
+.walk-post:nth-child(2) svg {color:#416d84;transform:rotate(-9deg)}
+.walk-post:nth-child(3) svg {color:#926476}
+.walk-post h3 {margin:.62rem 0 .35rem}
+.walk-post .walk-actions {margin-top:auto}
+.walk-post .walk-actions small {border:1px solid #a97e83;color:#774650;border-radius:.4rem;padding:0 .32em;font-size:.67rem;text-decoration:none}
+.walk-post .coast-next {align-self:start}
+@media(max-width:960px) {.walk-posts {grid-template-columns:minmax(0,1fr)}}
+
+@media(prefers-reduced-motion:no-preference) {
+ .walk-post:target .walk-slip svg {animation:walk-pencil-tap .5s ease-out}
+ @keyframes walk-pencil-tap {0% {opacity:.45;scale:.88} 58% {opacity:1;scale:1.1} 100% {opacity:1;scale:1}}
+}
+.field-story .walk-pocket-label h3 {color:#244641}

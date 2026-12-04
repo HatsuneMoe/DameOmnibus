@@ -114,7 +114,7 @@ function parse(key, text) {
 }
 function citationOrigin(params) {
   const id = params.get('from');
-  return /^(?:(?:note|story)-[a-f0-9]{12}(?:-2)?|cast-[a-z0-9]+(?:-[a-z0-9]+-[1-9]\d*)?-[a-f0-9]{12})$/.test(id) ? id : null;
+  return /^(?:walk-0[2-4]|(?:note|story)-[a-f0-9]{12}(?:-2)?|cast-[a-z0-9]+(?:-[a-z0-9]+-[1-9]\d*)?-[a-f0-9]{12})$/.test(id) ? id : null;
 }
 function withOrigin(hash) {
   const origin = citationOrigin(new URLSearchParams(location.hash.slice(1)));
@@ -404,10 +404,11 @@ function updateCitation(params, kind) {
       back.textContent = '返回人物出处';
       return;
     }
-    const walk = /^story-00abcde1234([01])$/.exec(origin);
+    const walk = /^(?:story-00abcde1234([01])|walk-0([2-4]))$/.exec(origin);
     if (walk) {
-      back.href = 'story.html#walk-0' + walk[1];
-      back.textContent = '回到散步地图 · 第 0' + walk[1] + ' 站';
+      const n = '0' + (walk[1] ?? walk[2]);
+      back.href = 'story.html#walk-' + n;
+      back.textContent = '回到散步地图 · 第 ' + n + ' 站';
       return;
     }
     const story = origin.startsWith('story-');

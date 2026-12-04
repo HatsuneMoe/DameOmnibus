@@ -50,7 +50,7 @@ function initializeDirectory() {
   const map = document.getElementById('cast-map');
   const stop = new URLSearchParams(location.search).get('walk');
   const walkBack = map.querySelector('.walk-map-back');
-  if (walkBack && (stop === '00' || stop === '01')) {
+  if (walkBack && /^0[0-4]$/.test(stop)) {
     walkBack.href = 'story.html#walk-' + stop;
     walkBack.hidden = false;
   }
@@ -107,12 +107,16 @@ function initializeDirectory() {
     }
     const center = element('a', 'map-center', '');
     center.href = 'characters/' + id + '.html';
-    if (stop === '00' || stop === '01') {
+    if (/^0[0-4]$/.test(stop)) {
       const mapSource = element('a', 'walk-map-source', '看这一站的原文 ↗');
-      const citations = {'00': 'file=C00&scene=Dialog100043_End&from=story-00abcde12340', '01': 'file=C01&scene=Dialog101132_Chat&from=story-00abcde12341'};
+      const citations = {
+        '00': 'file=C00&scene=Dialog100043_End&from=story-00abcde12340&quote=' + encodeURIComponent('菲：【回溯】是【管理环组】的功能。通过同步观测位'),
+        '01': 'file=C01&scene=Dialog101132_Chat&from=story-00abcde12341&quote=' + encodeURIComponent('咲：虽然这一次没有姐姐的消息，但我见到了“夜晚”'),
+        "02": "file=C02&scene=Dialog102021_Chat&quote=%E8%AF%97%EF%BC%9A%E6%9E%9C%E7%84%B6%E6%98%AF%E4%BD%A0%EF%BC%8C%E7%8F%82%EF%BC%81&from=walk-02",
+        "03": "file=C03&scene=Dialog103011_Chat&quote=%E5%92%B2%EF%BC%9A%E6%9C%80%E8%BF%91%E4%B8%80%E6%AC%A1%E6%8E%A2%E7%B4%A2%E4%B8%AD%EF%BC%8C%E6%88%91%E5%8F%88%E4%B8%80%E6%AC%A1%E5%90%AC%E5%88%B0%E4%BA%86%E3%80%82&from=walk-03",
+        "04": "file=C04&scene=Dialog104011_Chat&quote=%E8%8F%B2%EF%BC%9A%E7%B3%9F%E4%BA%86%EF%BC%81%E9%82%A3%E5%BE%97%E8%B5%B6%E5%BF%AB%E5%8E%BB%E6%95%91%E6%8F%B4%EF%BC%81&from=walk-04",
+      };
       mapSource.href = 'reader.html#' + citations[stop];
-      if (stop === '00') mapSource.href += '&quote=' + encodeURIComponent('菲：【回溯】是【管理环组】的功能。通过同步观测位');
-      else mapSource.href += '&quote=' + encodeURIComponent('咲：虽然这一次没有姐姐的消息，但我见到了“夜晚”');
       map.querySelector('.walk-map-source')?.remove();
       walkBack.after(mapSource);
     }
