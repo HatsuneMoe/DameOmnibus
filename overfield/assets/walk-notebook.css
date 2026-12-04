@@ -173,3 +173,41 @@
 .field-story .walk-souvenir summary {box-shadow:0 2px 0 #657f8f18;transform:rotate(-1.2deg)}
 .field-story .walk-souvenir[open] summary,
 .field-story .walk-souvenir summary:is(:hover,:focus-visible) {transform:none}
+/* C05 is a single trial chapter; the surrounding guide keeps its own rhythm. */
+.field-story #C05.train-chapter { --train-ink:#293f3a; --train-soft:#e2efe3; scroll-margin-top:5.5rem; }
+.field-story #C05 .train-deck {max-width:34em;color:#3e5f53;font-size:clamp(1rem,2vw,1.16rem);line-height:1.75}
+.field-story #C05 .train-cover {
+  max-width:52rem;margin:1.2rem auto 1.8rem;padding:clamp(.42rem,1.4vw,.8rem);
+  background:#fffaf0;border:1px solid #ddcfb5;border-radius:.45rem .85rem .55rem .35rem;
+  box-shadow:0 5px 0 -2px #c8d7c9;
+}
+.field-story #C05 .train-cover img {border-radius:.25rem .55rem .4rem .25rem}
+.field-story #C05 .train-cover figcaption {padding:.55rem .25rem .15rem}
+.train-reading {max-width:41rem;margin-inline:auto}
+.train-beat {display:grid;grid-template-columns:2rem minmax(0,1fr);gap:.7rem;padding:1rem 0;border-bottom:1px dashed #bacdc1}
+.train-step {
+  display:grid;place-items:center;align-self:start;width:1.9rem;height:1.85rem;
+  border:1px dashed #78998a;border-radius:50% 43% 48% 44%;color:#35564b;
+  background:var(--train-soft);font:700 .8rem/1 monospace;transform:rotate(-7deg);
+}
+.train-beat:nth-child(2) .train-step {background:#f7ead6;transform:rotate(5deg)}
+.train-beat:nth-child(3) .train-step {background:#e8eff7}
+.field-story #C05 .train-beat h3 {margin:0 0 .4rem;color:var(--train-ink);font-size:clamp(1.05rem,2.5vw,1.28rem)}
+.field-story #C05 .train-beat p {margin:0;line-height:1.85}
+.field-story #C05 .train-cite {font-size:.82rem}
+.train-cite a {display:inline-flex;align-items:center;min-height:2.75rem;white-space:normal}
+.train-note {
+  margin:1.1rem 0 1.4rem;padding:.8rem 1rem;border-left:3px solid #81a697;
+  background:#eef5eb;border-radius:.32rem .75rem .55rem .25rem;color:#344f45
+}
+.field-story #C05 .train-note p {margin:.18rem 0 0;font-size:.92rem;line-height:1.7}
+@media(max-width:450px) {
+  .train-beat {grid-template-columns:1.7rem minmax(0,1fr);gap:.46rem}
+  .train-step {width:1.6rem;height:1.65rem}
+}
+
+.field-story #C05 .train-inset {
+  max-width:32rem;margin:1.35rem auto .45rem;padding:.5rem;
+  background:#f8f0e7;border:1px solid #ddcdb6;border-radius:.35rem .7rem .5rem .3rem;
+}
+.field-story #C05 .train-beat p + p:not(.train-cite) {margin-top:.65rem}
