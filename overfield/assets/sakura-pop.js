@@ -15,12 +15,14 @@
   function walk(next){
     cancelAnimationFrame(frame);
     const initial=current, start=performance.now(), duration=420+Math.abs(next-initial)*1550;
-    if(reduced.matches||Math.abs(next-initial)<.005){fei.classList.remove('is-walking');position(next);return;}
+    const arrive=()=>{fei.classList.remove('is-walking');book.classList.toggle('is-at-water',next===stops[1]);};
+    if(reduced.matches||Math.abs(next-initial)<.005){position(next);arrive();return;}
+    book.classList.remove('is-at-water');
     fei.classList.add('is-walking');
     const step=(now)=>{
       const p=Math.min(1,(now-start)/duration);
       position(initial+(next-initial)*(.5-.5*Math.cos(p*Math.PI)));
-      if(p<1)frame=requestAnimationFrame(step);else fei.classList.remove('is-walking');
+      if(p<1)frame=requestAnimationFrame(step);else arrive();
     };
     frame=requestAnimationFrame(step);
   }
@@ -42,7 +44,7 @@
     if(!open&&(ratio>=.68||reduced.matches)){
       open=true;book.dataset.open='true';
       if(!hasEntered){hasEntered=true;timer=setTimeout(()=>walk(stops[index]),reduced.matches?0:750);}
-      else if(!fei.classList.contains('is-walking'))position(stops[index]);
+      else if(!fei.classList.contains('is-walking'))walk(stops[index]);
     }else if(open&&ratio<.36&&!reduced.matches&&!book.contains(document.activeElement)){
       open=false;book.dataset.open='false';
       clearTimeout(timer);cancelAnimationFrame(frame);fei.classList.remove('is-walking');
@@ -51,7 +53,7 @@
   function schedule(){if(!visibilityFrame)visibilityFrame=requestAnimationFrame(check);}
   buttons.forEach((button,i)=>button.addEventListener('click',()=>select(i,true)));
   book.addEventListener('focusout',schedule);
-  reduced.addEventListener('change',()=>{position(stops[index]);schedule();});
+  reduced.addEventListener('change',()=>{walk(stops[index]);schedule();});
   position(0);select(0);book.classList.add('is-active');
   addEventListener('scroll',schedule,{passive:true});addEventListener('resize',schedule,{passive:true});window.visualViewport?.addEventListener('resize',schedule,{passive:true});
   schedule();
