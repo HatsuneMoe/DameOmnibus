@@ -11,7 +11,7 @@ function openStoryFoldForHash() {
     requestAnimationFrame(() => target.scrollIntoView({ block: 'start', behavior: 'instant' }));
     return;
   }
-  if (!target?.closest('.story-spoiler')) return;
+  if (!target?.closest('.story-spoiler, .chapter-dossier')) return;
   let changed = false;
   for (let el = target.parentElement; el; el = el.parentElement) {
     if (el.tagName === 'DETAILS' && !el.open) {
