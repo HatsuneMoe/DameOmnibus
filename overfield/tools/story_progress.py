@@ -142,7 +142,7 @@ def render():
         "",
         "<!-- 由 tools/story_progress.py 生成；别手改。 -->",
         "",
-        f"**当前里程碑：逐段审完 {focus} 的场景。**",
+        f"**最近复核：{focus}。**",
         "",
         "这里量的是当前仓库的对白导出，不是原游戏完整度。",
         "「已有引用」只数首页、剧情导览中能定位的场景；不代表已经分拣。",
@@ -157,20 +157,26 @@ def render():
         output.append(f"| **{group}** | {columns(sum(len(inventory[b]) for b in books), sum(len(cited[b]) for b in books), combined)} |")
         for book in books:
             output.append(f"| [{book}]({READER}#file={book}) | {columns(len(inventory[book]), len(cited[book]), counts(book))} |")
-    output += [
-        "",
-        f"## {focus}：逐段台账",
-        "",
-        "正文保持原样。原文顺序不等于游戏中的解锁或触发顺序。",
-        "",
-        "| 场景 | 分拣 | 被引用 | 说明 |",
-        "| --- | --- | --- | --- |",
-    ]
-    for scene in inventory[focus]:
-        entry = reviews[focus].get(scene, {})
-        label = KINDS.get(entry.get("kind"), "未登记")
-        note = entry.get("note", "").replace("|", "&#124;").replace("\n", " ")
-        output.append(f"| [{scene}]({READER}#file={focus}&scene={quote(scene, safe='')}) | {label} | {'是' if scene in cited[focus] else ''} | {note} |")
+    reviewed_books = [book for book in inventory if reviews[book]]
+    if reviewed_books:
+        output += ["", "逐段台账：" + " · ".join(f"[{book}](#{book.lower()}逐段台账)" for book in reviewed_books)]
+    for book in reviewed_books:
+        output += [
+            "",
+            f"## {book}：逐段台账",
+            "",
+            "原文顺序不等于游戏中的解锁或触发顺序。",
+            "",
+            "| 场景 | 分拣 | 被引用 | 说明 |",
+            "| --- | --- | --- | --- |",
+        ]
+        for scene in inventory[book]:
+            if scene not in reviews[book]:
+                continue
+            entry = reviews[book][scene]
+            label = KINDS[entry["kind"]]
+            note = entry["note"].replace("|", "&#124;").replace("\n", " ")
+            output.append(f"| [{scene}]({READER}#file={book}&scene={quote(scene, safe='')}) | {label} | {'是' if scene in cited[book] else ''} | {note} |")
     if errors:
         output += ["", "## 现有引用需要核对", ""]
         output += [f"- {page} → `{book}/{scene}`：找不到场景或引句不能唯一定位。" for page, book, scene in sorted(set(errors))]
