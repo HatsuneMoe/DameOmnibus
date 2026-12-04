@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>桥下到伞顶 · 开放空间手记</title>
+<style>
+:root{color-scheme:light;--ink:#304f57;--plum:#64485f;--paper:#fff9ed;--line:#b2c6bc}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.62 system-ui,sans-serif;color:var(--ink);background:radial-gradient(ellipse at 80% 3%,#fff9ed,transparent 65%),#e4eee9}
+main{width:min(66rem,100%);margin:auto;padding:clamp(.9rem,4vw,3rem)}
+a{color:#804f69;text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:2px solid #80516b;outline-offset:3px}
+.eyebrow{font-size:.75rem;font-weight:720;letter-spacing:.16em;margin:1.12rem 0 .2rem}
+h1{font-size:clamp(2rem,7vw,3.6rem);line-height:1.08;margin:.16em 0 .24em;letter-spacing:.07em}
+.intro{font-size:.96rem;margin:.25rem 0 1rem}
+.board{background:var(--paper);border:1px solid var(--line);border-radius:8px 16px 11px 14px;padding:clamp(.38rem,1.2vw,.82rem);box-shadow:4px 6px 0 #bbd2c7}
+.scene{position:relative;overflow:hidden;border:1px solid #9cb9ad;border-radius:5px 12px 8px 10px;background:#c8dfd4;isolation:isolate}
+.scene canvas{display:block;width:100%;height:clamp(265px,53vw,518px);touch-action:pan-y pinch-zoom;cursor:grab}
+.scene canvas.drag{cursor:grabbing}
+.paper{position:absolute;left:0;top:0;pointer-events:none;transform:translate(-50%,-96%);filter:drop-shadow(0 2px 2px #5f4c6266);visibility:hidden}
+.plate{position:absolute;left:.6rem;top:.6rem;padding:.17rem .55rem;background:#fff7e5;border:1px solid #c7aea0;border-radius:3px 7px 4px 5px;transform:rotate(-3deg);color:var(--plum);font-size:.82rem;box-shadow:1px 2px 0 #6e56602c;pointer-events:none}
+.controls{display:flex;align-items:center;flex-wrap:wrap;gap:.5rem;padding:.68rem .25rem 0}
+button{font:inherit;font-weight:650;cursor:pointer;min-height:44px;color:var(--ink);border:1px solid #a6bdb4;border-radius:6px 11px 7px 9px;background:#f4f8ee;padding:.35rem .8rem}
+button:hover{background:#e9f3e9}
+button[data-jump],button[data-look]{background:#f7e1e7;border-color:#bb93a7;color:#62465e}
+button[aria-disabled=true]{opacity:.62;cursor:default}
+.story{margin:.55rem .25rem .15rem;min-height:2.8em;font-size:.92rem}
+.hint,.note{margin:.36rem .25rem;color:#4d686d;font-size:.82rem}
+.note{margin:1.1rem .15rem}
+#paper-def{position:absolute;width:0;height:0}
+@media(prefers-reduced-motion:reduce){.motion-hint{display:none}.scene canvas{cursor:auto}}
+</style>
+<script src="assets/sakura-paper3d.js?v=1" defer></script>
+</head><body><main>
+<a href="./#sakura-pop">‹ 回手记看纸景</a>
+<p class="eyebrow">樱庭 · 立体散步试作</p>
+<h1>桥下到伞顶</h1>
+<p class="intro">贴着石阶走，看见第一把伞，再让菲带你跳上去。桥下和伞顶，看见的是同一个庭院。</p>
+<section id="paper-courtyard" class="board" aria-label="樱庭立体散步">
+<div class="scene"><canvas aria-label="樱庭的立体纸景，有红桥、竹台和水边。请使用下方按钮探索。">请使用支持 Canvas 的浏览器查看，或返回手绘版。</canvas>
+<svg class="paper" aria-hidden="true" viewBox="0 0 108 136"><use href="#sk-paper-fei" width="108" height="136"/></svg>
+<span class="plate" data-plate aria-hidden="true">一 · 桥下</span></div>
+<div class="controls" role="group" aria-label="纸偶探索"><button type="button" data-jump>跳上粉伞 ↗</button><button type="button" data-look hidden>回头看桥和浅池</button><button type="button" data-reset>回桥下</button></div>
+<p class="story" role="status">桥从头顶横过去。低一点的那把粉伞，是第一步。</p>
+<p class="hint">菲落稳以后，视线才会跟上。<span class="motion-hint">也可以左右轻拖，看纸景前后错开。</span></p>
+<noscript><p class="hint">开启 JavaScript 可以试玩，或<a href="./#sakura-pop">返回手绘手记</a>。</p></noscript>
+</section>
+<p class="note">三把伞保留白天樱庭里的一组相对坐标。红桥、竹台、浅池和纸偶为手绘简化；散步顺序是为手记编的，不是游戏任务路线。<a href="sakura-3d-study.html">看最初的伞位小样 ›</a></p>
+</main>
+<svg aria-hidden="true" id="paper-def"><defs><linearGradient id="sk-fei-hair-tips" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#fffefa"/><stop offset="72%" stop-color="#fffefa"/><stop offset="86%" stop-color="#e8f3ee"/><stop offset="100%" stop-color="#addad2"/></linearGradient><symbol id="sk-paper-fei" viewBox="0 0 108 136">
+<path d="M21 53C13 31 25 8 48 6c29-4 45 12 47 31 14-4 12 17-1 22L84 76l11 27-15 4-5 23c-2 7-14 6-14-1l-1-13-7 1-5 14c-4 6-16 2-15-5l1-17-19-6 8-23C6 78 4 66 21 53Z" fill="#fffbea" stroke="#fffbea" stroke-width="7" stroke-linejoin="round"/>
+<g stroke="#536c7a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M35 42C29 57 15 69 18 89q5 16 17 17-4-15 4-27l10-19M76 46c7 13 17 25 17 43 0 13-9 17-15 18 3-15-6-25-12-34l-2-19" fill="url(#sk-fei-hair-tips)" stroke="#8799a1" stroke-width="1.7"/>
+<path d="m38 97-3 28q0 6 9 5l8-25m8-7 4 30q4 6 11 0l1-29" fill="#fff6e8"/>
+<path d="m35 117 11 3m16 0 13-2M34 125l11 2m19 0 11-3" stroke="#66a5b1"/>
+<path d="M41 65q13-8 27-2l10 9 1 13 12 16q-20 12-36 11-22-1-35-11l11-18-2-10Z" fill="#f9f8eb"/>
+<path d="m50 81-3 30 17-1-1-29-7-8" fill="#97c7cd"/>
+<path d="m28 74 9-4 1 15-8 7-7-4Z" fill="#e9eee6"/>
+<path class="sk-paper-wave-arm" d="m74 69 9 8 8-16-2-4 3-5 4 4 4-5 4 4-3 11q-6 20-17 25l-8-5Z" fill="#eff1e5"/>
+<path d="M30 43q-2-23 16-27c22-6 38 10 37 30-1 20-13 27-27 27-16 0-26-12-26-30Z" fill="#fff0dd"/>
+<path d="M27 49C14 19 34 5 53 7c24-3 42 11 36 39l-5 13-8-4c4-8 3-16 2-24-3 10-10 11-17 14 2-6 1-10 1-16-3 9-9 14-16 16l3-14c-6 12-10 15-14 17l1 8-7 4Z" fill="#fffefa" stroke="#7d909b" stroke-width="1.8"/>
+<path d="M36 26q8-10 18-10m12-1q12 4 16 13M24 62q-6 12-3 19m67-8 2 12" stroke="#a6b0b5" stroke-width="1.5" fill="none"/>
+<path d="m82 42 6 2m-7 3 7 2" stroke="#59a8ac" stroke-width="3"/>
+<path d="M42 49q3-4 8 0m13-1q5-4 9-1" fill="none"/>
+<ellipse cx="47" cy="53" rx="2.6" ry="4.5" fill="#468f98" stroke="none"/><ellipse cx="68" cy="52" rx="2.6" ry="4.5" fill="#468f98" stroke="none"/>
+<path d="M54 60q4 4 8-1" fill="none" stroke="#855e69" stroke-width="1.6"/>
+<path d="m40 59 4 1m26-2 4-1" fill="none" stroke="#d99197" stroke-width="1.5"/>
+<path d="m56 73-7 5 6 5 8-8-5-4Z" fill="#96c7c9"/>
+<path d="m28 83 15-6 7 19-15 5Z" fill="#dfb3bb" stroke="#9b7280"/><path d="m34 86 7-3m-6 7 7-3" stroke="#fff4e3" stroke-width="1.5"/>
+</g></symbol></defs></svg></body></html>
