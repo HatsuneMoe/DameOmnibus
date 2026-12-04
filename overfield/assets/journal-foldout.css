@@ -1,0 +1,52 @@
+/* The closing spread opens onto reading, not onto an illustration. */
+.journal-foldout {
+  --fold-ink:#2c4e50; --fold-line:#b7cdd1;
+  margin:clamp(2.25rem,7vw,6rem) auto clamp(1.6rem,4vw,2.8rem);
+  max-width:65rem; padding:clamp(1rem,4vw,2.7rem); box-sizing:border-box; scroll-margin-top:4rem;
+  color:var(--fold-ink); background:#eaf4f3; border:1px solid var(--fold-line);
+  border-radius:1.4rem .95rem 1.5rem .8rem; box-shadow:0 10px 0 -6px #cbdcda;
+}
+.journal-foldout .journal-foldout__head {
+  position:static;display:block;margin:0 0 1.35rem;padding:0;border:0;background:none;color:inherit;
+}
+.journal-foldout__tab {
+  display:inline-block;padding:.27rem .61rem;background:#d9ebe9;color:#2c5252;
+  border:1px dashed #799d9e;border-radius:.38rem .62rem .45rem .54rem;font-size:.83rem;transform:rotate(-2deg)
+}
+.journal-foldout__head h2 {font-size:clamp(1.8rem,5vw,3.15rem);margin:.52rem 0 .15rem;line-height:1.23}
+.journal-foldout__head p {margin:0;color:#496367}
+.journal-foldout__spread {
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(.75rem,2vw,1.45rem);
+  padding:clamp(.65rem,2vw,1.2rem);
+  background:linear-gradient(90deg,#fffef8 0%,#f6eee2 49.8%,#d7c8b9 50%,#f6eee2 50.3%,#fffef8 100%);
+  border:1px solid #d6cabd;border-radius:.85rem 1.2rem .95rem 1.05rem;box-shadow:0 5px 0 -1px #dcd3c8
+}
+.journal-foldout__hinge {display:grid;min-width:0;perspective:800px}
+.journal-foldout__leaf {
+  position:relative;min-width:0;margin:0;padding:clamp(1rem,2.8vw,1.85rem);
+  background:#fffef8;border:1px solid #b6ced0;border-radius:.65rem .95rem .7rem .85rem;
+  box-shadow:0 4px 12px #62777c23;
+  transform-origin:50% 100%;
+}
+.journal-foldout__leaf--fei {background:#f6eff9;border-color:#d9cadd}
+.journal-foldout__leaf small {color:#4f686c;font-weight:700;font-size:.83rem}
+.journal-foldout__leaf--fei small {color:#664e70}
+.journal-foldout__leaf h3 {font-size:clamp(1.23rem,3vw,1.7rem);margin:.38rem 0 .55rem;line-height:1.35}
+.journal-foldout__leaf p {line-height:1.8;margin:.5rem 0}
+.journal-foldout__leaf blockquote {margin:.7rem 0 .35rem;padding-inline-start:.65rem;border-inline-start:2px solid #9c7bab;color:#584562;font-weight:600}
+.journal-foldout__leaf .source {display:inline-flex;align-items:center;min-height:44px;color:#285c61;overflow-wrap:anywhere}
+.journal-foldout__leaf::before {
+  content:"";position:absolute;top:-.41rem;left:57%;width:3.2rem;height:.75rem;
+  background:#cbdedbdd;transform:rotate(7deg);pointer-events:none
+}
+.journal-foldout__leaf--fei::before {background:#dbc8e8dd;left:62%;transform:rotate(-6deg)}
+@media (prefers-reduced-motion:no-preference) {
+  .journal-foldout__hinge.is-folded .journal-foldout__leaf {transform:translateY(.75rem) rotateX(58deg);opacity:.58}
+  .journal-foldout__hinge.is-rising .journal-foldout__leaf {transition:transform .72s cubic-bezier(.22,.72,.26,1),opacity .47s ease}
+}
+@media(max-width:670px) {
+  .journal-foldout__spread {grid-template-columns:1fr;background:#faf5eb}
+}
+@media print {
+  .journal-foldout .journal-foldout__leaf {transform:none!important;opacity:1!important}
+}

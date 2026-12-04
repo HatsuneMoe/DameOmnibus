@@ -17,7 +17,8 @@ for (const scene of document.querySelectorAll('.paper-theatre')) {
     const h = window.innerHeight;
     const travel = Math.min(h * .29, 240);
     // Open on approach, hold in the reading zone, then refold at the edge.
-    const progress = Math.min(clamp((h - top - h * .03) / travel), clamp((bottom - h * .035) / travel));
+    const entry = h - Math.min(bottom - top, h * .58) - h * .06;
+    const progress = Math.min(clamp((entry - top) / Math.min(h * .18, 145)), clamp((bottom - h * .035) / travel));
     const eased = progress * progress * (3 - 2 * progress);
     stage.style.setProperty('--fold', (77 * (1 - eased)).toFixed(2) + 'deg');
   }
