@@ -114,7 +114,7 @@ function parse(key, text) {
 }
 function citationOrigin(params) {
   const id = params.get('from');
-  return /^(?:walk-03-postcard|walk-0[2-4]|(?:note|story)-[a-f0-9]{12}(?:-2)?|cast-[a-z0-9]+(?:-[a-z0-9]+-[1-9]\d*)?-[a-f0-9]{12})$/.test(id) ? id : null;
+  return /^(?:note-f11-hello|walk-03-postcard|walk-0[2-4]|(?:note|story)-[a-f0-9]{12}(?:-2)?|cast-[a-z0-9]+(?:-[a-z0-9]+-[1-9]\d*)?-[a-f0-9]{12})$/.test(id) ? id : null;
 }
 function withOrigin(hash) {
   const origin = citationOrigin(new URLSearchParams(location.hash.slice(1)));
