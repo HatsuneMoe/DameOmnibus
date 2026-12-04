@@ -114,7 +114,7 @@ function parse(key, text) {
 }
 function citationOrigin(params) {
   const id = params.get('from');
-  return /^(?:walk-0[2-4]|(?:note|story)-[a-f0-9]{12}(?:-2)?|cast-[a-z0-9]+(?:-[a-z0-9]+-[1-9]\d*)?-[a-f0-9]{12})$/.test(id) ? id : null;
+  return /^(?:walk-03-postcard|walk-0[2-4]|(?:note|story)-[a-f0-9]{12}(?:-2)?|cast-[a-z0-9]+(?:-[a-z0-9]+-[1-9]\d*)?-[a-f0-9]{12})$/.test(id) ? id : null;
 }
 function withOrigin(hash) {
   const origin = citationOrigin(new URLSearchParams(location.hash.slice(1)));
@@ -397,6 +397,12 @@ function updateCitation(params, kind) {
   el('citationPlace').textContent = kind + ' · 第 ' + (active + 1) + ' 节';
   const back = el('citationReturn');
   back.hidden = !origin;
+  back.classList.toggle('citation-postcard', origin === 'walk-03-postcard');
+  if (origin === 'walk-03-postcard') {
+    back.href = 'story.html#walk-03-postcard';
+    back.textContent = '回海石榴那站 · 咖啡馆明信片';
+    return;
+  }
   if (origin) {
     if (origin.startsWith('cast-')) {
       const page = origin.slice(5, origin.lastIndexOf('-'));

@@ -72,3 +72,55 @@
  @keyframes walk-pencil-tap {0% {opacity:.45;scale:.88} 58% {opacity:1;scale:1.1} 100% {opacity:1;scale:1}}
 }
 .field-story .walk-pocket-label h3 {color:#244641}
+
+/* A postcard tucked under the blue stop. The writing never sits over the image. */
+.field-story .walk-souvenir {
+  position:relative; margin:.95rem .18rem .75rem; min-width:0;
+  color:#35535e; scroll-margin-top:5rem
+}
+.field-story .walk-souvenir summary {
+  position:relative; z-index:1; display:grid; grid-template-columns:2.65rem minmax(0,1fr) 1.8rem;
+  align-items:center; gap:.45rem; cursor:pointer; list-style:none; padding:.58rem .6rem;
+  border:1px solid #beced9; border-radius:.22rem .42rem .27rem .32rem;
+  background:#fff9ed; box-shadow:0 3px 0 #657f8f22; transform:rotate(-1.8deg);
+}
+.walk-souvenir summary::-webkit-details-marker {display:none}
+.walk-souvenir summary::after {
+  content:""; position:absolute; right:1.2rem; bottom:-.22rem; width:3rem; height:.48rem;
+  background:#bad8cebb; transform:rotate(10deg); pointer-events:none
+}
+.field-story .walk-souvenir[open] summary,
+.field-story .walk-souvenir summary:is(:hover,:focus-visible) {transform:none; background:#fff5df}
+.field-story .walk-souvenir .souvenir-cup {
+  width:2.65rem; height:auto; fill:none; stroke:#596a78; stroke-width:2;
+  stroke-linejoin:round; stroke-linecap:round; transform:none
+}
+.souvenir-name {min-width:0;display:grid;line-height:1.45;gap:.12rem}
+.souvenir-name small,.souvenir-hint {font-size:.73rem;color:#496170}
+.souvenir-name strong {color:#283e4a;font-size:.98rem}
+.souvenir-hint span::before {content:"＋"; margin-right:.25rem}
+.souvenir-hint .souvenir-close::before {content:"−"}
+.walk-souvenir .souvenir-close,.walk-souvenir[open] .souvenir-open {display:none}
+.walk-souvenir[open] .souvenir-close {display:inline}
+.souvenir-stamp {
+  border:2px dotted #b28681; padding:.15rem; text-align:center;
+  line-height:1.15; color:#795351; background:#f8e6df; font-size:.68rem; transform:rotate(7deg)
+}
+.souvenir-inside {
+  padding:.85rem .7rem .6rem; background:#fffdf8; border:1px solid #c8d6dc;
+  border-top:0; border-radius:0 0 .45rem .45rem
+}
+.field-story .souvenir-inside figure {margin:0; padding:.3rem .3rem .1rem; background:#f2f0e9}
+.souvenir-inside img {display:block;width:100%;height:auto;border-radius:.2rem}
+.field-story .souvenir-inside figcaption {padding:.25rem .15rem;color:#4c6267;font-size:.72rem}
+.field-story .souvenir-inside p {color:#354d59;margin:.55rem 0;line-height:1.65;font-size:.9rem}
+.souvenir-source {display:inline-flex;align-items:center;min-height:2.75rem;gap:.22rem;color:#28566c;font-weight:700}
+.archive:not(.night) #citationReturn.citation-postcard {
+  display:inline-flex;align-items:center;background:#dcebf5;color:#234c62;
+  border-radius:.2rem .6rem .6rem .2rem;border-left:3px solid #749db3;padding:.3rem .55rem
+}
+@media(prefers-reduced-motion:no-preference) {
+  .walk-souvenir summary {transition:transform .2s ease,background-color .2s ease}
+  .walk-souvenir[open] .souvenir-inside {animation:souvenir-unfold .22s ease-out}
+  @keyframes souvenir-unfold {from {opacity:.45;transform:translateY(-.25rem)}}
+}
