@@ -10,7 +10,7 @@ from urllib.parse import parse_qs, urlsplit
 BASE = Path(__file__).resolve().parents[1]
 MAIN_GROUP = ('main', '主线')
 SIDE_GROUP = ('side', '外传与活动')
-OTHER_GROUP = ('other', '日常与其他')
+OTHER_GROUP = ('other', '未标剧情出处')
 
 
 def render():
@@ -75,7 +75,8 @@ def render():
         else:
             links='<span>映像与配文</span>'
         image = 'assets/'+asset
-        thumb = 'assets/eye-over-sakura-480.webp' if n==123 else image
+        thumb = f'assets/gallery/thumb/{n:03}.webp'
+        assert (BASE/thumb).is_file(), thumb
         flag=" data-new" if n in latest else ""
         card = f'''<li id="poster-{n:03}" data-group="{groupid}" class="album-card"{flag}>
   <a class="game-image-link" href="{image}" data-album-image data-image-title="{title}" data-image-official="{caption}" aria-haspopup="dialog" aria-label="{label}">
