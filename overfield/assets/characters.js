@@ -71,35 +71,39 @@ function initializeDirectory() {
   function drawLines() {
     const svg = chart.querySelector('svg');
     if (!svg || map.hidden) return;
-    const bounds = chart.getBoundingClientRect();
-    const box = node => {
-      const rect = node.getBoundingClientRect();
-      return {x: rect.x - bounds.x, y: rect.y - bounds.y, w: rect.width, h: rect.height};
-    };
+    // Use layout boxes: visual transforms during the paper-card animation
+    // should not displace the underlying pins.
+    function box(node) {
+      return {x: node.offsetLeft, y: node.offsetTop, w: node.offsetWidth, h: node.offsetHeight};
+    }
     const root = box(chart.querySelector('.map-center'));
-    const paths = [];
-    const highlighted = [];
     const narrow = matchMedia('(max-width:650px)').matches;
-    for (const branch of chart.querySelectorAll('.map-branch')) {
+    for (const [i, branch] of [...chart.querySelectorAll('.map-branch')].entries()) {
       const node = box(branch);
       const left = node.x < root.x;
       const x1 = narrow ? root.x + 14 : left ? root.x : root.x + root.w;
       const y1 = narrow ? root.y + root.h : root.y + root.h / 2;
       const x2 = narrow || !left ? node.x : node.x + node.w;
       const y2 = node.y + node.h / 2;
-      const bend = narrow ? x1 : (x1 + x2) / 2;
-      const path = document.createElementNS(svgNS, 'path');
-      path.setAttribute('d', 'M' + x1 + ' ' + y1 + 'H' + bend + 'V' + y2 + 'H' + x2);
-      if (branch.classList.contains('tentative')) path.setAttribute('stroke-dasharray', '4 3');
-      paths.push(path);
-      if (branch.classList.contains('thread-picked')) {
-        const thread = path.cloneNode();
-        thread.classList.add('map-active-thread');
-        highlighted.push(thread);
+      let path = svg.children[i];
+      if (!path) {
+        path = document.createElementNS(svgNS, 'path');
+        path.classList.add('map-wall-thread');
+        path.style.setProperty('--pin', branch.style.getPropertyValue('--pin'));
+        path.style.setProperty('--tie-delay', branch.style.getPropertyValue('--tie-delay'));
+        if (branch.classList.contains('tentative')) path.setAttribute('stroke-dasharray', '4 4');
+        else path.setAttribute('pathLength', '1');
+        svg.append(path);
       }
+      const bend = (x1 + x2) / 2;
+      path.setAttribute('d', narrow
+        ? `M${x1} ${y1} V${y2 - 10} Q${x1} ${y2} ${x1 + 10} ${y2} H${x2}`
+        : `M${x1} ${y1} C${bend} ${y1 + 12} ${bend} ${y2 - 12} ${x2} ${y2}`);
+      path.classList.toggle('map-active-thread', branch.classList.contains('thread-picked'));
+      path.classList.toggle('is-picked', branch.classList.contains('thread-picked'));
     }
-    svg.replaceChildren(...paths, ...highlighted);
   }
+
 
   function draw(id) {
     function addAvatar(node, person) {
@@ -127,7 +131,11 @@ function initializeDirectory() {
       walkBack.after(mapSource);
     }
     center.append(element('strong', 'map-focus', graph.people[id]), element('small', '', '读人物条目 ›'));
-    addAvatar(center, id);
+    const portrait = element('span', 'map-portrait', '');
+    portrait.setAttribute('aria-hidden', 'true');
+    if (graph.avatars?.[id]) addAvatar(portrait, id);
+    else portrait.textContent = Array.from(graph.people[id])[0];
+    center.prepend(portrait);
     const branches = element('ul', 'map-branches', '');
     const adjacent = new Set();
     let pinned = null, hovered = null, focused = null, shown = null;
@@ -190,12 +198,18 @@ function initializeDirectory() {
     for (const [i, node] of [...branches.children].entries()) {
       node.style.setProperty('--col', i % 2 ? 3 : 1);
       node.style.setProperty('--row', Math.floor(i / 2) + 1);
+      const colors = ['#427b8e', '#aa6354', '#49836f', '#956946'];
+      node.style.setProperty('--pin', node.classList.contains('tentative') ? '#8d6f9c' : colors[i % colors.length]);
+      node.style.setProperty('--tie-delay', (95 + Math.min(i, 7) * 65) + 'ms');
+      node.style.setProperty('--pull', i % 2 ? '.85rem' : '-.85rem');
+      node.style.setProperty('--tilt', i % 2 ? '4deg' : '-4deg');
     }
     chart.style.setProperty('--rows', rows);
     const svg = document.createElementNS(svgNS, 'svg');
     svg.setAttribute('aria-hidden', 'true');
     svg.setAttribute('class', 'map-lines');
     chart.replaceChildren(svg, center, branches);
+    chart.classList.add('animating-map');
     const ties = document.getElementById('map-ties');
     const links = [];
     for (const [a, b, label] of graph.edges) {

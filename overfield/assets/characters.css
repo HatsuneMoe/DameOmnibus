@@ -390,3 +390,90 @@
 }
 .cast-directory .cast-search input::-webkit-search-cancel-button {display:none}
 @media(max-width:420px) {.cast-directory .cast-finder{padding-inline:.65rem}}
+/* Tacked portraits and colored sewing threads, shared with the notebooks' ink/paper. */
+.field-cast #cast-map #map-chart {
+  padding-block:clamp(1.8rem,4vw,3.5rem);
+  background-image:radial-gradient(ellipse at 50% 44%,#f9fefc 5%,transparent 66%),radial-gradient(#739bab55 .85px,transparent .85px);
+  background-size:100% 100%,16px 16px;
+  border-radius:.7rem 1.1rem 1rem .85rem;
+  box-shadow:inset 0 0 0 4px #ffffff80,0 7px 0 -4px #bdd7df;
+}
+.field-cast #map-chart .map-center {
+  --pin:#bc7053;
+  border:1px solid #d6d2c2;
+  padding:1.05rem .75rem .8rem;
+  box-shadow:3px 5px 0 #a5bdc14d,0 8px 20px #597f8b35;
+  border-radius:.45rem .3rem .5rem .27rem;
+  color:#234357;
+}
+.field-cast #map-chart .map-center small {color:#4e6772;margin-top:.2rem}
+.field-cast #map-chart .map-portrait {
+  display:block;
+  width:min(100%,7.5rem);
+  aspect-ratio:1;
+  margin:0 auto .45rem;
+  box-sizing:border-box;
+  border:4px solid #fffcf1;
+  border-radius:.3rem;
+  box-shadow:0 0 0 1px #c9dddb;
+  background:#e2f1ef;
+  font:600 clamp(1.7rem,4vw,3rem)/1 var(--serif);
+  text-align:center;
+  align-content:center;
+  color:#50717b;
+}
+.field-cast #map-chart .map-portrait .cast-avatar {
+  width:100%;height:100%;margin:0;border:0;border-radius:0;object-fit:cover;
+}
+.field-cast #map-chart .map-center::before,.field-cast #map-chart .map-branch::before {
+  content:"";position:absolute;z-index:2;width:.58rem;height:.58rem;
+  border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle at 30% 25%,#fff8e0 6%,var(--pin) 49%,#536765 99%);
+  box-shadow:1px 2px 2px #24465a3d;
+}
+.field-cast #map-chart .map-center::before {inset:-.22rem auto auto calc(50% - .29rem)}
+.field-cast #map-chart .map-branch {
+  border-radius:.43rem .63rem .48rem .57rem;
+  box-shadow:2px 4px 0 #a5bdc139;
+}
+.field-cast #map-chart .map-branch::before {inset:calc(50% - .29rem) -.2rem auto auto}
+.field-cast #map-chart .map-branch:nth-child(even)::before {inset-inline:-.2rem auto}
+.field-cast #map-chart .map-lines .map-wall-thread {
+  stroke:var(--pin);
+  stroke-width:2.4;
+  stroke-linecap:round;
+  opacity:.92;
+}
+.field-cast #map-chart .map-lines .map-wall-thread.is-picked {
+  stroke-width:3.5;opacity:1;
+  filter:drop-shadow(0 0 2px #8c655d72);
+}
+.animating-map .map-center {animation:map-portrait-turn 510ms cubic-bezier(.18,.72,.24,1) both}
+.animating-map .map-branch {animation:map-card-pull 540ms cubic-bezier(.16,.73,.26,1) var(--tie-delay) both}
+.animating-map .map-wall-thread:not([stroke-dasharray]) {animation:map-thread-pull 540ms ease-out var(--tie-delay) both}
+.animating-map .map-wall-thread[stroke-dasharray] {animation:map-thread-fade 450ms ease-out var(--tie-delay) both}
+@keyframes map-portrait-turn {
+  from {transform:perspective(560px) rotateY(-55deg) rotate(-4deg);opacity:.25}
+  to {transform:none;opacity:1}
+}
+@keyframes map-card-pull {
+  from {transform:translateX(var(--pull, -.7rem)) rotate(var(--tilt,-4deg));opacity:.12}
+  to {transform:none;opacity:1}
+}
+@keyframes map-thread-pull {from {stroke-dasharray:1;stroke-dashoffset:1}to {stroke-dasharray:1;stroke-dashoffset:0}}
+@keyframes map-thread-fade {from {opacity:0}to {opacity:.92}}
+@media(max-width:650px){
+  .field-cast #cast-map #map-chart {padding:1rem .85rem}
+  .field-cast #map-chart .map-center {display:grid;grid-template-columns:3rem auto;column-gap:.65rem;text-align:left;align-items:center}
+  .field-cast #map-chart .map-center::before {inset:-.21rem auto auto .85rem}
+  .field-cast #map-chart .map-portrait {grid-row:1 / span 2;width:3rem;margin:0}
+  .field-cast #map-chart .map-portrait .cast-avatar {display:block}
+  .field-cast #map-chart .map-branch:nth-child(n)::before {inset:calc(50% - .29rem) auto auto -.15rem}
+}
+@media(prefers-reduced-motion:reduce){
+  .field-cast #map-chart.animating-map :is(.map-center,.map-branch,.map-wall-thread) {animation:none}
+}
+
+@media(min-width:651px){
+  .field-cast #map-chart .map-center {align-self:start;margin-top:clamp(1.5rem,5vw,4.5rem)}
+}

@@ -1,0 +1,40 @@
+/* Paper theatre: the paper and the graphic night sky are editorial framing. */
+.night-letter{max-width:68rem;margin:clamp(2.5rem,7vw,6rem) auto;color:#374963}
+.night-letter__head{max-width:39rem;margin:0 auto 1.5rem;text-align:center}
+.night-letter__head>span,.night-letter__paper>small{font-size:.8rem;letter-spacing:.13em;font-weight:700;color:#555b82}
+.night-letter__head h2{margin:.45em 0 .25em;color:#323b62;font-size:clamp(1.7rem,4vw,2.75rem);line-height:1.23}
+.night-letter__head p{margin:.5rem 0;line-height:1.75}
+.night-letter__stage{position:relative;isolation:isolate;min-height:clamp(27rem,52vw,34rem);overflow:hidden;display:block;padding:1.1rem clamp(.6rem,3vw,2rem) 2rem;border:1px solid #bac8e3;border-radius:1.2rem;background:radial-gradient(ellipse at 50% 36%,#fff8dd 0%,#f9ece5 28%,#d7dfef 100%);box-shadow:0 13px 37px #46527922}
+.night-letter__stage::before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(ellipse at 72% 20%,#45467c 2%,transparent 44%),radial-gradient(ellipse at 26% 73%,#433a70 0%,transparent 54%),linear-gradient(160deg,#252e62,#202447 57%,#181d38);opacity:0;transition:opacity .85s ease;pointer-events:none}
+.night-letter__stage[open]::before{opacity:1}
+.night-letter__pull{position:relative;z-index:3;width:max-content;max-width:100%;margin:0 auto;display:flex;min-height:44px;align-items:center;justify-content:center;padding:.45rem 1rem;border-radius:999px;border:1px solid #4f608a;background:#fcf7e8;color:#36456b;cursor:pointer;list-style:none;font-weight:750;box-shadow:0 3px 0 #4f608a2b}
+.night-letter__pull::-webkit-details-marker{display:none}
+.night-letter__pull::marker{content:""}
+.night-letter__pull:focus-visible,.night-letter__paper a:focus-visible{outline:3px solid #bd6c43;outline-offset:3px}
+.night-letter__open,.night-letter__stage[open] .night-letter__closed{display:none}
+.night-letter__stage[open] .night-letter__open{display:inline}
+.night-letter__sky{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.night-letter__constellations path{stroke-dasharray:1;stroke-dashoffset:1}
+.night-letter__stage[open] .night-letter__constellations path{animation:night-letter-trace 1.1s .45s ease-out both}
+.night-letter__stage[open] .night-letter__constellations path:nth-child(2){animation-delay:.72s}
+.night-letter__stage[open] .night-letter__constellations path:nth-child(3){animation-delay:.96s}
+.night-letter__stage[open] .night-letter__pins,.night-letter__stage[open] .night-letter__glints{animation:night-letter-stars .85s .28s ease-out both}
+@keyframes night-letter-trace{to{stroke-dashoffset:0}}
+@keyframes night-letter-stars{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.night-letter__envelope{width:min(49%,24rem);min-width:min(15rem,82%);height:clamp(8rem,19vw,13rem);position:absolute;z-index:0;bottom:17%;left:50%;transform:translateX(-50%) rotate(-5deg);border:2px solid #b78ea4;border-radius:.7rem;background:linear-gradient(33deg,#f6c9cd 49%,#c89cac 49.4% 50%,transparent 50.3%),linear-gradient(-33deg,#f5c5cf 49%,#c89cac 49.4% 50%,#f5d7d7 50.3%);box-shadow:.7rem .8rem 0 #66457523,0 14px 44px #21264938;transition:transform .7s cubic-bezier(.2,.65,.25,1)}
+.night-letter__envelope>i{position:absolute;inset:0 0 auto;height:68%;clip-path:polygon(0 0,100% 0,50% 100%);border-radius:.58rem .58rem 0 0;background:linear-gradient(#fce0dc,#eab5c3);transform-origin:top;transition:transform .65s ease}
+.night-letter__envelope>b{position:absolute;top:46%;left:50%;display:grid;place-items:center;width:2.75rem;aspect-ratio:1;border:1px solid #b11f5166;border-radius:47% 52% 49% 41%;transform:translateX(-50%) rotate(12deg);color:#fff8df;background:#b44e76;box-shadow:0 3px 0 #841a4b44;font-size:1.35rem;transition:opacity .35s}
+.night-letter__stage:not([open]) .night-letter__envelope{display:block;content-visibility:visible}
+.night-letter__stage[open] .night-letter__envelope{transform:translate(-49%,45%) rotate(7deg)}
+.night-letter__stage[open] .night-letter__envelope>i{transform:scaleY(-.72)}
+.night-letter__stage[open] .night-letter__envelope>b{opacity:0}
+.night-letter__stage:not([open])::after{content:"✦";position:absolute;left:50%;bottom:24%;width:min(55%,24rem);min-width:min(15rem,80%);height:clamp(8rem,19vw,13rem);display:grid;place-items:center;padding-top:1.2rem;box-sizing:border-box;transform:translateX(-50%) rotate(-5deg);border:2px solid #b98ca4;border-radius:.7rem;color:#98375f;font-size:2.7rem;background:conic-gradient(from 60deg at 50% 69%,#f2bbca 0 23%,#f8ccd3 23% 43%,#f2bbca 43% 66%,#fbe1de 66% 100%);box-shadow:.7rem .8rem 0 #66457523,0 14px 44px #21264938;z-index:-1;pointer-events:none}
+.night-letter__paper{position:relative;z-index:1;max-width:33rem;width:min(86%,33rem);box-sizing:border-box;margin:clamp(3.45rem,7vw,5.5rem) auto 2rem;padding:clamp(1.35rem,4vw,3rem);border:1px solid #e0c2b5;border-radius:2px 8px 5px 2px;color:#333b58;background:linear-gradient(90deg,#ecd0cf55 0 3px,transparent 3px),repeating-linear-gradient(#fff8e7 0 27px,#f5ebdf 27px 28px);box-shadow:5px 11px 0 #e4b9bd,8px 15px 0 #d79fb1,0 20px 40px #10132d80;transform:rotate(-2deg)}
+.night-letter__stage[open] .night-letter__paper{animation:night-letter-pull .7s cubic-bezier(.2,.65,.24,1) both}
+@keyframes night-letter-pull{from{transform:translateY(74px) scale(.88) rotate(-7deg);opacity:0}to{transform:rotate(-2deg);opacity:1}}
+.night-letter__paper blockquote{margin:1rem 0;padding:0;border:0;background:none;color:#343656;font-size:clamp(1.24rem,3.8vw,2.2rem);line-height:1.53;font-weight:750}
+.night-letter__paper a{display:inline-flex;align-items:center;min-height:44px;color:#74436b;text-decoration:underline;text-underline-offset:.3em;font-weight:700}
+.night-letter__stamp{position:absolute;right:.9rem;top:-1.1rem;min-width:2.55rem;text-align:center;padding:.35rem;border:2px dotted #b57695;color:#774062;background:#f8dbe6;transform:rotate(9deg);font:700 .71rem/1.2 system-ui}
+.night-letter__sky--small{display:none}
+@media(max-width:600px){.night-letter__sky--small{display:block}.night-letter__sky--wide{display:none}.night-letter__stage{min-height:27rem}.night-letter__paper{width:94%;margin-top:4.5rem}.night-letter__stage[open] .night-letter__envelope{transform:translate(-50%,35%) rotate(7deg)}}
+@media(prefers-reduced-motion:reduce){.night-letter *,.night-letter *::before{animation:none!important;transition:none!important}.night-letter__stage[open] .night-letter__constellations path{stroke-dashoffset:0}}
