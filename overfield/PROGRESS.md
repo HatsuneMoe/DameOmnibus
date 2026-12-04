@@ -2,7 +2,7 @@
 
 <!-- 由 tools/story_progress.py 生成；别手改。 -->
 
-**最近复核：C05。**
+**最近复核：C06。**
 
 这里量的是当前仓库的对白导出，不是原游戏完整度。
 「已有引用」只数首页、剧情导览中能定位的场景；不代表已经分拣。
@@ -11,14 +11,14 @@
 
 | 范围 | 导出场景 | 已有引用 | 已分拣 | 待证 | 未登记 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| **主线** | 627 | 85 | 468/627 | 0 | 159 |
+| **主线** | 627 | 85 | 514/627 | 0 | 113 |
 | [C00](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C00) | 51 | 8 | 51/51 | 0 | 0 |
 | [C01](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C01) | 66 | 8 | 66/66 | 0 | 0 |
 | [C02](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C02) | 74 | 12 | 74/74 | 0 | 0 |
 | [C03](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03) | 98 | 6 | 98/98 | 0 | 0 |
 | [C04](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04) | 98 | 6 | 98/98 | 0 | 0 |
 | [C05](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05) | 81 | 5 | 81/81 | 0 | 0 |
-| [C06](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06) | 46 | 3 | 0/46 | 0 | 46 |
+| [C06](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06) | 46 | 3 | 46/46 | 0 | 0 |
 | [C07](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07) | 29 | 3 | 0/29 | 0 | 29 |
 | [C08](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08) | 52 | 23 | 0/52 | 0 | 52 |
 | [C09](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09) | 32 | 11 | 0/32 | 0 | 32 |
@@ -31,7 +31,7 @@
 | [Activity](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Activity) | 10 | 3 | 0/10 | 0 | 10 |
 | [Gameplay](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Gameplay) | 2 | 0 | 0/2 | 0 | 2 |
 
-逐段台账：[C00](#c00逐段台账) · [C01](#c01逐段台账) · [C02](#c02逐段台账) · [C03](#c03逐段台账) · [C04](#c04逐段台账) · [C05](#c05逐段台账)
+逐段台账：[C00](#c00逐段台账) · [C01](#c01逐段台账) · [C02](#c02逐段台账) · [C03](#c03逐段台账) · [C04](#c04逐段台账) · [C05](#c05逐段台账) · [C06](#c06逐段台账)
 
 ## C00：逐段台账
 
@@ -542,6 +542,59 @@
 | [Dialog105124_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105124_End) | 补充 |  | 诗接手吸收和寻找；兔兔注意到另有画片。 |
 | [Dialog105125_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105125_End) | 补充 |  | 最后一台本队目标处理完；其他车交别队，小队与兔兔约再探索。 |
 | [Dialog105126_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105126_Chat) | 关键 |  | 罗格斯收到了原料，来接兔兔回去；兔兔会记住小伏家乡食物的味道。 |
+
+## C06：逐段台账
+
+原文顺序不等于游戏中的解锁或触发顺序。
+
+| 场景 | 分拣 | 被引用 | 说明 |
+| --- | --- | --- | --- |
+| [Dialog106011_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106011_Chat) | 补充 |  | 兔从电视看到美食节；诗和直辉发现广场尚无预期的摊位。 |
+| [Dialog106012_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106012_Chat) | 补充 |  | 朱寅自称阿虎；送来的食材箱已空，兔提议先为常的店拾海鲜。 |
+| [Dialog106013_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106013_End) | 补充 |  | 诗、兔、直辉和阿虎凑齐了小吃店当天可能够用的海鲜。 |
+| [Dialog106014_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106014_Chat) | 补充 |  | 常收下海鲜并给大家打包小吃，支持他们继续调查。 |
+| [Dialog106015_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106015_Chat) | 补充 |  | 绫说咖啡店的库存数量对得上，并介绍美食节限定火锅鸳鸯拿铁。 |
+| [Dialog106016_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106016_Chat) | 关键 |  | 梓发现该是姜汁的瓶子成了辣椒酱；诗把这与食材失踪联系起来。 |
+| [Dialog106017_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106017_Chat) | 补充 |  | 雪莉说送货卡车停在店外，清点之后她没见有人动过。 |
+| [Dialog106021_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106021_Chat) | 补充 |  | 荧荧确认空间相关，菲先去寻找；兔因F20刚稳定暂不获准前往。 |
+| [Dialog106022_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106022_Chat) | 补充 |  | 直辉未入队不能进F20，改去F11；荧荧说阿虎没有稳定环也不能同去。 |
+| [Dialog106023_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106023_End) | 关键 | 是 | 菲转述研究部观测到食材进了F20，部分将稳定成原地景物。 |
+| [Dialog106024_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106024_End) | 补充 |  | 菲解释部长让她为可能误入的人备稳定环，遇到灰物时备用环掉落。 |
+| [Dialog106025_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106025_End) | 补充 |  | 菲解释稳定时会出现氤元素；随后听到阿虎呼救。 |
+| [Dialog106026_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106026_End) | 补充 |  | 菲和诗赶走灰物，定位到被追跑的阿虎；此刻菲以为她没戴环。 |
+| [Dialog106027_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106027_End) | 关键 |  | 阿虎说兔把自己的环借给她；菲让她换备用环并回去检查。 |
+| [Dialog106031_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106031_Chat) | 关键 |  | 阿虎体检时一次通过流克测试；兔拿回自己的环，阿虎须暂时入队才可进F20。 |
+| [Dialog106032_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106032_End) | 补充 |  | 坐标上传至稳定器；诗暂交队长操作，阿虎跃跃欲试。 |
+| [Dialog106033_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106033_End) | 补充 |  | 菲解释同队的环会自动校准定位以跟上领队。 |
+| [Dialog106034_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106034_End) | 补充 |  | 空箱可能已被同化，也可能因数值不稳而发生偏移，菲没有定论。 |
+| [Dialog106035_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106035_End) | 补充 |  | 阿虎请菲别讲太细，并说明登记名虽写寅、自己习惯被叫阿虎。 |
+| [Dialog106036_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106036_End) | 补充 |  | 菲说新掉进来的食材会和景观混在一起，可用稳定环判别能不能拾起。 |
+| [Dialog106037_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106037_End) | 补充 |  | 采集到的食材折叠放进背包，并非直接回公司；阿虎拿菲的专业和自己学舞狮相比。 |
+| [Dialog106038_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106038_End) | 补充 |  | 灰物突现，菲提醒稳定环有提示；众人先回去清点。 |
+| [Dialog106041_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106041_Chat) | 补充 |  | 回收仍不足，主办方另采购；阿虎坦白自己怕舞狮队演出取消。 |
+| [Dialog106042_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106042_End) | 关键 |  | 广场与F20还在交叠，送回的食材可能再掉进去；反向掉落记录菲没有披露。 |
+| [Dialog106043_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106043_End) | 补充 |  | 红锅一侧再次出现疑似偏移，菲提醒附近可能有灰物。 |
+| [Dialog106044_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106044_End) | 补充 |  | 清掉灰物后研究部可重算位置；诗提到兔也许能更快找到。 |
+| [Dialog106045_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106045_End) | 补充 |  | 菲说同队分开会加重队长独立操作与观测负担，众人边等新坐标边就近寻找。 |
+| [Dialog106046_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106046_End) | 补充 |  | 诗发现可疑位置，菲读到数值不稳，拟尝试采集。 |
+| [Dialog106047_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106047_End) | 补充 |  | 又找回一批；诗提出迁址，菲说部长也已提议但有人不同意。 |
+| [Dialog106051_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106051_Chat) | 关键 |  | 荧荧转述舞狮队反对迁址，阿虎不认同说法；诗随后叫直辉帮忙。 |
+| [Dialog106052_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106052_End) | 补充 |  | 诗调直辉找阿虎，让兔协助寻食材；菲解释食材不是可直接引导的纯元素。 |
+| [Dialog106053_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106053_End) | 关键 |  | 菲反向抽引未稳定元素，让食材更易探测；她同兔引导，诗和队长护卫。 |
+| [Dialog106054_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106054_End) | 补充 |  | 清掉灰物后，兔和菲都定位到一批食材。 |
+| [Dialog106055_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106055_End) | 补充 |  | 兔觉得元素流入后更有力；菲确认她没有不适，诗想继续找。 |
+| [Dialog106056_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106056_End) | 补充 |  | 菲说灰物出现可能是排异反应；兔相信阿虎和队友都想演出成功。 |
+| [Dialog106058_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106058_End) | 关键 |  | 异化灰物被吸引来，菲说强行脱离会使元素失控；阿虎回来加入战斗。 |
+| [Dialog106059_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106059_End) | 补充 |  | 阿虎决定先帮忙解决食材问题，以免美食节非得搬走。 |
+| [Dialog106061_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106061_Chat) | 关键 |  | 广场和街道同时办美食节；直辉说明大舞台是为解散前全员登台。 |
+| [Dialog106062_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106062_Chat) | 关键 | 是 | 狮队为阿虎特设引狮员，她把队伍引到公司门口演给朋友看。 |
+| [Dialog106071_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106071_Chat) | 补充 |  | 菲、荧荧留守仍看到演出；阿虎饭后送别队友。荧荧提及空间长生概念只是传闻。 |
+| [Dialog106072_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106072_End) | 关键 |  | 菲区分氤元素观测到的食物与真食物，并想先去陪阿虎。 |
+| [Dialog106073_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106073_End) | 补充 |  | 阿虎说队员在广场分开，拿到首笔表演奖金，却一时想不到目标。 |
+| [Dialog106074_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106074_End) | 补充 |  | 见阿虎借打灰物发泄，兔邀她一起做任务，她以探索员的身份接了。 |
+| [Dialog106075_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106075_End) | 补充 |  | 众人准备启动转盘；菲和诗借罗塔名字谈命运与相遇。 |
+| [Dialog106076_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106076_End) | 关键 |  | 转盘上的食物让阿虎回忆旅行、食物和队友，也让她承认离散后迷茫。 |
+| [Dialog106081_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106081_Chat) | 关键 | 是 | 糖葫芦勾起阿虎迁居记忆；狮队给她小狮头，她想存探索薪水请原班人马再演。 |
 
 ## 怎么更新
 
