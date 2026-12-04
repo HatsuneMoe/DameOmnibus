@@ -257,3 +257,20 @@
 .field-story #S03 .side-dossiers {margin-block:1.05rem;border-top:1px dashed #b7c9bd;padding-top:.65rem}
 .field-story #S03 .side-dossiers > p {font-size:.88rem;color:#435d53}
 .field-story #S03 .chapter-dossier h4:first-child {margin-top:.35rem}
+
+.field-story #f20-rabbit-art {max-width:31rem;margin-block-end:.3rem}
+.field-story #f20-rabbit-art .doodle-picture {position:relative;isolation:isolate}
+.field-story #f20-rabbit-art .doodle-picture img {width:100%;height:auto}
+.field-story .doodle-ring {position:absolute;z-index:1;pointer-events:none;border:2px dashed #874226;border-radius:48% 45% 51% 44%;box-shadow:0 0 0 2px #fff1cc;transform:rotate(-7deg)}
+.field-story .doodle-ring[data-spot="cabbage"] {left:23%;top:22%;width:44%;height:66%}
+.field-story .doodle-ring[data-spot="mushroom"] {left:8%;top:13%;width:23%;height:32%;transform:rotate(12deg)}
+.field-story .doodle-ring[data-spot="skewer"] {left:65%;top:10%;width:12%;height:57%;transform:rotate(4deg)}
+.field-story .doodle-ring:not([hidden]) {animation:doodle-ring-in .32s ease-out}
+@keyframes doodle-ring-in {from{opacity:.1;scale:1.12}to{opacity:1;scale:1}}
+.field-story .doodle-game {display:flex;align-items:center;align-content:start;flex-wrap:wrap;gap:.35rem;max-width:31rem;margin:0 auto 1rem;color:#466457;font-size:.84rem}
+.field-story :is(.doodle-game,.doodle-ring)[hidden] {display:none}
+.field-story .doodle-game button {min-height:44px;padding:0 .65rem;border:1px dashed #94b5a3;border-radius:.45rem .67rem .35rem .65rem;background:#f1f8ed;color:#315647;font:inherit;cursor:pointer}
+.field-story .doodle-game button[aria-pressed="true"] {border-style:solid;background:#fceecd;color:#68482e}
+.field-story .doodle-game button:focus-visible {outline:2px solid #426f5e;outline-offset:2px}
+.field-story .doodle-answer {flex:0 0 100%;min-height:1.3rem;font-size:.83rem}
+@media(prefers-reduced-motion:reduce){.field-story .doodle-ring:not([hidden]) {animation:none}}
