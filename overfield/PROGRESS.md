@@ -2,7 +2,7 @@
 
 <!-- 由 tools/story_progress.py 生成；别手改。 -->
 
-**最近复核：S02。**
+**最近复核：S03。**
 
 这里量的是当前仓库的对白导出，不是原游戏完整度。
 「已有引用」只数首页、剧情导览中能定位的场景；不代表已经分拣。
@@ -22,16 +22,16 @@
 | [C07](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07) | 29 | 3 | 29/29 | 0 | 0 |
 | [C08](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08) | 52 | 24 | 52/52 | 0 | 0 |
 | [C09](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09) | 32 | 12 | 32/32 | 0 | 0 |
-| **外传** | 122 | 26 | 68/122 | 0 | 54 |
+| **外传** | 122 | 28 | 97/122 | 0 | 25 |
 | [S01](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01) | 39 | 4 | 39/39 | 0 | 0 |
 | [S02](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02) | 29 | 12 | 29/29 | 0 | 0 |
-| [S03](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03) | 29 | 7 | 0/29 | 0 | 29 |
+| [S03](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03) | 29 | 9 | 29/29 | 0 | 0 |
 | [S04](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04) | 25 | 3 | 0/25 | 0 | 25 |
 | **活动与玩法** | 12 | 3 | 0/12 | 0 | 12 |
 | [Activity](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Activity) | 10 | 3 | 0/10 | 0 | 10 |
 | [Gameplay](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Gameplay) | 2 | 0 | 0/2 | 0 | 2 |
 
-逐段台账：[C00](#c00逐段台账) · [C01](#c01逐段台账) · [C02](#c02逐段台账) · [C03](#c03逐段台账) · [C04](#c04逐段台账) · [C05](#c05逐段台账) · [C06](#c06逐段台账) · [C07](#c07逐段台账) · [C08](#c08逐段台账) · [C09](#c09逐段台账) · [S01](#s01逐段台账) · [S02](#s02逐段台账)
+逐段台账：[C00](#c00逐段台账) · [C01](#c01逐段台账) · [C02](#c02逐段台账) · [C03](#c03逐段台账) · [C04](#c04逐段台账) · [C05](#c05逐段台账) · [C06](#c06逐段台账) · [C07](#c07逐段台账) · [C08](#c08逐段台账) · [C09](#c09逐段台账) · [S01](#s01逐段台账) · [S02](#s02逐段台账) · [S03](#s03逐段台账)
 
 ## C00：逐段台账
 
@@ -811,6 +811,42 @@
 | [Dialog220093_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02&scene=Dialog220093_Chat) | 关键 | 是 | 潘恩说素乃已不在，提及卢克也同样；莱克西承认对小伏隐瞒，想借公开谈话诱出对手。 |
 | [Dialog220101_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02&scene=Dialog220101_Chat) | 关键 | 是 | 洛洛莓发布过去、现在、未来三张牌的解读；C.A 私信约见，她抽到愚者后赴约。 |
 | [Dialog220102_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02&scene=Dialog220102_Chat) | 关键 | 是 | C.A 借牌提出猜测，洛洛莓用茶叶否定死神指队长，仍看不清未来，并提醒C.A身边的危险。 |
+
+## S03：逐段台账
+
+原文顺序不等于游戏中的解锁或触发顺序。
+
+| 场景 | 分拣 | 被引用 | 说明 |
+| --- | --- | --- | --- |
+| [Dialog230011_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03&scene=Dialog230011_End) | 关键 |  | 菲初入F11检查读数与录音；想找笔记本却没找到，先往研究部坐标去。 |
+| [Dialog230012_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03&scene=Dialog230012_End) | 补充 |  | 首次委托是在稳定区装因结晶收集设备，菲用博士关于犯错的话给自己打气。 |
+| [Dialog230013_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03&scene=Dialog230013_End) | 补充 |  | 菲摸索稳定器探测功能，准备寻找氤元素浓度高的安装点。 |
+| [Dialog230014_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03&scene=Dialog230014_End) | 关键 |  | 安装测试过后，菲看到灰物，担心继续收集会吸引更多，决定清除。 |
+| [Dialog230015_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03&scene=Dialog230015_End) | 补充 | 是 | 菲清除灰物，想在报告里写操作经验，并去高处看F11全景。 |
+| [Dialog230016_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03&scene=Dialog230016_End) | 补充 |  | 菲看到传送地标，但还想爬到红色大门顶向远处看。 |
+| [Dialog230017_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03&scene=Dialog230017_End) | 关键 | 是 | 菲在高处看见水车、水缸与叶子，想用稳定环拍给博士和芳汀看。 |
+| [Dialog230018_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03&scene=Dialog230018_End) | 补充 | 是 | 拍完后菲想到独自探索的感受，博士此时来问是否顺利。 |
+| [Dialog230019_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03&scene=Dialog230019_End) | 关键 | 是 | 菲说想当话很多的引导员，因为独自探索会孤独；博士教她辨认鸟居和荷叶。 |
+| [Dialog230021_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03&scene=Dialog230021_End) | 补充 |  | 诗在齿轮指针声中发现微弱猫叫，循声寻找。 |
+| [Dialog230022_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03&scene=Dialog230022_End) | 关键 |  | 诗见小猫前腿受伤，决定拿药与食物；没流血的原因是她的疑问。 |
+| [Dialog230023_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03&scene=Dialog230023_End) | 补充 |  | 诗找到资源部的补给；想到猫没有稳定器，未确认能否带出。 |
+| [Dialog230024_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03&scene=Dialog230024_End) | 关键 |  | 诗包扎、喂小鱼干；人的稳定环太重，改找安全地点让它休息。 |
+| [Dialog230025_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03&scene=Dialog230025_End) | 补充 |  | 诗把猫放在区域装置旁，打算问研究部并贴告示找主人。 |
+| [Dialog230026_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03&scene=Dialog230026_End) | 关键 |  | 告示贴好仍无人认得猫；来自远方或别的时代是旁人推测，诗已报备拟带回。 |
+| [Dialog230027_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03&scene=Dialog230027_End) | 补充 |  | 诗再来没见到猫，虽然附近没灰物也设过隔挡，仍决定去周围找。 |
+| [Dialog230028_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03&scene=Dialog230028_End) | 关键 |  | 诗只找到脚印，猜测它可能自行寻找主人，与S01小猫离开段落相呼应。 |
+| [Dialog230031_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03&scene=Dialog230031_End) | 补充 |  | 直辉捡到不能直接吃的苹果糖，想起四季酉日祭才发现错过了当天活动。 |
+| [Dialog230032_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03&scene=Dialog230032_End) | 补充 |  | 直辉讲爷爷与风车和家人逛祭典和好；咲说自己的祭典记忆与失踪相连。 |
+| [Dialog230033_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03&scene=Dialog230033_End) | 关键 | 是 | 光在夜里听太鼓、看见火光；直辉认作酉日祭。祖辈迷路的孩子是否光所救未证。 |
+| [Dialog230034_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03&scene=Dialog230034_Chat) | 补充 |  | 直辉发消息约咲到广场办祭典；常爷爷打折、添烤海货并愿意帮宣传。 |
+| [Dialog230035_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03&scene=Dialog230035_End) | 关键 |  | 咲为了让光体验不同的祭典留下帮忙；诗、菲出力，直辉去买烟花。 |
+| [Dialog230036_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03&scene=Dialog230036_End) | 关键 | 是 | 广场众人吃东西放烟花，直辉学太鼓给光听；咲说当下也珍贵，直辉提名直辉祭。 |
+| [Dialog230041_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03&scene=Dialog230041_Chat) | 关键 |  | 白鸽按东方号照片讲述雅各琼斯与小鸟游久远是同一人的经历。 |
+| [Dialog230042_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03&scene=Dialog230042_Chat) | 关键 |  | 白鸽谈里德启蒙、疯咖读者及阿廖沙来信；久远离岛前曾想帮一对姐妹。 |
+| [Dialog230043_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03&scene=Dialog230043_Chat) | 关键 |  | 信中阿廖沙自称罗塔员工、愿提供帮助；潜入罗塔是白鸽的推测。 |
+| [Dialog230044_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03&scene=Dialog230044_Chat) | 关键 | 是 | 白鸽讲天根岛经历和母亲胧的信，推测久远入罗塔与父亲秘密有关。 |
+| [Dialog230045_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03&scene=Dialog230045_Chat) | 关键 | 是 | 白鸽将未知男探索员的六盘录音归给小鸟游久远，称他是自己的老师。 |
+| [Dialog230046_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03&scene=Dialog230046_Chat) | 关键 | 是 | 学生回述2017年6月报案、橄榄枝的寓意，解释为不让老师被忘记而继承笔名。 |
 
 ## 怎么更新
 
