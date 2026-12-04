@@ -96,6 +96,8 @@
 | 外传 04 | 《魔术转转转》、《万圣糖果梦》 |
 | 活动 | 《一起抓菇菇》、《幻想樱花道》 |
 
+首页的「跟着菲翻相册」与旧相册页共用内容：编辑 `fei-album.html` 后，运行 `python overfield/tools/build_fei_album.py`，可用 `--check` 校验。
+
 ## 剧情阅读器的任务目录
 
 阅读器的[任务索引](data/quest-index.json)覆盖主线 C00–C09 与外传 S01–S04，来源是 Amadeus 上 Windows 客户端 DefaultPackage 清单 `2026-11-25-19-54-41`（配置包 `63fd83b3b51cecbc1d604f40f76db609`）。原始对白、阅读顺序和旧链接不变。

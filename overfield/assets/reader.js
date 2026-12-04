@@ -114,7 +114,7 @@ function parse(key, text) {
 }
 function citationOrigin(params) {
   const id = params.get('from');
-  return /^(?:note-f11-hello|fei-album-(?:hello|camera|company)|walk-03-postcard|walk-0[2-4]|(?:note|story)-[a-f0-9]{12}(?:-2)?|cast-[a-z0-9]+(?:-[a-z0-9]+-[1-9]\d*)?-[a-f0-9]{12})$/.test(id) ? id : null;
+  return /^(?:note-f11-hello|fei-(?:album|inline)-(?:hello|camera|company)|walk-03-postcard|walk-0[2-4]|(?:note|story)-[a-f0-9]{12}(?:-2)?|cast-[a-z0-9]+(?:-[a-z0-9]+-[1-9]\d*)?-[a-f0-9]{12})$/.test(id) ? id : null;
 }
 function citationAlbum(params) {
   const id = params.get('album');
@@ -424,6 +424,11 @@ function updateCitation(params, kind) {
     return;
   }
   if (origin) {
+    if (origin.startsWith('fei-inline-')) {
+      back.href = 'index.html#' + origin;
+      back.textContent = '回手记里的相册 · 这一页';
+      return;
+    }
     if (origin.startsWith('fei-album-')) {
       back.href = 'fei-album.html#' + origin.slice('fei-album-'.length);
       back.textContent = '回菲的相册 · 这一页';
