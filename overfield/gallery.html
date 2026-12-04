@@ -6,7 +6,7 @@
 <meta name="description" content="翻看开放空间游戏映像、原版配文和可以对读的剧情。">
 <link rel="stylesheet" href="assets/game-image-viewer.css?v=3">
 <link rel="stylesheet" href="assets/gallery.css?v=4">
-<script defer src="assets/gallery.js?v=4"></script>
+<script defer src="assets/gallery.js?v=5"></script>
 <script defer src="assets/game-image-viewer.js?v=3"></script>
 </head>
 <body>
@@ -18,7 +18,7 @@
 </section>
 <section aria-label="映像目录">
 <div class="album-controls" hidden>
-<div role="group" aria-label="按已有出处筛选"><button type="button" data-filter="all" aria-pressed="true">全部</button><button type="button" data-filter="new" aria-pressed="false">本次新增</button><button type="button" data-filter="source" aria-pressed="false">出处与对读</button><button type="button" data-filter="main" aria-pressed="false">主线</button><button type="button" data-filter="side" aria-pressed="false">外传与活动</button><button type="button" data-filter="other" aria-pressed="false">未标剧情出处</button></div>
+<div role="group" aria-label="按已有出处筛选"><button type="button" data-filter="all" aria-pressed="true">全部</button><button type="button" data-filter="source" aria-pressed="false">出处与对读</button><button type="button" data-filter="main" aria-pressed="false">主线</button><button type="button" data-filter="side" aria-pressed="false">外传与活动</button><button type="button" data-filter="other" aria-pressed="false">未标剧情出处</button></div>
 <label class="album-search">找一张映像<input type="search" id="album-search" placeholder="输入标题、配文或编号" autocomplete="off"></label>
 <p class="album-count" role="status"></p>
 </div>
@@ -57,7 +57,7 @@
   <p class="album-links"><span>映像与配文</span></p>
   <details class="album-clue"><summary>出处与对读</summary><ul><li><b>商店配置：</b>眼下的资料不能确认实际开放时间</li></ul></details>
 </li>
-<li id="poster-005" data-group="other" class="album-card" data-new>
+<li id="poster-005" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-005.webp" data-album-image data-image-title="她的废墟" data-image-official="她的乐园。" aria-haspopup="dialog" aria-label="看大图：她的废墟">
     <img src="assets/gallery/thumb/005.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="她的废墟"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -65,7 +65,7 @@
   <h2>她的废墟</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-006" data-group="other" class="album-card" data-new>
+<li id="poster-006" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-006.webp" data-album-image data-image-title="摘桔子" data-image-official="草帽，橙子，莉的笑容，都被阳光染成了金色。" aria-haspopup="dialog" aria-label="看大图：摘桔子">
     <img src="assets/gallery/thumb/006.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="摘桔子"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -81,7 +81,7 @@
   <h2>像姐姐一样</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-008" data-group="other" class="album-card" data-new>
+<li id="poster-008" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-008.webp" data-album-image data-image-title="今天的时尚" data-image-official="闪闪发光的大头贴——优雅、可爱、还要酷！一样也不少！" aria-haspopup="dialog" aria-label="看大图：今天的时尚">
     <img src="assets/gallery/thumb/008.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="今天的时尚"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -89,7 +89,7 @@
   <h2>今天的时尚</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-009" data-group="other" class="album-card" data-new data-source-checked>
+<li id="poster-009" data-group="other" class="album-card" data-source-checked>
   <a class="game-image-link" href="assets/gallery/poster-009.webp" data-album-image data-image-title="动画主角" data-image-official="警长莉莉和她的新朋友们，闪·亮·登·场！" aria-haspopup="dialog" aria-label="商店配置">
     <img src="assets/gallery/thumb/009.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="动画主角"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -98,7 +98,7 @@
   <p class="album-links"><span>映像与配文</span></p>
   <details class="album-clue"><summary>出处与对读</summary><ul><li><b>商店配置：</b>眼下的资料不能确认实际开放时间</li></ul></details>
 </li>
-<li id="poster-010" data-group="other" class="album-card" data-new>
+<li id="poster-010" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-010.webp" data-album-image data-image-title="休息日" data-image-official="摘下拳套和护膝，小伏只是一个扎着蝴蝶结的普通女孩。" aria-haspopup="dialog" aria-label="看大图：休息日">
     <img src="assets/gallery/thumb/010.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="休息日"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -114,7 +114,7 @@
   <h2>行程</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-012" data-group="other" class="album-card" data-new>
+<li id="poster-012" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-012.webp" data-album-image data-image-title="钟楼" data-image-official="她就像一名时间的守门人，伫立于钟楼之下。" aria-haspopup="dialog" aria-label="看大图：钟楼">
     <img src="assets/gallery/thumb/012.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="钟楼"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -122,7 +122,7 @@
   <h2>钟楼</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-013" data-group="other" class="album-card" data-new data-source-checked>
+<li id="poster-013" data-group="other" class="album-card" data-source-checked>
   <a class="game-image-link" href="assets/gallery/poster-013.webp" data-album-image data-image-title="浮于世" data-image-official="故国比加里，念之如幻梦。肃羽难留世，浮之海石榴。" aria-haspopup="dialog" aria-label="签到奖励">
     <img src="assets/gallery/thumb/013.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="浮于世"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -139,7 +139,7 @@
   <h2>避雨</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-015" data-group="other" class="album-card" data-new>
+<li id="poster-015" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-015.webp" data-album-image data-image-title="启程之朝" data-image-official="那天的清晨也是如此，旅程从这里开始。" aria-haspopup="dialog" aria-label="看大图：启程之朝">
     <img src="assets/gallery/thumb/015.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="启程之朝"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -156,7 +156,7 @@
   <p class="album-links"><span>映像与配文</span></p>
   <details class="album-clue"><summary>出处与对读</summary><ul><li><b>商店配置：</b>眼下的资料不能确认实际开放时间</li></ul></details>
 </li>
-<li id="poster-017" data-group="other" class="album-card" data-new>
+<li id="poster-017" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-017.webp" data-album-image data-image-title="滑雪修行" data-image-official="滑雪也是一种修行！哇，世界倒转了！" aria-haspopup="dialog" aria-label="看大图：滑雪修行">
     <img src="assets/gallery/thumb/017.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="滑雪修行"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -164,7 +164,7 @@
   <h2>滑雪修行</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-018" data-group="other" class="album-card" data-new data-source-checked>
+<li id="poster-018" data-group="other" class="album-card" data-source-checked>
   <a class="game-image-link" href="assets/gallery/poster-018.webp" data-album-image data-image-title="回味" data-image-official="那是一个秋日的下午，离开咖啡厅后，她仍在回味刚刚遇见的故事。" aria-haspopup="dialog" aria-label="商店配置">
     <img src="assets/gallery/thumb/018.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="回味"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -173,7 +173,7 @@
   <p class="album-links"><span>映像与配文</span></p>
   <details class="album-clue"><summary>出处与对读</summary><ul><li><b>商店配置：</b>眼下的资料不能确认实际开放时间</li></ul></details>
 </li>
-<li id="poster-019" data-group="other" class="album-card" data-new>
+<li id="poster-019" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-019.webp" data-album-image data-image-title="偶像SHOW" data-image-official="“今晚这条街都是我的SHOW！”海报旁写着这样的宣传语。" aria-haspopup="dialog" aria-label="看大图：偶像SHOW">
     <img src="assets/gallery/thumb/019.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="偶像SHOW"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -181,7 +181,7 @@
   <h2>偶像SHOW</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-020" data-group="other" class="album-card" data-new data-source-checked>
+<li id="poster-020" data-group="other" class="album-card" data-source-checked>
   <a class="game-image-link" href="assets/gallery/poster-020.webp" data-album-image data-image-title="密室" data-image-official="“钥匙会不会就藏在里面……要不，强行打开看看？”" aria-haspopup="dialog" aria-label="商店配置">
     <img src="assets/gallery/thumb/020.webp" loading="lazy" decoding="async" width="1600" height="1132" alt="密室"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -198,7 +198,7 @@
   <h2>旅途下一站</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-022" data-group="other" class="album-card" data-new data-source-checked>
+<li id="poster-022" data-group="other" class="album-card" data-source-checked>
   <a class="game-image-link" href="assets/gallery/poster-022.webp" data-album-image data-image-title="意外来电" data-image-official="妙接受了突如其来的邀请。准备一场约会对她来说从来不是问题。" aria-haspopup="dialog" aria-label="商店配置">
     <img src="assets/gallery/thumb/022.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="意外来电"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -207,7 +207,7 @@
   <p class="album-links"><span>映像与配文</span></p>
   <details class="album-clue"><summary>出处与对读</summary><ul><li><b>商店配置：</b>眼下的资料不能确认实际开放时间</li></ul></details>
 </li>
-<li id="poster-023" data-group="other" class="album-card" data-new>
+<li id="poster-023" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-023.webp" data-album-image data-image-title="摇下车窗" data-image-official="“要带你一程吗？”" aria-haspopup="dialog" aria-label="看大图：摇下车窗">
     <img src="assets/gallery/thumb/023.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="摇下车窗"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -223,7 +223,7 @@
   <h2>快餐时间</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-025" data-group="other" class="album-card" data-new>
+<li id="poster-025" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-025.webp" data-album-image data-image-title="即兴涂鸦" data-image-official="来一场和雨点打碟的即兴涂鸦。" aria-haspopup="dialog" aria-label="看大图：即兴涂鸦">
     <img src="assets/gallery/thumb/025.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="即兴涂鸦"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -239,7 +239,7 @@
   <h2>停泊</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-027" data-group="other" class="album-card" data-new data-source-checked>
+<li id="poster-027" data-group="other" class="album-card" data-source-checked>
   <a class="game-image-link" href="assets/gallery/poster-027.webp" data-album-image data-image-title="采莲" data-image-official="每逢故乡的仲夏时节，她也曾如此泛舟采莲。" aria-haspopup="dialog" aria-label="商店配置">
     <img src="assets/gallery/thumb/027.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="采莲"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -264,7 +264,7 @@
   <h2>设计图</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-030" data-group="other" class="album-card" data-new>
+<li id="poster-030" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-030.webp" data-album-image data-image-title="空间" data-image-official="你在哪里？在看着谁？" aria-haspopup="dialog" aria-label="看大图：空间">
     <img src="assets/gallery/thumb/030.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="空间"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -289,7 +289,7 @@
   <p class="album-links"><span>映像与配文</span></p>
   <details class="album-clue"><summary>出处与对读</summary><ul><li><b>商店配置：</b>眼下的资料不能确认实际开放时间</li></ul></details>
 </li>
-<li id="poster-033" data-group="other" class="album-card" data-new data-source-checked>
+<li id="poster-033" data-group="other" class="album-card" data-source-checked>
   <a class="game-image-link" href="assets/gallery/poster-033.webp" data-album-image data-image-title="舞台时刻" data-image-official="音乐奏响，灯光就绪，舞台缓缓升起，苏打汽水的演唱会就此开始！" aria-haspopup="dialog" aria-label="读演唱会公告">
     <img src="assets/gallery/thumb/033.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="舞台时刻"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -298,7 +298,7 @@
   <p class="album-links"><span>映像与配文</span></p>
   <details class="album-clue"><summary>出处与对读</summary><ul><li><a href="reader.html#file=%E6%96%87%E4%BB%B6&amp;scene=%E6%B4%BB%E5%8A%A8%2F%E8%8B%8F%E6%89%93%E6%B1%BD%E6%B0%B4%E6%BC%94%E5%94%B1%E4%BC%9A&amp;album=poster-033&amp;art=poster-033">读演唱会公告 ↗</a><br>原配文和公告同指「苏打汽水」演唱会；没有证据说明画面是公告中那一场。</li></ul></details>
 </li>
-<li id="poster-034" data-group="other" class="album-card" data-new>
+<li id="poster-034" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-034.webp" data-album-image data-image-title="幻梦" data-image-official="游乐园，就像梦境的一种形式。在旋转中，没有出口。" aria-haspopup="dialog" aria-label="看大图：幻梦">
     <img src="assets/gallery/thumb/034.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="幻梦"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -306,7 +306,7 @@
   <h2>幻梦</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-035" data-group="other" class="album-card" data-new>
+<li id="poster-035" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-035.webp" data-album-image data-image-title="构思" data-image-official="在下午茶结束之前，但愿他能写出一个让自己满意的故事。" aria-haspopup="dialog" aria-label="看大图：构思">
     <img src="assets/gallery/thumb/035.webp" loading="lazy" decoding="async" width="1600" height="1132" alt="构思"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -314,7 +314,7 @@
   <h2>构思</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-036" data-group="other" class="album-card" data-new>
+<li id="poster-036" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-036.webp" data-album-image data-image-title="喝点" data-image-official="“要不要喝点？我请客！运动饮料，健康点！”" aria-haspopup="dialog" aria-label="看大图：喝点">
     <img src="assets/gallery/thumb/036.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="喝点"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -339,7 +339,7 @@
   <p class="album-links"><span>映像与配文</span></p>
   <details class="album-clue"><summary>出处与对读</summary><ul><li><b>商店配置：</b>眼下的资料不能确认实际开放时间</li></ul></details>
 </li>
-<li id="poster-039" data-group="other" class="album-card" data-new>
+<li id="poster-039" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-039.webp" data-album-image data-image-title="假日泳池" data-image-official="是游泳好呢？还是晒太阳？或者，来聊天吧！" aria-haspopup="dialog" aria-label="看大图：假日泳池">
     <img src="assets/gallery/thumb/039.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="假日泳池"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -363,7 +363,7 @@
   <h2>读书角</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-042" data-group="other" class="album-card" data-new data-source-checked>
+<li id="poster-042" data-group="other" class="album-card" data-source-checked>
   <a class="game-image-link" href="assets/gallery/poster-042.webp" data-album-image data-image-title="魔女休息中" data-image-official="脱下大警长的外套，摘下小魔女的帽子，现在是莉的休息时间。" aria-haspopup="dialog" aria-label="商店配置">
     <img src="assets/gallery/thumb/042.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="魔女休息中"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -372,7 +372,7 @@
   <p class="album-links"><span>映像与配文</span></p>
   <details class="album-clue"><summary>出处与对读</summary><ul><li><b>商店配置：</b>眼下的资料不能确认实际开放时间</li></ul></details>
 </li>
-<li id="poster-043" data-group="other" class="album-card" data-new>
+<li id="poster-043" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-043.webp" data-album-image data-image-title="小小诗歌" data-image-official="滴答、滴答，时间到了！要和诗一起去探索空间吗？" aria-haspopup="dialog" aria-label="看大图：小小诗歌">
     <img src="assets/gallery/thumb/043.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="小小诗歌"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -380,7 +380,7 @@
   <h2>小小诗歌</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-044" data-group="other" class="album-card" data-new>
+<li id="poster-044" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-044.webp" data-album-image data-image-title="小小光" data-image-official="好不容易回到了这个世界，光要把见到的都记录下来。" aria-haspopup="dialog" aria-label="看大图：小小光">
     <img src="assets/gallery/thumb/044.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="小小光"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -388,7 +388,7 @@
   <h2>小小光</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-045" data-group="other" class="album-card" data-new>
+<li id="poster-045" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-045.webp" data-album-image data-image-title="小小可可" data-image-official="想喝可可泡的热可可吗？还是点一份特别定制的套餐？" aria-haspopup="dialog" aria-label="看大图：小小可可">
     <img src="assets/gallery/thumb/045.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="小小可可"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -396,7 +396,7 @@
   <h2>小小可可</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-046" data-group="other" class="album-card" data-new>
+<li id="poster-046" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-046.webp" data-album-image data-image-title="极地摄影" data-image-official="“动起来就不会觉得冷了，桃桃已经准备好拍摄啦！”" aria-haspopup="dialog" aria-label="看大图：极地摄影">
     <img src="assets/gallery/thumb/046.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="极地摄影"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -404,7 +404,7 @@
   <h2>极地摄影</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-047" data-group="other" class="album-card" data-new>
+<li id="poster-047" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-047.webp" data-album-image data-image-title="医务室" data-image-official="“这么想被我治疗吗？追备好了就请坐吧，这位患者。”" aria-haspopup="dialog" aria-label="看大图：医务室">
     <img src="assets/gallery/thumb/047.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="医务室"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -412,7 +412,7 @@
   <h2>医务室</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-048" data-group="other" class="album-card" data-new>
+<li id="poster-048" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-048.webp" data-album-image data-image-title="小小兔" data-image-official="为了不迷路，兔兔记下了杂货摊、服装店、绿化带……咦？怎么绕回来了？" aria-haspopup="dialog" aria-label="看大图：小小兔">
     <img src="assets/gallery/thumb/048.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="小小兔"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -420,7 +420,7 @@
   <h2>小小兔</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-049" data-group="other" class="album-card" data-new>
+<li id="poster-049" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-049.webp" data-album-image data-image-title="小小魔女" data-image-official="砰砰砰！现在是正义的小魔女——莉的变装时间！" aria-haspopup="dialog" aria-label="看大图：小小魔女">
     <img src="assets/gallery/thumb/049.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="小小魔女"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -428,7 +428,7 @@
   <h2>小小魔女</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-050" data-group="other" class="album-card" data-new>
+<li id="poster-050" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-050.webp" data-album-image data-image-title="小小梦" data-image-official="梦的梦幻衣橱，不是只会在梦里出现哦。" aria-haspopup="dialog" aria-label="看大图：小小梦">
     <img src="assets/gallery/thumb/050.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="小小梦"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -444,7 +444,7 @@
   <h2>小小菲</h2>
   <p class="album-links"><a href="index.html#fei-first-photo-title">看手记旁页 ↗</a></p>
 </li>
-<li id="poster-052" data-group="other" class="album-card" data-new>
+<li id="poster-052" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-052.webp" data-album-image data-image-title="警长的恶作剧" data-image-official="“不许动！莉要逮捕你——砰！被吓了一跳吧？”" aria-haspopup="dialog" aria-label="看大图：警长的恶作剧">
     <img src="assets/gallery/thumb/052.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="警长的恶作剧"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -460,7 +460,7 @@
   <h2>小雏菊</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-054" data-group="other" class="album-card" data-new>
+<li id="poster-054" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-054.webp" data-album-image data-image-title="浮水" data-image-official="漂浮于两个蓝色的世界之间，人和动物都在同样的世界里。" aria-haspopup="dialog" aria-label="看大图：浮水">
     <img src="assets/gallery/thumb/054.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="浮水"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -476,7 +476,7 @@
   <h2>花间手作</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-057" data-group="other" class="album-card" data-new>
+<li id="poster-057" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-057.webp" data-album-image data-image-title="捉蝴蝶" data-image-official="五彩斑斓的花朵点缀着庭院，莉追逐着春天的蝴蝶。" aria-haspopup="dialog" aria-label="看大图：捉蝴蝶">
     <img src="assets/gallery/thumb/057.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="捉蝴蝶"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -484,7 +484,7 @@
   <h2>捉蝴蝶</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-059" data-group="other" class="album-card" data-new>
+<li id="poster-059" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-059.webp" data-album-image data-image-title="小小裁缝" data-image-official="这里是丹小姐的工作间，你想定制什么样的服装呢？" aria-haspopup="dialog" aria-label="看大图：小小裁缝">
     <img src="assets/gallery/thumb/059.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="小小裁缝"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -492,7 +492,7 @@
   <h2>小小裁缝</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-060" data-group="other" class="album-card" data-new>
+<li id="poster-060" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-060.webp" data-album-image data-image-title="小小妙芬" data-image-official="既要可爱又要酷，这就是妙的风格！" aria-haspopup="dialog" aria-label="看大图：小小妙芬">
     <img src="assets/gallery/thumb/060.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="小小妙芬"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -500,7 +500,7 @@
   <h2>小小妙芬</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-061" data-group="other" class="album-card" data-new>
+<li id="poster-061" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-061.webp" data-album-image data-image-title="小小桃桃" data-image-official="苏打汽水的桃桃，又在荧幕上元气满满地和大家见面了！" aria-haspopup="dialog" aria-label="看大图：小小桃桃">
     <img src="assets/gallery/thumb/061.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="小小桃桃"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -516,7 +516,7 @@
   <h2>咖啡座</h2>
   <p class="album-links"><a href="reader.html#file=C00&amp;scene=Dialog100091_Chat&amp;art=poster-062&amp;album=poster-062">同场活动配图 ↗</a></p>
 </li>
-<li id="poster-063" data-group="other" class="album-card" data-new>
+<li id="poster-063" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-063.webp" data-album-image data-image-title="小小橙橙" data-image-official="好天气玩好游戏，跟着橙橙来玩吧！" aria-haspopup="dialog" aria-label="看大图：小小橙橙">
     <img src="assets/gallery/thumb/063.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="小小橙橙"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -524,7 +524,7 @@
   <h2>小小橙橙</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-064" data-group="other" class="album-card" data-new>
+<li id="poster-064" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-064.webp" data-album-image data-image-title="小小索伦" data-image-official="翻翻医疗笔记，今天想进行什么样的实验——不对，是什么样的治疗呢？" aria-haspopup="dialog" aria-label="看大图：小小索伦">
     <img src="assets/gallery/thumb/064.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="小小索伦"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -540,7 +540,7 @@
   <h2>拉花</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-066" data-group="other" class="album-card" data-new>
+<li id="poster-066" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-066.webp" data-album-image data-image-title="选择困难症" data-image-official="“这个颜色好一点、还是刚刚那个好一点呢？”“有黑白不就可以了嘛！”" aria-haspopup="dialog" aria-label="看大图：选择困难症">
     <img src="assets/gallery/thumb/066.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="选择困难症"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -548,7 +548,7 @@
   <h2>选择困难症</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-067" data-group="other" class="album-card" data-new data-source-checked>
+<li id="poster-067" data-group="other" class="album-card" data-source-checked>
   <a class="game-image-link" href="assets/gallery/poster-067.webp" data-album-image data-image-title="太平乐" data-image-official="爆竹带岁声，狮虎争送迎。" aria-haspopup="dialog" aria-label="商店配置">
     <img src="assets/gallery/thumb/067.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="太平乐"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -557,7 +557,7 @@
   <p class="album-links"><span>映像与配文</span></p>
   <details class="album-clue"><summary>出处与对读</summary><ul><li><b>商店配置：</b>眼下的资料不能确认实际开放时间</li></ul></details>
 </li>
-<li id="poster-068" data-group="other" class="album-card" data-new>
+<li id="poster-068" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-068.webp" data-album-image data-image-title="访客" data-image-official="深夜来访的客人摇晃着手中的玻璃杯，似乎正在等待某个特殊的时刻。" aria-haspopup="dialog" aria-label="看大图：访客">
     <img src="assets/gallery/thumb/068.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="访客"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -565,7 +565,7 @@
   <h2>访客</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-069" data-group="other" class="album-card" data-new>
+<li id="poster-069" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-069.webp" data-album-image data-image-title="不睡莲" data-image-official="她好像做了一个很黑很长的噩梦，现在终于醒来，看到了光。" aria-haspopup="dialog" aria-label="看大图：不睡莲">
     <img src="assets/gallery/thumb/069.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="不睡莲"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -573,7 +573,7 @@
   <h2>不睡莲</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-070" data-group="other" class="album-card" data-new>
+<li id="poster-070" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-070.webp" data-album-image data-image-title="吃火锅" data-image-official="“肉片全都浮上来了，大家快吃吧！”“呜，好辣……”" aria-haspopup="dialog" aria-label="看大图：吃火锅">
     <img src="assets/gallery/thumb/070.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="吃火锅"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -581,7 +581,7 @@
   <h2>吃火锅</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-071" data-group="other" class="album-card" data-new>
+<li id="poster-071" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-071.webp" data-album-image data-image-title="清凉海岸" data-image-official="“快来这边，很凉快哦！”" aria-haspopup="dialog" aria-label="看大图：清凉海岸">
     <img src="assets/gallery/thumb/071.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="清凉海岸"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -597,7 +597,7 @@
   <h2>俯瞰城市</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-073" data-group="other" class="album-card" data-new>
+<li id="poster-073" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-073.webp" data-album-image data-image-title="图书馆女孩" data-image-official="日复一日，女孩独自一人坐在这里，试图用书页拼凑“真实”。" aria-haspopup="dialog" aria-label="看大图：图书馆女孩">
     <img src="assets/gallery/thumb/073.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="图书馆女孩"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -605,7 +605,7 @@
   <h2>图书馆女孩</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-074" data-group="other" class="album-card" data-new data-source-checked>
+<li id="poster-074" data-group="other" class="album-card" data-source-checked>
   <a class="game-image-link" href="assets/gallery/poster-074.webp" data-album-image data-image-title="眼中所见" data-image-official="她的眼中倒映着另一个世界，这个世界也始终注视着她。" aria-haspopup="dialog" aria-label="商店配置">
     <img src="assets/gallery/thumb/074.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="眼中所见"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -614,7 +614,7 @@
   <p class="album-links"><span>映像与配文</span></p>
   <details class="album-clue"><summary>出处与对读</summary><ul><li><b>签到奖励：</b>2025.05.16–06.06 · 第 7 天</li><li><b>商店配置：</b>眼下的资料不能确认实际开放时间</li></ul></details>
 </li>
-<li id="poster-075" data-group="other" class="album-card" data-new>
+<li id="poster-075" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-075.webp" data-album-image data-image-title="遐思" data-image-official="他的思绪追着白鸽深入另一个世界，飞向远方。" aria-haspopup="dialog" aria-label="看大图：遐思">
     <img src="assets/gallery/thumb/075.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="遐思"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -622,7 +622,7 @@
   <h2>遐思</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-076" data-group="other" class="album-card" data-new>
+<li id="poster-076" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-076.webp" data-album-image data-image-title="海边假日" data-image-official="琳的野餐车停在了海边，她打算来一场只属于自己的夏日派对。" aria-haspopup="dialog" aria-label="看大图：海边假日">
     <img src="assets/gallery/thumb/076.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="海边假日"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -630,7 +630,7 @@
   <h2>海边假日</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-077" data-group="other" class="album-card" data-new data-source-checked>
+<li id="poster-077" data-group="other" class="album-card" data-source-checked>
   <a class="game-image-link" href="assets/gallery/poster-077.webp" data-album-image data-image-title="时间阶梯" data-image-official="“咔哒。”时钟的指针向下转动，时间的旅人又登上了一级台阶。" aria-haspopup="dialog" aria-label="商店配置">
     <img src="assets/gallery/thumb/077.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="时间阶梯"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -639,7 +639,7 @@
   <p class="album-links"><span>映像与配文</span></p>
   <details class="album-clue"><summary>出处与对读</summary><ul><li><b>商店配置：</b>眼下的资料不能确认实际开放时间</li></ul></details>
 </li>
-<li id="poster-078" data-group="other" class="album-card" data-new>
+<li id="poster-078" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-078.webp" data-album-image data-image-title="返乡" data-image-official="从热闹的海岸行至荒芜的戈壁，带上一杯公司门口的咖啡，一路向南。" aria-haspopup="dialog" aria-label="看大图：返乡">
     <img src="assets/gallery/thumb/078.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="返乡"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -647,7 +647,7 @@
   <h2>返乡</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-079" data-group="other" class="album-card" data-new>
+<li id="poster-079" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-079.webp" data-album-image data-image-title="底牌" data-image-official="“Checkmate.”" aria-haspopup="dialog" aria-label="看大图：底牌">
     <img src="assets/gallery/thumb/079.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="底牌"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -663,7 +663,7 @@
   <h2>雨茶</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-081" data-group="other" class="album-card" data-new data-source-checked>
+<li id="poster-081" data-group="other" class="album-card" data-source-checked>
   <a class="game-image-link" href="assets/gallery/poster-081.webp" data-album-image data-image-title="桃桃假日" data-image-official="桃色大墨镜，给桃桃放个假。美食的照片，给宁宁发个吧。OK！" aria-haspopup="dialog" aria-label="活动礼物">
     <img src="assets/gallery/thumb/081.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="桃桃假日"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -672,7 +672,7 @@
   <p class="album-links"><span>映像与配文</span></p>
   <details class="album-clue"><summary>出处与对读</summary><ul><li><b>活动礼物：</b>客户端礼物表有记录</li></ul></details>
 </li>
-<li id="poster-082" data-group="other" class="album-card" data-new>
+<li id="poster-082" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-082.webp" data-album-image data-image-title="椿之时" data-image-official="海石榴再次盛开之时，她也再次回到了这里……" aria-haspopup="dialog" aria-label="看大图：椿之时">
     <img src="assets/gallery/thumb/082.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="椿之时"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -688,7 +688,7 @@
   <h2>开牌仪式</h2>
   <p class="album-links"><a href="reader.html#file=S02&amp;scene=Dialog220101_Chat&amp;art=episode-083&amp;album=poster-083">场景原文 ↗</a></p>
 </li>
-<li id="poster-084" data-group="other" class="album-card" data-new data-source-checked>
+<li id="poster-084" data-group="other" class="album-card" data-source-checked>
   <a class="game-image-link" href="assets/gallery/poster-084.webp" data-album-image data-image-title="询问笔录" data-image-official="“至此，所有的疑点都解开了。哼，真是太帅了。”" aria-haspopup="dialog" aria-label="商店配置">
     <img src="assets/gallery/thumb/084.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="询问笔录"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -721,7 +721,7 @@
   <h2>该战斗了</h2>
   <p class="album-links"><a href="reader.html#file=S02&amp;scene=Dialog220042_Chat&amp;art=episode-087&amp;album=poster-087">场景原文 ↗</a></p>
 </li>
-<li id="poster-088" data-group="other" class="album-card" data-new data-source-checked>
+<li id="poster-088" data-group="other" class="album-card" data-source-checked>
   <a class="game-image-link" href="assets/gallery/poster-088.webp" data-album-image data-image-title="空间回廊" data-image-official="走过《天暗世间》、见过森罗万象的她，又一次回到了这里。" aria-haspopup="dialog" aria-label="读原作收藏条目">
     <img src="assets/gallery/thumb/088.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="空间回廊"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -730,7 +730,7 @@
   <p class="album-links"><span>映像与配文</span></p>
   <details class="album-clue"><summary>出处与对读</summary><ul><li><b>商店配置：</b>眼下的资料不能确认实际开放时间</li><li><a href="reader.html#file=%E6%94%B6%E8%97%8F%E5%93%81&amp;scene=%E5%9B%BE%E7%94%BB%2F%E6%B2%B9%E7%94%BB%E3%80%8A%E5%A4%A9%E6%9A%97%E4%B8%96%E9%97%B4%E3%80%8B&amp;album=poster-088">读原作收藏条目 ↗</a><br>原配文点名《天暗世间》，原文鉴定它描绘 F07；不是把映像等同于这幅油画。</li></ul></details>
 </li>
-<li id="poster-089" data-group="other" class="album-card" data-new>
+<li id="poster-089" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-089.webp" data-album-image data-image-title="笼中梦" data-image-official="她梦见自己在笼中做梦。" aria-haspopup="dialog" aria-label="看大图：笼中梦">
     <img src="assets/gallery/thumb/089.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="笼中梦"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -738,7 +738,7 @@
   <h2>笼中梦</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-090" data-group="other" class="album-card" data-new>
+<li id="poster-090" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-090.webp" data-album-image data-image-title="午间习作" data-image-official="暖风习习的午后，丽菈正在寻找一位合适的速写模特。" aria-haspopup="dialog" aria-label="看大图：午间习作">
     <img src="assets/gallery/thumb/090.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="午间习作"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -746,7 +746,7 @@
   <h2>午间习作</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-091" data-group="other" class="album-card" data-new>
+<li id="poster-091" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-091.webp" data-album-image data-image-title="小小珂" data-image-official="寻找答案的过程同样重要，因此要记录下旅行中的点点滴滴。" aria-haspopup="dialog" aria-label="看大图：小小珂">
     <img src="assets/gallery/thumb/091.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="小小珂"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -754,7 +754,7 @@
   <h2>小小珂</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-092" data-group="other" class="album-card" data-new>
+<li id="poster-092" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-092.webp" data-album-image data-image-title="小小草芥" data-image-official="和花店门口的植物一样，草芥只是安静地坐在这里。" aria-haspopup="dialog" aria-label="看大图：小小草芥">
     <img src="assets/gallery/thumb/092.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="小小草芥"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -762,7 +762,7 @@
   <h2>小小草芥</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-093" data-group="other" class="album-card" data-new>
+<li id="poster-093" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-093.webp" data-album-image data-image-title="小小伏" data-image-official="小伏的便当里有饭团、丸子、点心、炸鸡……啊！被吃完了？" aria-haspopup="dialog" aria-label="看大图：小小伏">
     <img src="assets/gallery/thumb/093.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="小小伏"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -770,7 +770,7 @@
   <h2>小小伏</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-094" data-group="other" class="album-card" data-new>
+<li id="poster-094" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-094.webp" data-album-image data-image-title="小小格" data-image-official="咯咯咯……行李箱里的衣服已经全被格撕碎了——骗你的。" aria-haspopup="dialog" aria-label="看大图：小小格">
     <img src="assets/gallery/thumb/094.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="小小格"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -786,7 +786,7 @@
   <h2>小小琪琪</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-096" data-group="other" class="album-card" data-new>
+<li id="poster-096" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-096.webp" data-album-image data-image-title="小小琳" data-image-official="薯条、汉堡、冰淇淋！坚持每天跳舞，吃快餐也能保持好身材。" aria-haspopup="dialog" aria-label="看大图：小小琳">
     <img src="assets/gallery/thumb/096.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="小小琳"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -794,7 +794,7 @@
   <h2>小小琳</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-097" data-group="other" class="album-card" data-new>
+<li id="poster-097" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-097.webp" data-album-image data-image-title="畅游乐园" data-image-official="气球、糖果、木马和摩天轮，这就是属于小孩子的童话世界！" aria-haspopup="dialog" aria-label="看大图：畅游乐园">
     <img src="assets/gallery/thumb/097.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="畅游乐园"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -811,7 +811,7 @@
   <p class="album-links"><a href="reader.html#file=S03&amp;scene=Dialog230017_End&amp;art=episode-098&amp;album=poster-098">场景原文 ↗</a></p>
   <details class="album-clue"><summary>出处与对读</summary><ul><li><a href="reader.html#file=S03&amp;scene=Dialog230017_End&amp;album=poster-098&amp;art=episode-098">读菲在樱庭的对白 ↗</a><br>图里是樱庭水缸；外传描写同地的水车、水缸与拍照，不证明这幅就是菲拍的照片。</li></ul></details>
 </li>
-<li id="poster-099" data-group="other" class="album-card" data-new>
+<li id="poster-099" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-099.webp" data-album-image data-image-title="风暴印象" data-image-official="在逐渐逼近的风暴前长久伫立，只为完成眼前的一幅画。" aria-haspopup="dialog" aria-label="看大图：风暴印象">
     <img src="assets/gallery/thumb/099.webp" loading="lazy" decoding="async" width="1600" height="1130" alt="风暴印象"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -819,7 +819,7 @@
   <h2>风暴印象</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-100" data-group="other" class="album-card" data-new>
+<li id="poster-100" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-100.webp" data-album-image data-image-title="地球仪" data-image-official="她的书桌上，尚未完成的地球仪刚刚搭好了框架。那时候她还不知道……" aria-haspopup="dialog" aria-label="看大图：地球仪">
     <img src="assets/gallery/thumb/100.webp" loading="lazy" decoding="async" width="1600" height="1130" alt="地球仪"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -863,7 +863,7 @@
   <p class="album-links"><span>映像与配文</span></p>
   <details class="album-clue"><summary>出处与对读</summary><ul><li><b>任务表引用：</b>主线 05「红红的孩子」任务表引用；并非画中场景的定位证据</li><li><a href="reader.html#file=C05&amp;scene=Dialog105016_End&amp;album=poster-104">读关联任务原文 ↗</a><br>该任务步骤的配置直接引用映像道具，并非确认图中重逢发生在对白中。</li></ul></details>
 </li>
-<li id="poster-105" data-group="other" class="album-card" data-new>
+<li id="poster-105" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-105.webp" data-album-image data-image-title="夜巡" data-image-official="“前辈，现在应该专心工作。”“当然，结束后要去喝杯咖啡吗？我请客。”" aria-haspopup="dialog" aria-label="看大图：夜巡">
     <img src="assets/gallery/thumb/105.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="夜巡"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -871,7 +871,7 @@
   <h2>夜巡</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-106" data-group="other" class="album-card" data-new>
+<li id="poster-106" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-106.webp" data-album-image data-image-title="试衣间" data-image-official="精挑细选，换上一身新裙子。衣服不在多，在于喜欢。" aria-haspopup="dialog" aria-label="看大图：试衣间">
     <img src="assets/gallery/thumb/106.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="试衣间"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -914,7 +914,7 @@
   <p class="album-links"><a href="reader.html#file=Activity&amp;scene=Dialog_Sakura_1031_Chat&amp;art=episode-110&amp;album=poster-110">场景原文 ↗</a></p>
   <details class="album-clue"><summary>出处与对读</summary><ul><li><b>商店配置：</b>眼下的资料不能确认实际开放时间</li></ul></details>
 </li>
-<li id="poster-111" data-group="other" class="album-card" data-new data-source-checked>
+<li id="poster-111" data-group="other" class="album-card" data-source-checked>
   <a class="game-image-link" href="assets/gallery/poster-111.webp" data-album-image data-image-title="时间之轮" data-image-official="静止的时间之上，她在向往流动的远方。" aria-haspopup="dialog" aria-label="商店配置">
     <img src="assets/gallery/thumb/111.webp" loading="lazy" decoding="async" width="1600" height="1134" alt="时间之轮"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -923,7 +923,7 @@
   <p class="album-links"><span>映像与配文</span></p>
   <details class="album-clue"><summary>出处与对读</summary><ul><li><b>商店配置：</b>眼下的资料不能确认实际开放时间</li></ul></details>
 </li>
-<li id="poster-112" data-group="other" class="album-card" data-new>
+<li id="poster-112" data-group="other" class="album-card">
   <a class="game-image-link" href="assets/gallery/poster-112.webp" data-album-image data-image-title="绿荫小憩" data-image-official="“嘘……兔兔睡着了，就这样安静地待一会吧？”" aria-haspopup="dialog" aria-label="看大图：绿荫小憩">
     <img src="assets/gallery/thumb/112.webp" loading="lazy" decoding="async" width="1600" height="1134" alt="绿荫小憩"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -931,7 +931,7 @@
   <h2>绿荫小憩</h2>
   <p class="album-links"><span>映像与配文</span></p>
 </li>
-<li id="poster-113" data-group="other" class="album-card" data-new data-source-checked>
+<li id="poster-113" data-group="other" class="album-card" data-source-checked>
   <a class="game-image-link" href="assets/gallery/poster-113.webp" data-album-image data-image-title="瑞虎新衣" data-image-official="“最新的演出服，怎么样啊？嘿嘿~是大伙送我的！”" aria-haspopup="dialog" aria-label="商店配置">
     <img src="assets/gallery/thumb/113.webp" loading="lazy" decoding="async" width="1600" height="1130" alt="瑞虎新衣"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -940,7 +940,7 @@
   <p class="album-links"><span>映像与配文</span></p>
   <details class="album-clue"><summary>出处与对读</summary><ul><li><b>商店配置：</b>眼下的资料不能确认实际开放时间</li></ul></details>
 </li>
-<li id="poster-114" data-group="other" class="album-card" data-new data-source-checked>
+<li id="poster-114" data-group="other" class="album-card" data-source-checked>
   <a class="game-image-link" href="assets/gallery/poster-114.webp" data-album-image data-image-title="地狱红辣套餐" data-image-official="“这就是传说中的地狱红辣套餐吗？！”“快尝一口，琳你一定会爱上这个味道的！”" aria-haspopup="dialog" aria-label="读小高火锅店案例">
     <img src="assets/gallery/thumb/114.webp" loading="lazy" decoding="async" width="1600" height="1130" alt="地狱红辣套餐"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -949,7 +949,7 @@
   <p class="album-links"><span>映像与配文</span></p>
   <details class="album-clue"><summary>出处与对读</summary><ul><li><a href="reader.html#file=%E6%96%87%E4%BB%B6&amp;scene=%E6%8A%A5%E5%91%8A%2F%E6%A1%88%E4%BE%8B125+%E5%9C%B0%E7%8B%B1%E7%BA%A2%E8%BE%A3%E5%A5%97%E9%A4%90&amp;album=poster-114&amp;art=poster-114">读小高火锅店案例 ↗</a><br>映像标题和原文记录的是同名套餐；报告不是图中尝辣对白。</li></ul></details>
 </li>
-<li id="poster-117" data-group="other" class="album-card" data-new data-source-checked>
+<li id="poster-117" data-group="other" class="album-card" data-source-checked>
   <a class="game-image-link" href="assets/gallery/poster-117.webp" data-album-image data-image-title="直辉的快乐" data-image-official="他沉浸在分享与收获的快乐当中，因为每一条文字都是宝贵的回忆。" aria-haspopup="dialog" aria-label="商店配置">
     <img src="assets/gallery/thumb/117.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="直辉的快乐"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -1175,7 +1175,7 @@
   <h2>心愿璀璨如星</h2>
   <p class="album-links"><a href="reader.html#file=C09&amp;scene=Dialog109075_Chat&amp;art=story-145&amp;album=poster-145">场景原文 ↗</a></p>
 </li>
-<li id="poster-200" data-group="other" class="album-card" data-new data-source-checked>
+<li id="poster-200" data-group="other" class="album-card" data-source-checked>
   <a class="game-image-link" href="assets/gallery/poster-200.webp" data-album-image data-image-title="星、音波、不稳定" data-image-official="荧幕中，双人的偶像如邻星闪耀，屏幕外，一人的歌声难以独自歌唱。" aria-haspopup="dialog" aria-label="商店配置">
     <img src="assets/gallery/thumb/200.webp" loading="lazy" decoding="async" width="1600" height="1130" alt="星、音波、不稳定"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>
@@ -1210,7 +1210,7 @@
   <h2>万圣糖果梦</h2>
   <p class="album-links"><a href="reader.html#file=S04&amp;scene=Dialog240052_Chat&amp;art=episode-203&amp;album=poster-203">场景原文 ↗</a></p>
 </li>
-<li id="poster-204" data-group="other" class="album-card" data-new data-source-checked>
+<li id="poster-204" data-group="other" class="album-card" data-source-checked>
   <a class="game-image-link" href="assets/gallery/poster-204.webp" data-album-image data-image-title="流金雀神梦" data-image-official="翠玉烟霞，雀神临世。四喜轻摇烟杆，将满桌胜负化作指尖金雀。愿她在流光溢彩的牌局里，做一个财运亨通、胜果如糖般的甘甜美梦。" aria-haspopup="dialog" aria-label="签到奖励">
     <img src="assets/gallery/thumb/204.webp" loading="lazy" decoding="async" width="1600" height="1131" alt="流金雀神梦"><span class="game-image-badge" aria-hidden="true">放大</span>
   </a>

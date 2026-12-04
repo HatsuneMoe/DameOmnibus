@@ -106,8 +106,7 @@ def render():
         image = 'assets/'+asset
         thumb = f'assets/gallery/thumb/{n:03}.webp'
         assert (BASE/thumb).is_file(), thumb
-        flag=" data-new" if n in latest else ""
-        if clue: flag += " data-source-checked"
+        flag=" data-source-checked" if clue else ""
         card = f'''<li id="poster-{n:03}" data-group="{groupid}" class="album-card"{flag}>
   <a class="game-image-link" href="{image}" data-album-image data-image-title="{title}" data-image-official="{caption}" aria-haspopup="dialog" aria-label="{label}">
     <img src="{thumb}" loading="lazy" decoding="async" width="{entry.get('width',1080)}" height="{entry.get('height',763)}" alt="{title}"><span class="game-image-badge" aria-hidden="true">放大</span>
