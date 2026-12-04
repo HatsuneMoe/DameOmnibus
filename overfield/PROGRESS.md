@@ -2,7 +2,7 @@
 
 <!-- 由 tools/story_progress.py 生成；别手改。 -->
 
-**最近复核：C04。**
+**最近复核：C05。**
 
 这里量的是当前仓库的对白导出，不是原游戏完整度。
 「已有引用」只数首页、剧情导览中能定位的场景；不代表已经分拣。
@@ -11,13 +11,13 @@
 
 | 范围 | 导出场景 | 已有引用 | 已分拣 | 待证 | 未登记 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| **主线** | 627 | 84 | 387/627 | 0 | 240 |
+| **主线** | 627 | 85 | 468/627 | 0 | 159 |
 | [C00](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C00) | 51 | 8 | 51/51 | 0 | 0 |
 | [C01](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C01) | 66 | 8 | 66/66 | 0 | 0 |
 | [C02](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C02) | 74 | 12 | 74/74 | 0 | 0 |
 | [C03](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03) | 98 | 6 | 98/98 | 0 | 0 |
 | [C04](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04) | 98 | 6 | 98/98 | 0 | 0 |
-| [C05](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05) | 81 | 4 | 0/81 | 0 | 81 |
+| [C05](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05) | 81 | 5 | 81/81 | 0 | 0 |
 | [C06](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06) | 46 | 3 | 0/46 | 0 | 46 |
 | [C07](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07) | 29 | 3 | 0/29 | 0 | 29 |
 | [C08](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08) | 52 | 23 | 0/52 | 0 | 52 |
@@ -31,7 +31,7 @@
 | [Activity](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Activity) | 10 | 3 | 0/10 | 0 | 10 |
 | [Gameplay](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Gameplay) | 2 | 0 | 0/2 | 0 | 2 |
 
-逐段台账：[C00](#c00逐段台账) · [C01](#c01逐段台账) · [C02](#c02逐段台账) · [C03](#c03逐段台账) · [C04](#c04逐段台账)
+逐段台账：[C00](#c00逐段台账) · [C01](#c01逐段台账) · [C02](#c02逐段台账) · [C03](#c03逐段台账) · [C04](#c04逐段台账) · [C05](#c05逐段台账)
 
 ## C00：逐段台账
 
@@ -454,6 +454,94 @@
 | [Dialog104145_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104145_End) | 关键 |  | 只找到坏掉的异化器，不能确定蝶子已经离开或真的受困。 |
 | [Dialog104146_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104146_End) | 补充 |  | 珂说可由他人用设备救出；若有备用装置也能自救，蝶子仍可能在空间。 |
 | [Dialog104147_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04&scene=Dialog104147_Chat) | 关键 | 是 | 荧荧写事件报告；诗推测异化器可能保护无稳定器的朵拉，动机未证。麦塔通知真正朵拉还会来委托。 |
+
+## C05：逐段台账
+
+原文顺序不等于游戏中的解锁或触发顺序。
+
+| 场景 | 分拣 | 被引用 | 说明 |
+| --- | --- | --- | --- |
+| [Dialog105011_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105011_Chat) | 关键 |  | 荧荧报告孩子走失，标出最后看到信号的位置，请小队搜寻。 |
+| [Dialog105012_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105012_End) | 关键 |  | 菲解释罗格斯送孩子来适应模拟空间，以便稳定后治疗。 |
+| [Dialog105013_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105013_End) | 补充 |  | 最后坐标读数混杂，无法辨出孩子；灰物围上来。 |
+| [Dialog105014_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105014_End) | 补充 |  | 菲发现未确认的信号，诗提议跟着灰物跑。 |
+| [Dialog105015_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105015_End) | 补充 |  | 诗追上去，看到戴兔耳头饰的孩子遭遇灰物。 |
+| [Dialog105016_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105016_End) | 关键 | 是 | 小队找到安兔兔；小伏误会白衣姐姐后道歉，还模仿荧荧求援的三种称呼。 |
+| [Dialog105017_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105017_Chat) | 补充 |  | 把兔兔带回，荧荧终于松口气；小伏听到好消息松开手。 |
+| [Dialog105021_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105021_Chat) | 关键 |  | 小队邀请尚没入队的小伏同行，荧荧转达芳汀的委托。 |
+| [Dialog105022_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105022_End) | 关键 |  | 数据采集途中才发现诗还带着兔兔，四人先短暂同行。 |
+| [Dialog105023_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105023_End) | 补充 |  | 菲向兔兔介绍探索员除了打灰物，也会收集、寻人和寻物。 |
+| [Dialog105024_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105024_End) | 补充 |  | 小伏称赞兔兔有本领；诗认为她是主动愿意帮忙，菲仍犹豫。 |
+| [Dialog105025_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105025_End) | 补充 |  | 传完数据后，兔兔想采点花，想起过去与姐姐外出。 |
+| [Dialog105026_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105026_End) | 补充 |  | 兔兔以为采了花要补种；菲顺势演示某些空间植物浇水会生长。 |
+| [Dialog105027_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105027_End) | 补充 |  | 兔兔见植物长出东西；听要回去虽不舍，仍向姐姐们道谢。 |
+| [Dialog105031_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105031_Chat) | 关键 |  | 芳汀交代资源部的新麻烦，这才发现兔兔跟着小队。 |
+| [Dialog105032_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105032_End) | 补充 |  | 芳汀允许兔兔参加；诗打趣叫大家温柔美丽小队。 |
+| [Dialog105033_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105033_End) | 补充 |  | 按罗格斯和资源部的信号寻找；小伏以饿晕罗塔门口打趣自己的宿命。 |
+| [Dialog105034_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105034_End) | 关键 |  | 菲猜天车泄漏引来灰物；兔兔感到流向，给出方向。 |
+| [Dialog105035_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105035_End) | 补充 |  | 找到疑似天车；小伏预判打开可能引来灰物。 |
+| [Dialog105036_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105036_End) | 补充 |  | 打开后灰物增多，氤元素读数上升，小伏让兔兔躲开。 |
+| [Dialog105037_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105037_End) | 关键 |  | 天车信号恢复；究竟因清灰物还是因放空，现场未定，先交技术部。 |
+| [Dialog105041_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105041_Chat) | 补充 |  | 芳汀认可找回天车，接下来的自由活动被小伏当成修行机会。 |
+| [Dialog105042_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105042_End) | 补充 |  | 小伏约兔兔练习帮忙，诗也跟着凑热闹。 |
+| [Dialog105043_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105043_End) | 补充 |  | 小伏想找强灰物；菲提醒兔兔不必硬拼，后者先感知周围。 |
+| [Dialog105044_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105044_End) | 关键 |  | 菲解释水晶是斯坦因结晶；小伏早就知道带着它可以吸引灰物。 |
+| [Dialog105045_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105045_End) | 补充 |  | 稳定环靠近就能吸水晶，兔兔觉得吸收声像银铃。 |
+| [Dialog105046_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105046_End) | 补充 |  | 吸收水晶后区域稳定且恢复能量；菲疑惑为什么出现这么多。 |
+| [Dialog105051_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105051_Chat) | 关键 |  | 灰物清理委托暴增，小队分工收水晶和战斗。 |
+| [Dialog105052_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105052_End) | 补充 |  | 菲请小队找与先前水晶聚集点相似的地方。 |
+| [Dialog105053_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105053_End) | 补充 |  | 遇到新水晶，菲发现吸取时数值异常。 |
+| [Dialog105054_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105054_End) | 关键 |  | 灰物接近异化，菲担心深处更危险，提出先送兔兔回去。 |
+| [Dialog105055_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105055_End) | 补充 |  | 兔兔记住菲教的流向，主动领队寻找源头。 |
+| [Dialog105056_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105056_End) | 关键 |  | 兔兔借力场找到失去信号的天车；没有信号所以无法直接用电梯带回。 |
+| [Dialog105061_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105061_Chat) | 补充 |  | 小队给失联天车留坐标，荧荧接收后一起处理灰物委托。 |
+| [Dialog105062_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105062_End) | 补充 |  | 小伏提议继续靠兔兔辨认流向找天车，自认不擅长寻物。 |
+| [Dialog105063_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105063_End) | 补充 |  | 沿流向遇未登记装置和灰物，兔兔在乱流中失去方向感。 |
+| [Dialog105065_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105065_End) | 补充 |  | 队长帮忙重新安插装置；兔兔能分辨风来的方向，但仍遇灰物。 |
+| [Dialog105066_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105066_End) | 补充 |  | 清完一波后灰物没断，诗怀疑又接近故障天车。 |
+| [Dialog105067_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105067_End) | 补充 |  | 兔兔把装置比作萝卜；先前天车现已看不见，诗猜稳定状态掩去踪迹。 |
+| [Dialog105068_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105068_End) | 补充 |  | 大灰物袭来后，小伏和兔兔互相确认平安。 |
+| [Dialog105069_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105069_Chat) | 关键 |  | 芳汀知道兔兔还跟着小队，最终把怎么安排交给队长。 |
+| [Dialog105071_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105071_Chat) | 关键 |  | 检测装置是技术部布的；研究部认为夜樱庭偏移较少，建议从那里查。 |
+| [Dialog105072_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105072_End) | 补充 |  | 兔兔从海石榴那里听过这里的灯笼；小伏觉得像比武或试胆。 |
+| [Dialog105073_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105073_End) | 补充 |  | 菲找到投装置地点，天车或仍可观测；小伏先扫灰物。 |
+| [Dialog105075_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105075_End) | 补充 |  | 装完一处，另一点偏移不多；诗希望把经验用回白昼樱庭。 |
+| [Dialog105076_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105076_End) | 补充 |  | 小伏试放设备，兔兔提醒流向变乱；小伏迎击灰物。 |
+| [Dialog105077_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105077_End) | 补充 |  | 菲拿出平常给队长做的便当；小伏选择让擅长推理的人先想。 |
+| [Dialog105078_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105078_End) | 关键 |  | 找到没信号的天车；兔兔拿黑夜找不到家来类比看不见天车。 |
+| [Dialog105081_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105081_Chat) | 关键 |  | 菲翻博士讲座笔记，提出天车和稳定装置逻辑刚好相反：融入环境反倒可能等于失效。 |
+| [Dialog105082_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105082_Chat) | 关键 |  | 技术部也有同样推测，但先前读数重置，需带回正在稳定的一台验证。 |
+| [Dialog105083_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105083_End) | 关键 |  | 菲谢兔兔提供比喻；诗告诉兔兔和小伏，她们已是小队探索员。 |
+| [Dialog105084_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105084_End) | 补充 |  | 散落水晶或为失联车泄漏所致，小队在附近继续找。 |
+| [Dialog105085_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105085_End) | 补充 |  | 清完灰物仍无影子；菲怀疑坐标已开始偏移。 |
+| [Dialog105086_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105086_End) | 关键 |  | 新的坐标有小型异变空间；兔兔以队员身份决定和大家一起。 |
+| [Dialog105087_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105087_End) | 补充 |  | 清除怪物后，小队转去天车处；兔兔说有大家在就不怕。 |
+| [Dialog105088_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105088_End) | 关键 |  | 发现天车过量积聚；在完全稳定前，小伏直接把它扛走。 |
+| [Dialog105091_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105091_Chat) | 补充 |  | 天车送入技术部；另一台意外落在别处，部长去交涉。 |
+| [Dialog105092_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105092_End) | 补充 |  | 兔兔惦记罗格斯能否拿到药，诗发现自己刚才忘了问。 |
+| [Dialog105094_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105094_End) | 补充 |  | 小伏觉得想事情累，又拉着伙伴做清理工作。 |
+| [Dialog105095_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105095_End) | 补充 |  | 兔兔感觉灰物比上次多；荧荧叫众人回去，但没先说理由。 |
+| [Dialog105096_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105096_Chat) | 补充 |  | 荧荧要查失落天车坐标以免误会罗格斯，不把怀疑当已证。 |
+| [Dialog105101_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105101_Chat) | 关键 |  | 芳汀确认天车取回；兔兔仍问药，研究部也缺实验材料和水晶。 |
+| [Dialog105102_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105102_End) | 补充 |  | 小伏用饭团安慰兔兔，答应做完任务把记得的图案画出来。 |
+| [Dialog105103_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105103_End) | 补充 |  | 小队为研究观测采多种材料。 |
+| [Dialog105104_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105104_End) | 补充 |  | 第二个采集点灰物追诗；兔兔挺身保护她。 |
+| [Dialog105105_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105105_End) | 关键 |  | 兔兔打飞灰物；菲发现诗的环氤元素读数过高，先回罗塔。 |
+| [Dialog105106_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105106_Chat) | 补充 |  | 诗的稳定环恢复稳定；菲把这批水晶送研究部和罗格斯。 |
+| [Dialog105111_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105111_Chat) | 关键 |  | 继续处理故障天车，芳汀提醒大量斯坦因素会吸引甚至生成灰物。 |
+| [Dialog105112_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105112_End) | 补充 |  | 菲和诗都想到利用大量斯坦因素，尚未展开做法。 |
+| [Dialog105113_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105113_End) | 补充 |  | 泄漏水晶可供使用但也引来灰物；小队先吸收再迎战。 |
+| [Dialog105114_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105114_End) | 关键 |  | 诗看到漏水晶的天车；小伏负责扛车，其他人牵制灰物。 |
+| [Dialog105115_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105115_End) | 关键 |  | 小伏失去力气；兔兔改变力场，试着把水晶引到自己方向。 |
+| [Dialog105116_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105116_End) | 关键 | 是 | 兔兔以自己为起点引水晶，让小伏恢复力量，同时让其他人接力。 |
+| [Dialog105117_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105117_End) | 补充 |  | 小伏送完车归来，兔兔还问需不需要水晶。 |
+| [Dialog105118_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105118_End) | 关键 | 是 | 兔兔用拔萝卜作比喻说明如何分给大家；战后元素大量消耗，先返回。 |
+| [Dialog105121_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105121_Chat) | 关键 |  | 芳汀说额外吸收改变周边流向和渗透压，别的故障车也重新发出信号。 |
+| [Dialog105122_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105122_End) | 关键 | 是 | 菲转述技术部认为持续过量开采造成信号偏移，顺序与诗原先的猜想相反。新委托要破坏剩余设备的信号装置。 |
+| [Dialog105123_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105123_End) | 补充 | 是 | 小伏破坏目标部件；利用这一台的水晶继续找下一台。 |
+| [Dialog105124_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105124_End) | 补充 |  | 诗接手吸收和寻找；兔兔注意到另有画片。 |
+| [Dialog105125_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105125_End) | 补充 |  | 最后一台本队目标处理完；其他车交别队，小队与兔兔约再探索。 |
+| [Dialog105126_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05&scene=Dialog105126_Chat) | 关键 |  | 罗格斯收到了原料，来接兔兔回去；兔兔会记住小伏家乡食物的味道。 |
 
 ## 怎么更新
 
