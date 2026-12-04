@@ -2,7 +2,7 @@
 
 <!-- 由 tools/story_progress.py 生成；别手改。 -->
 
-**最近复核：C07。**
+**最近复核：C08。**
 
 这里量的是当前仓库的对白导出，不是原游戏完整度。
 「已有引用」只数首页、剧情导览中能定位的场景；不代表已经分拣。
@@ -11,7 +11,7 @@
 
 | 范围 | 导出场景 | 已有引用 | 已分拣 | 待证 | 未登记 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| **主线** | 627 | 85 | 543/627 | 0 | 84 |
+| **主线** | 627 | 85 | 568/627 | 0 | 59 |
 | [C00](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C00) | 51 | 8 | 51/51 | 0 | 0 |
 | [C01](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C01) | 66 | 8 | 66/66 | 0 | 0 |
 | [C02](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C02) | 74 | 12 | 74/74 | 0 | 0 |
@@ -20,7 +20,7 @@
 | [C05](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05) | 81 | 5 | 81/81 | 0 | 0 |
 | [C06](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06) | 46 | 3 | 46/46 | 0 | 0 |
 | [C07](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07) | 29 | 3 | 29/29 | 0 | 0 |
-| [C08](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08) | 52 | 23 | 0/52 | 0 | 52 |
+| [C08](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08) | 52 | 23 | 25/52 | 0 | 27 |
 | [C09](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09) | 32 | 11 | 0/32 | 0 | 32 |
 | **外传** | 122 | 25 | 0/122 | 0 | 122 |
 | [S01](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01) | 39 | 3 | 0/39 | 0 | 39 |
@@ -31,7 +31,7 @@
 | [Activity](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Activity) | 10 | 3 | 0/10 | 0 | 10 |
 | [Gameplay](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Gameplay) | 2 | 0 | 0/2 | 0 | 2 |
 
-逐段台账：[C00](#c00逐段台账) · [C01](#c01逐段台账) · [C02](#c02逐段台账) · [C03](#c03逐段台账) · [C04](#c04逐段台账) · [C05](#c05逐段台账) · [C06](#c06逐段台账) · [C07](#c07逐段台账)
+逐段台账：[C00](#c00逐段台账) · [C01](#c01逐段台账) · [C02](#c02逐段台账) · [C03](#c03逐段台账) · [C04](#c04逐段台账) · [C05](#c05逐段台账) · [C06](#c06逐段台账) · [C07](#c07逐段台账) · [C08](#c08逐段台账)
 
 ## C00：逐段台账
 
@@ -631,6 +631,38 @@
 | [Dialog107074_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07&scene=Dialog107074_End) | 关键 | 是 | 洛洛莓用倒转的字母顺序解释TARO/ROTA，也在不靠占卜给答案时想到了礼物。 |
 | [Dialog107081_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07&scene=Dialog107081_End) | 关键 |  | 琳担心惊喜暴露，回想F25冒险后去杂货店买礼物；菲诗也想搭把手。 |
 | [Dialog107082_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07&scene=Dialog107082_End) | 关键 | 是 | 洛洛莓给丽菈的是F25探险故事；琳给生日主角洛洛莓的是杂货店买的雪景球。 |
+
+## C08：逐段台账
+
+原文顺序不等于游戏中的解锁或触发顺序。
+
+| 场景 | 分拣 | 被引用 | 说明 |
+| --- | --- | --- | --- |
+| [Dialog108011_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108011_Chat) | 关键 |  | 荧荧请小队替她找玩捉迷藏的莉和格；两名孩子是来罗塔定期检查的罗格斯患者，不是空间失踪案。 |
+| [Dialog108012_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108012_Chat) | 补充 | 是 | 菲借队长的管理环组给莉补斯坦因素；她也说明队长用探索员照片当头像是为遵守隐私协议。 |
+| [Dialog108013_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108013_Chat) | 补充 |  | 秘密基地没找到格；菲和诗说明罗格斯患儿稳定性不足时可能误入空间。 |
+| [Dialog108014_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108014_Chat) | 补充 |  | 米莉亚说“莉”是专用代号，格虽不爱当警长却会回应；菲婉拒警长头衔。 |
+| [Dialog108015_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108015_Chat) | 关键 |  | 格藏在人群中，环也需要补能源；诗把“变身”理解为有了勇气或人生改变，并未说稳定环能让人真的变身。 |
+| [Dialog108021_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108021_Chat) | 关键 | 是 | 现代文献研究员霍塞姆用“霍恩”与同名祖先区别；他私人委托找给艾娜的星冠，F10目击与城堡交叠只是判断依据。 |
+| [Dialog108022_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108022_Chat) | 补充 | 是 | 莉和荧荧认出彼此都喜欢警长作品；格拒看漫画，称美工刀能切开虚假并保护自己，孩子先留在公司。 |
+| [Dialog108023_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108023_Chat) | 补充 |  | 抵达F10后菲与诗想到将来带孩子来玩，但当前先找王冠。 |
+| [Dialog108024_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108024_Chat) | 补充 |  | 到目击坐标时不见王冠；菲提出偏移或目击者不是探索员等可能，未确定。 |
+| [Dialog108025_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108025_Chat) | 补充 |  | 诗战斗时注意到上方的闪光，招呼队友上去。 |
+| [Dialog108026_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108026_Chat) | 关键 | 是 | 星冠只剩十颗小石，资料照中另有一颗主石；谁把它放在那里、主石下落都尚未确定。 |
+| [Dialog108031_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108031_Chat) | 关键 |  | 霍恩收下缺主石的星冠；他把不完整视作物品经历的一部分，没要求重找。 |
+| [Dialog108032_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108032_Chat) | 关键 | 是 | 霍恩把《阿托尔问题》讲为天空之眼的神话母题研究，并称罗塔夫妇采用了此前外域学派的名称。 |
+| [Dialog108033_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108033_Chat) | 补充 |  | 格拿古籍副本开撕；莉解释医生交代尽量别跟格讲魔女，格坚持自己是在防御虚假。 |
+| [Dialog108034_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108034_Chat) | 关键 | 是 | 赫美特区分已找不到的莉莉图羊皮卷真迹和16世纪传抄本；被切多是装订线，落页却可能经桌面小交叠进了F10。 |
+| [Dialog108041_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108041_Chat) | 补充 | 是 | 研究部提供小交叠坐标；菲区分原生F10和人造治疗空间，这才发现莉与格也到场。 |
+| [Dialog108042_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108042_Chat) | 关键 |  | 格承认拉住队员，莉拉住格；菲解释转移时接触交叉了信息，格说她想亲手找回丢页。 |
+| [Dialog108043_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108043_Chat) | 补充 |  | 莉一面念草莓派一面执行寻宝；菲谈博士和自己想兼任探索员的由来，格莉也读懂了环的提示。 |
+| [Dialog108044_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108044_Chat) | 补充 |  | 莉与格说曾陪一名姐姐进瓶中小径通过测试；途中格发现白纸。 |
+| [Dialog108045_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108045_Chat) | 关键 | 是 | 格读出古字；一张更白、带甜味的纸混在古页中，不是同一种纸。 |
+| [Dialog108051_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108051_Chat) | 补充 |  | 莉认得像纸上写的城堡通道；菲说纸上没明提蛋糕世界，众人仍往前看看。 |
+| [Dialog108052_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108052_Chat) | 补充 |  | 穿过通道果然发现纸上描述的饼干屋；纸上写主人布置茶会却没有朋友。 |
+| [Dialog108053_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108053_Chat) | 关键 | 是 | 马卡龙座、熊和企鹅与纸上描述相合；莉不愿抢走写信人的朋友，格听后否认魔女并跑开。 |
+| [Dialog108054_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108054_Chat) | 关键 |  | 莉称大魔女每年写信鼓励她；格曾撕信、道歉后与莉和好。菲只推测古人可能把空间相关能力叫魔法。 |
+| [Dialog108055_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108055_Chat) | 关键 | 是 | 格借小女孩的经历说出地震后误入空间、没等到魔女和被迫否认；诗用两人的特殊能力解释她说的“魔女”，未以此证明一切童年见闻。 |
 
 ## 怎么更新
 
