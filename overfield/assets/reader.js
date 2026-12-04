@@ -116,8 +116,15 @@ function citationOrigin(params) {
   const id = params.get('from');
   return /^(?:note-f11-hello|walk-03-postcard|walk-0[2-4]|(?:note|story)-[a-f0-9]{12}(?:-2)?|cast-[a-z0-9]+(?:-[a-z0-9]+-[1-9]\d*)?-[a-f0-9]{12})$/.test(id) ? id : null;
 }
+function citationAlbum(params) {
+  const id = params.get('album');
+  return /^poster-\d{3}$/.test(id) ? id : null;
+}
 function withOrigin(hash) {
-  const origin = citationOrigin(new URLSearchParams(location.hash.slice(1)));
+  const params = new URLSearchParams(location.hash.slice(1));
+  const album = citationAlbum(params);
+  const origin = citationOrigin(params);
+  if (album) return hash + '&album=' + album;
   return origin ? hash + '&from=' + origin : hash;
 }
 function hashFor(key, index) {
@@ -229,7 +236,7 @@ function makePlate(plate, open) {
   details.open = open;
   const summary = make('summary');
   const preview = make('img', 'plate-preview');
-  preview.src = 'assets/' + plate.id + '.webp';
+  preview.src = 'assets/' + (plate.src || plate.id + '.webp');
   preview.width = plate.width;
   preview.height = plate.height;
   preview.alt = '';
@@ -253,6 +260,7 @@ function makePlate(plate, open) {
   badge.setAttribute('aria-hidden', 'true');
   zoom.append(full, badge);
   details.append(summary, zoom);
+  if (plate.context) details.append(make('p', 'plate-context', plate.context));
   return details;
 }
 function showContent(requestedArt) {
@@ -395,11 +403,17 @@ function showLoadNotice(message, retry) {
 }
 function updateCitation(params, kind) {
   const origin = citationOrigin(params);
-  el('citationBar').hidden = !(origin || params.has('quote') || params.has('art'));
+  const album = citationAlbum(params);
+  el('citationBar').hidden = !(origin || album || params.has('quote') || params.has('art'));
   el('citationPlace').textContent = kind + ' · 第 ' + (active + 1) + ' 节';
   const back = el('citationReturn');
-  back.hidden = !origin;
-  back.classList.toggle('citation-postcard', origin === 'walk-03-postcard');
+  back.hidden = !(album || origin);
+  back.classList.toggle('citation-postcard', !album && origin === 'walk-03-postcard');
+  if (album) {
+    back.href = 'gallery.html#' + album;
+    back.textContent = '回映像册 · 这幅映像';
+    return;
+  }
   if (origin === 'walk-03-postcard') {
     back.href = 'story.html#walk-03-postcard';
     back.textContent = '回海石榴那站 · 咖啡馆明信片';
@@ -507,7 +521,7 @@ async function loadLocation() {
   activeFile = key;
   sections = cache.get(key);
   active=indexFrom(params);
-  const origin = citationOrigin(params) || '';
+  const origin = citationAlbum(params) || citationOrigin(params) || '';
   if (switched) clearSearch();
   if (switched || el('catalog').dataset.origin !== origin) {
     renderCatalog();

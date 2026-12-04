@@ -1,0 +1,394 @@
+{
+  "source": "Windows client 2026-11-25-19-54-41; Poster and String_Simplified",
+  "posters": [
+    {
+      "poster": 4,
+      "localeId": 10040,
+      "title": "妙与喵",
+      "caption": "雨后街边，妙遇见了一只流浪的野猫。",
+      "asset": "gallery/poster-004.webp",
+      "width": 1600,
+      "height": 1131
+    },
+    {
+      "poster": 11,
+      "localeId": 10110,
+      "title": "行程",
+      "caption": "“行程已经订好了，可不能让下一位采访对象等得太久。”",
+      "asset": "cast/connie-itinerary.webp"
+    },
+    {
+      "poster": 21,
+      "localeId": 10210,
+      "title": "旅途下一站",
+      "caption": "“珂，下一站就定在那里——怎么样？”“嗯，一起去吧。”",
+      "asset": "gallery/poster-021.webp",
+      "width": 1600,
+      "height": 1131
+    },
+    {
+      "poster": 31,
+      "localeId": 10310,
+      "title": "吃播",
+      "caption": "“琪琪的试吃环节又开始啦！别忘了点赞关注哦！”",
+      "asset": "cast/qiqi-broadcast.webp"
+    },
+    {
+      "poster": 37,
+      "localeId": 10370,
+      "title": "照料花草",
+      "caption": "不想画画的时候，帕也会找点别的事情来做，比如照料花草。",
+      "asset": "cast/parsifal-garden.webp"
+    },
+    {
+      "poster": 40,
+      "localeId": 10400,
+      "title": "午后",
+      "caption": "草芥感受着午后的阳光，这份温暖，陌生又怀念。",
+      "asset": "cast/jie-afternoon.webp"
+    },
+    {
+      "poster": 41,
+      "localeId": 10410,
+      "title": "读书角",
+      "caption": "宿舍楼休息区的读书角，是兔在睡前最喜欢去的地方。",
+      "asset": "gallery/poster-041.webp",
+      "width": 1600,
+      "height": 1130
+    },
+    {
+      "poster": 51,
+      "localeId": 10510,
+      "title": "小小菲",
+      "caption": "菲有很多想做的事：涂涂写写、画画、唱歌，还有……和大家一起探索！",
+      "asset": "gallery/poster-051.webp",
+      "width": 1600,
+      "height": 1131,
+      "note": "index.html#fei-first-photo-title"
+    },
+    {
+      "poster": 62,
+      "localeId": 10620,
+      "title": "咖啡座",
+      "caption": "咖啡厅的迎新会即将结束，另一个探索小队的故事也将拉开序幕。",
+      "asset": "gallery/poster-062.webp",
+      "width": 1600,
+      "height": 1131,
+      "reader": "reader.html#file=C00&scene=Dialog100091_Chat&art=poster-062",
+      "linkNote": "同场活动配图"
+    },
+    {
+      "poster": 80,
+      "localeId": 10800,
+      "title": "雨茶",
+      "caption": "细雨烟茶烹顾渚，良泊故旧是蒙山。",
+      "asset": "cast/liang-tea.webp"
+    },
+    {
+      "poster": 83,
+      "localeId": 10830,
+      "title": "开牌仪式",
+      "caption": "昏暗的灯光下，洛跪坐在烛光里，选中了今天的第一张牌。",
+      "asset": "episode-083.webp"
+    },
+    {
+      "poster": 85,
+      "localeId": 10850,
+      "title": "欢迎光临",
+      "caption": "“欢迎光临Star Buster咖啡厅！”",
+      "asset": "episode-085.webp"
+    },
+    {
+      "poster": 87,
+      "localeId": 10870,
+      "title": "该战斗了",
+      "caption": "光接下了她的第一个探索任务。",
+      "asset": "episode-087.webp"
+    },
+    {
+      "poster": 95,
+      "localeId": 10950,
+      "title": "小小琪琪",
+      "caption": "“周末狂欢节”正式开播！只要关注了琪琪，每天都会变成购物狂欢节！",
+      "asset": "cast/qiqi.webp"
+    },
+    {
+      "poster": 98,
+      "localeId": 10980,
+      "title": "缸中景",
+      "caption": "满树樱花倒映在碧绿的水面，这是谁家别致的樱花庭院。",
+      "asset": "episode-098.webp"
+    },
+    {
+      "poster": 101,
+      "localeId": 11010,
+      "title": "瓶中小径",
+      "caption": "“我们在看瓶中小径的时候，也会有人像这样看着我们吗？”",
+      "asset": "episode-101.webp"
+    },
+    {
+      "poster": 102,
+      "localeId": 11020,
+      "title": "早上好",
+      "caption": "“早上好，队长！”菲穿过人群而来。",
+      "asset": "gallery/poster-102.webp",
+      "width": 1600,
+      "height": 1130
+    },
+    {
+      "poster": 103,
+      "localeId": 11030,
+      "title": "野外探索",
+      "caption": "在开满野花的树丛中，她们进行了一次野外探索。",
+      "asset": "field-exploration.webp",
+      "note": "index.html#f11-hello"
+    },
+    {
+      "poster": 104,
+      "localeId": 11040,
+      "title": "贝海姆世界",
+      "caption": "远游的朋友，于另一个世界再会。",
+      "asset": "cast/beihaim.webp"
+    },
+    {
+      "poster": 107,
+      "localeId": 11070,
+      "title": "一起抓菇菇",
+      "caption": "“加油！离抓到菇菇就差一点了！”“嘿嘿，看我的吧！”",
+      "asset": "episode-107.webp"
+    },
+    {
+      "poster": 108,
+      "localeId": 11080,
+      "title": "镜像世界",
+      "caption": "从雨后镜面般的积水中，菲看见了她所熟悉的另一个世界。",
+      "asset": "mirror-world.webp",
+      "note": "index.html#fei-first-photo-title"
+    },
+    {
+      "poster": 110,
+      "localeId": 11100,
+      "title": "幻想樱花道",
+      "caption": "少女漫画总是从樱花树下的浪漫邂逅开始——咦，那里的少年少女就像漫画书里的……",
+      "asset": "episode-110.webp"
+    },
+    {
+      "poster": 119,
+      "localeId": 11190,
+      "title": "魔术转转转",
+      "caption": "“小马，转！魔术，变！彩带，玩具，还有我最喜欢的糖——表演，要开始啦！”",
+      "asset": "episode-119.webp"
+    },
+    {
+      "poster": 120,
+      "localeId": 11200,
+      "title": "烟花",
+      "caption": "烟花好漂亮啊——上次和大家一起看烟花，好像是很久以前的事了……那下次再一起来看吧？",
+      "asset": "story-120.webp"
+    },
+    {
+      "poster": 121,
+      "localeId": 11210,
+      "title": "眼中之眼",
+      "caption": "诗的眼中看到的，是在远处凝视的“眼”。",
+      "asset": "gallery/poster-121.webp",
+      "width": 1600,
+      "height": 1130
+    },
+    {
+      "poster": 122,
+      "localeId": 11220,
+      "title": "凝视",
+      "caption": "绝对不要抬头——因为“黑月”只会带走送月的人。",
+      "asset": "story-122.webp"
+    },
+    {
+      "poster": 123,
+      "localeId": 11230,
+      "title": "眼现象",
+      "caption": "樱庭的天空出现了“眼”，带来的不仅仅是恐惧，还有……",
+      "asset": "eye-over-sakura.webp"
+    },
+    {
+      "poster": 124,
+      "localeId": 11240,
+      "title": "诗的战斗",
+      "caption": "如果有灰物出现，我们就一起打倒它！",
+      "asset": "gallery/poster-124.webp",
+      "width": 1600,
+      "height": 1130
+    },
+    {
+      "poster": 125,
+      "localeId": 11250,
+      "title": "努力的理由",
+      "caption": "为了找到姐姐，为了面对“眼”和那片黑暗的世界，无论遇到什么我都不会逃避。",
+      "asset": "story-125.webp"
+    },
+    {
+      "poster": 126,
+      "localeId": 11260,
+      "title": "找回失去的",
+      "caption": "“在空间能找回失去的一切”——曾经失去的，这样就找回了一个。",
+      "asset": "story-126.webp"
+    },
+    {
+      "poster": 127,
+      "localeId": 11270,
+      "title": "诗的朋友",
+      "caption": "珂？你怎么在这里？",
+      "asset": "shis-friend.webp"
+    },
+    {
+      "poster": 128,
+      "localeId": 11280,
+      "title": "熟悉的背影",
+      "caption": "那个熟悉的背影，现在又出现在了她的面前。",
+      "asset": "story-128.webp"
+    },
+    {
+      "poster": 129,
+      "localeId": 11290,
+      "title": "幽灵的歌声",
+      "caption": "是‘幽灵的歌声’……响起来了！",
+      "asset": "ghost-song.webp"
+    },
+    {
+      "poster": 130,
+      "localeId": 11300,
+      "title": "幽灵海伦",
+      "caption": "你好！你是海伦吗？",
+      "asset": "story-130.webp"
+    },
+    {
+      "poster": 131,
+      "localeId": 11310,
+      "title": "来访者",
+      "caption": "至少在‘湮灭’来临之前，我们都还有选择的余地。",
+      "asset": "visitor.webp"
+    },
+    {
+      "poster": 132,
+      "localeId": 11320,
+      "title": "神秘少女",
+      "caption": "不过看她手臂的颜色，感觉很奇怪，她应该是人类吧？",
+      "asset": "story-132.webp"
+    },
+    {
+      "poster": 133,
+      "localeId": 11330,
+      "title": "集会",
+      "caption": "这是咖啡厅，是大家一起吃甜点喝咖啡聊天的地方。",
+      "asset": "story-133.webp"
+    },
+    {
+      "poster": 134,
+      "localeId": 11340,
+      "title": "比加里的回忆",
+      "caption": "一千七百年的回忆啊，那一定很长吧？",
+      "asset": "story-134.webp"
+    },
+    {
+      "poster": 135,
+      "localeId": 11350,
+      "title": "辉与和",
+      "caption": "我的弟弟，他把这两种花纹放在了一起。",
+      "asset": "story-135.webp"
+    },
+    {
+      "poster": 136,
+      "localeId": 11360,
+      "title": "光",
+      "caption": "等天亮起来的时候，‘光’会比夜晚多很多。",
+      "asset": "story-136.webp"
+    },
+    {
+      "poster": 137,
+      "localeId": 11370,
+      "title": "伏的误会",
+      "caption": "师姐说过看到这种白衣服的坏人一定要出手，这次就让我小伏来——",
+      "asset": "story-137.webp"
+    },
+    {
+      "poster": 138,
+      "localeId": 11380,
+      "title": "兔的祈祷",
+      "caption": "像是庙会红红的灯笼……灯笼是月兔在保佑我，是家人在等我回家。",
+      "asset": "story-138.webp"
+    },
+    {
+      "poster": 139,
+      "localeId": 11390,
+      "title": "难忘的回忆",
+      "caption": "最后一次演出也是阿虎第一次登台。",
+      "asset": "story-139.webp"
+    },
+    {
+      "poster": 140,
+      "localeId": 11400,
+      "title": "洛洛莓的礼物",
+      "caption": "这是最棒的礼物，以及最浪漫的惊喜——祝你，生日快乐。",
+      "asset": "story-140.webp"
+    },
+    {
+      "poster": 141,
+      "localeId": 11410,
+      "title": "小孩子的游戏",
+      "caption": "在童话般的蛋糕世界里，格和莉你追我赶，玩起了小孩子的游戏。",
+      "asset": "story-141.webp"
+    },
+    {
+      "poster": 142,
+      "localeId": 11420,
+      "title": "再见了，魔女",
+      "caption": "谢谢你们能来，几位小小的魔女。再见——愿那颗“星星”能保佑你们。",
+      "asset": "farewell-witch.webp"
+    },
+    {
+      "poster": 143,
+      "localeId": 11430,
+      "title": "献给你们的歌",
+      "caption": "队长还有大家都在期待宁宁的歌声——来吧，一起将这首歌献给大家！",
+      "asset": "story-143.webp"
+    },
+    {
+      "poster": 144,
+      "localeId": 11440,
+      "title": "请听我们的歌",
+      "caption": "和桃桃一起的话，就一定可以……请听，我们的歌！",
+      "asset": "story-144.webp"
+    },
+    {
+      "poster": 145,
+      "localeId": 11450,
+      "title": "心愿璀璨如星",
+      "caption": "被小心翼翼珍藏着的心愿，在舞台中央闪闪发光——“队长，我回来了。”",
+      "asset": "story-145.webp"
+    },
+    {
+      "poster": 201,
+      "localeId": 12010,
+      "title": "阳光照耀的心愿",
+      "caption": "怀揣各自的心愿，在耀眼的阳光中汇聚在一起。一路走来，感谢陪伴有你。",
+      "asset": "gallery/poster-201.webp",
+      "width": 1600,
+      "height": 1130
+    },
+    {
+      "poster": 202,
+      "localeId": 12020,
+      "title": "星河照亮的心愿",
+      "caption": "怀揣各自的心愿，在璀璨的星光中交汇在一起。一路走来，感谢陪伴有你。",
+      "asset": "gallery/poster-202.webp",
+      "width": 1600,
+      "height": 1130
+    },
+    {
+      "poster": 203,
+      "localeId": 12030,
+      "title": "万圣糖果梦",
+      "caption": "小小吸血鬼，抱着糖果准备入睡。愿她在万圣节，做一个糖果般甜蜜的梦。",
+      "asset": "episode-203.webp"
+    }
+  ]
+}

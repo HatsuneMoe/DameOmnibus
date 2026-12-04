@@ -53,3 +53,5 @@
 .game-image-viewer:has(.game-image-caption:not([hidden])) .game-image-stage:not(.actual-size) img {
   max-height: 62vh; max-height: 62dvh;
 }
+
+.game-image-tools [data-album-nav][hidden] { display: none; }

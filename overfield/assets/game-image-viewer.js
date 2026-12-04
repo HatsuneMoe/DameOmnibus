@@ -4,6 +4,16 @@
 
   // Poster number from data/client-art.csv; zh-CN captions from the verified client locale table.
   const officialCaptions = Object.freeze({
+    "gallery/poster-004.webp": {"localeId": 10040, "text": "雨后街边，妙遇见了一只流浪的野猫。", "title": "妙与喵"},
+    "gallery/poster-021.webp": {"localeId": 10210, "text": "“珂，下一站就定在那里——怎么样？”“嗯，一起去吧。”", "title": "旅途下一站"},
+    "gallery/poster-041.webp": {"localeId": 10410, "text": "宿舍楼休息区的读书角，是兔在睡前最喜欢去的地方。", "title": "读书角"},
+    "gallery/poster-051.webp": {"localeId": 10510, "text": "菲有很多想做的事：涂涂写写、画画、唱歌，还有……和大家一起探索！", "title": "小小菲"},
+    "gallery/poster-062.webp": {"localeId": 10620, "text": "咖啡厅的迎新会即将结束，另一个探索小队的故事也将拉开序幕。", "title": "咖啡座"},
+    "gallery/poster-102.webp": {"localeId": 11020, "text": "“早上好，队长！”菲穿过人群而来。", "title": "早上好"},
+    "gallery/poster-121.webp": {"localeId": 11210, "text": "诗的眼中看到的，是在远处凝视的“眼”。", "title": "眼中之眼"},
+    "gallery/poster-124.webp": {"localeId": 11240, "text": "如果有灰物出现，我们就一起打倒它！", "title": "诗的战斗"},
+    "gallery/poster-201.webp": {"localeId": 12010, "text": "怀揣各自的心愿，在耀眼的阳光中汇聚在一起。一路走来，感谢陪伴有你。", "title": "阳光照耀的心愿"},
+    "gallery/poster-202.webp": {"localeId": 12020, "text": "怀揣各自的心愿，在璀璨的星光中交汇在一起。一路走来，感谢陪伴有你。", "title": "星河照亮的心愿"},
     "cast/beihaim.webp": {"localeId":11040,"text":"远游的朋友，于另一个世界再会。","title":"贝海姆世界"},
     "cast/liang.webp": {"localeId":10800,"text":"细雨烟茶烹顾渚，良泊故旧是蒙山。","title":"雨茶"},
     "cast/parsifal.webp": {"localeId":10370,"text":"不想画画的时候，帕也会找点别的事情来做，比如照料花草。","title":"照料花草"},
@@ -85,13 +95,30 @@
       <button type="button" class="game-image-close" autofocus aria-label="关闭大图">×</button></div>
     <div class="game-image-stage" tabindex="0" aria-label="图片查看区域"><img alt=""></div>
     <div class="game-image-caption" id="game-image-caption" hidden><small></small><p></p></div>
-    <div class="game-image-tools"><button type="button" class="game-image-size" aria-pressed="false">原始尺寸</button>
+    <div class="game-image-tools"><span data-album-nav hidden><button type="button" data-prev aria-label="上一幅映像">‹ 上一幅</button><button type="button" data-next aria-label="下一幅映像">下一幅 ›</button></span><button type="button" class="game-image-size" aria-pressed="false">原始尺寸</button>
       <a class="game-image-source" target="_blank" rel="noopener">在新标签页打开</a></div></div>`;
   const stage = dialog.querySelector('.game-image-stage');
   const image = stage.querySelector('img');
   const size = dialog.querySelector('.game-image-size');
   const caption = dialog.querySelector('.game-image-caption');
+  const albumNav = dialog.querySelector('[data-album-nav]');
+  const prev = albumNav.querySelector('[data-prev]');
+  const next = albumNav.querySelector('[data-next]');
+  const albumLinks = () => [...document.querySelectorAll('.album-card:not([hidden]) a[data-album-image]')];
   let trigger;
+  let shown;
+  function browse(delta) {
+    const links = albumLinks();
+    const i = links.indexOf(shown);
+    if (i >= 0 && links[i + delta]) openImage(links[i + delta]);
+  }
+  prev.addEventListener('click', () => browse(-1));
+  next.addEventListener('click', () => browse(1));
+  dialog.addEventListener('keydown', event => {
+    if (albumNav.hidden || stage.classList.contains('actual-size') || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    const delta = event.key === 'ArrowLeft' ? -1 : event.key === 'ArrowRight' ? 1 : 0;
+    if (delta) { event.preventDefault(); browse(delta); }
+  });
   let startedOnBackdrop = false;
   function setActualSize(actual) {
     stage.classList.toggle('actual-size', actual);
@@ -108,11 +135,11 @@
     image.removeAttribute('src');
     trigger?.focus({preventScroll:true});
   });
-  document.addEventListener('click', event => {
-    const link = event.target.closest?.('a.game-image-link');
-    if (!link || event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+  function openImage(link) {
     const file = new URL(link.href).pathname.split('/assets/').at(-1);
-    const original = Object.hasOwn(officialCaptions, file) ? officialCaptions[file] : null;
+    const original = link.dataset.imageOfficial !== undefined
+      ? {title: link.dataset.imageTitle, text: link.dataset.imageOfficial}
+      : (Object.hasOwn(officialCaptions, file) ? officialCaptions[file] : null);
     const editorial = link.dataset.imageEditorial;
     const label = original ? '《' + original.title + '》' : (link.dataset.imageTitle || '游戏映像');
     const copy = original?.text || (editorial === label ? '' : editorial);
@@ -127,14 +154,25 @@
     image.alt = link.querySelector('img')?.alt || label;
     image.src = link.href;
     try {
-      dialog.showModal();
+      if (!dialog.open) { dialog.showModal(); trigger = link; }
     } catch {
-      return; // The link can still navigate directly to the file.
+      return false; // The link can still navigate directly to the file.
     }
-    event.preventDefault();
-    trigger = link;
+    shown = link;
+    const list = albumLinks(), i = list.indexOf(link);
+    albumNav.hidden = i < 0;
+    prev.disabled = i <= 0;
+    next.disabled = i < 0 || i + 1 >= list.length;
+    if (document.activeElement === prev && prev.disabled) (next.disabled ? size : next).focus({preventScroll:true});
+    if (document.activeElement === next && next.disabled) (prev.disabled ? size : prev).focus({preventScroll:true});
     startedOnBackdrop = false;
     setActualSize(false);
     document.documentElement.classList.add('game-image-viewing');
+    return true;
+  }
+  document.addEventListener('click', event => {
+    const link = event.target.closest?.('a.game-image-link');
+    if (!link || event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    if (openImage(link)) event.preventDefault();
   });
 })();
