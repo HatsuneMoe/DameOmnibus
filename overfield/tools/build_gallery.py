@@ -5,7 +5,7 @@ import html
 import json
 from pathlib import Path
 import re
-from urllib.parse import parse_qs, urlsplit
+from urllib.parse import parse_qs, urlencode, urlsplit
 
 BASE = Path(__file__).resolve().parents[1]
 MAIN_GROUP = ('main', '主线')
@@ -17,6 +17,13 @@ def render():
     album = json.loads((BASE/'data'/'gallery-posters.json').read_text(encoding='utf-8'))
     catalog=album['posters']
     latest=set(album.get('latestBatch', []))
+    sources=json.loads((BASE/'data'/'gallery-sources.json').read_text(encoding='utf-8'))['entries']
+    reader=(BASE/'reader.html').read_text(encoding='utf-8')
+    books=json.loads(re.search(r'id="source-data">(.*?)</script>',reader,re.S)[1])
+    sections={}
+    for key, path in books.items():
+        text=(BASE/path).read_text(encoding='utf-8-sig')
+        sections[key]=re.findall(r'^【(.+)】(?:[ \t]+\d+)?[ \t]*$',text,re.M)
     with (BASE/'data'/'client-art.csv').open(encoding='utf-8-sig', newline='') as source:
         files = {row[0]: (row[1], row[2], row[3]) for row in list(csv.reader(source))[1:] if len(row) == 4}
     story = (BASE/'story.html').read_text(encoding='utf-8')
@@ -74,10 +81,28 @@ def render():
             links=f'<a href="{html.escape(note)}">看手记旁页 ↗</a>'
         else:
             links='<span>映像与配文</span>'
+        clue=sources.get(str(n))
+        details=''
+        if clue:
+            rows=[]
+            for ref in clue.get('clientRefs', []):
+                label=html.escape(ref['kind'])
+                detail=html.escape(ref['detail'])
+                assert isinstance(ref['record'],int)
+                rows.append(f'<li><b>{label}：</b>{detail}</li>')
+            if context := clue.get('context'):
+                key, section=context['book'], context['section']
+                assert sections[key].count(section)==1,(n,key,section)
+                href='reader.html#'+urlencode(dict(file=key,scene=section,album=f'poster-{n:03}'))
+                label=html.escape(context['label'])
+                rows.append(f'<li><a href="{html.escape(href,quote=True)}">{label} ↗</a><br>{html.escape(context["basis"])}</li>')
+            assert rows, n
+            details='<details class="album-clue"><summary>出处与对读</summary><ul>'+''.join(rows)+'</ul></details>'
         image = 'assets/'+asset
         thumb = f'assets/gallery/thumb/{n:03}.webp'
         assert (BASE/thumb).is_file(), thumb
         flag=" data-new" if n in latest else ""
+        if clue: flag += " data-source-checked"
         card = f'''<li id="poster-{n:03}" data-group="{groupid}" class="album-card"{flag}>
   <a class="game-image-link" href="{image}" data-album-image data-image-title="{title}" data-image-official="{caption}" aria-haspopup="dialog" aria-label="{label}">
     <img src="{thumb}" loading="lazy" decoding="async" width="{entry.get('width',1080)}" height="{entry.get('height',763)}" alt="{title}"><span class="game-image-badge" aria-hidden="true">放大</span>
@@ -85,9 +110,10 @@ def render():
   <p class="album-meta"><span>{chapter}</span><span>№ {n:03}</span></p>
   <h2>{title}</h2>
   <p class="album-links">{links}</p>
-</li>'''
+{("  "+details+chr(10)) if details else ""}</li>'''
         posters.append(card)
     assert latest <= found, 'New-batch poster missing'
+    assert set(map(int,sources)) <= found, 'Source poster missing'
     return '\n'.join(posters)+'\n'
 
 

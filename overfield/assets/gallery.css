@@ -44,3 +44,8 @@ h1{font-size:clamp(2.2rem,7vw,4.2rem);line-height:1.08;margin:.12em 0 .2em;lette
 .album-search{display:flex;align-items:center;gap:.35rem .65rem;flex-wrap:wrap;margin:.7rem 0 0;font-size:.87rem;font-weight:680}
 .album-search input{color:var(--ink);background:#fffdf5;border:1px solid var(--rim);border-radius:6px 9px 7px 5px;min-height:44px;min-width:0;width:min(100%,20rem);padding:.4rem .65rem;font:inherit;font-weight:450}
 .album-search input:focus-visible{outline:2px solid #a4708b;outline-offset:2px}
+
+.album-clue{font-size:.78rem;color:#425f65;background:#eef4ec;border:1px solid #c2d1c6;border-radius:4px 8px 6px 5px;padding:.12rem .4rem;margin:.12rem .16rem 0}
+.album-clue summary{cursor:pointer;padding:.24rem 0;color:#405d64;font-weight:700}
+.album-clue ul{padding:0 0 0 1.1em;margin:.15rem 0 .5rem}
+.album-clue li+li{margin-top:.32rem}

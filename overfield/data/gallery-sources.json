@@ -1,0 +1,398 @@
+{
+  "clientManifest": "2026-11-25-19-54-41",
+  "notes": "客户端表引用、签到奖励与相关原文是不同证据；均不等于映像出现在对白中。",
+  "entries": {
+    "101": {
+      "clientRefs": [
+        {
+          "kind": "签到奖励",
+          "table": "ActivitySign",
+          "record": 2002,
+          "detail": "2025.04.01–04.22 · 第 14 天"
+        },
+        {
+          "kind": "任务表引用",
+          "table": "Quest",
+          "record": 301022,
+          "detail": "同一映像也见于任务配置"
+        }
+      ],
+      "context": {
+        "book": "C00",
+        "section": "Dialog100021_Chat",
+        "label": "读「瓶中小径」原文",
+        "basis": "图名与配文均点名瓶中小径，主线原文交代它是测试用的模拟空间；这是同地点的对读。"
+      }
+    },
+    "13": {
+      "clientRefs": [
+        {
+          "kind": "签到奖励",
+          "table": "ActivitySign",
+          "record": 2004,
+          "detail": "2025.04.15–05.06 · 第 7、14 天"
+        }
+      ]
+    },
+    "74": {
+      "clientRefs": [
+        {
+          "kind": "签到奖励",
+          "table": "ActivitySign",
+          "record": 2005,
+          "detail": "2025.05.16–06.06 · 第 7 天"
+        },
+        {
+          "kind": "商店配置",
+          "table": "Shop",
+          "record": 17315,
+          "detail": "眼下的资料不能确认实际开放时间"
+        }
+      ]
+    },
+    "201": {
+      "clientRefs": [
+        {
+          "kind": "签到奖励",
+          "table": "ActivitySign",
+          "record": 2011,
+          "detail": "2025.09.26–10.17 · 第 11 天"
+        }
+      ]
+    },
+    "202": {
+      "clientRefs": [
+        {
+          "kind": "签到奖励",
+          "table": "ActivitySign",
+          "record": 2012,
+          "detail": "2025.10.10–10.31 · 第 11 天"
+        }
+      ]
+    },
+    "204": {
+      "clientRefs": [
+        {
+          "kind": "签到奖励",
+          "table": "ActivitySign",
+          "record": 2022,
+          "detail": "2026.02.12–03.04 · 第 1 天"
+        }
+      ]
+    },
+    "81": {
+      "clientRefs": [
+        {
+          "kind": "活动礼物",
+          "table": "ActivityGift",
+          "record": 3001,
+          "detail": "客户端礼物表有记录"
+        }
+      ]
+    },
+    "107": {
+      "clientRefs": [
+        {
+          "kind": "活动奖励配置",
+          "table": "ActivityRegular",
+          "record": 40033,
+          "detail": "客户端常规活动奖励表有记录"
+        }
+      ]
+    },
+    "102": {
+      "clientRefs": [
+        {
+          "kind": "互动活动奖励",
+          "table": "InteractionActivity",
+          "record": 10001,
+          "detail": "客户端互动活动奖励表有记录"
+        },
+        {
+          "kind": "任务表引用",
+          "table": "Quest",
+          "record": 1011141,
+          "detail": "主线 01「空间的情况」任务表引用；图中挥手并不等于该幕"
+        }
+      ],
+      "context": {
+        "book": "C01",
+        "section": "Dialog101111_Chat",
+        "label": "读关联任务开场",
+        "basis": "确认任务表引用映像道具，并非确认配文中的问候发生在这个任务。"
+      }
+    },
+    "4": {
+      "clientRefs": [
+        {
+          "kind": "商店配置",
+          "table": "Shop",
+          "record": 17300,
+          "detail": "眼下的资料不能确认实际开放时间"
+        }
+      ]
+    },
+    "18": {
+      "clientRefs": [
+        {
+          "kind": "商店配置",
+          "table": "Shop",
+          "record": 17301,
+          "detail": "眼下的资料不能确认实际开放时间"
+        }
+      ]
+    },
+    "20": {
+      "clientRefs": [
+        {
+          "kind": "商店配置",
+          "table": "Shop",
+          "record": 17302,
+          "detail": "眼下的资料不能确认实际开放时间"
+        }
+      ]
+    },
+    "22": {
+      "clientRefs": [
+        {
+          "kind": "商店配置",
+          "table": "Shop",
+          "record": 17303,
+          "detail": "眼下的资料不能确认实际开放时间"
+        }
+      ]
+    },
+    "27": {
+      "clientRefs": [
+        {
+          "kind": "商店配置",
+          "table": "Shop",
+          "record": 17304,
+          "detail": "眼下的资料不能确认实际开放时间"
+        }
+      ]
+    },
+    "32": {
+      "clientRefs": [
+        {
+          "kind": "商店配置",
+          "table": "Shop",
+          "record": 17305,
+          "detail": "眼下的资料不能确认实际开放时间"
+        }
+      ]
+    },
+    "38": {
+      "clientRefs": [
+        {
+          "kind": "商店配置",
+          "table": "Shop",
+          "record": 17306,
+          "detail": "眼下的资料不能确认实际开放时间"
+        }
+      ]
+    },
+    "84": {
+      "clientRefs": [
+        {
+          "kind": "商店配置",
+          "table": "Shop",
+          "record": 17307,
+          "detail": "眼下的资料不能确认实际开放时间"
+        }
+      ]
+    },
+    "77": {
+      "clientRefs": [
+        {
+          "kind": "商店配置",
+          "table": "Shop",
+          "record": 17308,
+          "detail": "眼下的资料不能确认实际开放时间"
+        }
+      ]
+    },
+    "88": {
+      "clientRefs": [
+        {
+          "kind": "商店配置",
+          "table": "Shop",
+          "record": 17309,
+          "detail": "眼下的资料不能确认实际开放时间"
+        }
+      ],
+      "context": {
+        "book": "收藏品",
+        "section": "图画/油画《天暗世间》",
+        "label": "读原作收藏条目",
+        "basis": "原配文点名《天暗世间》，原文鉴定它描绘 F07；不是把映像等同于这幅油画。"
+      }
+    },
+    "109": {
+      "clientRefs": [
+        {
+          "kind": "商店配置",
+          "table": "Shop",
+          "record": 17310,
+          "detail": "眼下的资料不能确认实际开放时间"
+        }
+      ]
+    },
+    "110": {
+      "clientRefs": [
+        {
+          "kind": "商店配置",
+          "table": "Shop",
+          "record": 17311,
+          "detail": "眼下的资料不能确认实际开放时间"
+        }
+      ]
+    },
+    "111": {
+      "clientRefs": [
+        {
+          "kind": "商店配置",
+          "table": "Shop",
+          "record": 17312,
+          "detail": "眼下的资料不能确认实际开放时间"
+        }
+      ]
+    },
+    "67": {
+      "clientRefs": [
+        {
+          "kind": "商店配置",
+          "table": "Shop",
+          "record": 17313,
+          "detail": "眼下的资料不能确认实际开放时间"
+        }
+      ]
+    },
+    "113": {
+      "clientRefs": [
+        {
+          "kind": "商店配置",
+          "table": "Shop",
+          "record": 17314,
+          "detail": "眼下的资料不能确认实际开放时间"
+        }
+      ]
+    },
+    "16": {
+      "clientRefs": [
+        {
+          "kind": "商店配置",
+          "table": "Shop",
+          "record": 17316,
+          "detail": "眼下的资料不能确认实际开放时间"
+        }
+      ]
+    },
+    "117": {
+      "clientRefs": [
+        {
+          "kind": "商店配置",
+          "table": "Shop",
+          "record": 17317,
+          "detail": "眼下的资料不能确认实际开放时间"
+        }
+      ]
+    },
+    "42": {
+      "clientRefs": [
+        {
+          "kind": "商店配置",
+          "table": "Shop",
+          "record": 17318,
+          "detail": "眼下的资料不能确认实际开放时间"
+        }
+      ]
+    },
+    "9": {
+      "clientRefs": [
+        {
+          "kind": "商店配置",
+          "table": "Shop",
+          "record": 17319,
+          "detail": "眼下的资料不能确认实际开放时间"
+        }
+      ]
+    },
+    "119": {
+      "clientRefs": [
+        {
+          "kind": "商店配置",
+          "table": "Shop",
+          "record": 17320,
+          "detail": "眼下的资料不能确认实际开放时间"
+        }
+      ]
+    },
+    "200": {
+      "clientRefs": [
+        {
+          "kind": "商店配置",
+          "table": "Shop",
+          "record": 17321,
+          "detail": "眼下的资料不能确认实际开放时间"
+        }
+      ]
+    },
+    "103": {
+      "clientRefs": [
+        {
+          "kind": "任务表引用",
+          "table": "Quest",
+          "record": 1000641,
+          "detail": "主线 00「找回文件」任务表引用；图中采花并不等于该幕"
+        }
+      ],
+      "context": {
+        "book": "C00",
+        "section": "Dialog100064_Begin",
+        "label": "读关联任务原文",
+        "basis": "该任务步骤的配置直接引用映像道具，并非确认图中动作发生在对白中。"
+      }
+    },
+    "104": {
+      "clientRefs": [
+        {
+          "kind": "任务表引用",
+          "table": "Quest",
+          "record": 1050161,
+          "detail": "主线 05「红红的孩子」任务表引用；并非画中场景的定位证据"
+        }
+      ],
+      "context": {
+        "book": "C05",
+        "section": "Dialog105016_End",
+        "label": "读关联任务原文",
+        "basis": "该任务步骤的配置直接引用映像道具，并非确认图中重逢发生在对白中。"
+      }
+    },
+    "33": {
+      "context": {
+        "book": "文件",
+        "section": "活动/苏打汽水演唱会",
+        "label": "读演唱会公告",
+        "basis": "原配文和公告同指「苏打汽水」演唱会；没有证据说明画面是公告中那一场。"
+      }
+    },
+    "98": {
+      "context": {
+        "book": "S03",
+        "section": "Dialog230017_End",
+        "label": "读菲在樱庭的对白",
+        "basis": "图里是樱庭水缸；外传描写同地的水车、水缸与拍照，不证明这幅就是菲拍的照片。"
+      }
+    },
+    "114": {
+      "context": {
+        "book": "文件",
+        "section": "报告/案例125 地狱红辣套餐",
+        "label": "读小高火锅店案例",
+        "basis": "映像标题和原文记录的是同名套餐；报告不是图中尝辣对白。"
+      }
+    }
+  }
+}

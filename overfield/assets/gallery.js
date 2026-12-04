@@ -9,7 +9,7 @@
     return [card,norm([image.dataset.imageTitle,image.dataset.imageOfficial,card.id.replace('poster-','')].join(' '))];
   }));
   let active='all';
-  const includes=(card,group)=>group==='all'||(group==='new'?card.hasAttribute('data-new'):card.dataset.group===group);
+  const includes=(card,group)=>group==='all'||(group==='new'?card.hasAttribute('data-new'):group==='source'?card.hasAttribute('data-source-checked'):card.dataset.group===group);
   function show(group,remember=true){
     active=group;
     const query=norm(search.value);
@@ -34,7 +34,13 @@
     if(target)search.value='';
     const selected=tabs.some(b=>b.dataset.filter===group)?group:'all';
     show(target&&!includes(target,selected)?target.dataset.group:selected,false);
-    if(target)target.scrollIntoView({block:'start'});
+    if(target){
+      if(selected==='source'&&includes(target,selected)){
+        const detail=target.querySelector('.album-clue');
+        if(detail)detail.open=true;
+      }
+      target.scrollIntoView({block:'start'});
+    }
   }
   tabs.forEach(b=>b.addEventListener('click',()=>show(b.dataset.filter)));
   search.addEventListener('input',()=>show(active,false));
