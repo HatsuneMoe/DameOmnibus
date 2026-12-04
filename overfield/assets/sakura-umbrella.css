@@ -1,0 +1,13 @@
+.sakura-umbrella{max-width:39rem;margin:1.4rem auto .8rem;color:#355862;background:#fdfbf3;border:1px solid #c6d8cc;border-radius:16px;box-shadow:3px 4px 0 #dbe9e3;padding:.14rem .85rem}
+.sakura-umbrella summary{display:flex;align-items:center;gap:.7rem;cursor:pointer;list-style:none;padding:.55rem .12rem;text-align:left}
+.sakura-umbrella summary::-webkit-details-marker{display:none}.sakura-umbrella summary::after{content:"＋";margin-left:auto;color:#456f76}.sakura-umbrella[open] summary::after{content:"－"}.sakura-umbrella summary strong,.sakura-umbrella summary small{display:block}.sakura-umbrella summary small{color:#527178;line-height:1.35}
+.sup-mark{display:grid;place-items:center;width:2.2rem;height:2.2rem;border-radius:50%;background:#f3dce0;color:#7f526a;font-size:1.2rem;transform:rotate(-9deg)}
+.sup-body>p,.sup-actions p{margin:.38rem 0;font-size:.88rem}.sup-stage{position:relative;isolation:isolate}.sup-stage svg{display:block;width:100%;height:auto}
+.sup-stage .sup-landing,.sup-actions .sup-reset{font:inherit;color:#315562;background:#fdfcf0;border:1px solid #779a9a;line-height:1.2;cursor:pointer}
+.sup-stage .sup-landing{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;box-shadow:0 3px 0 #54767b3a}
+.sup-stage .sup-landing:not([aria-disabled="true"]){background:#f8f0c7;border-color:#796e41}
+.sup-stage .sup-landing[aria-disabled="true"]{opacity:.64;cursor:default;box-shadow:none}.sup-stage .sup-landing[aria-current="step"]{background:#d9ebdc;opacity:1}
+.sup-actions{display:flex;align-items:center;gap:.5rem;min-height:2.5rem;justify-content:space-between}.sup-actions .sup-reset{padding:.36rem .55rem;border-radius:8px;white-space:nowrap}
+.sup-body .sup-credit{font-size:.76rem;color:#527178}.sakura-umbrella :focus-visible{outline:2px solid #4f657e;outline-offset:2px}
+@media(max-width:430px){.sakura-umbrella{padding-inline:.55rem}.sup-actions p{font-size:.8rem}}
+@media(prefers-reduced-motion:no-preference){.sup-canopy.is-landed>path:nth-of-type(n+2){animation:sup-ruffle .38s ease-out;transform-box:fill-box;transform-origin:center}@keyframes sup-ruffle{32%{transform:scaleY(.87) translateY(2px)}}}
