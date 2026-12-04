@@ -158,3 +158,18 @@
   .walk-crossing:target .crossing-doodle {animation:crossing-wiggle .42s ease-out}
   @keyframes crossing-wiggle {45% {transform:rotate(3deg)}}
 }
+/* Keep the route legible even when the reader scrolls instead of following anchors. */
+.field-story .walk-actions .walk-main {
+  background:none;padding:0;color:#345f59;font-weight:600;
+}
+.field-story .walk-stop .walk-next {
+  width:fit-content;max-width:100%;margin:.2rem 0 .25rem;padding:.3rem .72rem;
+  border-radius:.45rem .75rem .55rem .4rem;background:#d8eee5;color:#244b41;
+}
+.field-story .walk-stop .walk-next:hover {background:#c9e6db}
+.field-story .walk-souvenir {
+  border-top:1px dashed #b5cbd6;padding:.6rem 0 0;margin:.55rem .18rem .15rem;
+}
+.field-story .walk-souvenir summary {box-shadow:0 2px 0 #657f8f18;transform:rotate(-1.2deg)}
+.field-story .walk-souvenir[open] summary,
+.field-story .walk-souvenir summary:is(:hover,:focus-visible) {transform:none}
