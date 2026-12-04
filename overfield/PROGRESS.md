@@ -11,7 +11,7 @@
 
 | 范围 | 导出场景 | 已有引用 | 已分拣 | 待证 | 未登记 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| **主线** | 627 | 85 | 568/627 | 0 | 59 |
+| **主线** | 627 | 86 | 595/627 | 0 | 32 |
 | [C00](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C00) | 51 | 8 | 51/51 | 0 | 0 |
 | [C01](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C01) | 66 | 8 | 66/66 | 0 | 0 |
 | [C02](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C02) | 74 | 12 | 74/74 | 0 | 0 |
@@ -20,7 +20,7 @@
 | [C05](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05) | 81 | 5 | 81/81 | 0 | 0 |
 | [C06](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06) | 46 | 3 | 46/46 | 0 | 0 |
 | [C07](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07) | 29 | 3 | 29/29 | 0 | 0 |
-| [C08](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08) | 52 | 23 | 25/52 | 0 | 27 |
+| [C08](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08) | 52 | 24 | 52/52 | 0 | 0 |
 | [C09](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09) | 32 | 11 | 0/32 | 0 | 32 |
 | **外传** | 122 | 25 | 0/122 | 0 | 122 |
 | [S01](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01) | 39 | 3 | 0/39 | 0 | 39 |
@@ -663,6 +663,33 @@
 | [Dialog108053_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108053_Chat) | 关键 | 是 | 马卡龙座、熊和企鹅与纸上描述相合；莉不愿抢走写信人的朋友，格听后否认魔女并跑开。 |
 | [Dialog108054_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108054_Chat) | 关键 |  | 莉称大魔女每年写信鼓励她；格曾撕信、道歉后与莉和好。菲只推测古人可能把空间相关能力叫魔法。 |
 | [Dialog108055_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108055_Chat) | 关键 | 是 | 格借小女孩的经历说出地震后误入空间、没等到魔女和被迫否认；诗用两人的特殊能力解释她说的“魔女”，未以此证明一切童年见闻。 |
+| [Dialog108061_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108061_Chat) | 补充 |  | 格仍记得要找散页；莉拿纸时滑进奶油，呼叫小队援助。 |
+| [Dialog108062_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108062_Chat) | 补充 | 是 | 一张白纸再次混进古抄本；白纸提到另一条走廊外的星星与摩天轮。 |
+| [Dialog108063_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108063_Chat) | 补充 |  | 一块特别的地砖像研究部设置的捷径；格猜是陷阱，菲说由队长决定启动。 |
+| [Dialog108064_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108064_Chat) | 补充 |  | 格故意指错地砖，莉掉下去，转而笑闹着追捕格。 |
+| [Dialog108065_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108065_Chat) | 补充 | 是 | 莉宣布赛跑第一，格才知道是在比赛；两人继续把探索当作游戏。 |
+| [Dialog108066_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108066_Chat) | 补充 |  | 砸完东西落下来的是礼盒；诗和菲没怪孩子，格又指给他们一张纸。 |
+| [Dialog108067_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108067_Chat) | 关键 | 是 | 格自述听得见文字的声音，医生说可能是幻觉，诗未急着下定论；白纸写城堡已消失。 |
+| [Dialog108071_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108071_Chat) | 关键 |  | 霍恩确认散页全找回，格道歉；霍恩才提到魔女血缘名字的L。 |
+| [Dialog108072_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108072_Chat) | 关键 | 是 | 霍恩介绍莉莉图与神圣血缘；羊皮卷跨度和莉莉图是阿托尔原型是带保留的学说，不是证明她活了两千年。 |
+| [Dialog108073_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108073_Chat) | 关键 | 是 | 霍恩区分早期“魔女血缘”与后来基因溯源；L与部分A是命名规律，并非血缘判定；古代先凭文献和访查锁定莉厄。 |
+| [Dialog108074_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108074_Chat) | 关键 |  | 芳汀说继承人久无音讯、似已过世，并非确认死亡；她同意孩子随队再去F10找白纸线索。 |
+| [Dialog108081_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108081_Chat) | 补充 |  | 格从霍恩家族叙述中听到“不对”，菲不认为霍恩有意骗人；格又听到一个声音呼她过去。 |
+| [Dialog108082_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108082_Chat) | 关键 | 是 | 信封画玫瑰与茶杯；格先说自己在童年的邀请函背面写过“骗子”，莉随后读到这两字。 |
+| [Dialog108083_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108083_Chat) | 关键 | 是 | 莉误认长者是给自己写信的大魔女，随后认出并非同一人；长者却直接叫出格洁塔的名字。 |
+| [Dialog108084_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108084_Chat) | 关键 | 是 | 魔女知道格童年去过的地方；她没预料邀请会被收到，见到回字很高兴，这一次重新邀请格。 |
+| [Dialog108091_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108091_Chat) | 补充 |  | 菲没看见茶会主人的稳定环；诗提议先让她和孩子们办完茶会再问。 |
+| [Dialog108092_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108092_Chat) | 补充 |  | 莉说格不喜欢牛奶，格当场反驳；魔女与孩子一道备茶。 |
+| [Dialog108093_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108093_Chat) | 补充 |  | 菲劝不要吃空间里的食物；魔女想让茶会正式些，也说布丁像小城堡。 |
+| [Dialog108094_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108094_Chat) | 补充 |  | 魔女说此处的冰淇淋不会化，并说这里曾是她的城堡。 |
+| [Dialog108095_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108095_Chat) | 补充 | 是 | 魔女邀请诗、菲，领大家去这次才发现的城堡最高处办茶会。 |
+| [Dialog108101_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108101_Chat) | 关键 | 是 | 魔女用故事讲自己失去城堡、重返熟悉地点，格说听见她的诚意；魔女退席并让大家上星星取礼物。 |
+| [Dialog108102_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108102_Chat) | 关键 | 是 | 星星上是耀眼的石头，诗菲推测它是此前王冠缺的主石；它为何在此仍未被目击证实。 |
+| [Dialog108103_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108103_Chat) | 关键 |  | 回来时魔女不在；格承认从“下次”听见“没有”，却安慰莉说婆婆可能只是去休息。 |
+| [Dialog108104_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108104_Chat) | 关键 | 是 | 菲和诗觉得告别信认得白纸笔迹；作者自述自愿进入、或会消失，并请罗塔不找她。 |
+| [Dialog108111_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108111_Chat) | 补充 |  | 芳汀送孩子回罗格斯，已登记为探索员；她未听完菲想说的事就被荧荧吸引注意。 |
+| [Dialog108112_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108112_Chat) | 关键 | 是 | 荧荧转述艾娜两次失踪的档案；诗推断艾娜就是魔女，菲提出回字同步进过去的假说，未见死亡证实。 |
+| [Dialog108113_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108113_Chat) | 关键 | 是 | 格持有石头并索要信；“等了60年”“很幸福”是她报告听到的声音，不是信面逐字内容。 |
 
 ## 怎么更新
 
