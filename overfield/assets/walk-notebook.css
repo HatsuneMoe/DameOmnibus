@@ -219,14 +219,14 @@
 .field-story #C08 .witch-dossiers {margin-top:1.4rem;border-top:1px dashed #b2c7bc;padding-top:.85rem}
 .field-story #C08 .witch-dossiers > h3 {margin:.3rem 0;color:#304541}
 .field-story #C08 .witch-dossiers > p {font-size:.88rem;color:#435d53}
-.field-story #C08 .chapter-dossier {margin:.45rem 0;border:1px solid #c3d5ca;border-radius:.4rem .66rem .7rem .35rem;background:#f0f7f1}
-.field-story #C08 .chapter-dossier > summary {display:grid;grid-template-columns:1rem minmax(0,1fr);align-items:center;gap:.6rem;padding:.65rem .8rem;cursor:pointer;font-weight:650;color:#2d5348;min-height:44px;list-style:none}
+.field-story :is(#C08, #S03) .chapter-dossier {margin:.45rem 0;border:1px solid #c3d5ca;border-radius:.4rem .66rem .7rem .35rem;background:#f0f7f1}
+.field-story :is(#C08, #S03) .chapter-dossier > summary {display:grid;grid-template-columns:1rem minmax(0,1fr);align-items:center;gap:.6rem;padding:.65rem .8rem;cursor:pointer;font-weight:650;color:#2d5348;min-height:44px;list-style:none}
 .chapter-dossier summary::-webkit-details-marker {display:none}
 .dossier-mark::before {content:"+"}
 .chapter-dossier[open] .dossier-mark::before {content:"−"}
-.field-story #C08 .chapter-dossier[open] {background:#fbfdf9}
-.field-story #C08 .chapter-dossier .chapter-evidence {padding:0 .8rem .8rem;margin-top:.28rem}
-.field-story #C08 .chapter-dossier [id] {scroll-margin-top:5.5rem}
+.field-story :is(#C08, #S03) .chapter-dossier[open] {background:#fbfdf9}
+.field-story :is(#C08, #S03) .chapter-dossier .chapter-evidence {padding:0 .8rem .8rem;margin-top:.28rem}
+.field-story :is(#C08, #S03) .chapter-dossier [id] {scroll-margin-top:5.5rem}
 /* The briefing uses the verified dialogue portrait, not a reconstructed screenshot. */
 .field-story #C04 .briefing-plate {max-width:36rem}
 .briefing-sheet {
@@ -254,3 +254,6 @@
 }
 .tarot-label span {font-size:.72rem}
 .tarot-label strong {font-size:clamp(1rem,3vw,1.35rem);line-height:1.35}
+.field-story #S03 .side-dossiers {margin-block:1.05rem;border-top:1px dashed #b7c9bd;padding-top:.65rem}
+.field-story #S03 .side-dossiers > p {font-size:.88rem;color:#435d53}
+.field-story #S03 .chapter-dossier h4:first-child {margin-top:.35rem}
