@@ -1,0 +1,17 @@
+/* Field-journal pilot: one sketch, four locators, and an inline marginal note. */
+#white-field .specimen-tabs{display:flex;flex-wrap:wrap;gap:.34rem .4rem;margin:.75rem 0 .9rem}
+#white-field .specimen-tabs a{display:inline-flex;align-items:center;min-height:2.3rem;padding:.16rem .5rem;border:1px solid #bfd0bd;border-radius:6px 10px 6px 8px;background:#f3f7e9;color:#405f52;font-size:.78rem;text-decoration:none}
+#white-field .specimen-tabs a:hover,#white-field .specimen-tabs a:focus-visible{background:#e4f0df;color:#294e3f}
+#space-limits.field-specimen-paper{background:linear-gradient(135deg,#f4f7ea,#fffcf4 44%);border-color:#c1d1be}
+#space-limits .specimen-title{position:relative;display:grid;grid-template-columns:minmax(0,1fr) clamp(3.3rem,12vw,6.7rem);align-items:center;gap:.6rem;margin-bottom:.85rem;padding:0 0 .75rem;border-bottom:1px dashed #aebfa8}
+#space-limits .specimen-title h3{margin:.2rem 0 0}
+#space-limits .specimen-title svg{width:100%;height:auto;transform:rotate(6deg)}
+#space-limits .specimen-label{color:#567567;font-size:.76rem;font-weight:700;letter-spacing:.12em}
+#space-limits > h4[id]{display:flex;gap:.52em;align-items:baseline;scroll-margin-top:5rem;margin-top:1.5rem}
+#space-limits .specimen-no{display:inline-block;font-size:.62em;letter-spacing:.06em;color:#47675d;background:#e1ecdd;border:1px solid #b4c9b6;border-radius:5px 9px 5px 7px;padding:.15em .42em;transform:rotate(-5deg)}
+#space-limits .specimen-margin-note{position:relative;display:grid;grid-template-columns:1.55rem minmax(0,1fr);gap:.6rem;margin:1rem 0 1.1rem;padding:.82rem .95rem;border:1px solid #d6c4a2;border-radius:7px 11px 10px 6px;border-left:3px solid #c19b75;color:#5c493e;background:#fff1d6}
+#space-limits .specimen-margin-note svg{width:1.35rem;height:1.35rem;color:#99705f}
+#space-limits .specimen-margin-note p{margin:.28rem 0 0;font-size:.9rem;line-height:1.65}
+#space-limits > h4:target .specimen-no{background:#f0dce5;color:#71445c;border-color:#c193a9}
+@media(max-width:560px){#space-limits .specimen-margin-note{padding:.7rem;grid-template-columns:1.2rem minmax(0,1fr)}#space-limits .specimen-margin-note svg{width:1.12rem}#white-field .specimen-tabs a{min-height:2.55rem}}
+@media print{#white-field .specimen-tabs{display:none}}
