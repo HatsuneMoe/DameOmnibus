@@ -86,10 +86,17 @@ def render():
         details=''
         if clue:
             rows=[]
-            for ref in clue.get('clientRefs', []):
+            refs=clue.get('clientRefs', [])
+            assert refs or clue.get('context'), n
+            for ref in refs:
                 label=html.escape(ref['kind'])
-                detail=html.escape(ref['detail'])
                 assert isinstance(ref['record'],int)
+                # Keep the client record in the source index without repeating
+                # the boilerplate on the public card.
+                if (ref.get('table') == 'Shop' and ref['kind'] == '商店配置'
+                        and ref['detail'] == '眼下的资料不能确认实际开放时间'):
+                    continue
+                detail=html.escape(ref['detail'])
                 rows.append(f'<li><b>{label}：</b>{detail}</li>')
             if context := clue.get('context'):
                 key, section=context['book'], context['section']
@@ -101,8 +108,8 @@ def render():
                 href='reader.html#'+urlencode(params)
                 label=html.escape(context['label'])
                 rows.append(f'<li><a href="{html.escape(href,quote=True)}">{label} ↗</a><br>{html.escape(context["basis"])}</li>')
-            assert rows, n
-            details='<details class="album-clue"><summary>出处与对读</summary><ul>'+''.join(rows)+'</ul></details>'
+            if rows:
+                details='<details class="album-clue"><summary>出处与对读</summary><ul>'+''.join(rows)+'</ul></details>'
         image = 'assets/'+asset
         thumb = f'assets/gallery/thumb/{n:03}.webp'
         assert (BASE/thumb).is_file(), thumb
