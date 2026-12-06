@@ -52,3 +52,5 @@ h1{font-size:clamp(2.2rem,7vw,4.2rem);line-height:1.08;margin:.12em 0 .2em;lette
 
 /* Keep the paper navigation, with more room for fingertips. */
 .topline nav a { display:inline-flex; align-items:center; justify-content:center; min-width:44px; min-height:44px }
+
+.album-card.album-returned { outline:2px solid #42757a; outline-offset:3px; scroll-margin-top:1rem }

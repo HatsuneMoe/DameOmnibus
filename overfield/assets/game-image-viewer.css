@@ -55,3 +55,17 @@
 }
 
 .game-image-tools [data-album-nav][hidden] { display: none; }
+
+/* The album opens like a paper print. Never hide a loaded photo behind a timer. */
+.game-image-tools .game-image-read[hidden] { display:none }
+.game-image-viewer.is-album-photo .game-image-tools { flex-wrap:wrap; justify-content:flex-start }
+.game-image-viewer.is-album-photo .game-image-read { color:#254d55; text-underline-offset:.22em }
+.game-image-viewer.is-album-photo .game-image-frame { animation:album-paper-open 180ms ease-out both }
+.game-image-viewer.is-album-photo .game-image-stage img.is-developed { animation:album-print-reveal 180ms ease-out both }
+.game-image-viewer.is-album-photo .game-image-caption.is-developed { animation:album-caption-reveal 180ms ease-out both }
+@keyframes album-paper-open { from { transform:translateY(5px) scale(.988); opacity:.82 } to { transform:none; opacity:1 } }
+@keyframes album-print-reveal { from { opacity:.76 } to { opacity:1 } }
+@keyframes album-caption-reveal { from { opacity:.72 } to { opacity:1 } }
+@media(prefers-reduced-motion:reduce) {
+  .game-image-viewer.is-album-photo :is(.game-image-frame,.game-image-stage img.is-developed,.game-image-caption.is-developed) { animation:none }
+}

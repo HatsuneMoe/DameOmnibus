@@ -138,7 +138,7 @@ function withOrigin(hash) {
   const params = new URLSearchParams(location.hash.slice(1));
   const album = citationAlbum(params);
   const origin = citationOrigin(params);
-  if (album) return hash + '&album=' + album;
+  if (album) return hash + '&album=' + album + (params.get('albumResume') === '1' ? '&albumResume=1' : '');
   return origin ? hash + '&from=' + origin : hash;
 }
 function hashFor(key, index) {
@@ -507,7 +507,7 @@ function updateCitation(params, kind) {
   back.hidden = !(album || origin);
   back.classList.toggle('citation-postcard', !album && origin === 'walk-03-postcard');
   if (album) {
-    back.href = 'gallery.html#' + album;
+    back.href = 'gallery.html' + (params.get('albumResume') === '1' ? '?resume=' : '#') + album;
     back.textContent = '回映像册 · 这幅映像';
     return;
   }

@@ -96,11 +96,19 @@
     <div class="game-image-stage" tabindex="0" aria-label="图片查看区域"><img alt=""></div>
     <div class="game-image-caption" id="game-image-caption" hidden><small></small><p></p></div>
     <div class="game-image-tools"><span data-album-nav hidden><button type="button" data-prev aria-label="上一幅映像">‹ 上一幅</button><button type="button" data-next aria-label="下一幅映像">下一幅 ›</button></span><button type="button" class="game-image-size" aria-pressed="false">原始尺寸</button>
-      <a class="game-image-source" target="_blank" rel="noopener">在新标签页打开</a></div></div>`;
+      <a class="game-image-read" hidden>对读原文 ↗</a><a class="game-image-source" target="_blank" rel="noopener">在新标签页打开</a></div></div>`;
   const stage = dialog.querySelector('.game-image-stage');
   const image = stage.querySelector('img');
   const size = dialog.querySelector('.game-image-size');
   const caption = dialog.querySelector('.game-image-caption');
+  const read = dialog.querySelector('.game-image-read');
+  function develop() {
+    if (dialog.open && dialog.classList.contains('is-album-photo') && image.complete && image.naturalWidth) {
+      image.classList.add('is-developed');
+      caption.classList.add('is-developed');
+    }
+  }
+  image.addEventListener('load', develop);
   const albumNav = dialog.querySelector('[data-album-nav]');
   const prev = albumNav.querySelector('[data-prev]');
   const next = albumNav.querySelector('[data-next]');
@@ -133,7 +141,11 @@
   dialog.addEventListener('close', () => {
     document.documentElement.classList.remove('game-image-viewing');
     image.removeAttribute('src');
-    trigger?.focus({preventScroll:true});
+    const returnTo = shown?.isConnected ? shown : trigger;
+    if (returnTo && !returnTo.closest('[hidden]')) {
+      returnTo.focus({preventScroll:true});
+      returnTo.scrollIntoView({block:'nearest'});
+    }
   });
   function openImage(link) {
     const file = new URL(link.href).pathname.split('/assets/').at(-1);
@@ -152,6 +164,13 @@
     dialog.querySelector('h2').textContent = label;
     dialog.querySelector('.game-image-source').href = link.href;
     image.alt = link.querySelector('img')?.alt || label;
+    const card = link.closest('.album-card');
+    const reader = card?.querySelector('a[href^="reader.html#"]');
+    read.hidden = !reader;
+    if (reader) read.href = reader.href; else read.removeAttribute('href');
+    dialog.classList.toggle('is-album-photo', !!card);
+    image.classList.remove('is-developed');
+    caption.classList.remove('is-developed');
     image.src = link.href;
     try {
       if (!dialog.open) { dialog.showModal(); trigger = link; }
@@ -159,6 +178,7 @@
       return false; // The link can still navigate directly to the file.
     }
     shown = link;
+    develop();
     const list = albumLinks(), i = list.indexOf(link);
     albumNav.hidden = i < 0;
     prev.disabled = i <= 0;
