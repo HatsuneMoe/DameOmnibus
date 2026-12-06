@@ -11,10 +11,10 @@
 
 | 范围 | 导出场景 | 已有引用 | 已分拣 | 待证 | 未登记 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| **主线** | 627 | 88 | 627/627 | 0 | 0 |
+| **主线** | 627 | 90 | 627/627 | 0 | 0 |
 | [C00](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C00) | 51 | 8 | 51/51 | 0 | 0 |
-| [C01](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C01) | 66 | 9 | 66/66 | 0 | 0 |
-| [C02](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C02) | 74 | 12 | 74/74 | 0 | 0 |
+| [C01](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C01) | 66 | 10 | 66/66 | 0 | 0 |
+| [C02](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C02) | 74 | 13 | 74/74 | 0 | 0 |
 | [C03](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03) | 98 | 6 | 98/98 | 0 | 0 |
 | [C04](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04) | 98 | 6 | 98/98 | 0 | 0 |
 | [C05](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05) | 81 | 5 | 81/81 | 0 | 0 |
@@ -100,7 +100,7 @@
 | [Dialog101011_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C01&scene=Dialog101011_Chat) | 关键 |  | 芳汀让新人协助一位独立探索员，诗迫不及待想看她如何工作。 |
 | [Dialog101012_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C01&scene=Dialog101012_End) | 补充 |  | 菲给出会合坐标；波特曾带队探索，不等于咲是小队制。 |
 | [Dialog101013_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C01&scene=Dialog101013_End) | 补充 |  | 诗听见附近有人和灰物交手，提议过去帮忙。 |
-| [Dialog101015_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C01&scene=Dialog101015_Chat) | 关键 |  | 小队与天根咲会合；咲认得过去开会时站在博士身边的菲。 |
+| [Dialog101015_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C01&scene=Dialog101015_Chat) | 关键 | 是 | 小队与天根咲会合；咲认得过去开会时站在博士身边的菲。 |
 | [Dialog101016_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C01&scene=Dialog101016_End) | 补充 |  | 咲建议用回溯躲避攻击；小队的回溯由队长操作。 |
 | [Dialog101018_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C01&scene=Dialog101018_End) | 关键 | 是 | 诗找到木片，咲大致猜出是什么，但先请大家回探索部。 |
 | [Dialog101021_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C01&scene=Dialog101021_Chat) | 补充 |  | 研究部不能只凭送来的那块木片辨认物件；荧荧想给大家看照片。 |
@@ -170,7 +170,7 @@
 
 | 场景 | 分拣 | 被引用 | 说明 |
 | --- | --- | --- | --- |
-| [Dialog102011_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C02&scene=Dialog102011_Chat) | 补充 |  | 荧荧请菲帮找一份不见的报告。众人闲聊称呼和年龄，也说明菲被叫姐姐不是实际年龄排序。 |
+| [Dialog102011_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C02&scene=Dialog102011_Chat) | 补充 | 是 | 荧荧请菲帮找一份不见的报告。众人闲聊称呼和年龄，也说明菲被叫姐姐不是实际年龄排序。 |
 | [Dialog102012_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C02&scene=Dialog102012_End) | 关键 |  | 菲说是探索员把报告留在空间里；芳汀是否故意瞒着荧荧，只是诗的猜测。 |
 | [Dialog102013_Talk](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C02&scene=Dialog102013_Talk) | 补充 |  | 菲发现稳定数值波动，诗随后察觉有东西靠近。没有证据说报告引发波动。 |
 | [Dialog102014_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C02&scene=Dialog102014_End) | 关键 |  | 小队找到失踪的报告，玩家从报告得知神秘旋律的调查与珂有关。 |
