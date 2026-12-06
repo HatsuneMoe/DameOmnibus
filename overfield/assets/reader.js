@@ -267,6 +267,26 @@ function makePlate(plate, open) {
   if (plate.context) details.append(make('p', 'plate-context', plate.context));
   return details;
 }
+function makeArchiveVoice(section, inline) {
+  const src = window.overfieldArchiveVoices?.[activeFile]?.[section.id];
+  if (!src) return null;
+  const note = make('aside', 'voice-note reader-voice');
+  const label = activeFile === '录音' ? '原声录音' : '拾取语音';
+  if (!inline) {
+    const title = make('div', 'reader-voice-label');
+    const mark = make('span', 'voice-postcard-icon', '♫');
+    mark.setAttribute('aria-hidden', 'true');
+    title.append(mark, make('strong', '', label));
+    note.append(title);
+  }
+  const player = make('audio');
+  player.controls = true;
+  player.preload = 'none';
+  player.src = 'assets/' + src;
+  player.setAttribute('aria-label', section.title + ' · ' + label);
+  note.append(player);
+  return note;
+}
 function showContent(requestedArt) {
   const s = sections[active];
   const body = el('content');
@@ -274,6 +294,8 @@ function showContent(requestedArt) {
   const openIds = new Set([...body.querySelectorAll('.reader-plate[open]')].map(node => node.dataset.art));
   let requestedLine;
   const frag = document.createDocumentFragment();
+  const playbackHeading = '拾取或播放时的语音';
+  const voice = makeArchiveVoice(s, s.lines.some(line => line.trim() === playbackHeading));
   let lastSpeaker = '';
   let group;
   const names = new Set();
@@ -294,8 +316,37 @@ function showContent(requestedArt) {
   const lines = activeFile === '角色档案' ? profileHeader(nonempty,frag,writeLine) : nonempty;
   const sceneSpeakers = castIndex.scenes[activeFile]?.[s.title] || {};
   let inPlayback = false;
+  let playback = null;
+  let placedVoice = false;
+  function closePlayback() {
+    if (playback && !placedVoice) {
+      playback.append(voice);
+      placedVoice = true;
+    }
+    playback = null;
+    inPlayback = false;
+    group = null;
+    lastSpeaker = '';
+  }
+  if (voice && !lines.includes(playbackHeading)) frag.append(voice);
   for (const line of lines) {
-    if (line === '拾取或播放时的语音') inPlayback = true;
+    if (line === playbackHeading) {
+      inPlayback = true;
+      if (voice && !placedVoice && !playback) {
+        playback = make('section', 'reader-playback');
+        const heading = make('h3', 'reader-playback-heading');
+        writeLine(heading, line);
+        heading.id = 'reader-playback-heading';
+        playback.setAttribute('aria-labelledby', heading.id);
+        playback.append(heading);
+        frag.append(playback);
+        group = null;
+        lastSpeaker = '';
+        continue;
+      }
+    }
+    if (inPlayback && /^─{3,}$/.test(line.trim())) closePlayback();
+    const target = playback || frag;
     const speech = /^([^：]{1,24})：(.*)$/.exec(line);
     let p;
     if (speech && (s.dialogue || inPlayback || sceneSpeakers[speech[1]])) {
@@ -317,26 +368,28 @@ function showContent(requestedArt) {
         withHighlight(name,speaker);
         tag.append(name);
         const block = make('div','spoken');
-        group.append(tag,block); frag.append(group);
+        group.append(tag,block); target.append(group);
         lastSpeaker = speaker; names.add(speaker);
       }
       p = make('p'); writeLine(p,line,words);
       group.lastChild.append(p);
     } else {
       group = null; lastSpeaker = '';
-      if (/^─{3,}$/.test(line.trim())) { frag.append(make('hr')); continue; }
+      if (/^─{3,}$/.test(line.trim())) { target.append(make('hr')); continue; }
       p = make('p',line.startsWith('Home/') ? 'source-path' : 'prose');
-      writeLine(p,line); frag.append(p);
+      writeLine(p,line); target.append(p);
     }
     const plate = plates.find(item => item.line === line);
     if (plate) {
       const selected = plate.id === requestedArt;
       const panel = makePlate(plate, requestedArt ? selected : openIds.has(plate.id));
-      frag.append(panel);
+      target.append(panel);
       group = null;
       if (selected && !citedLine) requestedLine = panel.querySelector('summary');
     }
   }
+  closePlayback();
+  body.querySelector('.reader-voice audio')?.pause();
   body.replaceChildren(frag);
   body.classList.toggle('archive-text',!s.dialogue);
   const visibleTitle = s.quest?.objective

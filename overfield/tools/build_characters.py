@@ -95,8 +95,9 @@ def compact(text, limit):
     return text if len(text) <= limit else text[:limit].rstrip() + '…'
 
 
-def head(title, up, *, field_leaf=False, dossier_leaf=False):
+def head(title, up, *, field_leaf=False, dossier_leaf=False, voice_leaf=False):
     leaf_css = f'<link rel="stylesheet" href="{up}assets/field-journal.css?v=3">\n' if field_leaf else ""
+    voice_css = f'<link rel="stylesheet" href="{up}assets/voice-notes.css?v=paper2">\n' if voice_leaf else ""
     dossier_css = f'<link rel="stylesheet" href="{up}assets/dossier-journal.css?v=1">\n' if dossier_leaf else ""
     leaf_classes = " field-notebook-leaf field-dossier" if field_leaf else ""
     brand = '<svg aria-hidden="true" viewBox="0 0 30 25" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M15 6c-3-2.7-7.5-3.6-12-2v14c4.5-1.2 8.9-.5 12 2 3.1-2.5 7.5-3.2 12-2V4c-4.5-1.6-9-.7-12 2Zm0 0v14M3 21c4.5-1 8.8-.6 12 1.7 3.2-2.3 7.5-2.7 12-1.7"/></svg>开放空间手记 <span>OVERFIELD</span>' if field_leaf else "OVERFIELD <b>／ 开放空间手记</b>"
@@ -105,9 +106,9 @@ def head(title, up, *, field_leaf=False, dossier_leaf=False):
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{escape(title)} · OverField 开放空间手记</title>
 <link rel="stylesheet" href="{up}assets/reading.css"><link rel="stylesheet" href="{up}assets/characters.css">
-{leaf_css}{dossier_css}<script defer src="{up}assets/characters.js"></script></head><body class="cast-page{leaf_classes}">
+{leaf_css}{dossier_css}{voice_css}<script defer src="{up}assets/characters.js"></script></head><body class="cast-page{leaf_classes}">
 <header><a class="brand" href="{up}index.html">{brand}</a>
-<nav aria-label="站点导航"><a href="{up}index.html">手记首页</a><a href="{up}characters.html" aria-current="page">人物关系</a><a href="{up}story.html">剧情导览</a><a href="{up}reader.html">原文阅读器</a></nav></header>
+<nav aria-label="站点导航"><a href="{up}index.html">手记首页</a><a href="{up}characters.html" aria-current="page">人物关系</a><a href="{up}story.html">剧情导览</a><a href="{up}reader.html">原文阅读器</a><a href="{up}gallery.html">映像册</a></nav></header>
 '''
 
 
@@ -142,8 +143,8 @@ def directory(people, edges):
         else:
             visible[slug] = p
     people = visible
-    out = [head('人物关系', '', field_leaf=True).replace('</nav></header>','<a href="gallery.html">映像册</a></nav></header>').replace('field-dossier','field-cast').replace('assets/characters.css','assets/characters.css?v=threadwall1').replace('assets/characters.js','assets/characters.js?v=threadwall1').replace('</head>', '<link rel="stylesheet" href="assets/walk-notebook.css?v=2"><link rel="stylesheet" href="assets/game-image-viewer.css?v=3"><script defer src="assets/game-image-viewer.js?v=3"></script>' + '</head>'), '<main class="cast-directory" id="top">']
-    out.append('''<section class="cast-cover cast-cover--desk"><div><p class="cast-cover-tab">罗塔手记 · 人物页</p><h1>人物关系</h1><p>刚遇到一个名字？先翻人物目录。想知道两个人怎么认识的，再看关系图里的出处。</p><div class="cast-cover-links"><a href="#directory">翻人物目录 ↓</a><a href="#cast-story-routes">沿剧情找人 ↓</a></div><p class="cast-cover-return">没读过剧情？<a href="story.html#C00">先读报到第一天 ›</a></p><small>档案与关系图含主线、外传和收集文本剧透。</small></div>
+    out = [head('人物关系', '', field_leaf=True).replace('field-dossier','field-cast').replace('assets/characters.css','assets/characters.css?v=threadwall1').replace('assets/characters.js','assets/characters.js?v=threadwall1').replace('</head>', '<link rel="stylesheet" href="assets/walk-notebook.css?v=2"><link rel="stylesheet" href="assets/game-image-viewer.css?v=3"><script defer src="assets/game-image-viewer.js?v=3"></script>' + '</head>'), '<main class="cast-directory" id="top">']
+    out.append('''<section class="cast-cover cast-cover--desk"><div><p class="cast-cover-tab">罗塔手记 · 人物页</p><h1>人物关系</h1><p>刚遇到一个名字？先翻人物目录。想知道两个人怎么认识的，再看关系图里的出处。</p><div class="cast-cover-links"><a href="#directory">翻人物目录 ↓</a><a href="#cast-story-routes">沿剧情找人 ↓</a><a href="characters/voices-unfiled.html">翻其他角色台词 ›</a></div><p class="cast-cover-return">没读过剧情？<a href="story.html#C00">先读报到第一天 ›</a></p><small>档案与关系图含主线、外传和收集文本剧透。</small></div>
 <figure><img src="assets/shis-friend.webp" alt="珂在蓝光中回过头"><figcaption>游戏映像《诗的朋友》</figcaption></figure></section>''')
     out.append('''<nav class="view-switch" aria-label="浏览方式" hidden><a href="#directory" data-view="directory">人物目录</a><a href="#map-shi" data-view="map">看关系图</a></nav>
 <section id="cast-map" hidden><div class="map-tools"><div><span class="map-board-tag">罗塔手记 · 展开的人物夹</span><h2>把认识的人摊开看看</h2><p>鼠标移到关系卡上就能看清那条线，手机点卡片空白处也行。点名字换人，点「出处」核对原文。</p><a class="walk-map-back" hidden>回到散步地图 ↩</a>
@@ -392,7 +393,7 @@ class Dossier:
     def page(self, edges):
         p = self.p
         name = escape(p['name'])
-        out = [head(name + ' · 人物关系', '../', field_leaf=self.p['id'] == 'fei', dossier_leaf=True), '<main class="dossier" id="top">']
+        out = [head(name + ' · 人物关系', '../', field_leaf=self.p['id'] == 'fei', dossier_leaf=True, voice_leaf=bool(p.get("audioClips"))), '<main class="dossier" id="top">']
         out.append(f'<a class="back-index" href="../characters.html#p-{p["id"]}">‹ 人物目录</a>')
         role = escape(p['role'])
         out.append(f'<section class="identity"><div><p class="dossier-group">{p["group"]}</p><h1>{name}</h1><p class="role-name">{role}</p>')
@@ -421,14 +422,44 @@ class Dossier:
         out.append('</section>')
         library = self.library()
         notes = p.get('notes', [])
+        voices = p.get('audioClips', [])
         out.append('<nav class="dossier-nav" aria-label="本页目录"><a href="#relations">人物关系</a>')
         if notes or p.get('topics') or p.get('profile'):
             out.append('<a href="#clues">人物线索</a>')
         if 'editorSheet' in p:
             out.append('<a href="#editor-note">小编手记</a>')
+        if voices:
+            out.append('<a href="#voices">听角色语音</a>')
         if library:
             out.append('<a href="#passages">查找原文</a>')
-        out.append('</nav><section class="dossier-section" id="relations"><h2>人物关系</h2>')
+        out.append('</nav>')
+        if voices:
+            out.append('<section id="voices" class="voice-note character-voice" aria-labelledby="voice-title"><div class="voice-note-head"><div><p class="voice-overline">罗塔手记 · 声音便笺</p><h2 id="voice-title">听听' + name + '的声音</h2><p class="voice-head-hint">点一下，听一段游戏里的原声。</p></div>' + VOICE_ART + '</div>')
+            featured = [clip for clip in voices if clip['featured']]
+            if featured:
+                out.append('<ul class="voice-note-tracks featured-voices">' + ''.join(voice_track(name, clip) for clip in featured) + '</ul>')
+            out.append('<details class="voice-fold voice-drawer"><summary><span>翻开完整台词目录</span><small>共 ' + str(len(voices)) + ' 段</small></summary>')
+            for code, lang in (('zh', '中文'), ('ja', '日语')):
+                clips = [clip for clip in voices if clip['lang'] == code and not clip['featured']]
+                if not clips:
+                    continue
+                out.append(f'<details class="voice-fold voice-language"><summary>{lang}配音 <small>{len(clips)} 段</small></summary>')
+                for group in VOICE_GROUPS:
+                    tracks = [clip for clip in clips if clip['group'] == group]
+                    if tracks:
+                        out.append(f'<details class="voice-fold voice-group"><summary>{group} <small>{len(tracks)} 段</small></summary><ul class="voice-note-tracks">')
+                        out.extend(voice_track(name, clip) for clip in tracks)
+                        out.append('</ul></details>')
+                out.append('</details>')
+            out.append('</details><p class="voice-source">游戏原声 · 角色台词</p>')
+            if p['id'] == 'fei':
+                out.append('<a class="voice-postcard" href="fei-voice-notes.html"><span class="voice-postcard-icon" aria-hidden="true">♫</span><span><strong>菲的探索语音簿</strong><small>水晶、地标和路上的小发现</small></span><span class="voice-postcard-arrow" aria-hidden="true">↗</span></a>')
+            out.append('</section>')
+        relations_start = '<section class="dossier-section" id="relations"><h2>人物关系</h2>'
+        if voices:
+            out.append(relations_start)
+        else:
+            out[-1] += relations_start
         graph_id = p.get('directoryAliasOf', p['id'])
         out.append(f'<div class="relation-tree"><div class="tree-origin"><strong>{name}</strong><a class="interactive-map" hidden href="../characters.html#map-{graph_id}">展开关系图 ›</a></div><ul class="tree-branches">')
         for edge in edges:
@@ -468,6 +499,81 @@ class Dossier:
         return '\n'.join(out) + '\n'
 
 
+VOICE_GROUPS = ('见面与日常', '随队探索', '编队与成长', '战斗与结算', '节日与特别语音', '其他情境')
+
+
+def voice_track(name, clip):
+    lang = {'zh': '中文', 'ja': '日语'}[clip['lang']]
+    label = escape(clip['label'])
+    src = escape(clip['src'], quote=True)
+    return (f'<li class="voice-track"><p><strong>{label}</strong> <span class="voice-language-chip">{lang}配音</span></p>'
+            f'<audio aria-label="{name}：{label}（{lang}）" controls preload="none" src="../assets/{src}"></audio></li>')
+
+
+VOICE_ART = (
+    '<svg class="voice-art" viewBox="0 0 148 88" aria-hidden="true" fill="none">'
+    '<path d="M18 54c9-17 11 12 20-3s13-24 20-5 10 18 17 0 12-14 20-4 13 12 17 4" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/>'
+    '<path d="m110 21 4-12 3 12 12 3-12 3-3 12-4-12-12-3zM37 20l2-7 2 7 7 2-7 2-2 7-2-7-7-2z" fill="#e7af79" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>'
+    '<path d="M25 65c18 9 53 13 76 1M121 57l10 4m-18 5 4 8M57 18l14-3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="3 5"/>'
+    '</svg>')
+
+
+def fei_voice_page():
+    data = json.loads((ROOT / 'data/fei-exploration-voices.json').read_text(encoding='utf-8'))
+    count = sum(map(len, data.values()))
+    out = [head('菲的探索语音簿', '../', field_leaf=True, dossier_leaf=True, voice_leaf=True),
+           '<main class="dossier" id="top"><a class="back-index" href="fei.html#voices">‹ 回菲的人物档案</a>',
+           '<section class="voice-note exploration-voice"><div class="voice-note-head"><div><p class="voice-overline">罗塔手记 · 探索语音簿</p><h1>菲在路上说的话</h1></div>' + VOICE_ART + '</div>',
+           f'<p>有 {count} 段探索时的中文原声，按用途和游戏的区域编号收起来了。藏品、文件、资料和书籍的语音仍放在对应的原文条目。</p>',
+           '<p class="voice-source">以下字幕来自游戏文本，供对读，不保证与音频逐字一致。还没核对到正式名称的地方保留原编号。</p>']
+    areas = {'采集': '采集', '教程': '探索教程', '道具等级': '道具观察'}
+    out.append('<div class="voice-shelves">')
+    icons = {'传送地标': '⌖', '景点与照片': '▧', '发现水晶': '◇', '区域装置': '◎',
+             '探索教程': '↝', '道具观察': '✦', '采集提示': '❋'}
+    for group, rows in data.items():
+        by_region = defaultdict(list)
+        for item in rows:
+            by_region[item['region']].append(item)
+        out.append(f'<details class="voice-fold voice-shelf"><summary><span class="voice-shelf-icon" aria-hidden="true">{icons.get(group, "♫")}</span><span>{escape(group)}</span><small>{len(rows)} 段</small></summary>')
+        for region, region_rows in by_region.items():
+            out.append(f'<details class="voice-fold"><summary>{escape(areas.get(region, region))} <small>{len(region_rows)} 段</small></summary><ul class="voice-note-tracks">')
+            for item in region_rows:
+                src = item['src']
+                if not re.fullmatch(r'voice/explore/[0-9a-f]{16}\.mp3', src) or not (ROOT / 'assets' / src).is_file():
+                    raise ValueError(f'Invalid Fei exploration audio: {src}')
+                label = escape(item['label'])
+                spoken = escape(item['text'])
+                out.append(f'<li><p><strong>{label}</strong></p><p class="voice-subtitle">{spoken}</p><audio aria-label="{label}" controls preload="none" src="../assets/{src}"></audio></li>')
+            out.append('</ul></details>')
+        out.append('</details>')
+    out.append('</div></section><footer><a href="../reader.html">去原文阅读器 ›</a><a href="#top">回到页首 ↑</a></footer></main></body></html>')
+    return '\n'.join(out) + '\n'
+
+
+def unfiled_voice_page():
+    data = json.loads((ROOT / 'data/unfiled-character-voices.json').read_text(encoding='utf-8'))
+    out = [head('其他角色台词', '../', field_leaf=True, dossier_leaf=True, voice_leaf=True),
+           '<main class="dossier" id="top"><a class="back-index" href="../characters.html">‹ 回人物目录</a>',
+           '<section class="voice-note"><div class="voice-overline">ROTA · 声音便笺</div><h1>其他角色台词</h1>',
+           '<p>保留游戏语音分包里的原名。还未核实对应哪份人物档案，所以单独收在这里，不按相似称呼合并。</p>']
+    for name, clips in data.items():
+        out.append(f'<details class="voice-fold"><summary>{escape(name)} <small>{len(clips)} 段</small></summary>')
+        for code, lang in (('zh', '中文'), ('ja', '日语')):
+            rows = [clip for clip in clips if clip['lang'] == code]
+            if not rows:
+                continue
+            out.append(f'<details class="voice-fold"><summary>{lang}配音 <small>{len(rows)} 段</small></summary><ul class="voice-note-tracks">')
+            for clip in rows:
+                src = clip['src']
+                if not re.fullmatch(r'voice/cast-unfiled/[0-9a-f]{12}-(zh|ja)(?:-[0-9a-f]{12})?\.mp3', src) or not (ROOT/'assets'/src).is_file():
+                    raise ValueError(f'Invalid unfiled audio: {src}')
+                out.append(voice_track(escape(name), clip))
+            out.append('</ul></details>')
+        out.append('</details>')
+    out.append('</section><footer><a href="#top">回到页首 ↑</a></footer></main></body></html>')
+    return '\n'.join(out)+'\n'
+
+
 def reader_with_index(people):
     data = {'profiles': {}, 'voices': {}, 'books': {}, 'scenes': {}, 'playback': {}, 'avatars': {}}
     for slug, p in people.items():
@@ -503,6 +609,14 @@ def main():
     labels, volumes = load_library()
     data = json.loads((ROOT / 'data/characters.json').read_text())
     people = prepare_people(data, volumes)
+    audio = json.loads((ROOT / 'data/character-voices.json').read_text(encoding='utf-8'))
+    for slug, clips in audio.items():
+        if slug not in people or people[slug].get('directoryAliasOf'):
+            raise ValueError(f'Unverified voice profile: {slug}')
+        for clip in clips:
+            if not re.fullmatch(rf"voice/cast/{re.escape(slug)}-(zh|ja)(?:-[0-9a-f]{{12}})?\.mp3", clip['src']) or not (ROOT / 'assets' / clip['src']).is_file():
+                raise ValueError(f'Missing or invalid character audio: {slug}')
+        people[slug]['audioClips'] = clips
     edges = defaultdict(list)
     pairs = set()
     for edge in data['relationships']:
@@ -525,6 +639,8 @@ def main():
             outputs[target / (page_id + '.html')] = supplement
     outputs[ROOT / 'characters.html'] = directory(people, data['relationships'])
     outputs[target / 'editor-notes.html'] = editor_notes(people)
+    outputs[target / 'fei-voice-notes.html'] = fei_voice_page()
+    outputs[target / 'voices-unfiled.html'] = unfiled_voice_page()
     outputs[ROOT / 'reader.html'] = reader_with_index(people)
 
     changed = [path for path, content in outputs.items() if not path.exists() or path.read_text() != content]

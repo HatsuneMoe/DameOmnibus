@@ -1,0 +1,1884 @@
+{
+  "理虎": [
+    {
+      "lang": "zh",
+      "label": "初次见面",
+      "src": "voice/cast-unfiled/d95bb617285e-zh.mp3",
+      "featured": true,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "编入队伍",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-c5d52a9a8244.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "zh",
+      "label": "出发探索",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-07c58d3990db.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "zh",
+      "label": "任命领队",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-18de6ebd0af1.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "zh",
+      "label": "倒下",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-b031a23374f4.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "击杀怪物",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-ab143dbd9d8a.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "升星（突破1",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-9c3b264f058b.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "zh",
+      "label": "升星（突破2",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-b9bc6f416471.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "zh",
+      "label": "升星（突破3",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-37009cb5ff6b.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "zh",
+      "label": "升星（突破4",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-842b6a07fa97.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "zh",
+      "label": "升星（突破5",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-ae065c297d6b.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "zh",
+      "label": "升级",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-94996ca62233.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "zh",
+      "label": "后期解锁-01",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-4eb9ec28b3e2.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "zh",
+      "label": "后期解锁-02",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-30dcd4deeb15.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "zh",
+      "label": "完美回避",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-55e8600f0da0.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "zh",
+      "label": "必杀技语音-01",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-6b2d7fb23e95.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "必杀技语音-02",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-7c9a8ff6c097.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "战斗失败",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-1715161c2e75.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "战斗开始",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-318d757c4236.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "战斗开始（精英BOSS）",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-f9b148bb9c1d.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "战斗结束",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-626542d72c0e.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "战斗结束（精英BOSS）",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-47ea119365b4.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "战斗语音-01",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-d4ce06fb1b54.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "战斗语音-02",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-ec2e92463f7e.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "战斗语音-03",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-2baf1b0c537c.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "战斗语音-04",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-c9ead3a173f5.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "房间",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-96b2d406041b.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "打开宝箱-01",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-b47238ad139f.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "zh",
+      "label": "打开宝箱-02",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-0cd9de610eda.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "zh",
+      "label": "打开宝箱-03",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-6024f3d36265.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "zh",
+      "label": "技能一语音-01",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-74708266ef4e.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "技能一语音-02",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-5437a3511ed1.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "技能一语音-03",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-d0494960ab7d.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "技能二语音-01",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-e1d4d13e023a.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "技能二语音-02",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-87cb19e28e70.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "技能二语音-03",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-811669549607.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "摔倒",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-1ca6c238d3db.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "zh",
+      "label": "救援",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-57ec946e84bf.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "zh",
+      "label": "晴天",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-3efc6babe619.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "更换装备",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-9359f228b04e.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "zh",
+      "label": "深夜",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-30003ad423e4.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "玩家回归",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-2806bbe325e0.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "玩家生日",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-da8e6c46b13f.mp3",
+      "featured": false,
+      "group": "节日与特别语音"
+    },
+    {
+      "lang": "zh",
+      "label": "结算界面",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-bcc9928308f0.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "节日（万圣节）",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-1e54e3f933a6.mp3",
+      "featured": false,
+      "group": "节日与特别语音"
+    },
+    {
+      "lang": "zh",
+      "label": "节日（中秋）",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-01a81d6812f3.mp3",
+      "featured": false,
+      "group": "节日与特别语音"
+    },
+    {
+      "lang": "zh",
+      "label": "节日（元旦）",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-092fe9117290.mp3",
+      "featured": false,
+      "group": "节日与特别语音"
+    },
+    {
+      "lang": "zh",
+      "label": "节日（圣诞）",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-a1b2fd77493d.mp3",
+      "featured": false,
+      "group": "节日与特别语音"
+    },
+    {
+      "lang": "zh",
+      "label": "节日（情人节）",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-dff9e58c1f61.mp3",
+      "featured": false,
+      "group": "节日与特别语音"
+    },
+    {
+      "lang": "zh",
+      "label": "节日（春节）",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-3cce2dbe0140.mp3",
+      "featured": false,
+      "group": "节日与特别语音"
+    },
+    {
+      "lang": "zh",
+      "label": "被救援",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-b886a1fd60dc.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "zh",
+      "label": "角色生日",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-372146ca2287.mp3",
+      "featured": false,
+      "group": "节日与特别语音"
+    },
+    {
+      "lang": "zh",
+      "label": "解谜成功-01",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-93512c463fbf.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "zh",
+      "label": "解谜成功-02",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-ea1cc3c36700.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "zh",
+      "label": "轻受击",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-f04785f304e2.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "返回主城",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-5a57725f0fe9.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "zh",
+      "label": "重受击",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-8d23d5d5c79b.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "问候（中）",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-b5a9bfdb3a14.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "问候（早）",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-50fa344fe4aa.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "问候（晚）",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-3acd2938924a.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "闲置",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-223968d25141.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "随机闲聊-01",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-de762ad1b90b.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "随机闲聊-02",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-519922c33ad7.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "随机闲聊-03",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-9f36f32a86b4.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "随机闲聊-04",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-bbd93f8e9715.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "随机闲聊-05",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-9fd610564004.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "雨天",
+      "src": "voice/cast-unfiled/d95bb617285e-zh-11e4f0086711.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "ja",
+      "label": "初次见面",
+      "src": "voice/cast-unfiled/d95bb617285e-ja.mp3",
+      "featured": true,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "ja",
+      "label": "编入队伍",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-c5d52a9a8244.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "ja",
+      "label": "出发探索",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-07c58d3990db.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "ja",
+      "label": "任命领队",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-18de6ebd0af1.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "ja",
+      "label": "倒下",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-b031a23374f4.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "ja",
+      "label": "击杀怪物",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-ab143dbd9d8a.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "ja",
+      "label": "升星（突破1",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-9c3b264f058b.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "ja",
+      "label": "升星（突破2",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-b9bc6f416471.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "ja",
+      "label": "升星（突破3",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-37009cb5ff6b.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "ja",
+      "label": "升星（突破4",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-842b6a07fa97.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "ja",
+      "label": "升星（突破5",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-ae065c297d6b.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "ja",
+      "label": "升级",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-94996ca62233.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "ja",
+      "label": "后期解锁-01",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-4eb9ec28b3e2.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "ja",
+      "label": "后期解锁-02",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-30dcd4deeb15.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "ja",
+      "label": "完美回避",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-55e8600f0da0.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "ja",
+      "label": "必杀技语音-01",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-6b2d7fb23e95.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "ja",
+      "label": "必杀技语音-02",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-7c9a8ff6c097.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "ja",
+      "label": "战斗失败",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-1715161c2e75.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "ja",
+      "label": "战斗开始",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-318d757c4236.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "ja",
+      "label": "战斗开始（精英BOSS）",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-f9b148bb9c1d.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "ja",
+      "label": "战斗结束",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-626542d72c0e.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "ja",
+      "label": "战斗结束（精英BOSS）",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-47ea119365b4.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "ja",
+      "label": "战斗语音-01",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-d4ce06fb1b54.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "ja",
+      "label": "战斗语音-02",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-ec2e92463f7e.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "ja",
+      "label": "战斗语音-03",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-2baf1b0c537c.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "ja",
+      "label": "战斗语音-04",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-c9ead3a173f5.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "ja",
+      "label": "房间",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-96b2d406041b.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "ja",
+      "label": "打开宝箱-01",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-b47238ad139f.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "ja",
+      "label": "打开宝箱-02",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-0cd9de610eda.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "ja",
+      "label": "打开宝箱-03",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-6024f3d36265.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "ja",
+      "label": "技能一语音-01",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-74708266ef4e.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "ja",
+      "label": "技能一语音-02",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-5437a3511ed1.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "ja",
+      "label": "技能一语音-03",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-d0494960ab7d.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "ja",
+      "label": "技能二语音-01",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-e1d4d13e023a.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "ja",
+      "label": "技能二语音-02",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-87cb19e28e70.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "ja",
+      "label": "技能二语音-03",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-811669549607.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "ja",
+      "label": "摔倒",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-1ca6c238d3db.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "ja",
+      "label": "救援",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-57ec946e84bf.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "ja",
+      "label": "晴天",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-3efc6babe619.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "ja",
+      "label": "更换装备",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-9359f228b04e.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "ja",
+      "label": "深夜",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-30003ad423e4.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "ja",
+      "label": "玩家回归",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-2806bbe325e0.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "ja",
+      "label": "玩家生日",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-da8e6c46b13f.mp3",
+      "featured": false,
+      "group": "节日与特别语音"
+    },
+    {
+      "lang": "ja",
+      "label": "结算界面",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-bcc9928308f0.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "ja",
+      "label": "节日（万圣节）",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-1e54e3f933a6.mp3",
+      "featured": false,
+      "group": "节日与特别语音"
+    },
+    {
+      "lang": "ja",
+      "label": "节日（中秋）",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-01a81d6812f3.mp3",
+      "featured": false,
+      "group": "节日与特别语音"
+    },
+    {
+      "lang": "ja",
+      "label": "节日（元旦）",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-092fe9117290.mp3",
+      "featured": false,
+      "group": "节日与特别语音"
+    },
+    {
+      "lang": "ja",
+      "label": "节日（圣诞）",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-a1b2fd77493d.mp3",
+      "featured": false,
+      "group": "节日与特别语音"
+    },
+    {
+      "lang": "ja",
+      "label": "节日（情人节）",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-dff9e58c1f61.mp3",
+      "featured": false,
+      "group": "节日与特别语音"
+    },
+    {
+      "lang": "ja",
+      "label": "节日（春节）",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-3cce2dbe0140.mp3",
+      "featured": false,
+      "group": "节日与特别语音"
+    },
+    {
+      "lang": "ja",
+      "label": "被救援",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-b886a1fd60dc.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "ja",
+      "label": "角色生日",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-372146ca2287.mp3",
+      "featured": false,
+      "group": "节日与特别语音"
+    },
+    {
+      "lang": "ja",
+      "label": "解谜成功-01",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-93512c463fbf.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "ja",
+      "label": "解谜成功-02",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-ea1cc3c36700.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "ja",
+      "label": "轻受击",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-f04785f304e2.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "ja",
+      "label": "返回主城",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-5a57725f0fe9.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "ja",
+      "label": "重受击",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-8d23d5d5c79b.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "ja",
+      "label": "问候（中）",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-b5a9bfdb3a14.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "ja",
+      "label": "问候（早）",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-50fa344fe4aa.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "ja",
+      "label": "问候（晚）",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-3acd2938924a.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "ja",
+      "label": "闲置",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-223968d25141.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "ja",
+      "label": "随机闲聊-01",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-de762ad1b90b.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "ja",
+      "label": "随机闲聊-02",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-519922c33ad7.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "ja",
+      "label": "随机闲聊-03",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-9f36f32a86b4.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "ja",
+      "label": "随机闲聊-04",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-bbd93f8e9715.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "ja",
+      "label": "随机闲聊-05",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-9fd610564004.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "ja",
+      "label": "雨天",
+      "src": "voice/cast-unfiled/d95bb617285e-ja-11e4f0086711.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    }
+  ],
+  "纳夏": [
+    {
+      "lang": "zh",
+      "label": "初次见面",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh.mp3",
+      "featured": true,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "编入队伍",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-c5d52a9a8244.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "zh",
+      "label": "出发探索",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-07c58d3990db.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "zh",
+      "label": "任命领队",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-18de6ebd0af1.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "zh",
+      "label": "倒下",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-b031a23374f4.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "击杀怪物",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-ab143dbd9d8a.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "升星（突破1",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-9c3b264f058b.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "zh",
+      "label": "升星（突破2",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-b9bc6f416471.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "zh",
+      "label": "升星（突破3",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-37009cb5ff6b.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "zh",
+      "label": "升星（突破4",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-842b6a07fa97.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "zh",
+      "label": "升星（突破5",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-ae065c297d6b.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "zh",
+      "label": "升级",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-94996ca62233.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "zh",
+      "label": "后期解锁-01",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-4eb9ec28b3e2.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "zh",
+      "label": "后期解锁-02",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-30dcd4deeb15.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "zh",
+      "label": "完美回避",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-55e8600f0da0.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "zh",
+      "label": "必杀技语音-01",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-6b2d7fb23e95.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "必杀技语音-02",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-7c9a8ff6c097.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "战斗失败",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-1715161c2e75.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "战斗开始",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-318d757c4236.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "战斗开始（精英BOSS）",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-f9b148bb9c1d.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "战斗结束",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-626542d72c0e.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "战斗结束（精英BOSS）",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-47ea119365b4.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "战斗语音-01",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-d4ce06fb1b54.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "战斗语音-02",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-ec2e92463f7e.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "战斗语音-03",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-2baf1b0c537c.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "战斗语音-04",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-c9ead3a173f5.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "房间",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-96b2d406041b.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "打开宝箱-01",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-b47238ad139f.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "zh",
+      "label": "打开宝箱-02",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-0cd9de610eda.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "zh",
+      "label": "打开宝箱-03",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-6024f3d36265.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "zh",
+      "label": "技能一语音-01",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-74708266ef4e.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "技能一语音-02",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-5437a3511ed1.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "技能一语音-03",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-d0494960ab7d.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "技能二语音-01",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-e1d4d13e023a.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "技能二语音-02",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-87cb19e28e70.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "技能二语音-03",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-811669549607.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "摔倒",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-1ca6c238d3db.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "zh",
+      "label": "救援",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-57ec946e84bf.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "zh",
+      "label": "晴天",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-3efc6babe619.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "更换装备",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-9359f228b04e.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "zh",
+      "label": "深夜",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-30003ad423e4.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "玩家回归",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-2806bbe325e0.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "玩家生日",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-da8e6c46b13f.mp3",
+      "featured": false,
+      "group": "节日与特别语音"
+    },
+    {
+      "lang": "zh",
+      "label": "结算界面",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-bcc9928308f0.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "节日（万圣节）",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-1e54e3f933a6.mp3",
+      "featured": false,
+      "group": "节日与特别语音"
+    },
+    {
+      "lang": "zh",
+      "label": "节日（中秋）",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-01a81d6812f3.mp3",
+      "featured": false,
+      "group": "节日与特别语音"
+    },
+    {
+      "lang": "zh",
+      "label": "节日（元旦）",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-092fe9117290.mp3",
+      "featured": false,
+      "group": "节日与特别语音"
+    },
+    {
+      "lang": "zh",
+      "label": "节日（圣诞）",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-a1b2fd77493d.mp3",
+      "featured": false,
+      "group": "节日与特别语音"
+    },
+    {
+      "lang": "zh",
+      "label": "节日（情人节）",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-dff9e58c1f61.mp3",
+      "featured": false,
+      "group": "节日与特别语音"
+    },
+    {
+      "lang": "zh",
+      "label": "节日（春节）",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-3cce2dbe0140.mp3",
+      "featured": false,
+      "group": "节日与特别语音"
+    },
+    {
+      "lang": "zh",
+      "label": "被救援",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-b886a1fd60dc.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "zh",
+      "label": "角色生日",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-372146ca2287.mp3",
+      "featured": false,
+      "group": "节日与特别语音"
+    },
+    {
+      "lang": "zh",
+      "label": "解谜成功-01",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-93512c463fbf.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "zh",
+      "label": "解谜成功-02",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-ea1cc3c36700.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "zh",
+      "label": "轻受击",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-f04785f304e2.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "返回主城",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-5a57725f0fe9.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "zh",
+      "label": "重受击",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-8d23d5d5c79b.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "问候（中）",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-b5a9bfdb3a14.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "问候（早）",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-50fa344fe4aa.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "问候（晚）",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-3acd2938924a.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "闲置",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-223968d25141.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "随机闲聊-01",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-de762ad1b90b.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "随机闲聊-02",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-519922c33ad7.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "随机闲聊-03",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-9f36f32a86b4.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "随机闲聊-04",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-bbd93f8e9715.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "随机闲聊-05",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-9fd610564004.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "雨天",
+      "src": "voice/cast-unfiled/88f0c5f9eef9-zh-11e4f0086711.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    }
+  ],
+  "雾鸟津": [
+    {
+      "lang": "zh",
+      "label": "初次见面",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh.mp3",
+      "featured": true,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "编入队伍",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-c5d52a9a8244.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "zh",
+      "label": "出发探索",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-07c58d3990db.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "zh",
+      "label": "任命领队",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-18de6ebd0af1.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "zh",
+      "label": "倒下",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-b031a23374f4.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "击杀怪物",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-ab143dbd9d8a.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "升星（突破1",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-9c3b264f058b.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "zh",
+      "label": "升星（突破2",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-b9bc6f416471.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "zh",
+      "label": "升星（突破3",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-37009cb5ff6b.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "zh",
+      "label": "升星（突破4",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-842b6a07fa97.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "zh",
+      "label": "升星（突破5",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-ae065c297d6b.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "zh",
+      "label": "升级",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-94996ca62233.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "zh",
+      "label": "后期解锁-01",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-4eb9ec28b3e2.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "zh",
+      "label": "后期解锁-02",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-30dcd4deeb15.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "zh",
+      "label": "完美回避",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-55e8600f0da0.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "zh",
+      "label": "必杀技语音-01",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-6b2d7fb23e95.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "必杀技语音-02",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-7c9a8ff6c097.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "战斗失败",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-1715161c2e75.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "战斗开始",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-318d757c4236.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "战斗开始（精英BOSS）",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-f9b148bb9c1d.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "战斗结束",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-626542d72c0e.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "战斗结束（精英BOSS）",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-47ea119365b4.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "战斗语音-01",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-d4ce06fb1b54.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "战斗语音-02",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-ec2e92463f7e.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "战斗语音-03",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-2baf1b0c537c.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "战斗语音-04",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-c9ead3a173f5.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "房间",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-96b2d406041b.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "打开宝箱-01",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-b47238ad139f.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "zh",
+      "label": "打开宝箱-02",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-0cd9de610eda.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "zh",
+      "label": "打开宝箱-03",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-6024f3d36265.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "zh",
+      "label": "技能一语音-01",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-74708266ef4e.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "技能一语音-02",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-5437a3511ed1.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "技能一语音-03",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-d0494960ab7d.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "技能二语音-01",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-e1d4d13e023a.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "技能二语音-02",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-87cb19e28e70.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "技能二语音-03",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-811669549607.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "摔倒",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-1ca6c238d3db.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "zh",
+      "label": "救援",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-57ec946e84bf.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "zh",
+      "label": "晴天",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-3efc6babe619.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "更换装备",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-9359f228b04e.mp3",
+      "featured": false,
+      "group": "编队与成长"
+    },
+    {
+      "lang": "zh",
+      "label": "深夜",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-30003ad423e4.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "玩家回归",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-2806bbe325e0.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "玩家生日",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-da8e6c46b13f.mp3",
+      "featured": false,
+      "group": "节日与特别语音"
+    },
+    {
+      "lang": "zh",
+      "label": "结算界面",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-bcc9928308f0.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "节日（万圣节）",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-1e54e3f933a6.mp3",
+      "featured": false,
+      "group": "节日与特别语音"
+    },
+    {
+      "lang": "zh",
+      "label": "节日（中秋）",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-01a81d6812f3.mp3",
+      "featured": false,
+      "group": "节日与特别语音"
+    },
+    {
+      "lang": "zh",
+      "label": "节日（元旦）",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-092fe9117290.mp3",
+      "featured": false,
+      "group": "节日与特别语音"
+    },
+    {
+      "lang": "zh",
+      "label": "节日（圣诞）",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-a1b2fd77493d.mp3",
+      "featured": false,
+      "group": "节日与特别语音"
+    },
+    {
+      "lang": "zh",
+      "label": "节日（情人节）",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-dff9e58c1f61.mp3",
+      "featured": false,
+      "group": "节日与特别语音"
+    },
+    {
+      "lang": "zh",
+      "label": "节日（春节）",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-3cce2dbe0140.mp3",
+      "featured": false,
+      "group": "节日与特别语音"
+    },
+    {
+      "lang": "zh",
+      "label": "被救援",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-b886a1fd60dc.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "zh",
+      "label": "角色生日",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-372146ca2287.mp3",
+      "featured": false,
+      "group": "节日与特别语音"
+    },
+    {
+      "lang": "zh",
+      "label": "解谜成功-01",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-93512c463fbf.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "zh",
+      "label": "解谜成功-02",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-ea1cc3c36700.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "zh",
+      "label": "轻受击",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-f04785f304e2.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "返回主城",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-5a57725f0fe9.mp3",
+      "featured": false,
+      "group": "随队探索"
+    },
+    {
+      "lang": "zh",
+      "label": "重受击",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-8d23d5d5c79b.mp3",
+      "featured": false,
+      "group": "战斗与结算"
+    },
+    {
+      "lang": "zh",
+      "label": "问候（中）",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-b5a9bfdb3a14.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "问候（早）",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-50fa344fe4aa.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "问候（晚）",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-3acd2938924a.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "闲置",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-223968d25141.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "随机闲聊-01",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-de762ad1b90b.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "随机闲聊-02",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-519922c33ad7.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "随机闲聊-03",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-9f36f32a86b4.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "随机闲聊-04",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-bbd93f8e9715.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "随机闲聊-05",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-9fd610564004.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    },
+    {
+      "lang": "zh",
+      "label": "雨天",
+      "src": "voice/cast-unfiled/342868bc8a5f-zh-11e4f0086711.mp3",
+      "featured": false,
+      "group": "见面与日常"
+    }
+  ]
+}

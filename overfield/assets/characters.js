@@ -1,5 +1,12 @@
 'use strict';
 
+document.addEventListener('play', event => {
+  if (!event.target.matches?.('.voice-note audio')) return;
+  for (const player of document.querySelectorAll('.voice-note audio')) {
+    if (player !== event.target) player.pause();
+  }
+}, true);
+
 // Citations may return into a collapsed source list, including on a file:// URL.
 function revealCitation() {
   const target = document.getElementById(location.hash.slice(1));

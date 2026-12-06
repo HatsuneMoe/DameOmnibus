@@ -1,0 +1,5326 @@
+{
+  "传送地标": [
+    {
+      "region": "F07",
+      "label": "地标F07x-01",
+      "src": "voice/explore/9176258bcb620dfd.mp3",
+      "text": "F07的地形比较复杂，为了方便探索，地标数量也增加了一些。"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07x-02",
+      "src": "voice/explore/7d5b0e84000006e8.mp3",
+      "text": "登录成功，接下来就能更快地回到这里了！"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07x-03",
+      "src": "voice/explore/13b9a155c8824d61.mp3",
+      "text": "地标造成的稳定值偏移通常都在安全范围内，所以不用担心！"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07x-04",
+      "src": "voice/explore/09a3a4a6d8f225a2.mp3",
+      "text": "附近的地标是最近才搭建的，前几天刚完成维护。"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07x-05",
+      "src": "voice/explore/a6bf28210145a384.mp3",
+      "text": "这个地标……刚刚好像有人登录过？"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07x-06",
+      "src": "voice/explore/af1febefd194e6df.mp3",
+      "text": "如果想回刚才的地方看看，可以使用地标进行转移。"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07x-07",
+      "src": "voice/explore/4650e138e41458fa.mp3",
+      "text": "地标附近有几率发生微弱的偏移现象，可能会丢失一些小物件。"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07x-08",
+      "src": "voice/explore/9d8fd0aa9180916b.mp3",
+      "text": "有需要下去收集的东西，使用地标转移就安全多了！"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07x-09",
+      "src": "voice/explore/0db86f05bea2e604.mp3",
+      "text": "地标的附近没有灰物……你想休息一会儿吗？"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07x-10",
+      "src": "voice/explore/679fe2f48dc059a9.mp3",
+      "text": "我看看……已经有一半的地标登录成功了！"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07x-11",
+      "src": "voice/explore/b7d0bce9d0ef9faf.mp3",
+      "text": "地标藏在景物后面，有时候有点难找。"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07x-12",
+      "src": "voice/explore/d5c7e1bf13d80dec.mp3",
+      "text": "如果忘带了什么东西，用地标回去拿就方便多了！"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07x-13",
+      "src": "voice/explore/9a49bedc4da726be.mp3",
+      "text": "不知道这个地标是谁搭建的，位置选得真好！"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07x-14",
+      "src": "voice/explore/fca8eb84471b74f9.mp3",
+      "text": "高处也搭建了很多地标，说不定等会又能看到一个。"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07x-15",
+      "src": "voice/explore/9020be135f400bff.mp3",
+      "text": "遇到不好走的地方可以试试地标转移，也许能找到更安全的路线。"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07x-16",
+      "src": "voice/explore/a1e99a03c582a2d2.mp3",
+      "text": "感觉我们已经走了好久，这里好像有点高？"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07x-17",
+      "src": "voice/explore/c8b7551c750cafef.mp3",
+      "text": "如果不小心掉下去了，可以使用地标再回到这里。"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07x-18",
+      "src": "voice/explore/2ccda2ce68ed3d74.mp3",
+      "text": "我们公司的技术员应该都没有恐高症吧？"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07x-19",
+      "src": "voice/explore/b8ab50129e43bafc.mp3",
+      "text": "好像已经登录了很多地标……果然，现在只剩下一个地标未登录了！"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07x-20",
+      "src": "voice/explore/8be06b12c91805cf.mp3",
+      "text": "全部地标登录完毕！能直接转移到上面真的很方便！"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07-01",
+      "src": "voice/explore/63cabfd7845b2d9d.mp3",
+      "text": "我们发现了一个转移地标！这样转移就方便多了！"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07-02",
+      "src": "voice/explore/b12b75864ea5d3e6.mp3",
+      "text": "这个地标好像有很多人登录过，这里一定很重要。"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07-03",
+      "src": "voice/explore/b855755669a21a95.mp3",
+      "text": "登录是为了让地标记住员工的数值，方便调整稳定器。"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07-04",
+      "src": "voice/explore/dcc9fd679e6f1166.mp3",
+      "text": "地标单独转移物品需要重新调整稳定器数值，因为太麻烦就禁止了。"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07-05",
+      "src": "voice/explore/6b1fb27e5c9071eb.mp3",
+      "text": "那么快就登录好了，看来这个地标平时有在好好维护。"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07-06",
+      "src": "voice/explore/874fecb712e472f4.mp3",
+      "text": "地标为什么会设计成这个样子？嗯……我也不知道。"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07-07",
+      "src": "voice/explore/fcb9cb4acd34f4dd.mp3",
+      "text": "地标没有装置那么容易找到，我有时候会错过。"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07-08",
+      "src": "voice/explore/c577bba7f62a0051.mp3",
+      "text": "如果想回公司就直接用这个地标吧？"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07-09",
+      "src": "voice/explore/3cc42a04750ca9c3.mp3",
+      "text": "上次有人在地标附近弄丢了东西，结果一偏移就找不到了，好可怜。"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07-10",
+      "src": "voice/explore/ecd56406167cb74a.mp3",
+      "text": "我刚刚发现，我们已经找到F07一半的地标了！"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07-11",
+      "src": "voice/explore/e4c4abf26492606c.mp3",
+      "text": "想去做别的任务可以从这里转移，很方便吧？"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07-12",
+      "src": "voice/explore/9079c83632cad110.mp3",
+      "text": "我还以为这个地标登录过了呢。"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07-13",
+      "src": "voice/explore/9252b73e18748122.mp3",
+      "text": "这里好像很少有人来，竟然被我们发现了！"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07-14",
+      "src": "voice/explore/3511cfb72b19a3d2.mp3",
+      "text": "登录……好了！这样我们就能随时回来这里了！"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07-15",
+      "src": "voice/explore/fb80604fac1ddc55.mp3",
+      "text": "转移的时候不需要太多操作，技术部是这么说的。"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07-16",
+      "src": "voice/explore/f0c8706981d0fd4a.mp3",
+      "text": "这个地标是最近刚搭建的，我们可能是第一个登录的探索小队。"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07-17",
+      "src": "voice/explore/9c1318d40c025ec6.mp3",
+      "text": "好像还有几个地标没有找到，有空再找找看。"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07-18",
+      "src": "voice/explore/4cefd168ba96cd8b.mp3",
+      "text": "其实不用特地找地标，探索的过程中自然会发现的。"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07-19",
+      "src": "voice/explore/296bb223765751b6.mp3",
+      "text": "F07的地标就差一个了，不知道会在哪里。"
+    },
+    {
+      "region": "F07",
+      "label": "地标F07-20",
+      "src": "voice/explore/a4e626c71be68036.mp3",
+      "text": "地标已全部登录！辛苦啦，下次直接用地标进空间就可以了！"
+    },
+    {
+      "region": "F10",
+      "label": "地标F10-01",
+      "src": "voice/explore/3f6831985ce7952e.mp3",
+      "text": "恭喜你发现了蛋糕世界的第一个地标！"
+    },
+    {
+      "region": "F10",
+      "label": "地标F10-02",
+      "src": "voice/explore/47092ce7fbba1140.mp3",
+      "text": "登录成功，现在如果想回到这块蛋糕上就方便多了。"
+    },
+    {
+      "region": "F10",
+      "label": "地标F10-03",
+      "src": "voice/explore/70fa9c677a355425.mp3",
+      "text": "我发现，地标有点像生日蜡烛，又细又长的那种！"
+    },
+    {
+      "region": "F10",
+      "label": "地标F10-04",
+      "src": "voice/explore/65dc6d83c782dfcf.mp3",
+      "text": "这里有许多不同数字的蜡烛， 是年龄不同的人过生日的时候交叠进来的吗？"
+    },
+    {
+      "region": "F10",
+      "label": "地标F10-05",
+      "src": "voice/explore/1397cbcdb1b440be.mp3",
+      "text": "短短的一截，有点难找……"
+    },
+    {
+      "region": "F10",
+      "label": "地标F10-06",
+      "src": "voice/explore/590d0755ebe452a5.mp3",
+      "text": "技术部的同事说， 安装地标就像在一块完整的蛋糕上插蜡烛，有点下不去手……"
+    },
+    {
+      "region": "F10",
+      "label": "地标F10-07",
+      "src": "voice/explore/5ba0264a26946547.mp3",
+      "text": "我在咖啡店看过这种形状的勺子， 可能参考了公司的地标！"
+    },
+    {
+      "region": "F10",
+      "label": "地标F10-08",
+      "src": "voice/explore/52f0f2c80eb3b27b.mp3",
+      "text": "拔出来的话……会变成奶酪棒吗？"
+    },
+    {
+      "region": "F10",
+      "label": "地标F10-09",
+      "src": "voice/explore/42f4aad8d014152e.mp3",
+      "text": "沾到糖会有一点黏黏的， 别担心，离开空间后就不黏了。"
+    },
+    {
+      "region": "F10",
+      "label": "地标F10-10",
+      "src": "voice/explore/daaab573fe0f62e7.mp3",
+      "text": "一半的地标都登录上了，辛苦啦！"
+    },
+    {
+      "region": "F10",
+      "label": "地标F10-11",
+      "src": "voice/explore/c61557067bd50bf3.mp3",
+      "text": "啊，发现了藏在蛋糕里的地标！"
+    },
+    {
+      "region": "F10",
+      "label": "地标F10-12",
+      "src": "voice/explore/48d3f5c48bfc3909.mp3",
+      "text": "地标的位置都事先布置好了， 我们不会突然掉进牛奶里的！"
+    },
+    {
+      "region": "F10",
+      "label": "地标F10-13",
+      "src": "voice/explore/66769e54fdabc36c.mp3",
+      "text": "在这里逛一逛，时间一下子就过去了……"
+    },
+    {
+      "region": "F10",
+      "label": "地标F10-14",
+      "src": "voice/explore/e6633b6be2cb05a5.mp3",
+      "text": "由于F10的地形被分割成了许多块， 路有点难找……幸好有地标。"
+    },
+    {
+      "region": "F10",
+      "label": "地标F10-15",
+      "src": "voice/explore/46d88d97bc8a6f05.mp3",
+      "text": "我记得之前这里有几块小饼干，现在去哪里了？"
+    },
+    {
+      "region": "F10",
+      "label": "地标F10-16",
+      "src": "voice/explore/35c119dbd1f80f14.mp3",
+      "text": "那个也是蛋糕上的装饰吗…… 看错了，是地标！"
+    },
+    {
+      "region": "F10",
+      "label": "地标F10-17",
+      "src": "voice/explore/62a1b9aede728fca.mp3",
+      "text": "地标的偏移有时会影响到周围蛋糕的新鲜程度， 还好有观测员及时调整。"
+    },
+    {
+      "region": "F10",
+      "label": "地标F10-18",
+      "src": "voice/explore/6905e92563faa8ce.mp3",
+      "text": "地标好像有传送魔法的法杖， 可以把我们送到想去的地方。"
+    },
+    {
+      "region": "F10",
+      "label": "地标F10-19",
+      "src": "voice/explore/934699a8eca413e3.mp3",
+      "text": "闻着甜甜的味道，看着糖果的颜色…… 好惬意的感觉！"
+    },
+    {
+      "region": "F10",
+      "label": "地标F10-20",
+      "src": "voice/explore/dc212bd7cba671e6.mp3",
+      "text": "地标全都登录完了，现在想吃—— 不对……想去哪块蛋糕上都更方便了！"
+    },
+    {
+      "region": "F11",
+      "label": "地标F11x-01",
+      "src": "voice/explore/41a14754435dfea8.mp3",
+      "text": "这片区域也搭建了地标，登录后就能更快探索了！"
+    },
+    {
+      "region": "F11",
+      "label": "地标F11x-02",
+      "src": "voice/explore/fe64e80229e96fe5.mp3",
+      "text": "最近技术员们都在加班搭建地标和区域装置，真的好辛苦啊。"
+    },
+    {
+      "region": "F11",
+      "label": "地标F11x-03",
+      "src": "voice/explore/6fd1679a7cb2917f.mp3",
+      "text": "地标转移真的很方便！要是也能用在公司里就好了。"
+    },
+    {
+      "region": "F11",
+      "label": "地标F11x-04",
+      "src": "voice/explore/75239fd4e40ddf53.mp3",
+      "text": "使用地标也可以转移到刚才的位置，看看有没有遗漏的收集品。"
+    },
+    {
+      "region": "F11",
+      "label": "地标F11x-05",
+      "src": "voice/explore/4b3e83637c46516e.mp3",
+      "text": "地标转移有点像游戏里的意念传送，感觉真的很神奇。"
+    },
+    {
+      "region": "F11",
+      "label": "地标F11x-06",
+      "src": "voice/explore/c18d98f4eb4da9cd.mp3",
+      "text": "地标登录完成，现在想用它去哪？"
+    },
+    {
+      "region": "F11",
+      "label": "地标F11x-07",
+      "src": "voice/explore/34744ec37264edde.mp3",
+      "text": "地标和天车的原理有点像，就是用途不太一样。"
+    },
+    {
+      "region": "F11",
+      "label": "地标F11x-08",
+      "src": "voice/explore/917ffb8513d52cf9.mp3",
+      "text": "地标的工作原理其实是稳定值偏移，现在通过环组就能控制这种现象。"
+    },
+    {
+      "region": "F11",
+      "label": "地标F11x-09",
+      "src": "voice/explore/c5a7ed2e3f461ee9.mp3",
+      "text": "啊？地标原来在这里……我刚刚都没看见。"
+    },
+    {
+      "region": "F11",
+      "label": "地标F11x-10",
+      "src": "voice/explore/23b955a515b53624.mp3",
+      "text": "以前也有稳定环丢失的员工使用过地标，那样真的很危险，还好最后找到他了。"
+    },
+    {
+      "region": "F11",
+      "label": "地标F11x-11",
+      "src": "voice/explore/61f9f485b3d51f95.mp3",
+      "text": "大部分地标都已经登录上了！我们现在能更方便地进行探索。"
+    },
+    {
+      "region": "F11",
+      "label": "地标F11x-12",
+      "src": "voice/explore/0e2202b042cdb817.mp3",
+      "text": "我们已经登录了所有的地标，下次再来的时候就方便多了！"
+    },
+    {
+      "region": "F11",
+      "label": "地标-01",
+      "src": "voice/explore/7af0fff5fa881650.mp3",
+      "text": "啊，这个是转移用的地标！有了它就可以很方便地进行移动了！"
+    },
+    {
+      "region": "F11",
+      "label": "地标-02",
+      "src": "voice/explore/8d2c1b4bdb4974ba.mp3",
+      "text": "为了防止发生转移事故，地标的位置通常都是固定的。"
+    },
+    {
+      "region": "F11",
+      "label": "地标-03",
+      "src": "voice/explore/49e3ac5c3087f611.mp3",
+      "text": "地标在没有登录的情况下无法使用，所以看到了要记得触摸登录哦！"
+    },
+    {
+      "region": "F11",
+      "label": "地标-04",
+      "src": "voice/explore/b14b16ac87958fe7.mp3",
+      "text": "登录后，地标就会记住探索员的信息，这样就能实现转移功能了。"
+    },
+    {
+      "region": "F11",
+      "label": "地标-05",
+      "src": "voice/explore/d5c61c4dc3752694.mp3",
+      "text": "这么看地标好像车站牌哦，要是能把“天车”当交通工具就更像了。"
+    },
+    {
+      "region": "F11",
+      "label": "地标-06",
+      "src": "voice/explore/52a93cac1b8ff73d.mp3",
+      "text": "一半的地标都登录上了，要是想换个方向走，就试试地标吧？"
+    },
+    {
+      "region": "F11",
+      "label": "地标-07",
+      "src": "voice/explore/47e7840945487a71.mp3",
+      "text": "转移的原理吗？我记得是利用稳定器产生偏移，自动移动向收信地标。"
+    },
+    {
+      "region": "F11",
+      "label": "地标-08",
+      "src": "voice/explore/3c6e3df1e108e153.mp3",
+      "text": "偏移是未知的状态，不受时间限制，看上去就是“嗖”地瞬间转移了！"
+    },
+    {
+      "region": "F11",
+      "label": "地标-09",
+      "src": "voice/explore/522a502104a7cffa.mp3",
+      "text": "主动制造偏移现象是这几年才研发出的新技术，很厉害吧？"
+    },
+    {
+      "region": "F11",
+      "label": "地标-10",
+      "src": "voice/explore/342e5305f4c68dc1.mp3",
+      "text": "说起来，关于地标好像也有一个小故事……让我想想……"
+    },
+    {
+      "region": "F11",
+      "label": "地标-11",
+      "src": "voice/explore/e2dbb00cc3ab555a.mp3",
+      "text": "听说有人想用地标单独运送食物，最后失败了。这算是故事吗？"
+    },
+    {
+      "region": "F11",
+      "label": "地标-12",
+      "src": "voice/explore/6d548fb6bf500cd1.mp3",
+      "text": "所有地标登录完成！已经没有什么怕的了！因为逃跑更快了！"
+    },
+    {
+      "region": "F20",
+      "label": "地标F20-01",
+      "src": "voice/explore/e727c8e28f93905b.mp3",
+      "text": "这里比看上去要大，用转移地标进行移动会方便许多。"
+    },
+    {
+      "region": "F20",
+      "label": "地标F20-02",
+      "src": "voice/explore/e86cc92fed2413bf.mp3",
+      "text": "这里也有一个转移地标，登录一下吧！"
+    },
+    {
+      "region": "F20",
+      "label": "地标F20-03",
+      "src": "voice/explore/21632c754e5d2599.mp3",
+      "text": "听说这个地标在第一次搭建的时候沉到了锅底，幸好现在稳定了。"
+    },
+    {
+      "region": "F20",
+      "label": "地标F20-04",
+      "src": "voice/explore/773905d17b32dbda.mp3",
+      "text": "这个地标看起来很新，可能是技术员刚刚维护过。"
+    },
+    {
+      "region": "F20",
+      "label": "地标F20-05",
+      "src": "voice/explore/8bb77351da7a76ac.mp3",
+      "text": "以前这里有一些小肉块，后来就不见了，可能是偏移造成的吧。"
+    },
+    {
+      "region": "F20",
+      "label": "地标F20-06",
+      "src": "voice/explore/10f417e476f1ff99.mp3",
+      "text": "有时一些景物会遮挡转移地标的观测，要绕到后面才能找到。"
+    },
+    {
+      "region": "F20",
+      "label": "地标F20-07",
+      "src": "voice/explore/4a260da082fa030c.mp3",
+      "text": "原来是转移地标，我还以为是新的景观呢。"
+    },
+    {
+      "region": "F20",
+      "label": "地标F20-08",
+      "src": "voice/explore/360adbf7d9eefe70.mp3",
+      "text": "有时会发现没探索到的东西，这个时候地标就派上用场了！"
+    },
+    {
+      "region": "F20",
+      "label": "地标F20-09",
+      "src": "voice/explore/d951e7cfaf54c5d4.mp3",
+      "text": "刚好登录上一半的地标，还剩一半，加油！"
+    },
+    {
+      "region": "F20",
+      "label": "地标F20-10",
+      "src": "voice/explore/13340179593dae6e.mp3",
+      "text": "我们可以用地标在红锅和白锅之间快速移动——应该不会串味吧？"
+    },
+    {
+      "region": "F20",
+      "label": "地标F20-11",
+      "src": "voice/explore/b3c7851cefa7ceef.mp3",
+      "text": "偶尔也可以试试“瞬间移动”！"
+    },
+    {
+      "region": "F20",
+      "label": "地标F20-12",
+      "src": "voice/explore/cf83f11a2c1078c5.mp3",
+      "text": "这片区域被很高的景物隔开了，如果需要长距离移动，推荐使用地标！"
+    },
+    {
+      "region": "F20",
+      "label": "地标F20-13",
+      "src": "voice/explore/c0807322b58614da.mp3",
+      "text": "下次想直接回到这里就方便多了！"
+    },
+    {
+      "region": "F20",
+      "label": "地标F20-14",
+      "src": "voice/explore/2c8a6e2b5533387a.mp3",
+      "text": "转移地标会连味道一起转移吗？希望回到广场身上没有火锅味。"
+    },
+    {
+      "region": "F20",
+      "label": "地标F20-15",
+      "src": "voice/explore/9a3d9d24ac4ff612.mp3",
+      "text": "有人曾经想用转移地标转移这里的食材，结果都失败了。"
+    },
+    {
+      "region": "F20",
+      "label": "地标F20-16",
+      "src": "voice/explore/3719ec8afd7e8833.mp3",
+      "text": "为了方便移动，有些地标搭建在很难走到的地方，也很难被发现。"
+    },
+    {
+      "region": "F20",
+      "label": "地标F20-17",
+      "src": "voice/explore/ef36717a5c42ac9c.mp3",
+      "text": "好像还有一个地标没有找到，不过也不急，可以慢慢找。"
+    },
+    {
+      "region": "F20",
+      "label": "地标F20-18",
+      "src": "voice/explore/930d42f8a41d8983.mp3",
+      "text": "F20的地标全都登录完了！看来我们已经去过大部分地方了！"
+    },
+    {
+      "region": "F25",
+      "label": "地标F25-01",
+      "src": "voice/explore/c9d6ad60d36e3f83.mp3",
+      "text": "水晶球里也有地标啊，这样探索会方便很多。"
+    },
+    {
+      "region": "F25",
+      "label": "地标F25-02",
+      "src": "voice/explore/7c44d6836a353706.mp3",
+      "text": "这次的转移地标也是研究部投放的。"
+    },
+    {
+      "region": "F25",
+      "label": "地标F25-03",
+      "src": "voice/explore/6dda09976826329f.mp3",
+      "text": "地标的标牌出现在这里会很奇怪吗？嗯……我觉得不奇怪。"
+    },
+    {
+      "region": "F25",
+      "label": "地标F25-04",
+      "src": "voice/explore/5f357858ed0494c4.mp3",
+      "text": "有了这个地标，我们可以回去休息一下再过来。"
+    },
+    {
+      "region": "F25",
+      "label": "地标F25-05",
+      "src": "voice/explore/8c5afd19b955536c.mp3",
+      "text": "应该还有一个地标，研究部的资料是这么说的。"
+    },
+    {
+      "region": "F25",
+      "label": "地标F25-06",
+      "src": "voice/explore/53255fbea5c66e2b.mp3",
+      "text": "所有地标都登录好了，希望下雪不会影响地标的位置。"
+    }
+  ],
+  "景点与照片": [
+    {
+      "region": "F07",
+      "label": "景点F07x-01",
+      "src": "voice/explore/2274ca810ac1f80f.mp3",
+      "text": "这是一台电视机？还是小水缸？小小的世界里有更小的箱子，难道在这里面还有一个世界？"
+    },
+    {
+      "region": "F07",
+      "label": "景点F07x-02",
+      "src": "voice/explore/d3606fea461db814.mp3",
+      "text": "灯光照到的地方有好多机械零件，是这些东西制造了这道光吗？说不定空间里也有我们熟悉的科学技术。"
+    },
+    {
+      "region": "F07",
+      "label": "景点F07x-03",
+      "src": "voice/explore/ebad954d9cb9544f.mp3",
+      "text": "这里看起来好熟悉，好像回到了樱庭世界一样……没想到倒过来的世界会变成这样的风景，真不可思议。"
+    },
+    {
+      "region": "F07",
+      "label": "景点F07x-04",
+      "src": "voice/explore/2f859417d2378c55.mp3",
+      "text": "书和笔变大了，房子却变小了，就像是变成了模型一样。这就是空间不可思议的地方。"
+    },
+    {
+      "region": "F07",
+      "label": "景点F07x-05",
+      "src": "voice/explore/26d6ca256ce2ff56.mp3",
+      "text": "蓝色的星球，有生命的地方，这里是我们生活的世界。它是不是很漂亮？希望它永远这样漂亮……"
+    },
+    {
+      "region": "F07",
+      "label": "景点F07x-06",
+      "src": "voice/explore/ea1bcebd9371d696.mp3",
+      "text": "转动的齿轮就像时间一样不会停下来等我们，也许就是它们维持着整个贝海姆世界的运作。"
+    },
+    {
+      "region": "F07",
+      "label": "景点F07x-07",
+      "src": "voice/explore/42a96c4aa0b6cc0f.mp3",
+      "text": "地球仪颠倒了，反过来想，其实是我们站在倒转的地方看它。逆转的是贝海姆世界还是我们？"
+    },
+    {
+      "region": "F07",
+      "label": "景点F07x-08",
+      "src": "voice/explore/c68ef7d74dcae8a6.mp3",
+      "text": "对称的钟楼有一种平衡的完美。贝海姆的世界整个空间看上去这样美丽，是不是也是因为这种完美？"
+    },
+    {
+      "region": "F07",
+      "label": "景点F07-01",
+      "src": "voice/explore/234c26e78e331535.mp3",
+      "text": "齿轮就像王冠一样，带动着整个转盘旋转，每根针都会路过时间的刻度 ……难道整个空间其实是一个钟表？"
+    },
+    {
+      "region": "F07",
+      "label": "景点F07-02",
+      "src": "voice/explore/a63768a1c5b30fc1.mp3",
+      "text": "齿轮一个套着一个不停运作，好像在给这个空间提供最基本的动力一样。 我们要不要借着这些动力上去？"
+    },
+    {
+      "region": "F07",
+      "label": "景点F07-03",
+      "src": "voice/explore/f110361bbcd6f340.mp3",
+      "text": "也许过去曾有人在这里阅读这些书。 只是沙漏的时间停下后，就再也没有人翻看了。"
+    },
+    {
+      "region": "F07",
+      "label": "景点F07-04",
+      "src": "voice/explore/2e880e748adec8bd.mp3",
+      "text": "这条路上的风景好像樱花庭园…… 说不定在过去，这两个空间是相连的。 空间里总是有这样不可思议的事。"
+    },
+    {
+      "region": "F07",
+      "label": "景点F07-05",
+      "src": "voice/explore/dd4eed322bf5c9d8.mp3",
+      "text": "以前的人们是怎么想到用钟表来表现时间的？ 一天的时间就在一个圆里，看起来是这么完美。"
+    },
+    {
+      "region": "F07",
+      "label": "景点F07-06",
+      "src": "voice/explore/4a180a14e997a709.mp3",
+      "text": "书架上摆着厚厚的书籍，除了羽毛笔和墨水瓶，还有一些像是实验用的玻璃瓶。 里面反射的是哪个世界呢？"
+    },
+    {
+      "region": "F07",
+      "label": "景点F07-07",
+      "src": "voice/explore/985c1e92fc46e90b.mp3",
+      "text": "据说贝海姆是第一个制造地球仪的人，他说，世界是圆的，可以航向任何地方。 这就是贝海姆世界的命名由来。"
+    },
+    {
+      "region": "F07",
+      "label": "景点F07-08",
+      "src": "voice/explore/1661310f254dd288.mp3",
+      "text": "螺旋的楼梯会去到多高的地方？ 看来我们离终点还很远，不过，路上有人陪伴就不会在意那些了。"
+    },
+    {
+      "region": "F10",
+      "label": "景点F10-01",
+      "src": "voice/explore/cb3da5c1bdcef694.mp3",
+      "text": "红丝绒蛋糕中央好像铺着一条红地毯， 听说走过去的人都会变成蛋糕世界的大明星！"
+    },
+    {
+      "region": "F10",
+      "label": "景点F10-02",
+      "src": "voice/explore/3eb61b92451f2393.mp3",
+      "text": "浮在空中的茶壶，彩虹和星星， 好像云端上漂浮着一个魔法般的梦……"
+    },
+    {
+      "region": "F10",
+      "label": "景点F10-03",
+      "src": "voice/explore/4a7cca7650156fee.mp3",
+      "text": "甜品上的砂糖在阳光下闪闪发光，融化成甜美的味道， 只是看着就能让人想到吃下去的甜蜜感觉。"
+    },
+    {
+      "region": "F10",
+      "label": "景点F10-04",
+      "src": "voice/explore/7ba66b48023563da.mp3",
+      "text": "小小的蛋糕包装，像咖啡店的设计。 在空间里，一个人的下午茶也会变成一场生日会的分量。"
+    },
+    {
+      "region": "F10",
+      "label": "景点F10-05",
+      "src": "voice/explore/1a33fa171ad84158.mp3",
+      "text": "是棉花糖做的云朵，还是云朵做的棉花糖？ 柔软的外表下藏着什么味道，只有尝一口才知道。"
+    },
+    {
+      "region": "F10",
+      "label": "景点F10-06",
+      "src": "voice/explore/69cd078448a212a6.mp3",
+      "text": "翠绿的薄荷，幽幽的茶香—— 泉水流淌的时候，总会吹起一阵这样的凉风。"
+    },
+    {
+      "region": "F11",
+      "label": "景点F11x-01",
+      "src": "voice/explore/8cd6767da09b620f.mp3",
+      "text": "水沿着竹筒落下，恰好落在这个水池里，所以这里才会开出这么美的花吗？ 好想多看一会儿这样的风景。"
+    },
+    {
+      "region": "F11",
+      "label": "景点F11x-02",
+      "src": "voice/explore/6af95671e5f5c30b.mp3",
+      "text": "这些美丽的纸伞竟然组成了一条路！ 沿着这里上去，一定会是个更美的地方吧！"
+    },
+    {
+      "region": "F11",
+      "label": "景点F11x-03",
+      "src": "voice/explore/6776a0e53ad539ae.mp3",
+      "text": "不知道从哪里落下来的水，变成了一个小小的瀑布。 还有莲花、灯笼、磐石……在这里，感觉心都静下来了。"
+    },
+    {
+      "region": "F11",
+      "label": "景点F11x-04",
+      "src": "voice/explore/bf28429dfac7a271.mp3",
+      "text": "夜晚的树上挂满了灯笼，一盏盏的灯火就像是连接到每个角落的路。 我们接下来要去哪里呢？"
+    },
+    {
+      "region": "F11",
+      "label": "照片F11x-01",
+      "src": "voice/explore/788e96ded38e528f.mp3",
+      "text": "这里也有四张照片……会不会是拍照的人不小心丢在这里的？"
+    },
+    {
+      "region": "F11",
+      "label": "照片F11x-02",
+      "src": "voice/explore/9b169f6082439845.mp3",
+      "text": "照片上的景色好好看啊，如果到拍照地点看看，可能会有不一样的感觉。"
+    },
+    {
+      "region": "F11",
+      "label": "照片F11x-03",
+      "src": "voice/explore/242eddfe764a31b5.mp3",
+      "text": "这些照片真的好有意思，感觉留下照片的应该是一个很有情趣的人。"
+    },
+    {
+      "region": "F11",
+      "label": "照片F11x-04",
+      "src": "voice/explore/c483ce23b5140fe6.mp3",
+      "text": "这里居然也有照片，看来这个人很喜欢拍照，说不定我们有一天能找到他。"
+    },
+    {
+      "region": "F11",
+      "label": "景点F11-01",
+      "src": "voice/explore/3136e3ee7bdf8e79.mp3",
+      "text": "松树枝上竟然有一把超大的折扇！这么大就没法收拢起来了…… 既然它一直这样打开着，也许我们可以上去看看？"
+    },
+    {
+      "region": "F11",
+      "label": "景点F11-02",
+      "src": "voice/explore/a360cb2ae5f42938.mp3",
+      "text": "阳光像花瓣，纸伞像涟漪，转个不停的水车就像摩天轮一样！ 要是也能乘着它往上去就好了。"
+    },
+    {
+      "region": "F11",
+      "label": "景点F11-03",
+      "src": "voice/explore/766357991a0d5f50.mp3",
+      "text": "高台上的小屋就像是秘密基地，不知道里面有些什么呢？ 趁还没被别人发现，在这里多待一会儿吧。"
+    },
+    {
+      "region": "F11",
+      "label": "景点F11-04",
+      "src": "voice/explore/05aaaa1c9649499b.mp3",
+      "text": "据说鸟居是分隔人世与神的大门。是因为鸟居之后的风景更美丽吗？ 还是说，走进那里的人都变得像神一样无欲无求？"
+    },
+    {
+      "region": "F11",
+      "label": "照片F11-01",
+      "src": "voice/explore/493dd4cb153f6a94.mp3",
+      "text": "为什么这里会有四张照片呢？拍的地方好像就在这附近，我们去找找吧。"
+    },
+    {
+      "region": "F11",
+      "label": "照片F11-02",
+      "src": "voice/explore/d7f492c3623a7b3d.mp3",
+      "text": "不知道是谁留下了这些照片，把照片当作线索，能找到拍照的人吗？"
+    },
+    {
+      "region": "F11",
+      "label": "照片F11-03",
+      "src": "voice/explore/292d90597735bad8.mp3",
+      "text": "每个漂亮的景点边都有他的照片，拍照的人一定是一个很喜欢旅行的人吧。"
+    },
+    {
+      "region": "F11",
+      "label": "照片F11-04",
+      "src": "voice/explore/3abc5dd83d45c96c.mp3",
+      "text": "要是以后有机会见到拍照的人就好了，不过也说不定他就在我们身边呢！"
+    },
+    {
+      "region": "F20",
+      "label": "景点F20-01",
+      "src": "voice/explore/aae6aa0ffe5298d5.mp3",
+      "text": "以前的人把绿色的蔬菜叫翡翠，白色的叫白玉，放在一起名贵又吉利。"
+    },
+    {
+      "region": "F20",
+      "label": "景点F20-02",
+      "src": "voice/explore/47277171502d7e87.mp3",
+      "text": "快看，那些黑黑白白的芝麻团子是大熊猫的样子！好可爱啊~"
+    },
+    {
+      "region": "F20",
+      "label": "景点F20-03",
+      "src": "voice/explore/aeeffd54ce1cb699.mp3",
+      "text": "一串串的食物好像美食的森林，说的我都有点饿了……"
+    },
+    {
+      "region": "F20",
+      "label": "景点F20-04",
+      "src": "voice/explore/e3428851d1db33a2.mp3",
+      "text": "那些白色的小山原来是一个个包子！包子包子，包了什么馅儿？"
+    },
+    {
+      "region": "F20",
+      "label": "景点F20-05",
+      "src": "voice/explore/3a73b634f25115fa.mp3",
+      "text": "大大的熊猫躺在菜心里，它是不是吃饱了在睡觉？嘘，不要吵醒它。"
+    },
+    {
+      "region": "F20",
+      "label": "景点F20-06",
+      "src": "voice/explore/773a55d6dfdc18b5.mp3",
+      "text": "有甘苦的味道，也有甘醇的香气。静下心来，慢慢品出回味。"
+    },
+    {
+      "region": "F25",
+      "label": "景点F25-01",
+      "src": "voice/explore/ee5a8f07c2238b2e.mp3",
+      "text": "这是冰雪作成的小屋，虽然看起来很冷，但其实里面很保暖。 不知道企鹅欢不欢迎我们。"
+    },
+    {
+      "region": "F25",
+      "label": "景点F25-02",
+      "src": "voice/explore/58eb2fb96076de2b.mp3",
+      "text": "雪白的云朵点缀在空中，踩在云上可以发现新的道路。 嗯？好像还发现了别的东西？"
+    },
+    {
+      "region": "F25",
+      "label": "景点F25-03",
+      "src": "voice/explore/88f8612a615b08f9.mp3",
+      "text": "礼物盒堆成的小山拦在了火车的轨道上， 幸好盒子是空心的，这样就能安全通过了。"
+    },
+    {
+      "region": "F25",
+      "label": "照片F25-01",
+      "src": "voice/explore/3659beae38b20bfd.mp3",
+      "text": "这是哪里的照片？我总感觉见过……"
+    },
+    {
+      "region": "F25",
+      "label": "照片F25-02",
+      "src": "voice/explore/0e0ea0ea989cccc6.mp3",
+      "text": "水晶球里有这样的地方吗？我们找找。"
+    },
+    {
+      "region": "F25",
+      "label": "照片F25-03",
+      "src": "voice/explore/597a3f480340467f.mp3",
+      "text": "我们往前走是不是能找到这个地方？"
+    }
+  ],
+  "发现水晶": [
+    {
+      "region": "F07",
+      "label": "水晶F07x-01",
+      "src": "voice/explore/ac3e3ae6b2f2a367.mp3",
+      "text": "前面也有一些水晶，我们一边探索一边收集吧？"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07x-02",
+      "src": "voice/explore/93acdf1408eb3e66.mp3",
+      "text": "稳定环能自动收集水晶，走着走着就收集到了！"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07x-03",
+      "src": "voice/explore/859c6918655b4fc5.mp3",
+      "text": "水晶的声音真好听，我都有点想唱歌了。"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07x-04",
+      "src": "voice/explore/cbff5b12ed0980c2.mp3",
+      "text": "水晶要是能做成装饰品，应该会很漂亮吧。"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07x-05",
+      "src": "voice/explore/1f4fa597b5a5f750.mp3",
+      "text": "这里也有水晶！"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07x-06",
+      "src": "voice/explore/3cddfffc24191733.mp3",
+      "text": "收集了一颗水晶就总想全收集完，其实也不用那么急着。"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07x-07",
+      "src": "voice/explore/5311a59931f3991d.mp3",
+      "text": "不知道为什么，自然形成的水晶，大小好像都差不太多。"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07x-08",
+      "src": "voice/explore/945c430425b2cb8c.mp3",
+      "text": "氤元素形成水晶后再采集是不影响空间稳定的，随便采多少都行！"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07x-09",
+      "src": "voice/explore/19922bed841ce024.mp3",
+      "text": "小心！原来这个是水晶？我还以为是玻璃碎片。"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07x-10",
+      "src": "voice/explore/1ced5cc9387da6b8.mp3",
+      "text": "又发现了一颗水晶！"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07x-11",
+      "src": "voice/explore/99f16dee15da15cc.mp3",
+      "text": "如果放着不管，水晶会不会越长越大？"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07x-12",
+      "src": "voice/explore/cdf9668617ebaed0.mp3",
+      "text": "摸到水晶的时候小心别划到手。"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07x-13",
+      "src": "voice/explore/22d6dcb4ab5fd719.mp3",
+      "text": "水晶的附近可能也有灰物，灰物也是因元素组成的。"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07x-14",
+      "src": "voice/explore/ee514e3908fd896e.mp3",
+      "text": "水晶在暗处闪闪发光，有点像宿舍走廊的小夜灯。"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07x-15",
+      "src": "voice/explore/1f420a73b68e061b.mp3",
+      "text": "上面那个亮亮的东西…也是水晶吗？"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07x-16",
+      "src": "voice/explore/b373197d43909d76.mp3",
+      "text": "不用急着全收集完，可以先休息一会再来。"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07x-17",
+      "src": "voice/explore/905360a12cadcf92.mp3",
+      "text": "去做任务的路上也能收集到不少水晶，稳定器真的很方便！"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07x-18",
+      "src": "voice/explore/de768012438b4e38.mp3",
+      "text": "不知道有没有花朵形状的水晶，铺在地上一定很好看。"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07x-19",
+      "src": "voice/explore/bfd02c93bbdab1a9.mp3",
+      "text": "有些水晶浮在很高的地方，收集的时候小心一点，别掉下去了。"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07x-20",
+      "src": "voice/explore/cc3c72dcc8528e7d.mp3",
+      "text": "为什么有些水晶会飘在灰物的头上呢？难道是……灰物的阴谋！"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07x-21",
+      "src": "voice/explore/a9fef44afc14baa3.mp3",
+      "text": "好漂亮的水晶啊！"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07x-22",
+      "src": "voice/explore/63a7828ab25fabb7.mp3",
+      "text": "又收集到一颗！"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07x-23",
+      "src": "voice/explore/8f8a47726ff7e132.mp3",
+      "text": "很像玻璃杯碰在一起的声音！"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07x-24",
+      "src": "voice/explore/752129430030a004.mp3",
+      "text": "资源部收集水晶的方法好像和我们不太一样。"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07x-38",
+      "src": "voice/explore/e0e6bd4ffe2421a6.mp3",
+      "text": "你在收集水晶？我刚好听到！"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07x-39",
+      "src": "voice/explore/ff34ed25772e9786.mp3",
+      "text": "有些水晶手指可以穿过去，就像全息投影，真的很神奇！"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07x-40",
+      "src": "voice/explore/b6c374bdb5c2d342.mp3",
+      "text": "这是什么？有点刺眼……原来是水晶反射的灯光！"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07x-41",
+      "src": "voice/explore/f88cd5803f7ea1d7.mp3",
+      "text": "芳汀说这颗水晶是刚刚形成的……奇怪，她是怎么看出来的？"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07x-42",
+      "src": "voice/explore/9e6582c77e358ffc.mp3",
+      "text": "收集到高处的时候要小心，掉下去摔伤就不好了。"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07x-43",
+      "src": "voice/explore/055ff30374cfe774.mp3",
+      "text": "装置检测到还有一些水晶没收集完。"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07x-44",
+      "src": "voice/explore/e9ed8602f2a4bd59.mp3",
+      "text": "莹莹玩过一个“吃豆豆”的跑酷游戏，有点像我们收集水晶。"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07x-45",
+      "src": "voice/explore/20280439dd31bc24.mp3",
+      "text": "不知道研究部会用多余的水晶做什么实验……"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-01",
+      "src": "voice/explore/da4ea83754c044b7.mp3",
+      "text": "有些可能藏在比较难以到达的地方，但是我相信你没问题的！"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-02",
+      "src": "voice/explore/364c1be1002719cb.mp3",
+      "text": "这里的水晶原来是长这样子的啊。"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-04",
+      "src": "voice/explore/910e6afad48b0704.mp3",
+      "text": "啊……我刚才差点撞到头，还好没事。"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-05",
+      "src": "voice/explore/2f4ea33ab00930c5.mp3",
+      "text": "会不会还有没收集到的东西，需要用别的方式才能看到？"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-06",
+      "src": "voice/explore/31d6957bbf27624a.mp3",
+      "text": "其实我们日常的工作是收集水晶。"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-07",
+      "src": "voice/explore/02740622f5033957.mp3",
+      "text": "我看到水晶就会想去捡，你呢？"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-08",
+      "src": "voice/explore/39bbf4e3687f06aa.mp3",
+      "text": "这是我们收集到的第几颗水晶？"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-09",
+      "src": "voice/explore/53624ae1cacc96f8.mp3",
+      "text": "是不是累了？疲劳工作可是很危险的，那我们劳逸结合，休息一下吧。"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-10",
+      "src": "voice/explore/bb758ee894520966.mp3",
+      "text": "虽然工作中聊天不太好，不过偶尔也想听听你的意见。"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-11",
+      "src": "voice/explore/e359cf2290060e6c.mp3",
+      "text": "今天的阳光真好，把这次的工作当作郊游也不错~"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-12",
+      "src": "voice/explore/3058e9ad74561d13.mp3",
+      "text": "如果这个世界到处都开着花就好了，我一直好想看大片大片的花啊~"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-13",
+      "src": "voice/explore/46530b5b90a8b86b.mp3",
+      "text": "水晶虽然很重要，但也不能忘了任务。"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-14",
+      "src": "voice/explore/f0b329c88ce92b49.mp3",
+      "text": "能边做任务边收集水晶，真是一举两得！"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-15",
+      "src": "voice/explore/7cbe9fa211988eff.mp3",
+      "text": "最近感觉收集好开心啊，不只是我，其他探索员都这么说。"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-16",
+      "src": "voice/explore/d2d4825e352b445b.mp3",
+      "text": "停下来的时候可以翻翻背包，说不定我们发现了很好玩的东西！"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-17",
+      "src": "voice/explore/1418c533dd76e90d.mp3",
+      "text": "这里有好多水晶！幸好稳定环有自动收集功能。"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-18",
+      "src": "voice/explore/1a6bea1417bf16aa.mp3",
+      "text": "收集到的东西可以在专门的页面里查看，有空我们一起看看？"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-19",
+      "src": "voice/explore/8a5ba5b8b067e4ff.mp3",
+      "text": "好厉害啊，我们已经收集了那么多水晶！"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-20",
+      "src": "voice/explore/bf05f1bdedc133ce.mp3",
+      "text": "要是累了就回广场休息一下吧？博士总说，收集不急在一时。"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-21",
+      "src": "voice/explore/532a47803884fabb.mp3",
+      "text": "我有点喜欢这里的风景，我们在这里多看一会儿好不好？"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-22",
+      "src": "voice/explore/afaef0eb42d192bb.mp3",
+      "text": "太沉迷收集水晶会不会错过什么收集品？"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-23",
+      "src": "voice/explore/a56ab745be13ef01.mp3",
+      "text": "为了水晶，稍微绕点路吧！"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-24",
+      "src": "voice/explore/86d33d188cf9eeda.mp3",
+      "text": "会不会有什么没收集到？没关系，我们可以慢慢找。"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-25",
+      "src": "voice/explore/76e54e9b8b3b126d.mp3",
+      "text": "也许可以试试看解决一些奇怪的谜题，说不定也能发现好东西。"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-26",
+      "src": "voice/explore/ba367baf497e2b10.mp3",
+      "text": "收集到的东西不一定有用，但也不能扔在地上。就算是垃圾也要打扫干净！"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-27",
+      "src": "voice/explore/c3d588bb83a535af.mp3",
+      "text": "习惯了空间里东西的大小，有时候会不确定公司门口的广场是大还是小……"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-28",
+      "src": "voice/explore/0c6bb9329740ea21.mp3",
+      "text": "咖啡店的东西很好喝吗？我看到你经常在那里看简历，一定很好喝吧！"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-29",
+      "src": "voice/explore/58c1d53c927655a9.mp3",
+      "text": "这次探索结束，我想回老家结婚——以前的探索员很喜欢说这句话！"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-30",
+      "src": "voice/explore/b567a46dc5b35c13.mp3",
+      "text": "探索就像冒险一样，一定会成为我们以后美好的回忆。"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-32",
+      "src": "voice/explore/178a67604c47ac49.mp3",
+      "text": "荧荧说刚才那颗水晶比平时的大一点，是这样吗？"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-33",
+      "src": "voice/explore/6dbb714f0c35cd86.mp3",
+      "text": "我听芳汀说以前收集水晶很辛苦。"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-34",
+      "src": "voice/explore/8935d996097cc130.mp3",
+      "text": "不知道以前的探索员怎么收集水晶呢？"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-35",
+      "src": "voice/explore/c06759550fd66116.mp3",
+      "text": "只收集小水晶就行，大的就交给资源部吧。"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-36",
+      "src": "voice/explore/45cb1875bed1fed9.mp3",
+      "text": "刚才的闪光只是水晶吗？我还以为是收集品呢。"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-37",
+      "src": "voice/explore/a26677c42f8dc714.mp3",
+      "text": "在黑黑的地方水晶就像提灯一样漂亮！"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-38",
+      "src": "voice/explore/901aec1d60c3d8b0.mp3",
+      "text": "不知道前面还有没有需要收集的东西。"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-39",
+      "src": "voice/explore/91d86b10c9310017.mp3",
+      "text": "你觉得接下来该往哪儿走？这边？"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-40",
+      "src": "voice/explore/60c53260f18c3166.mp3",
+      "text": "都收集好了！我们继续往前走吧。"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-41",
+      "src": "voice/explore/7f99c001f193cec8.mp3",
+      "text": "我不太说因结晶是因为水晶比较顺口。"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-42",
+      "src": "voice/explore/9c6445827a26e326.mp3",
+      "text": "今天的报告我已经写完了！"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-43",
+      "src": "voice/explore/8ca189d4e1fb4475.mp3",
+      "text": "要休息一下吗？"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-44",
+      "src": "voice/explore/99eda29d60ffdb28.mp3",
+      "text": "水晶透过来的光好闪亮啊。"
+    },
+    {
+      "region": "F07",
+      "label": "水晶F07-45",
+      "src": "voice/explore/a7d8ec5db22150ce.mp3",
+      "text": "我们收集的水晶资源会不会比资源部还多？"
+    },
+    {
+      "region": "F10",
+      "label": "水晶F10-01",
+      "src": "voice/explore/7df666fcc9301416.mp3",
+      "text": "我在网上查到过方形的生日蛋糕， 说不定这个蛋糕世界也是为了谁的生日才做出来的。"
+    },
+    {
+      "region": "F10",
+      "label": "水晶F10-02",
+      "src": "voice/explore/9b1017eaba6eaca9.mp3",
+      "text": "那个红红的是……（咽口水）"
+    },
+    {
+      "region": "F10",
+      "label": "水晶F10-03",
+      "src": "voice/explore/1b19468c34373479.mp3",
+      "text": "水晶有点像草莓味的水果糖。"
+    },
+    {
+      "region": "F10",
+      "label": "水晶F10-04",
+      "src": "voice/explore/a45bf8f5c4761805.mp3",
+      "text": "踩在软绵绵的蛋糕上是什么感觉？"
+    },
+    {
+      "region": "F10",
+      "label": "水晶F10-05",
+      "src": "voice/explore/6cc4cc69e87fabed.mp3",
+      "text": "奶油和果酱上有点滑，走在上面要小心一点。"
+    },
+    {
+      "region": "F10",
+      "label": "水晶F10-06",
+      "src": "voice/explore/a0807a0d901da8a8.mp3",
+      "text": "听说F10的空间结构在早期很不稳定。 像这样的气体矿晶是后来才形成的。"
+    },
+    {
+      "region": "F10",
+      "label": "水晶F10-07",
+      "src": "voice/explore/9ef0b048e0fa5c38.mp3",
+      "text": "小伏之前说，在这片空间里，她要使劲忍住不吃水晶。"
+    },
+    {
+      "region": "F10",
+      "label": "水晶F10-08",
+      "src": "voice/explore/640ee9ac7184ed92.mp3",
+      "text": "这里的奶油球像小贝壳一样，排列的好整齐啊。"
+    },
+    {
+      "region": "F10",
+      "label": "水晶F10-09",
+      "src": "voice/explore/15cc3c7e94582771.mp3",
+      "text": "一颗……又一颗！"
+    },
+    {
+      "region": "F10",
+      "label": "水晶F10-10",
+      "src": "voice/explore/711da80dd02d80d4.mp3",
+      "text": "红红的水晶点缀在草莓蛋糕上，看起来好有食欲……"
+    },
+    {
+      "region": "F10",
+      "label": "水晶F10-11",
+      "src": "voice/explore/29cdf22428d6151e.mp3",
+      "text": "我也想学做蛋糕了，改天去咖啡店，向小梓请教一下吧。"
+    },
+    {
+      "region": "F10",
+      "label": "水晶F10-12",
+      "src": "voice/explore/e3de989876f77786.mp3",
+      "text": "如果在生日那天，能有一个像这里这么大的蛋糕， 边吃边探索……嗯……好像吃不完。"
+    },
+    {
+      "region": "F10",
+      "label": "水晶F10-13",
+      "src": "voice/explore/6f40f6f547546f7c.mp3",
+      "text": "灰物也会更喜欢吃这片空间的水晶吗？"
+    },
+    {
+      "region": "F10",
+      "label": "水晶F10-14",
+      "src": "voice/explore/21885e1b66a24d7a.mp3",
+      "text": "每次引导完这片空间的探索，我都很想去咖啡店……"
+    },
+    {
+      "region": "F10",
+      "label": "水晶F10-15",
+      "src": "voice/explore/5f7292384e716e71.mp3",
+      "text": "声音脆脆的，像踩在装冰淇淋的杯子里！"
+    },
+    {
+      "region": "F10",
+      "label": "水晶F10-16",
+      "src": "voice/explore/c09d6f788aef1c8d.mp3",
+      "text": "听说在蛋糕世界里也可以钓鱼，这里的鱼是吃蛋糕长大的吗？"
+    },
+    {
+      "region": "F10",
+      "label": "水晶F10-17",
+      "src": "voice/explore/58900407e844dfd0.mp3",
+      "text": "我想到了一个叫“糖果屋”的故事，糖果屋里住着魔女……"
+    },
+    {
+      "region": "F10",
+      "label": "水晶F10-18",
+      "src": "voice/explore/acad8e68e1afabc4.mp3",
+      "text": "好怀念的味道……想吃这个味道的蛋糕了。"
+    },
+    {
+      "region": "F10",
+      "label": "水晶F10-19",
+      "src": "voice/explore/d6502f09b8b6b6bd.mp3",
+      "text": "……刚才的是？ 啊，我好像在咖啡店的玻璃柜里看见过一样的蛋糕。"
+    },
+    {
+      "region": "F10",
+      "label": "水晶F10-20",
+      "src": "voice/explore/4f0b634bb484de0d.mp3",
+      "text": "是水晶，还是超级小的小樱桃？"
+    },
+    {
+      "region": "F10",
+      "label": "水晶F10-21",
+      "src": "voice/explore/aca59acff0a7fe0d.mp3",
+      "text": "……这个声音，偶尔会让人想起八音盒的音乐。"
+    },
+    {
+      "region": "F10",
+      "label": "水晶F10-22",
+      "src": "voice/explore/9f80c701348711dd.mp3",
+      "text": "蛋糕的装饰都是奶油做成的吗？"
+    },
+    {
+      "region": "F10",
+      "label": "水晶F10-23",
+      "src": "voice/explore/300aaf2ac4f4083c.mp3",
+      "text": "故事里的魔女茶会，也许就是这里的样子。"
+    },
+    {
+      "region": "F10",
+      "label": "水晶F10-24",
+      "src": "voice/explore/d3943a0e711c739f.mp3",
+      "text": "有空把孩子们带来这里玩吧，他们一定会喜欢的！"
+    },
+    {
+      "region": "F10",
+      "label": "水晶F10-25",
+      "src": "voice/explore/841112a1b398f703.mp3",
+      "text": "魔女真的存在吗，如果存在，该怎么找到她…… 现在的我，有时也会这么想。"
+    },
+    {
+      "region": "F10",
+      "label": "水晶F10-26",
+      "src": "voice/explore/ec5448a8f173d453.mp3",
+      "text": "你收集了好多水晶！"
+    },
+    {
+      "region": "F10",
+      "label": "水晶F10-27",
+      "src": "voice/explore/83cfe2cbe07f9b81.mp3",
+      "text": "一些水晶悬浮的位置刚好做蛋糕装饰，都有点舍不得捡了……"
+    },
+    {
+      "region": "F10",
+      "label": "水晶F10-28",
+      "src": "voice/explore/a9dffe7094c9ee29.mp3",
+      "text": "这里的水晶都有一股甜甜的味道。"
+    },
+    {
+      "region": "F10",
+      "label": "水晶F10-29",
+      "src": "voice/explore/1c64c219b2b3193e.mp3",
+      "text": "妙和可可都觉得，这里很适合举办茶会！"
+    },
+    {
+      "region": "F10",
+      "label": "水晶F10-30",
+      "src": "voice/explore/f990969eda18a540.mp3",
+      "text": "不知不觉中收集了好多，也走了好远的路， 出去之后奖励自己一个小蛋糕吧！"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11x-01",
+      "src": "voice/explore/a9f38467c13a3e02.mp3",
+      "text": "水晶是不占背包空间的，想收集多少就收集多少。"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11x-02",
+      "src": "voice/explore/ab203d9d7d21aa6a.mp3",
+      "text": "水晶的声音连在一起就像来自空间的歌声，是不是听上去很浪漫？"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11x-03",
+      "src": "voice/explore/bd45b940a2b5f2a6.mp3",
+      "text": "其实水晶有各式各样的颜色，会看到哪种颜色好像和地方有关。"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11x-04",
+      "src": "voice/explore/23734dd0dc7a338d.mp3",
+      "text": "不知道会不会有公司以外的人也在收集水晶……"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11x-05",
+      "src": "voice/explore/75b70b83bf1c4c7e.mp3",
+      "text": "又收集了好多水晶啊！我们是不是太努力了？"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11x-06",
+      "src": "voice/explore/f172935d80e0a52e.mp3",
+      "text": "感觉最近水晶变少了，是其他小队也在这里吗？那我们也不能输！"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11x-07",
+      "src": "voice/explore/4b607e14d0f6cc9d.mp3",
+      "text": "刚才资源部在走廊掉了好多水晶，让大家帮忙捡，感觉就像探索一样！"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11x-08",
+      "src": "voice/explore/9b55f2cccef687cd.mp3",
+      "text": "我好像在谁的办公桌上见过水晶做的装饰品，他们说那个叫限定手办。"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11x-09",
+      "src": "voice/explore/ac10d0ad08ab82af.mp3",
+      "text": "要是不同颜色的水晶是不一样的属性，那样就更像游戏了呢！"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11x-10",
+      "src": "voice/explore/13d55d136fb4c9c7.mp3",
+      "text": "虽然收集了很多水晶，但用起来也很快，所以当然是越多越好！"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11x-11",
+      "src": "voice/explore/31d37b5308fd49ec.mp3",
+      "text": "这片水晶在的地方好漂亮啊，再多看一眼……嗯，果然很漂亮！"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11x-12",
+      "src": "voice/explore/405ca311e9514bd8.mp3",
+      "text": "如果和游戏一样，水晶能当钱来用，我们现在已经是有钱人了吧？"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11x-13",
+      "src": "voice/explore/24bf876c3a4bfe52.mp3",
+      "text": "水晶是根据某种规律结晶化的空气，但是这个规律到底是什么我们还不知道……"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11x-14",
+      "src": "voice/explore/6e6c07da8e424991.mp3",
+      "text": "误入空间的人捡到水晶后会拿来做什么呢？应该不会拿来吃吧……"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11x-15",
+      "src": "voice/explore/42fdd6a43d4f65d1.mp3",
+      "text": "以前看到过人的身体上长水晶的游戏，要是我们也变成那样该怎么办呀？"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11x-16",
+      "src": "voice/explore/514f2387ce70a707.mp3",
+      "text": "还好敌人对水晶没兴趣，不会抢我们的东西……那他们为什么要攻击我们？"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11x-17",
+      "src": "voice/explore/3a5db43b61391d90.mp3",
+      "text": "我听说以前有水晶能让人变成魔法少女，不过水晶碎了人也会死，好危险啊。"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11x-18",
+      "src": "voice/explore/cbc5d6de36dcb51a.mp3",
+      "text": "你找水晶的速度比我快了！要不要也来试试做引导员？我们可以坐一起~"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11x-19",
+      "src": "voice/explore/f9bac510e3b99740.mp3",
+      "text": "还没有设备可以帮助色觉障碍的探索员识别水晶，这也是我们引导工作的意义。"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11x-20",
+      "src": "voice/explore/f12ede18a32c2c7b.mp3",
+      "text": "要是收集到100颗、1000颗、10000颗水晶都会有成就就好了！"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11-01",
+      "src": "voice/explore/5e7268e424de512e.mp3",
+      "text": "水晶是可以收集的资源，看见的话不要犹豫马上过去拿起来吧！"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11-02",
+      "src": "voice/explore/d03621eb138e74f0.mp3",
+      "text": "我喜欢捡水晶的声音！"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11-03",
+      "src": "voice/explore/053aba1171230cce.mp3",
+      "text": "水晶的全称是斯坦因结晶，简称因结晶，不过我还是喜欢叫它水晶。"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11-04",
+      "src": "voice/explore/5a0262fd2ca290d1.mp3",
+      "text": "因结晶是一种气体矿晶，所以经常会浮在半空中，就像是气球一样！"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11-05",
+      "src": "voice/explore/3d5ed24171bebf26.mp3",
+      "text": "注意到水晶的收集量后就会想凑个整数，这算是强迫症吗？"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11-06",
+      "src": "voice/explore/5832d76760cd2372.mp3",
+      "text": "我们使用的设备都是以水晶作为能源，所以定期收集是很重要的。"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11-07",
+      "src": "voice/explore/0694f8e0236c9ae2.mp3",
+      "text": "收集水晶也是为了自己，因为稳定器也需要消耗能源。"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11-08",
+      "src": "voice/explore/99f13e0f6e3fd3fc.mp3",
+      "text": "博士说，水晶是可再生的资源，所以不用担心枯竭。"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11-09",
+      "src": "voice/explore/4716fe55536d9e64.mp3",
+      "text": "一闪一闪的好漂亮啊，要是能把水晶装饰在公司里就好了。"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11-10",
+      "src": "voice/explore/560dc263645beb9c.mp3",
+      "text": "收集到100颗水晶后加一条命！要是在游戏里就会这么设定吧。"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11-11",
+      "src": "voice/explore/682b53e71cde4fa1.mp3",
+      "text": "看来你非常喜欢到处寻找这些漂亮的水晶。"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11-12",
+      "src": "voice/explore/a7beae1df6e71c5e.mp3",
+      "text": "我听说私底下有人在收购水晶……个人要怎么用这个呢？我没学过。"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11-13",
+      "src": "voice/explore/9d734bdf894ef34f.mp3",
+      "text": "要是像游戏里那样，可以在同一个地方反复刷出水晶该多方便啊~"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11-14",
+      "src": "voice/explore/40c71dc1778d1d00.mp3",
+      "text": "水晶是红色的，所以是草莓味的吗？或者樱桃味？请放心，我不会吃的。"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11-15",
+      "src": "voice/explore/f44bf40f875d8eca.mp3",
+      "text": "要收集多少才能换到公司餐厅的梦幻豪华限定套餐（加量）呢？"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11-16",
+      "src": "voice/explore/5b8dcf36c7b789b7.mp3",
+      "text": "嗯~? 啊不好意思，刚才走神了…是又发现什么了吗？"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11-17",
+      "src": "voice/explore/85f223dc755040cc.mp3",
+      "text": "水晶是幻想世界永恒不变的主题！我看游戏里都是这样设定的。"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11-18",
+      "src": "voice/explore/5ec793183430a353.mp3",
+      "text": "听说以前有个以水晶为主题的游戏，里面的女主角唱歌很好听的，我也想试试。"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11-19",
+      "src": "voice/explore/85a6f922d37bfcff.mp3",
+      "text": "传说中的贤者之石似乎也是一块红色的水晶，不知道和因结晶是不是一样……"
+    },
+    {
+      "region": "F11",
+      "label": "水晶F11-20",
+      "src": "voice/explore/1ce4b939ec963892.mp3",
+      "text": "收集的资源越多，工作评价就越高，我们说不定会是今年的优秀员工？"
+    },
+    {
+      "region": "F20",
+      "label": "水晶F20-01",
+      "src": "voice/explore/259e2103d26e422a.mp3",
+      "text": "这片空间和水晶的颜色很搭！"
+    },
+    {
+      "region": "F20",
+      "label": "水晶F20-02",
+      "src": "voice/explore/7bf7a48e6b3bc29a.mp3",
+      "text": "有探索员走着走着就咬了一口地面，后来……我还是不说了。"
+    },
+    {
+      "region": "F20",
+      "label": "水晶F20-03",
+      "src": "voice/explore/19dbf5a35b4ad6ad.mp3",
+      "text": "找东西的同时，旁边的水晶也可以顺便收集一下。"
+    },
+    {
+      "region": "F20",
+      "label": "水晶F20-04",
+      "src": "voice/explore/afe21122930caeb7.mp3",
+      "text": "水晶到底是怎么成型的呢……"
+    },
+    {
+      "region": "F20",
+      "label": "水晶F20-05",
+      "src": "voice/explore/1d09bff912212205.mp3",
+      "text": "研究员说，水晶的稳定性不太会受到环境的影响。"
+    },
+    {
+      "region": "F20",
+      "label": "水晶F20-06",
+      "src": "voice/explore/a9c3f6b235316bd6.mp3",
+      "text": "以前的人把水晶叫作“千年冰”，因为水晶像冰块一样透明却不会融化。"
+    },
+    {
+      "region": "F20",
+      "label": "水晶F20-07",
+      "src": "voice/explore/28edcf62d3429098.mp3",
+      "text": "水晶在古代还有一个名字，叫作“水玉”，玉是很贵重的矿石吧？"
+    },
+    {
+      "region": "F20",
+      "label": "水晶F20-08",
+      "src": "voice/explore/c0c0209ad4d02bf6.mp3",
+      "text": "听说有一种火锅是用石头煮出来的，水晶也算是石头吗？"
+    },
+    {
+      "region": "F20",
+      "label": "水晶F20-09",
+      "src": "voice/explore/d05621c41b253e4a.mp3",
+      "text": "红红的水晶在火锅里，我还以为是小辣椒。"
+    },
+    {
+      "region": "F20",
+      "label": "水晶F20-10",
+      "src": "voice/explore/b4a4fdfa5945115e.mp3",
+      "text": "咦？白锅里混进了辣味的东西吗？啊，不对，是水晶！"
+    },
+    {
+      "region": "F20",
+      "label": "水晶F20-11",
+      "src": "voice/explore/097c06835b3ef8e5.mp3",
+      "text": "因为红锅是红色的，水晶浮在上面不太显眼，但在白锅就不一样了。"
+    },
+    {
+      "region": "F20",
+      "label": "水晶F20-12",
+      "src": "voice/explore/846500c288e8ae88.mp3",
+      "text": "透过水晶看到的东西都是红红的，白锅也变成红色的了。"
+    },
+    {
+      "region": "F20",
+      "label": "水晶F20-13",
+      "src": "voice/explore/b7ef69a2b74433d1.mp3",
+      "text": "原来是水晶，我还以为是咕噜咕噜冒出来的小水珠！"
+    },
+    {
+      "region": "F20",
+      "label": "水晶F20-14",
+      "src": "voice/explore/02cd1272f3ecf14b.mp3",
+      "text": "蒸汽在水晶的表面也不会形成水雾，而是直接穿过去了，好神奇啊！"
+    },
+    {
+      "region": "F20",
+      "label": "水晶F20-15",
+      "src": "voice/explore/7f1513ae74db4fec.mp3",
+      "text": "小伏说水晶是没有味道的……难道她吃过？！"
+    },
+    {
+      "region": "F20",
+      "label": "水晶F20-16",
+      "src": "voice/explore/e85cf0b249f78abd.mp3",
+      "text": "排列在一起的水晶有点像冰糖葫芦，虎虎是这么说的。"
+    },
+    {
+      "region": "F20",
+      "label": "水晶F20-17",
+      "src": "voice/explore/e047ab5aaa183a80.mp3",
+      "text": "冰糖葫芦滴下的红色糖汁，凝固了之后和水晶很像。"
+    },
+    {
+      "region": "F20",
+      "label": "水晶F20-18",
+      "src": "voice/explore/720d3e9ca443f0c4.mp3",
+      "text": "好好听的音乐……咦，原来是你在收集水晶啊？"
+    },
+    {
+      "region": "F20",
+      "label": "水晶F20-19",
+      "src": "voice/explore/c996511299ac638a.mp3",
+      "text": "勺子和碗碰在一起，也会有这样的声音。"
+    },
+    {
+      "region": "F20",
+      "label": "水晶F20-20",
+      "src": "voice/explore/ff4b69b97ba52f9e.mp3",
+      "text": "水晶红红的，还会发光，好像一只只小灯笼。"
+    },
+    {
+      "region": "F20",
+      "label": "水晶F20-21",
+      "src": "voice/explore/6d8abb9b6dc98574.mp3",
+      "text": "许多食物都是红色的——水晶也是红色，嗯……还是不要吃吧。"
+    },
+    {
+      "region": "F20",
+      "label": "水晶F20-22",
+      "src": "voice/explore/e8cfb57250f3ee3a.mp3",
+      "text": "听说红色会让人有食欲……不过水晶可不能吃啊！"
+    },
+    {
+      "region": "F20",
+      "label": "水晶F20-23",
+      "src": "voice/explore/251dd30e4dd8238e.mp3",
+      "text": "收集水晶有点让人上瘾，看到一颗就忍不住想收集下一颗。"
+    },
+    {
+      "region": "F20",
+      "label": "水晶F20-24",
+      "src": "voice/explore/e5e4364635e64528.mp3",
+      "text": "传说水晶是天地灵气化成的，这样说也没错吧……"
+    },
+    {
+      "region": "F20",
+      "label": "水晶F20-25",
+      "src": "voice/explore/4226bce1850f7899.mp3",
+      "text": "水晶不用一次收集太多，我们可以慢慢来。"
+    },
+    {
+      "region": "F20",
+      "label": "水晶F20-26",
+      "src": "voice/explore/4edbc7fb1994b7ce.mp3",
+      "text": "水晶的周围没有灰物……好！可以放心收集了！"
+    },
+    {
+      "region": "F20",
+      "label": "水晶F20-27",
+      "src": "voice/explore/dfc45616e3ba1473.mp3",
+      "text": "看久了这里有点饿……水晶都有点像吃的了。"
+    },
+    {
+      "region": "F20",
+      "label": "水晶F20-28",
+      "src": "voice/explore/06d5466ee3bf9b04.mp3",
+      "text": "刚进来的时候觉得很暖和，现在有点热了。"
+    },
+    {
+      "region": "F20",
+      "label": "水晶F20-29",
+      "src": "voice/explore/a182b15e0be34d68.mp3",
+      "text": "又收集到水晶了——之前刚好消耗了一些。"
+    },
+    {
+      "region": "F20",
+      "label": "水晶F20-30",
+      "src": "voice/explore/613882815d17b4fd.mp3",
+      "text": "芳汀说我们已经收集了很多水晶，休息一下也没关系。"
+    },
+    {
+      "region": "F25",
+      "label": "水晶F25-01",
+      "src": "voice/explore/1eb4d2d5bc53e649.mp3",
+      "text": "在水晶球里捡水晶……嘿嘿，听起来好有意思！"
+    },
+    {
+      "region": "F25",
+      "label": "水晶F25-02",
+      "src": "voice/explore/60e6aa6a174925bb.mp3",
+      "text": "水晶在雪花下面也好漂亮啊。"
+    },
+    {
+      "region": "F25",
+      "label": "水晶F25-03",
+      "src": "voice/explore/c14139ce3921c965.mp3",
+      "text": "这些水晶留在这里也很漂亮……不过还是收起来吧。"
+    },
+    {
+      "region": "F25",
+      "label": "水晶F25-04",
+      "src": "voice/explore/c48bfa8483c3de18.mp3",
+      "text": "圣诞礼物不知道可不可以送水晶。"
+    },
+    {
+      "region": "F25",
+      "label": "水晶F25-05",
+      "src": "voice/explore/7aab8298be99b017.mp3",
+      "text": "不知道这里的因结晶会有多少，我听说这里不大。"
+    },
+    {
+      "region": "F25",
+      "label": "水晶F25-06",
+      "src": "voice/explore/e086888bf732a242.mp3",
+      "text": "啊，抱歉，刚才我在看风景……水晶已经吸收了吗？"
+    },
+    {
+      "region": "F25",
+      "label": "水晶F25-07",
+      "src": "voice/explore/5e369360b09fa284.mp3",
+      "text": "水晶的声音和圣诞的铃声一定很像。"
+    },
+    {
+      "region": "F25",
+      "label": "水晶F25-08",
+      "src": "voice/explore/ffc415568bc6bb91.mp3",
+      "text": "模拟空间变成真实的空间后就会出现很多水晶，真不可思议。"
+    },
+    {
+      "region": "F25",
+      "label": "水晶F25-09",
+      "src": "voice/explore/ac1832e5ad9cfb5d.mp3",
+      "text": "等我们收集完水晶，水晶球空间还会一直这样稳定吗？"
+    },
+    {
+      "region": "F25",
+      "label": "水晶F25-10",
+      "src": "voice/explore/588af6b9ca8255b8.mp3",
+      "text": "已经收集了我们看到的所有水晶，幸好没有发生什么事。"
+    }
+  ],
+  "区域装置": [
+    {
+      "region": "F07",
+      "label": "发现装置F07x-01",
+      "src": "voice/explore/57e93f6ca534ebd4.mp3",
+      "text": "新的区域装置已经搭建完成，直接登录就可以了！"
+    },
+    {
+      "region": "F07",
+      "label": "发现装置F07x-02",
+      "src": "voice/explore/b54a7d4e617c950a.mp3",
+      "text": "F07是至今为止被发现最大的开放空间，装置也更多一些。"
+    },
+    {
+      "region": "F07",
+      "label": "发现装置F07x-03",
+      "src": "voice/explore/320cc138639576d8.mp3",
+      "text": "坐标显示区域装置就在这里，找找看吧！"
+    },
+    {
+      "region": "F07",
+      "label": "发现装置F07x-04",
+      "src": "voice/explore/e233aa76efd15120.mp3",
+      "text": "有时不起眼的角落里也藏着收集品，登录装置后说不定能扫描到。"
+    },
+    {
+      "region": "F07",
+      "label": "发现装置F07x-05",
+      "src": "voice/explore/825c00a0da896106.mp3",
+      "text": "我听说有技术员想把装置搭建到旋转的钟盘上，那样真的太难了。"
+    },
+    {
+      "region": "F07",
+      "label": "发现装置F07x-06",
+      "src": "voice/explore/6e1cab981467213c.mp3",
+      "text": "装置的坐标就在……嗯？不在这里吗？"
+    },
+    {
+      "region": "F07",
+      "label": "发现装置F07x-07",
+      "src": "voice/explore/1ac3d9cb1945b2ce.mp3",
+      "text": "还剩下一半未登录的装置，我记得有一个就在附近……"
+    },
+    {
+      "region": "F07",
+      "label": "发现装置F07x-08",
+      "src": "voice/explore/7b1f03a1029953d4.mp3",
+      "text": "我们现在就在装置附近，灰物好像也变少了。"
+    },
+    {
+      "region": "F07",
+      "label": "发现装置F07x-09",
+      "src": "voice/explore/116a51354f3ef6c7.mp3",
+      "text": "很高的地方也有区域装置，你发现了吗？"
+    },
+    {
+      "region": "F07",
+      "label": "发现装置F07x-10",
+      "src": "voice/explore/0217d84bd3b1ccd0.mp3",
+      "text": "区域装置的形状大小大都由技术员决定，不过通常都差不多一样。"
+    },
+    {
+      "region": "F07",
+      "label": "发现装置F07x-11",
+      "src": "voice/explore/f90642e5c4fb6138.mp3",
+      "text": "我记得有同事最近用过这个装置，好像就在附近。"
+    },
+    {
+      "region": "F07",
+      "label": "发现装置F07x-12",
+      "src": "voice/explore/9a517eafaae80b82.mp3",
+      "text": "未登录的装置藏在景物后面，有点难找……嗯？是不是刚才那个？"
+    },
+    {
+      "region": "F07",
+      "label": "登录装置F07x-01",
+      "src": "voice/explore/a69e963249f563b0.mp3",
+      "text": "登录成功！有没有一种要开始探索的仪式感？"
+    },
+    {
+      "region": "F07",
+      "label": "登录装置F07x-02",
+      "src": "voice/explore/6f8a0985ac23f666.mp3",
+      "text": "登录完成后可能会出现新的信息，探索工作也更方便了。"
+    },
+    {
+      "region": "F07",
+      "label": "登录装置F07x-03",
+      "src": "voice/explore/b423dde3dc4eca6a.mp3",
+      "text": "搭建这个区域装置的时候数值不太稳定，还好现在有稳定环了！"
+    },
+    {
+      "region": "F07",
+      "label": "登录装置F07x-04",
+      "src": "voice/explore/3d6b08bdb38ff7ab.mp3",
+      "text": "登录后电子地图上可能会出现新的标识，待会记得查看一下。"
+    },
+    {
+      "region": "F07",
+      "label": "登录装置F07x-05",
+      "src": "voice/explore/b45c759685e08c12.mp3",
+      "text": "这里的地形越往上越复杂，就更需要区域装置来辅助探索了。"
+    },
+    {
+      "region": "F07",
+      "label": "登录装置F07x-06",
+      "src": "voice/explore/3828873d79611365.mp3",
+      "text": "这个区域装置的坐标出现了偏移，不过找到了就好。"
+    },
+    {
+      "region": "F07",
+      "label": "登录装置F07x-07",
+      "src": "voice/explore/2fcce567fcad15c2.mp3",
+      "text": "果然在这里！我看看……周围好像没有灰物，要休息一会儿吗？"
+    },
+    {
+      "region": "F07",
+      "label": "登录装置F07x-08",
+      "src": "voice/explore/b71fc52651aff1f5.mp3",
+      "text": "装置登录成功，现在要去哪逛逛？"
+    },
+    {
+      "region": "F07",
+      "label": "登录装置F07x-09",
+      "src": "voice/explore/fd58fe472549ec30.mp3",
+      "text": "在F07搭建区域装置就像高空作业，当时的技术员们一定很辛苦吧。"
+    },
+    {
+      "region": "F07",
+      "label": "登录装置F07x-10",
+      "src": "voice/explore/5870b9085b5180a9.mp3",
+      "text": "这个装置好像巨大的水晶雕塑，设计它的技术员会不会也是艺术家？"
+    },
+    {
+      "region": "F07",
+      "label": "登录装置F07x-11",
+      "src": "voice/explore/8729cdfa7cbe7baf.mp3",
+      "text": "登录完成，现在就差最后一个了。"
+    },
+    {
+      "region": "F07",
+      "label": "登录装置F07x-12",
+      "src": "voice/explore/2d781d8e6637180d.mp3",
+      "text": "装置全部登录完成，接下来的探索就方便多了！"
+    },
+    {
+      "region": "F07",
+      "label": "发现装置F07-01",
+      "src": "voice/explore/6cfbb949a08e0bdb.mp3",
+      "text": "到新的空间里最好先确认区域装置，这里附近好像有一个。"
+    },
+    {
+      "region": "F07",
+      "label": "发现装置F07-02",
+      "src": "voice/explore/2366b85fe07f2004.mp3",
+      "text": "有装置在说明F07是公司确认过的空间，所以我们才能这样通话。"
+    },
+    {
+      "region": "F07",
+      "label": "发现装置F07-03",
+      "src": "voice/explore/9511be5066708a6b.mp3",
+      "text": "其实除了我们还会有其他部门的人使用区域装置。"
+    },
+    {
+      "region": "F07",
+      "label": "发现装置F07-04",
+      "src": "voice/explore/3cfe240c02d5c82c.mp3",
+      "text": "看看有没有需要登录的装置，我记得就在这附近。"
+    },
+    {
+      "region": "F07",
+      "label": "发现装置F07-05",
+      "src": "voice/explore/b0e28396ac1b7c99.mp3",
+      "text": "上一次公司收到的装置坐标是在这一带……你看，好像是那个！"
+    },
+    {
+      "region": "F07",
+      "label": "发现装置F07-06",
+      "src": "voice/explore/52232605e3f5a4e9.mp3",
+      "text": "贝海姆世界也就是F07的空间比较大，所以装置就变重要了呢。"
+    },
+    {
+      "region": "F07",
+      "label": "发现装置F07-07",
+      "src": "voice/explore/8725d31625fab000.mp3",
+      "text": "提醒一下，可以看到附近的区域装置了！在那里！"
+    },
+    {
+      "region": "F07",
+      "label": "发现装置F07-08",
+      "src": "voice/explore/79cb8f5e5af3e34b.mp3",
+      "text": "是不是该休息一会儿了，但是这块儿好像有装置……"
+    },
+    {
+      "region": "F07",
+      "label": "发现装置F07-09",
+      "src": "voice/explore/8bd7bf0e4178d49c.mp3",
+      "text": "要是没有看到装置，换个角度找找说不定就能发现了。"
+    },
+    {
+      "region": "F07",
+      "label": "发现装置F07-10",
+      "src": "voice/explore/74651b0efc84a397.mp3",
+      "text": "因为装置一直在吸收周围的元素作为能源，这里会安全一点。"
+    },
+    {
+      "region": "F07",
+      "label": "发现装置F07-11",
+      "src": "voice/explore/96e867069b7e0da8.mp3",
+      "text": "我们是不是应该先登录下那个装置？"
+    },
+    {
+      "region": "F07",
+      "label": "发现装置F07-12",
+      "src": "voice/explore/7c54d0b71842914d.mp3",
+      "text": "还有一个装置就在这附近，我只能引导到这一步了。"
+    },
+    {
+      "region": "F07",
+      "label": "登录装置F07-01",
+      "src": "voice/explore/2f520690cc9fc7f4.mp3",
+      "text": "登录完成！太好了，这样就可以确认周围的情况了！"
+    },
+    {
+      "region": "F07",
+      "label": "登录装置F07-02",
+      "src": "voice/explore/5c67c17fc6e81574.mp3",
+      "text": "可以登录就说明技术部有在做日常维护，周围会比较安全。"
+    },
+    {
+      "region": "F07",
+      "label": "登录装置F07-03",
+      "src": "voice/explore/492be4ee1bf5185a.mp3",
+      "text": "没有探索任务的时候，技术部和资源部也会用到装置的。"
+    },
+    {
+      "region": "F07",
+      "label": "登录装置F07-04",
+      "src": "voice/explore/bc9d8a25fe687990.mp3",
+      "text": "登录好了，接下来是找新的装置还是在附近逛逛？"
+    },
+    {
+      "region": "F07",
+      "label": "登录装置F07-05",
+      "src": "voice/explore/23ed3d6144971f4d.mp3",
+      "text": "坐标果然和以前的数据不一样了，我更新一下……好了！"
+    },
+    {
+      "region": "F07",
+      "label": "登录装置F07-06",
+      "src": "voice/explore/ccca453dd0ac16c2.mp3",
+      "text": "没想到我们已经把这里一半的装置都登录了！好快呀！"
+    },
+    {
+      "region": "F07",
+      "label": "登录装置F07-07",
+      "src": "voice/explore/50db03129cac5dbc.mp3",
+      "text": "原来在这里，我刚才把灯和装置搞错了……幸亏你找到了。"
+    },
+    {
+      "region": "F07",
+      "label": "登录装置F07-08",
+      "src": "voice/explore/1d3cf5a3ca29314c.mp3",
+      "text": "果然有一个，呼……这下真的可以放松一下啦。"
+    },
+    {
+      "region": "F07",
+      "label": "登录装置F07-09",
+      "src": "voice/explore/ec4aa4e84fa4eac2.mp3",
+      "text": "装置放在安全的地方，技术部维护起来才不会遇到危险。"
+    },
+    {
+      "region": "F07",
+      "label": "登录装置F07-10",
+      "src": "voice/explore/fac3d8e525c30991.mp3",
+      "text": "登录好我就放心了，装置旁灰物比较少，是休息的好地方。"
+    },
+    {
+      "region": "F07",
+      "label": "登录装置F07-11",
+      "src": "voice/explore/c8b8dae41f6303c2.mp3",
+      "text": "告诉你一个好消息，只剩下一个装置在等着我们了！"
+    },
+    {
+      "region": "F07",
+      "label": "登录装置F07-12",
+      "src": "voice/explore/50648f7e1074b207.mp3",
+      "text": "你找到了，恭喜！这下F07的装置全部都登录上了！"
+    },
+    {
+      "region": "F10",
+      "label": "发现装置F10-01",
+      "src": "voice/explore/0fd19d5687ca67ed.mp3",
+      "text": "蛋糕世界的全名，叫作【谢尔盖蛋糕世界】， 是一位后勤部厨师的名字。"
+    },
+    {
+      "region": "F10",
+      "label": "发现装置F10-02",
+      "src": "voice/explore/b88d855fe5ff66f3.mp3",
+      "text": "那个好像是……应该不是果冻吧？"
+    },
+    {
+      "region": "F10",
+      "label": "发现装置F10-03",
+      "src": "voice/explore/e79905c74ae80035.mp3",
+      "text": "区域装置的水晶是透明的，有一点像蛋糕世界里的果冻。"
+    },
+    {
+      "region": "F10",
+      "label": "发现装置F10-04",
+      "src": "voice/explore/1bc87af3cb587d2b.mp3",
+      "text": "听说有个技术员在搭建区域装置的时候偷偷吃了旁边的果酱。"
+    },
+    {
+      "region": "F10",
+      "label": "发现装置F10-05",
+      "src": "voice/explore/18118a0ef3adca8d.mp3",
+      "text": "现在我们可以通过观测来稳定空间环境， 比如这些奶油和果酱。"
+    },
+    {
+      "region": "F10",
+      "label": "发现装置F10-06",
+      "src": "voice/explore/1ff7cf2629878ea4.mp3",
+      "text": "我记得这里也有一个区域装置，在哪里呢……"
+    },
+    {
+      "region": "F10",
+      "label": "发现装置F10-07",
+      "src": "voice/explore/92261795737e4565.mp3",
+      "text": "最开始一些同事反对在F10搭建区域装置， 因为不想破坏奶油和装饰。"
+    },
+    {
+      "region": "F10",
+      "label": "发现装置F10-08",
+      "src": "voice/explore/00a0d7049211fdbf.mp3",
+      "text": "以前在F10搭建区域装置，最难的就是固定底座。"
+    },
+    {
+      "region": "F10",
+      "label": "发现装置F10-09",
+      "src": "voice/explore/4ad99d7d5e391180.mp3",
+      "text": "看到区域装置了吗？我记得就在这里！"
+    },
+    {
+      "region": "F10",
+      "label": "发现装置F10-10",
+      "src": "voice/explore/7f09f0c23365a0dd.mp3",
+      "text": "最近有好多同事经常去咖啡店里买蛋糕……"
+    },
+    {
+      "region": "F10",
+      "label": "发现装置F10-11",
+      "src": "voice/explore/1afa2893d15c0464.mp3",
+      "text": "这里的区域装置，形状看起来总有一种很怀念的感觉……"
+    },
+    {
+      "region": "F10",
+      "label": "发现装置F10-12",
+      "src": "voice/explore/57a8a920e0b5c486.mp3",
+      "text": "根据记录，我们只剩下最后一个区域装置没有登录了。"
+    },
+    {
+      "region": "F10",
+      "label": "激活装置F10-01",
+      "src": "voice/explore/3d75d36acef14cc6.mp3",
+      "text": "那位厨师在当时发现了一个“永不腐坏的蛋糕”， 就是这个【蛋糕世界】！"
+    },
+    {
+      "region": "F10",
+      "label": "激活装置F10-02",
+      "src": "voice/explore/0bea5acd9d70e0ae.mp3",
+      "text": "登录上了，是区域装置！"
+    },
+    {
+      "region": "F10",
+      "label": "激活装置F10-03",
+      "src": "voice/explore/46fee38b7b2afaa8.mp3",
+      "text": "这里的果冻很有弹性，我们可以踩着它跳到更高的地方。"
+    },
+    {
+      "region": "F10",
+      "label": "激活装置F10-04",
+      "src": "voice/explore/28b0c9c7cad76077.mp3",
+      "text": "唔……我也有点想吃果酱了。"
+    },
+    {
+      "region": "F10",
+      "label": "激活装置F10-05",
+      "src": "voice/explore/feb02f7371234e75.mp3",
+      "text": "所以走在上面的脚印很快就会消失，恢复成原来光滑的样子。"
+    },
+    {
+      "region": "F10",
+      "label": "激活装置F10-06",
+      "src": "voice/explore/89460c0eac7644aa.mp3",
+      "text": "找到了，这下一半的装置就登录完成啦！"
+    },
+    {
+      "region": "F10",
+      "label": "激活装置F10-07",
+      "src": "voice/explore/1ecd9e9f3b5b2f6e.mp3",
+      "text": "嗯，我懂…… 之前在咖啡店买过很可爱的猫猫蛋糕，我也舍不得吃。"
+    },
+    {
+      "region": "F10",
+      "label": "激活装置F10-08",
+      "src": "voice/explore/063fd574d3914285.mp3",
+      "text": "在这片空间稳定之后，装置的搭建也就顺利多了。"
+    },
+    {
+      "region": "F10",
+      "label": "激活装置F10-09",
+      "src": "voice/explore/f5b614e1d8c38c29.mp3",
+      "text": "蛋糕的每一层都有不同的惊喜，这个【蛋糕世界】也是这样的！"
+    },
+    {
+      "region": "F10",
+      "label": "激活装置F10-10",
+      "src": "voice/explore/796c0c04fda32c93.mp3",
+      "text": "每天都看着这样一大块蛋糕，总是忍不住想吃上一口。"
+    },
+    {
+      "region": "F10",
+      "label": "激活装置F10-11",
+      "src": "voice/explore/3bb9ce2a61ff55d5.mp3",
+      "text": "我知道了，像一颗巨大的戒指糖！"
+    },
+    {
+      "region": "F10",
+      "label": "激活装置F10-12",
+      "src": "voice/explore/b727c05aff2370cf.mp3",
+      "text": "区域装置全部登录完成，回去奖励自己一块蛋糕吧！"
+    },
+    {
+      "region": "F11",
+      "label": "发现装置F11x-01",
+      "src": "voice/explore/8743aeb2b5b13a30.mp3",
+      "text": "找到区域装置了吗？我记得就在这边，仔细找找就能看到的。"
+    },
+    {
+      "region": "F11",
+      "label": "发现装置F11x-02",
+      "src": "voice/explore/97c7b53311a71b9e.mp3",
+      "text": "区域装置的颜色很像夜空，没登录的时候挺难被发现的。"
+    },
+    {
+      "region": "F11",
+      "label": "发现装置F11x-03",
+      "src": "voice/explore/16a78408b2cb9b4d.mp3",
+      "text": "区域装置也是靠水晶驱动的，佩戴稳定环后，就可以进行登录了。"
+    },
+    {
+      "region": "F11",
+      "label": "发现装置F11x-04",
+      "src": "voice/explore/cbe980fbcd3339b7.mp3",
+      "text": "嗯？刚才那个……是不是很像区域装置？"
+    },
+    {
+      "region": "F11",
+      "label": "发现装置F11x-05",
+      "src": "voice/explore/e25c624cf010b0ef.mp3",
+      "text": "区域装置就在附近，应该快找到了！"
+    },
+    {
+      "region": "F11",
+      "label": "发现装置F11x-06",
+      "src": "voice/explore/3022253d888489fe.mp3",
+      "text": "一般情况下，区域装置的周围都挺安全的，不用太担心碰到灰物。"
+    },
+    {
+      "region": "F11",
+      "label": "发现装置F11x-07",
+      "src": "voice/explore/10da3f8028146f96.mp3",
+      "text": "听说这片空间是最近出现的，区域装置应该也是全新的吧。"
+    },
+    {
+      "region": "F11",
+      "label": "发现装置F11x-08",
+      "src": "voice/explore/196f01a3c2e8a9c2.mp3",
+      "text": "刚刚好像看到这里有区域装置……难道是我记错了？"
+    },
+    {
+      "region": "F11",
+      "label": "激活装置F11x-01",
+      "src": "voice/explore/8d3219d2f245fb34.mp3",
+      "text": "登录区域装置能扫描周围的环境，说不定还能找到更多的材料！"
+    },
+    {
+      "region": "F11",
+      "label": "激活装置F11x-02",
+      "src": "voice/explore/82d022137c354942.mp3",
+      "text": "终于找到了！环境变暗之后，找装置也变难了好多。"
+    },
+    {
+      "region": "F11",
+      "label": "激活装置F11x-03",
+      "src": "voice/explore/e9249a8293678e85.mp3",
+      "text": "登录成功！现在看看周围，有没有什么新发现？"
+    },
+    {
+      "region": "F11",
+      "label": "激活装置F11x-04",
+      "src": "voice/explore/21d8cdf8ca302e86.mp3",
+      "text": "有些收集品的位置很隐蔽，要靠装置扫描才可能找到。"
+    },
+    {
+      "region": "F11",
+      "label": "激活装置F11x-05",
+      "src": "voice/explore/8d085f9ee1a193c6.mp3",
+      "text": "一半以上的装置都登录完了，辛苦啦，要先休息一会吗？"
+    },
+    {
+      "region": "F11",
+      "label": "激活装置F11x-06",
+      "src": "voice/explore/5ea202bb221d0bd8.mp3",
+      "text": "又登录了一个！现在只差最后一个区域装置了。"
+    },
+    {
+      "region": "F11",
+      "label": "激活装置F11x-07",
+      "src": "voice/explore/20253010f8745a4e.mp3",
+      "text": "这个区域装置好像跟之前看到的有点不太一样……"
+    },
+    {
+      "region": "F11",
+      "label": "激活装置F11x-08",
+      "src": "voice/explore/548cd38fa9497f85.mp3",
+      "text": "这是新搭建的区域装置吗？待会找技术部的人问问看吧。"
+    },
+    {
+      "region": "F11",
+      "label": "发现装置F11-01",
+      "src": "voice/explore/3e4c0aad9d263a3f.mp3",
+      "text": "先去找区域装置吧，登录后就能看到周围信息，这是探索的第一步！"
+    },
+    {
+      "region": "F11",
+      "label": "发现装置F11-02",
+      "src": "voice/explore/6410a5063e356086.mp3",
+      "text": "装置扫描覆盖区域后会自动标记信息，电子地图真的好好用。"
+    },
+    {
+      "region": "F11",
+      "label": "发现装置F11-03",
+      "src": "voice/explore/868846dc1ba620ed.mp3",
+      "text": "有些装置和周围风景融合在一起，一开始很难注意到的。"
+    },
+    {
+      "region": "F11",
+      "label": "发现装置F11-04",
+      "src": "voice/explore/21c178bf4450b3d2.mp3",
+      "text": "和红色的水晶不一样，装置的颜色没那么显眼，找习惯就好了。"
+    },
+    {
+      "region": "F11",
+      "label": "发现装置F11-05",
+      "src": "voice/explore/415103200d481a59.mp3",
+      "text": "虽然看起来像颗大水晶，但装置其实是更精密的工业制品。"
+    },
+    {
+      "region": "F11",
+      "label": "发现装置F11-06",
+      "src": "voice/explore/c7e0669108f4f562.mp3",
+      "text": "感觉就在这附近……设置装置时留下的坐标数据大概是这一带。"
+    },
+    {
+      "region": "F11",
+      "label": "发现装置F11-07",
+      "src": "voice/explore/467be009f3aaea18.mp3",
+      "text": "刚才那个是……我好像看到装置了？"
+    },
+    {
+      "region": "F11",
+      "label": "发现装置F11-08",
+      "src": "voice/explore/6fef7a0200a3220b.mp3",
+      "text": "登录全部装置后探索会变得更方便，科技的力量真可靠啊。"
+    },
+    {
+      "region": "F11",
+      "label": "激活装置F11-01",
+      "src": "voice/explore/fcef0383fecafe6b.mp3",
+      "text": "第一个装置登录完毕！有看到地图上更新的情报吗？"
+    },
+    {
+      "region": "F11",
+      "label": "激活装置F11-02",
+      "src": "voice/explore/da9d54b4a6563257.mp3",
+      "text": "那么大的装置还能浮起来，虽然看了很多次还是感觉好神奇！"
+    },
+    {
+      "region": "F11",
+      "label": "激活装置F11-03",
+      "src": "voice/explore/b1876b5d4b77512a.mp3",
+      "text": "安装区域装置的前辈们担心会被破坏，所以很谨慎地选择了位置。"
+    },
+    {
+      "region": "F11",
+      "label": "激活装置F11-04",
+      "src": "voice/explore/3a296d8ac4f52523.mp3",
+      "text": "已经在这里一半的装置上登录过了，有没有觉得变熟练了？"
+    },
+    {
+      "region": "F11",
+      "label": "激活装置F11-05",
+      "src": "voice/explore/7893e049c9904c65.mp3",
+      "text": "登录装置的原理是稳定器与装置形成联网后，自动更新了地图。"
+    },
+    {
+      "region": "F11",
+      "label": "激活装置F11-06",
+      "src": "voice/explore/c8b61c38c51d721a.mp3",
+      "text": "过去设置的坐标和现在的有很大偏移，所以没办法全靠数据去找呢。"
+    },
+    {
+      "region": "F11",
+      "label": "激活装置F11-07",
+      "src": "voice/explore/1feadb0523173567.mp3",
+      "text": "只剩下一个装置还没找到，要先休息一会儿吗？"
+    },
+    {
+      "region": "F11",
+      "label": "激活装置F11-08",
+      "src": "voice/explore/cdebb4b163cc040a.mp3",
+      "text": "这下空间内的装置全部都登录好了！辛苦啦~"
+    },
+    {
+      "region": "F20",
+      "label": "发现装置F20-01",
+      "src": "voice/explore/05a084dc770b3ed2.mp3",
+      "text": "听说这附近的区域装置都搭建完成了，来找找看在哪里吧！"
+    },
+    {
+      "region": "F20",
+      "label": "发现装置F20-02",
+      "src": "voice/explore/1adfdcf82e451ef4.mp3",
+      "text": "坐标显示这里有一个区域装置。 水蒸气雾蒙蒙的看不清……你找到了吗？"
+    },
+    {
+      "region": "F20",
+      "label": "发现装置F20-03",
+      "src": "voice/explore/2697f201c244005c.mp3",
+      "text": "这里的地形并不复杂，从高处应该就能看到区域装置！"
+    },
+    {
+      "region": "F20",
+      "label": "发现装置F20-04",
+      "src": "voice/explore/8e6e9ddb9185db01.mp3",
+      "text": "没想到这里也有区域装置，就在那边！"
+    },
+    {
+      "region": "F20",
+      "label": "发现装置F20-05",
+      "src": "voice/explore/592d1fd57829a07b.mp3",
+      "text": "感觉有点热，不知道区域装置会不会受到高温的影响。"
+    },
+    {
+      "region": "F20",
+      "label": "发现装置F20-06",
+      "src": "voice/explore/0ffeff7730923bd4.mp3",
+      "text": "最后一个区域装置就在附近，我好像看到了。"
+    },
+    {
+      "region": "F20",
+      "label": "登录装置F20-01",
+      "src": "voice/explore/5319e89028a12d53.mp3",
+      "text": "这样就登录上了，看来你已经很熟练了！"
+    },
+    {
+      "region": "F20",
+      "label": "登录装置F20-02",
+      "src": "voice/explore/59192e3b1c233539.mp3",
+      "text": "有人担心装置会受到水蒸气的影响，但其实没什么问题。"
+    },
+    {
+      "region": "F20",
+      "label": "登录装置F20-03",
+      "src": "voice/explore/8f62466b15062284.mp3",
+      "text": "这里的地形用斯坦因素固定过，装置搭建在上面才会稳固。"
+    },
+    {
+      "region": "F20",
+      "label": "登录装置F20-04",
+      "src": "voice/explore/b941fd880b3f54af.mp3",
+      "text": "这些有颜色的汤水也是斯坦因素，所以不用担心装置受潮。"
+    },
+    {
+      "region": "F20",
+      "label": "登录装置F20-05",
+      "src": "voice/explore/58e8b2a74d907571.mp3",
+      "text": "啊，你找到啦！那就还剩一个区域装置没登录了！"
+    },
+    {
+      "region": "F20",
+      "label": "登录装置F20-06",
+      "src": "voice/explore/720eae8691fe71c8.mp3",
+      "text": "F20所有的区域装置全部登录完成！辛苦啦~要一起休息一会儿吗？"
+    },
+    {
+      "region": "F25",
+      "label": "发现装置F25-01",
+      "src": "voice/explore/f9f5fea4a6994b6f.mp3",
+      "text": "没想到在水晶球里也有区域装置，应该就在这附近。"
+    },
+    {
+      "region": "F25",
+      "label": "发现装置F25-02",
+      "src": "voice/explore/6ebdc80b268316f9.mp3",
+      "text": "第二个装置应该就在那里……啊，在那里！"
+    },
+    {
+      "region": "F25",
+      "label": "发现装置F25-03",
+      "src": "voice/explore/a5ad32846a1507c5.mp3",
+      "text": "水晶球里的装置据说是从其他地方同步过来的。"
+    },
+    {
+      "region": "F25",
+      "label": "发现装置F25-04",
+      "src": "voice/explore/28333e715169449e.mp3",
+      "text": "这应该是最后一个装置了，我们快点登录吧。"
+    },
+    {
+      "region": "F25",
+      "label": "激活装置F25-01",
+      "src": "voice/explore/357087307a3a73ec.mp3",
+      "text": "装置登录！看看这附近有什么。"
+    },
+    {
+      "region": "F25",
+      "label": "激活装置F25-02",
+      "src": "voice/explore/db9c0f4f70bfdec5.mp3",
+      "text": "他们都说水晶球很特别，不过装置和其他地方的一样呢。"
+    },
+    {
+      "region": "F25",
+      "label": "激活装置F25-03",
+      "src": "voice/explore/c2b9250bc989b49e.mp3",
+      "text": "这次装置的位置好像是研究部决定的。"
+    },
+    {
+      "region": "F25",
+      "label": "激活装置F25-04",
+      "src": "voice/explore/048d117756ace5eb.mp3",
+      "text": "装置已经全部登录了，这下可以放心了！"
+    }
+  ],
+  "探索教程": [
+    {
+      "region": "教程",
+      "label": "教程-1",
+      "src": "voice/explore/9bac5921d554cf1a.mp3",
+      "text": "这里是模拟开放空间瓶中小径，我们的测试将在这里进行。 准备好了吗？"
+    },
+    {
+      "region": "教程",
+      "label": "教程-10",
+      "src": "voice/explore/19e679b840ffc91d.mp3",
+      "text": "有时候会看到其他探索员留下的补给箱， 看看里面有什么，说不定我们能用上！"
+    },
+    {
+      "region": "教程",
+      "label": "教程-11",
+      "src": "voice/explore/e006e729d8f6bdc9.mp3",
+      "text": "我们探索小队的工作就是这样在不同的开放空间里进行探索。 一般是三位探索员，一位管理人，还有辅助的引导员。 虽然大家的分工不同，但都很重要。"
+    },
+    {
+      "region": "教程",
+      "label": "教程-12",
+      "src": "voice/explore/714d8ebfeb483396.mp3",
+      "text": "刚才说的危险就像这样，空间里随时可能出现怪物。 请别担心，我还挺擅长战斗的！"
+    },
+    {
+      "region": "教程",
+      "label": "教程-13",
+      "src": "voice/explore/73b4661ea4d49f02.mp3",
+      "text": "打倒怪物后就能看见箱子， 不用怀疑，把它当作奖励的宝箱就行了！"
+    },
+    {
+      "region": "教程",
+      "label": "教程-14",
+      "src": "voice/explore/835b4df0d715ff87.mp3",
+      "text": "刚才的怪物，学名叫作“灰生物”，我们一般叫灰物。 因为是由结晶灰组成的才这么叫。 灰物一般在自己习惯的地方活动，会对外来的探索员做出反应， 如果对上视线就只能战斗了。"
+    },
+    {
+      "region": "教程",
+      "label": "教程-15",
+      "src": "voice/explore/0f867480f51e5cf7.mp3",
+      "text": "有时候会遇到比一般灰物更强的敌人，我们要小心一点！"
+    },
+    {
+      "region": "教程",
+      "label": "教程-16",
+      "src": "voice/explore/738d535d9ced1b9e.mp3",
+      "text": "恭喜你通过了测试，到这里，我们的测试就结束了。 啊，抱歉，我好像还没自我介绍—— 你好，我是探索部的引导员，你可以叫我“菲”。 以后会担任你领导的探索小队的引导工作， 我主要负责帮大家观察环境，查看文件和收集品，写报告。 还有陪大家聊天放松心情！ 差点忘了说——欢迎你加入罗塔公司！接下来请到公司里继续聊吧。"
+    },
+    {
+      "region": "教程",
+      "label": "教程-17",
+      "src": "voice/explore/8f592e0a7947bf20.mp3",
+      "text": "（摔倒）唔……！不好意思我没站稳……"
+    },
+    {
+      "region": "教程",
+      "label": "教程-2",
+      "src": "voice/explore/4fadda6878566a8c.mp3",
+      "text": "调整一下视野……可以了！ 欢迎来到开放空间，我们开始测试吧！"
+    },
+    {
+      "region": "教程",
+      "label": "教程-3",
+      "src": "voice/explore/f47b8d388c3baadf.mp3",
+      "text": "探索开始后可以先到区域装置上进行登录。 这里正好有一个，我们也登录一下吧。"
+    },
+    {
+      "region": "教程",
+      "label": "教程-4",
+      "src": "voice/explore/c0fe34eea5fe9d2c.mp3",
+      "text": "登录完毕，这样就能看到周围的部分信息了！ 接下来往这个方向走？不知道后面会有什么。"
+    },
+    {
+      "region": "教程",
+      "label": "教程-5",
+      "src": "voice/explore/963fecfe5b2f592c.mp3",
+      "text": "开放空间是在现实世界外的未知空间。 这里和我们生活的地方看起来很像，经常能看到我们熟悉的事物。 研究开放空间就是我们探索的主要目的。"
+    },
+    {
+      "region": "教程",
+      "label": "教程-6",
+      "src": "voice/explore/256f13a024552f84.mp3",
+      "text": "空间的重力场不同，所以我能跳很高，平时我没那么厉害。"
+    },
+    {
+      "region": "教程",
+      "label": "教程-7",
+      "src": "voice/explore/ac4aa85dbaef0767.mp3",
+      "text": "看见悬浮的水晶了吗？这是可以收集的东西。 只要靠近水晶，我身上的稳定环就能自动收集。"
+    },
+    {
+      "region": "教程",
+      "label": "教程-8",
+      "src": "voice/explore/ddb7d4669ca769e6.mp3",
+      "text": "我们需要收集水晶给稳定环提供能源和信号， 现在你能看到我也是因为水晶。"
+    },
+    {
+      "region": "教程",
+      "label": "教程-9",
+      "src": "voice/explore/4afa56453a27df93.mp3",
+      "text": "其实这种水晶正式的名字叫“斯坦因结晶”，也就是因结晶。 它是一种叫“氤”的元素形成的化合物。 我们通过探索得到的因结晶会被送到公司研究部门拿去研究， 说不定以后还会开发出新的技术！"
+    }
+  ],
+  "道具观察": [
+    {
+      "region": "道具等级",
+      "label": "道具-万圣节旗帜蜻蜓-01",
+      "src": "voice/explore/bb73723c9941f3d5.mp3",
+      "text": "和别的蜻蜓不一样，这种蜻蜓的翅膀是不透明的，看起来就像蝴蝶。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-万圣节旗帜蜻蜓-02",
+      "src": "voice/explore/3f8d4aae72644a34.mp3",
+      "text": "当它在池塘上空飞行的时候，就像一面小旗子在空中飘来飘去。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-万圣节旗帜蜻蜓-03",
+      "src": "voice/explore/9d0be3a51f7b220f.mp3",
+      "text": "哪怕是雨天和强风天，也能在空中看到它们的身影，真是坚强！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-九孔鲍螺-01",
+      "src": "voice/explore/db31fe75889fb15b.mp3",
+      "text": "九孔鲍螺通常在夜间活动，所以外壳才黑黑的，这是他们的保护色。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-九孔鲍螺-02",
+      "src": "voice/explore/f8867ce68c9fc6f2.mp3",
+      "text": "九孔鲍螺外形像贝壳，但其实是一种很好吃的鲍鱼。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-九孔鲍螺-03",
+      "src": "voice/explore/d4d80f67ad63c80a.mp3",
+      "text": "有人说卖鲍鱼能挣大钱，我们说不定也行……"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-仿刺参-01",
+      "src": "voice/explore/c788b426df9ab8b5.mp3",
+      "text": "海参喜欢阴凉的地方，在晚上能更容易找到它们。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-仿刺参-02",
+      "src": "voice/explore/a8c84e4b004c7325.mp3",
+      "text": "海参虽然叫海黄瓜，黄瓜过敏的人应该也能吃！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-仿刺参-03",
+      "src": "voice/explore/c8d6fb444c7855d9.mp3",
+      "text": "那、那个该不会是毛毛虫吧！等一下……是海参？"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-优红蛱蝶-01",
+      "src": "voice/explore/5f52abb539125fec.mp3",
+      "text": "树叶间有很多优红蛱蝶做的窝。小、小心毛毛虫……"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-优红蛱蝶-02",
+      "src": "voice/explore/85efdd779531335a.mp3",
+      "text": "它背上的花纹就像一圈向外扩散的金色涟漪一样。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-优红蛱蝶-03",
+      "src": "voice/explore/3d98ce4272167e96.mp3",
+      "text": "啊，它停在我的手上了！真漂亮！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-光棘球海胆-01",
+      "src": "voice/explore/151fcc9f85659ded.mp3",
+      "text": "这种紫色的海胆不是紫海胆，但是是北紫海胆，唔……被绕晕了……"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-光棘球海胆-02",
+      "src": "voice/explore/4fdd6a264d09f60f.mp3",
+      "text": "海胆的刺可能有毒，一定要小心别扎到手！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-光棘球海胆-03",
+      "src": "voice/explore/7b3f291af0b21f8b.mp3",
+      "text": "一个研究员告诉我，海胆和毛栗子很像……真的很像吗？"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-冬蛾-01",
+      "src": "voice/explore/57e8f7be1588bad4.mp3",
+      "text": "这种小小的飞蛾是冬蛾，它可是少数在寒冷的冬天还能飞行的昆虫！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-冬蛾-02",
+      "src": "voice/explore/f1e876862ad7b333.mp3",
+      "text": "在寒冷的冬天里，冬蛾可以保持体温的稳定，这也是它冬季飞行的秘诀。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-冬蛾-03",
+      "src": "voice/explore/99a940f3503ddb21.mp3",
+      "text": "它身上那毛茸茸的小翅膀好像毯子，看起来就很暖和！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-刻克罗普斯蚕蛾-01",
+      "src": "voice/explore/9dc3346c88d2a4d5.mp3",
+      "text": "好大的飞蛾，居然比我的手还要大！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-刻克罗普斯蚕蛾-02",
+      "src": "voice/explore/b8cc25cfe6f1afac.mp3",
+      "text": "这种飞蛾翅膀上的斑点好像几只小眼睛，冷不丁看到被会吓一跳。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-刻克罗普斯蚕蛾-03",
+      "src": "voice/explore/97e2288f12183ebd.mp3",
+      "text": "这么大的飞蛾，在还是毛毛虫的时候一定吃了特别多树叶吧？"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-华贵栉孔扇贝-01",
+      "src": "voice/explore/586bdf297d5ed080.mp3",
+      "text": "扇贝配上蒜末一起烤非常好吃，小吃店就有卖！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-华贵栉孔扇贝-02",
+      "src": "voice/explore/27ef3386fd1e7c66.mp3",
+      "text": "扇贝的外壳像一把小折扇，就是不能折起来。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-华贵栉孔扇贝-03",
+      "src": "voice/explore/5e9ec4ecb7d09e39.mp3",
+      "text": "红，黄，橙……好多种颜色，浸在水里真的很好看！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-厚壳贻贝-01",
+      "src": "voice/explore/4f3406df0d95eae2.mp3",
+      "text": "厚壳贻贝有很厚的壳，所以叫厚壳贻贝。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-厚壳贻贝-02",
+      "src": "voice/explore/88412892157596b6.mp3",
+      "text": "这么大一颗？我还以为是块大石头！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-厚壳贻贝-03",
+      "src": "voice/explore/ecf90978450c190e.mp3",
+      "text": "贻贝里可能有珍珠，快打开看看！咦……没有吗？"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-向日葵-01",
+      "src": "voice/explore/7252f0d1081e0423.mp3",
+      "text": "画上的向日葵和这里的完全不一样，难道不是同一种？"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-向日葵-02",
+      "src": "voice/explore/e30a83cca05ee705.mp3",
+      "text": "向日葵的葵花籽有很多吃法，就是不能多吃。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-向日葵-03",
+      "src": "voice/explore/763f0c9ebbb08bf7.mp3",
+      "text": "向日葵总是围着太阳转，到底是什么原理呢……"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-夏夜玫瑰-01",
+      "src": "voice/explore/0d3a5a8ae32bf20f.mp3",
+      "text": "夏夜玫瑰的花朵是热烈的紫红色，让人想起夕暮时分的天边。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-夏夜玫瑰-02",
+      "src": "voice/explore/fec077c4a92c6bf3.mp3",
+      "text": "凑近了仔细闻，它会散发出淡淡的蔷薇香气。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-夏夜玫瑰-03",
+      "src": "voice/explore/5919284bb783259d.mp3",
+      "text": "它的花朵又大又好看，好想带一朵回去装饰房间呀。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-多棘海盘车-01",
+      "src": "voice/explore/cf1ea5e8f2e43dea.mp3",
+      "text": "平底海星，学名叫多棘海盘车，好绕口啊……还是叫海星吧！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-多棘海盘车-02",
+      "src": "voice/explore/32881bede3e715d0.mp3",
+      "text": "海星几乎什么都吃，如果放着不管，它可能会吃掉塑料袋。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-多棘海盘车-03",
+      "src": "voice/explore/37ab330ba7f5bed2.mp3",
+      "text": "荧荧说海星很好吃，我觉得海星……不对，是……还行！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-夜香福禄考-01",
+      "src": "voice/explore/96a5aaf8d58f6959.mp3",
+      "text": "夜香福禄考的小花白天会卷起来，夜里才会开放——像个小盘子!"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-夜香福禄考-02",
+      "src": "voice/explore/8c3e83d9a5201149.mp3",
+      "text": "它的味道就像奶油一样甜，也有人叫它“午夜糖果”。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-夜香福禄考-03",
+      "src": "voice/explore/73c2fbcf6af6330a.mp3",
+      "text": "如果做蛋糕的时候用它来装饰，会不会让蛋糕也变得更甜呢？"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-大白蛙螺-01",
+      "src": "voice/explore/ac08c3939b87efb7.mp3",
+      "text": "芳汀桌上有一只大白蛙螺做成的工艺品，和这只很像。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-大白蛙螺-02",
+      "src": "voice/explore/5b380764fd72d16b.mp3",
+      "text": "大白蛙螺个头很大，在白天很容易就能找到。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-大白蛙螺-03",
+      "src": "voice/explore/53b063768226af95.mp3",
+      "text": "把它放在耳边，能听见海风吹来的声音。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-大紫蛱蝶-01",
+      "src": "voice/explore/33221f5b6a6a8bfb.mp3",
+      "text": "好漂亮的大蝴蝶，背上的斑纹就像深蓝色夜空中的星星一样！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-大紫蛱蝶-02",
+      "src": "voice/explore/17ab7583dffc0c3f.mp3",
+      "text": "大紫蛱蝶拍打翅膀的声音好大，在很远的地方就能听见。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-大紫蛱蝶-03",
+      "src": "voice/explore/08261e08d1e00da6.mp3",
+      "text": "原来这种蝴蝶是吃果汁和树汁生活的，怪不得在花丛附近找不到。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-姜花-01",
+      "src": "voice/explore/057ffc7d7c7bc680.mp3",
+      "text": "虽然是姜科的花，但它不是我们平时吃的生姜。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-姜花-02",
+      "src": "voice/explore/f93c439cbc7b60d3.mp3",
+      "text": "白色的姜花就像是停在绿叶上的小白蛱蝶，特别可爱！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-姜花-03",
+      "src": "voice/explore/549ec6847e5afbf4.mp3",
+      "text": "好清新的香气，不知道用来做成香水会不会大卖呢？"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-射干-01",
+      "src": "voice/explore/cfc540be26b91eef.mp3",
+      "text": "这些花的颜色很鲜艳，盛开的样子有点像木制的扇子。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-射干-02",
+      "src": "voice/explore/1485222bc4051bcb.mp3",
+      "text": "射干的名字好奇怪，听说是从古书上传下来的名字……"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-射干-03",
+      "src": "voice/explore/348db6f73f505d35.mp3",
+      "text": "它的小花一直抬头向着天空，好像在迎接观赏者一样！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-小天使翠凤蝶-01",
+      "src": "voice/explore/62aa7f31546e2221.mp3",
+      "text": "翠凤蝶有着漂亮的绿色翅膀，一眼望过去显得很特别。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-小天使翠凤蝶-02",
+      "src": "voice/explore/b836a3329b85aed2.mp3",
+      "text": "它背上有着鲜亮的浅色条纹，看起来很像张开翅膀的天使！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-小天使翠凤蝶-03",
+      "src": "voice/explore/5c469adba1f94a3e.mp3",
+      "text": "啊！我懂了，所以这就是它名字的由来，对吧？"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-尖峰蛤-01",
+      "src": "voice/explore/22329a4576b66cd9.mp3",
+      "text": "上面有白色的纹路……我查到了，这个应该是尖峰蛤！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-尖峰蛤-02",
+      "src": "voice/explore/f3d62991b7c60a5a.mp3",
+      "text": "好大的贝壳！没想到藏在这么深的泥沙里面……"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-尖峰蛤-03",
+      "src": "voice/explore/973e542894d03163.mp3",
+      "text": "吃尖峰蛤的时候不用放盐，因为里面都是海水的味道！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-尼达姆蜻蜓-01",
+      "src": "voice/explore/bce5e3f446b39e0c.mp3",
+      "text": "尼达姆蜻蜓蜻蜓喜欢住在潮湿的地方，在沼泽附近能够找到它。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-尼达姆蜻蜓-02",
+      "src": "voice/explore/3653d16c5d276540.mp3",
+      "text": "它们的背上有着明显的异色条纹，很容易辨认出来。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-尼达姆蜻蜓-03",
+      "src": "voice/explore/bc020559bd15fd54.mp3",
+      "text": "听说有些蜻蜓能够中途不停歇地飞越大洋，真厉害！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-幻紫斑蝶-01",
+      "src": "voice/explore/af2d7c72c2d8b462.mp3",
+      "text": "巧克力色的蝴蝶，会有巧克力的味道吗？诶，有毒？"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-幻紫斑蝶-02",
+      "src": "voice/explore/aa06f026b5a6ca6a.mp3",
+      "text": "它不喜欢寒冷的环境，等天一冷就会飞到暖和的地方去了。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-幻紫斑蝶-03",
+      "src": "voice/explore/2c43527cbe47616d.mp3",
+      "text": "蝴蝶落在树叶上不动的时候，究竟在想些什么呢？"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-扁玉螺-01",
+      "src": "voice/explore/5b455617b75df391.mp3",
+      "text": "扁玉螺长得像一颗玉石，在白天也能很好地隐藏自己。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-扁玉螺-02",
+      "src": "voice/explore/ad9d429e05e5caae.mp3",
+      "text": "下班后在沙滩上逛逛，经常能捡到这种圆圆的小海螺。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-扁玉螺-03",
+      "src": "voice/explore/967c935eb629a667.mp3",
+      "text": "扁玉螺白天会躲起来，是因为害怕晒太阳吗？"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-托氏䗉螺-01",
+      "src": "voice/explore/a1eb89435bd3f606.mp3",
+      "text": "和其他海螺不一样，托氏䗉螺能在流沙里自由自在地生活。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-托氏䗉螺-02",
+      "src": "voice/explore/6671068c907a25fc.mp3",
+      "text": "小䗉螺的外壳有好多种颜色，亮晶晶的可好看了。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-托氏䗉螺-03",
+      "src": "voice/explore/039356e4761a7880.mp3",
+      "text": "有什么从沙子里蹦出来了——啊，是小䗉螺！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-文蛤-01",
+      "src": "voice/explore/7c60435ce690a7ea.mp3",
+      "text": "夏天的时候，沙子里有好多文蛤，它们一点也不怕热。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-文蛤-02",
+      "src": "voice/explore/c203edf92e7d5406.mp3",
+      "text": "文蛤喜欢在海里跑来跑去，和我们探索员一样！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-文蛤-03",
+      "src": "voice/explore/acd0eae7cd047822.mp3",
+      "text": "文蛤被称作“天下第一鲜”，有空一定要尝尝！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-旭光赤蜓-01",
+      "src": "voice/explore/93d927d8cc80049e.mp3",
+      "text": "停在绿叶上的红蜻蜓就是旭光蜻蜓，一眼就能看到！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-旭光赤蜓-02",
+      "src": "voice/explore/9f05b1b6e332b56c.mp3",
+      "text": "旭光蜻蜓的翅膀泛着淡淡的红光，在阳光下真的很好看！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-旭光赤蜓-03",
+      "src": "voice/explore/9424d85a486c2d67.mp3",
+      "text": "蜻蜓们长得都好像，总感觉一不小心就会认错它们……"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-晚香玉-01",
+      "src": "voice/explore/8e613d5d273cf3ee.mp3",
+      "text": "一簇簇聚在一起的小白花，晚上会散发出甜甜的香气。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-晚香玉-02",
+      "src": "voice/explore/c0c5f27d8143a750.mp3",
+      "text": "它白色的小花盛开的时候，枝头就像落满了雪。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-晚香玉-03",
+      "src": "voice/explore/212db98c2b724344.mp3",
+      "text": "之前在杂货店买过一款香水，它就是模仿晚香玉的味道做的！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-普罗米修斯蚕蛾-01",
+      "src": "voice/explore/add73c11ac3cc62b.mp3",
+      "text": "普罗米修斯蚕蛾的颜色比较深，在灌木的影子里不太容易被发现。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-普罗米修斯蚕蛾-02",
+      "src": "voice/explore/4c18ab617a665bad.mp3",
+      "text": "翅膀上的花纹好独特，这样停在树干上真的很难被发现！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-普罗米修斯蚕蛾-03",
+      "src": "voice/explore/a96ee31ce3f8ca6f.mp3",
+      "text": "很多飞蛾羽化之后就再也不会吃东西了，直到生命的结束……"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-普通海星-01",
+      "src": "voice/explore/47dffafcdb6da481.mp3",
+      "text": "海星又叫星鱼，但它其实不是一种鱼。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-普通海星-02",
+      "src": "voice/explore/3b011a56f0ce0bd1.mp3",
+      "text": "听说海里的星星和天上的星星一样多……指的就是海星吗？"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-普通海星-03",
+      "src": "voice/explore/34aa12615a6aa3ac.mp3",
+      "text": "普通海星有好几种颜色，那不普通的海星颜色是不是更多？"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-普通褐蜻蜓-01",
+      "src": "voice/explore/5192a60c7c2d70b9.mp3",
+      "text": "普通褐蜻蜓，意思就是非常普通的褐色蜻蜓——咦，不是吗？"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-普通褐蜻蜓-02",
+      "src": "voice/explore/b4a45e2b51b67c63.mp3",
+      "text": "褐蜻蜓能在高速飞行中完成180度的急转弯，是不是很厉害？"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-普通褐蜻蜓-03",
+      "src": "voice/explore/1b394bc7b72ad8dd.mp3",
+      "text": "蜻蜓的悬停带给了发明家灵感——对啦，就是直升飞机！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-月见草-01",
+      "src": "voice/explore/862fd9c8cf320e33.mp3",
+      "text": "月见草通常在晚上开花，据说是一种很常见的药物。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-月见草-02",
+      "src": "voice/explore/c225c93659e3087e.mp3",
+      "text": "它的花语是“默默的爱”……是因为白天一直在守望么？"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-月见草-03",
+      "src": "voice/explore/3b7ef47162aa57e4.mp3",
+      "text": "把月见草摘下来捧在手心，这样手里也有圆圆的小月亮了！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-毛蛤蜊-01",
+      "src": "voice/explore/e2217b3296a4e77d.mp3",
+      "text": "这个是毛蛤蜊，因为表面有一层绒毛，所以才这么叫。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-毛蛤蜊-02",
+      "src": "voice/explore/88e29f91bca764c9.mp3",
+      "text": "花纹像泥巴，还是泥巴像花纹——洗干净就知道了！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-毛蛤蜊-03",
+      "src": "voice/explore/99c7563346af5a53.mp3",
+      "text": "居然有人喜欢生吃毛蛤蜊……我还是更喜欢小吃店的做法。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-水仙-01",
+      "src": "voice/explore/b57b3ece3d28b978.mp3",
+      "text": "水仙的汁液有毒，采集的时候要小心一点。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-水仙-02",
+      "src": "voice/explore/309d83fff7026a80.mp3",
+      "text": "有一种茶叫水仙茶……好像和水仙花不是同一种植物？"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-水仙-03",
+      "src": "voice/explore/bc2b974bc36a60e5.mp3",
+      "text": "家具店的姐姐每天都会为水仙花浇水，包括这些野生的水仙。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-牛角江珧蛤-01",
+      "src": "voice/explore/15ef90c69e99c298.mp3",
+      "text": "江瑶总是直直地插进泥沙里，把自己伪装成一块小石头。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-牛角江珧蛤-02",
+      "src": "voice/explore/6ad0c428357008e1.mp3",
+      "text": "有人把江瑶叫做带子，但它长得一点也不像一根带子。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-牛角江珧蛤-03",
+      "src": "voice/explore/1b811c684de20a94.mp3",
+      "text": "江瑶足丝可以用来纺织，服装店老板也会拿它做衣服吗？"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-狞猎蜻蜓-01",
+      "src": "voice/explore/4e2e3a9e09b0d512.mp3",
+      "text": "狞猎蜻蜓是种迷你型的空中掠食者——它们可是吃虫子的！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-狞猎蜻蜓-02",
+      "src": "voice/explore/e5b2f1691ce42997.mp3",
+      "text": "蜻蜓的翅膀形态在昆虫里面算比较原始的一种，不过简单又好用！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-狞猎蜻蜓-03",
+      "src": "voice/explore/0c4c9ec06e914b98.mp3",
+      "text": "它很喜欢栖息在温暖又潮湿的地方……可能是因为那里有蚊子？"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-猫眼螺-01",
+      "src": "voice/explore/a81144aaa4393cfa.mp3",
+      "text": "这种海螺的表面很光滑，像一只迷你的小花瓶。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-猫眼螺-02",
+      "src": "voice/explore/1ac6a1763603f28f.mp3",
+      "text": "猫眼螺里可能有寄生虫，一定要充分蒸熟才能吃。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-猫眼螺-03",
+      "src": "voice/explore/6589823d2a24d3c5.mp3",
+      "text": "我听研究员说，猫眼螺里有“眼现象”……有点吓人。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-玫瑰红枫蛾-01",
+      "src": "voice/explore/944af1fbc87b71c4.mp3",
+      "text": "玫瑰红枫蛾就像它的名字一样，特别喜欢生活在枫树林中。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-玫瑰红枫蛾-02",
+      "src": "voice/explore/9749cbaad64e9a14.mp3",
+      "text": "这种飞蛾的身体毛茸茸的，样子也很可爱。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-玫瑰红枫蛾-03",
+      "src": "voice/explore/06b091491f8d764e.mp3",
+      "text": "看见那对粉色带点金小翅膀了吗？好像我之前在服装店见过的小裙子！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-番红花-01",
+      "src": "voice/explore/46b51e48b97d2e71.mp3",
+      "text": "番红花有着鲜艳的颜色，在冬天的雪地里显得格外扎眼。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-番红花-02",
+      "src": "voice/explore/8c896e6bc2bcd58b.mp3",
+      "text": "番红花还是珍贵的药材——要采一些带回去吗？"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-番红花-03",
+      "src": "voice/explore/6846071a9232020d.mp3",
+      "text": "听说有些菜是把番红花当作食材用的，不知道小吃店里有没有卖。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-疣织纹螺-01",
+      "src": "voice/explore/bd7b7439b2720de5.mp3",
+      "text": "织纹螺很会捉迷藏，要使劲挖沙子才能找到。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-疣织纹螺-02",
+      "src": "voice/explore/6d740d2ca5e37dd1.mp3",
+      "text": "看起来像颗尖尖的牙齿，其实是枚小海螺！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-疣织纹螺-03",
+      "src": "voice/explore/5d80796589c392d4.mp3",
+      "text": "这里也有一只！藏得真好，我刚才都没看见。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-瘦海蜷-01",
+      "src": "voice/explore/8509440a59edeff5.mp3",
+      "text": "瘦海蜷的别名是滩栖螺，它们喜欢在白天呆在沙滩上晒太阳。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-瘦海蜷-02",
+      "src": "voice/explore/3c16ce0200e86fd9.mp3",
+      "text": "瘦海蜷长得又瘦又长，就像一颗小螺丝钉。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-瘦海蜷-03",
+      "src": "voice/explore/fc07fd6708e6d9e3.mp3",
+      "text": "别看它小，说不定它已经在这里呆了好多年了。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-白尾蜻蜓-01",
+      "src": "voice/explore/29ba031606124d0a.mp3",
+      "text": "白尾蜻蜓的特点从名字上就能看出来——有一根长长的白色尾巴！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-白尾蜻蜓-02",
+      "src": "voice/explore/19ff8a4a5a46de39.mp3",
+      "text": "蜻蜓们平时就靠吃各种小昆虫生活，比如蚊子啦，蜉蝣啦……"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-白尾蜻蜓-03",
+      "src": "voice/explore/57711013263bfb3d.mp3",
+      "text": "在天气暖和的时候，潮湿的水边会有特别多的蜻蜓！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-白粉蝶-01",
+      "src": "voice/explore/8f4414658ca70e3c.mp3",
+      "text": "白粉蝶就是白色的菜粉蝶，还有黄粉蝶，橙粉蝶……啊，好像在说废话……"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-白粉蝶-02",
+      "src": "voice/explore/1fd6bb58769cc029.mp3",
+      "text": "大部分粉蝶的体型都比较小，有时候也会被错认成飞蛾。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-白粉蝶-03",
+      "src": "voice/explore/36d684ab26b49f75.mp3",
+      "text": "它的幼虫靠吃农田里的各种蔬菜长大，是常见的害虫！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-白线海螺-01",
+      "src": "voice/explore/64051de2910e5cf7.mp3",
+      "text": "外壳有一圈圈白线的叫白线海螺，啊，就是你找到的这只！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-白线海螺-02",
+      "src": "voice/explore/21389db2efde01e9.mp3",
+      "text": "附近的白线海螺很难找，能找到说明我们运气不错！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-白线海螺-03",
+      "src": "voice/explore/6465c0425c7b5502.mp3",
+      "text": "据说它们是从很远的地方飘过来的，会是哪里呢？"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-皱纹盘鲍-01",
+      "src": "voice/explore/e56448138c7246cb.mp3",
+      "text": "皱纹盘鲍制成的药材叫石决明，念起来有点像人名……"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-皱纹盘鲍-02",
+      "src": "voice/explore/a8ae29424d85825a.mp3",
+      "text": "这种鲍鱼的个头可大了，它们的力气应该也很大。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-皱纹盘鲍-03",
+      "src": "voice/explore/65320530753ce2d0.mp3",
+      "text": "鲍鱼的外壳上都有小圆孔，这个也有！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-石蜑螺-01",
+      "src": "voice/explore/78ddd36e12009a9b.mp3",
+      "text": "这种很漂亮的小海螺叫石蜑螺，它们喜欢待在温暖潮湿的地方。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-石蜑螺-02",
+      "src": "voice/explore/e7e1b1929bb96428.mp3",
+      "text": "石蜑螺不会伤害植物和动物，是一群爱好和平的小海螺。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-石蜑螺-03",
+      "src": "voice/explore/cf1f93b37ce959db.mp3",
+      "text": "世界上没有两片相同的树叶，也没有两只一样的石蜑螺！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-硫华菊-01",
+      "src": "voice/explore/1a65aebf1062ea84.mp3",
+      "text": "硫华菊和波斯菊很像，不过硫华菊一般都是黄色。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-硫华菊-02",
+      "src": "voice/explore/e133e1a08f31d5c3.mp3",
+      "text": "硫华菊的花长得有点像芒果，是不是可以吃的？"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-硫华菊-03",
+      "src": "voice/explore/540ed1d7cadfdd16.mp3",
+      "text": "花瓣的边缘像被咬过几口……不会有虫子咬得这么整齐吧？"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-碧伟蜓-01",
+      "src": "voice/explore/d4d233731a32ae7a.mp3",
+      "text": "碧伟蜓又叫做绿蜻蜓，它那鲜亮的绿色很容易认出来。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-碧伟蜓-02",
+      "src": "voice/explore/bf8f0146e0d53c09.mp3",
+      "text": "夏天时池塘里会有很多蜻蜓，特别是在将要下雨的时候！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-碧伟蜓-03",
+      "src": "voice/explore/53b5c3559a513f55.mp3",
+      "text": "蜻蜓的眼睛是复眼，它看东西的时候会不会有种在看监控室里监控的感觉呢？"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-紫菀-01",
+      "src": "voice/explore/ca292cc4eed7a0a9.mp3",
+      "text": "这种紫色的小菊花叫紫菀，是一味很常见的药材。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-紫菀-02",
+      "src": "voice/explore/1a4703bffcf11162.mp3",
+      "text": "紫菀喜欢潮湿凉爽的环境，一场秋雨后，它们就都开了。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-紫菀-03",
+      "src": "voice/explore/0c1b80f555442cb9.mp3",
+      "text": "紫菀和其他的菊花一样在初秋盛开，混在一起很难分辨出来。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-英雄翠凤蝶-01",
+      "src": "voice/explore/d9927cae9885587c.mp3",
+      "text": "有人说它是来自天堂的使者，于是也叫它“天堂凤蝶”。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-英雄翠凤蝶-02",
+      "src": "voice/explore/477f10c0771e93b7.mp3",
+      "text": "冬天时它们会飞到温暖的地方过冬，等到天气回暖才会回来。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-英雄翠凤蝶-03",
+      "src": "voice/explore/9a95b70aa0c5f1c3.mp3",
+      "text": "软软的毛虫是怎么长成这么漂亮的大蝴蝶的呢？好奇妙……"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-草纹枯叶蛾-01",
+      "src": "voice/explore/349b15a50c7334a6.mp3",
+      "text": "这种飞蛾翅膀上有类似枯叶的纹路，静止时就像一片树上的枯叶。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-草纹枯叶蛾-02",
+      "src": "voice/explore/9bc7d1e37e5df5a2.mp3",
+      "text": "枯叶蛾身上有着细细的绒毛，张开翅膀后身体像个小毛刷！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-草纹枯叶蛾-03",
+      "src": "voice/explore/88e5544ef353bebd.mp3",
+      "text": "看那片叶子！啊，原来真的只是一片枯叶，我还以为……"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-虾夷扇贝-01",
+      "src": "voice/explore/2d1853334705544c.mp3",
+      "text": "好大一只扇贝，拿在手里像一本书！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-虾夷扇贝-02",
+      "src": "voice/explore/67aef5f5bb3091eb.mp3",
+      "text": "它的尾巴怎么方方的……这是尾巴吗？"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-虾夷扇贝-03",
+      "src": "voice/explore/8b61631a0065b6f6.mp3",
+      "text": "小吃店卖过这种扇贝，那是我吃过最大的扇贝！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-虾夷蚶蜊-01",
+      "src": "voice/explore/71580b8321317d22.mp3",
+      "text": "这是一种很常见的小贝壳，尤其在晚上能找到很多。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-虾夷蚶蜊-02",
+      "src": "voice/explore/20997f2f531f9093.mp3",
+      "text": "虾夷蚶蜊喜欢躲在石头缝隙里，你发现了吗？"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-虾夷蚶蜊-03",
+      "src": "voice/explore/a67d1f4242f96b5f.mp3",
+      "text": "摸起来厚厚的，圆圆的，拿在手里好像一颗鹅卵石。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-蝴蝶花-01",
+      "src": "voice/explore/a7c18f762a4fc533.mp3",
+      "text": "蝴蝶花是淡紫色的，上面有几条橙黄色的花纹。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-蝴蝶花-02",
+      "src": "voice/explore/e426eeb0c446e10c.mp3",
+      "text": "好漂亮的蝴蝶花！闻起来有一股淡淡的香味。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-蝴蝶花-03",
+      "src": "voice/explore/b4464c450ba62c94.mp3",
+      "text": "我在服装店见过一条裙子，裙摆就像蝴蝶花的花瓣！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-象牙凤螺-01",
+      "src": "voice/explore/f8e29c2eea9ddb73.mp3",
+      "text": "象牙凤螺的表面有咖啡色的斑点，很好认的。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-象牙凤螺-02",
+      "src": "voice/explore/66c5c919827e0112.mp3",
+      "text": "海螺的螺口有些锋利，小心别划到手。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-象牙凤螺-03",
+      "src": "voice/explore/f06be09d7bbf43e3.mp3",
+      "text": "小吃店的烤凤螺可香了，改天一起去尝尝吧！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-迎春花-01",
+      "src": "voice/explore/f6b601e5f6c994e3.mp3",
+      "text": "迎春花一齐开放的时候，就像一大片金色的阳光……"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-迎春花-02",
+      "src": "voice/explore/1f79ecc6b084405c.mp3",
+      "text": "迎春花喜欢长在砂质的土壤里，所以经常开在水边。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-迎春花-03",
+      "src": "voice/explore/c1a09c4fa51b73fa.mp3",
+      "text": "这里的迎春花也开了，好像绿叶里的一闪一闪的小星星！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-郁金香-01",
+      "src": "voice/explore/2e88c261e563ca0f.mp3",
+      "text": "郁金香有很多种颜色，每种颜色的花语都不太一样。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-郁金香-02",
+      "src": "voice/explore/6a82862d895ad142.mp3",
+      "text": "听说以前一朵郁金香能换一栋房子，不知道是不是真的。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-郁金香-03",
+      "src": "voice/explore/fff4f9bbc3f2a359.mp3",
+      "text": "郁金香的花朵好像一只小酒杯，刚好能捧在手里。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-金斑蝶-01",
+      "src": "voice/explore/62fdc4a36447492b.mp3",
+      "text": "这种蝴蝶的橘红翅膀边缘有黑白色的斑纹，所以叫它金斑蝶。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-金斑蝶-02",
+      "src": "voice/explore/a444c90278fb10c4.mp3",
+      "text": "金斑蝶喜欢吃花蜜，经常能在花丛附近看见它的身影。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-金斑蝶-03",
+      "src": "voice/explore/ae7a7b79f9713b50.mp3",
+      "text": "蝴蝶在花丛中飞来飞去，一不小心就会消失不见了！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-长尾大蚕蛾-公-01",
+      "src": "voice/explore/450ff1c4a902d557.mp3",
+      "text": "这种蚕蛾的翅膀又大又鲜艳，飞起来的时候像蝴蝶一样好看。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-长尾大蚕蛾-公-02",
+      "src": "voice/explore/b767df1d09e075fe.mp3",
+      "text": "不过蚕蛾的寿命一般都很短，一般只能活两周。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-长尾大蚕蛾-公-03",
+      "src": "voice/explore/81c658ecc525d7ac.mp3",
+      "text": "咦，它往这边飞过来了！是被五颜六色的衣服吸引了吗？"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-长尾大蚕蛾-母-01",
+      "src": "voice/explore/97f4050665bcb312.mp3",
+      "text": "春天是万物复苏的季节，在森林中有很多长尾大蚕蛾的身影呢。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-长尾大蚕蛾-母-02",
+      "src": "voice/explore/2574af82220fc331.mp3",
+      "text": "蚕宝宝长大之后就会开始吐丝结茧——可以做成柔顺的丝绸！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-长尾大蚕蛾-母-03",
+      "src": "voice/explore/54f1897dfcacebc7.mp3",
+      "text": "不知道服装店里的丝绸衣服是不是也要靠这里的蚕蛾呢？"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-长牡蛎-01",
+      "src": "voice/explore/d8a035cfd93ccc81.mp3",
+      "text": "牡蛎可以药用也可以食用，是一种很常见的海鲜。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-长牡蛎-02",
+      "src": "voice/explore/d9681e52e4b9540a.mp3",
+      "text": "大家总是把牡蛎当成生蚝，但它们好像不是同一种贝类？"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-长牡蛎-03",
+      "src": "voice/explore/0ebf7742356a251f.mp3",
+      "text": "长牡蛎长得长长的，所以是长牡蛎。嗯，我记住了！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-阔翅豆娘-01",
+      "src": "voice/explore/d4440a895424f036.mp3",
+      "text": "虽然蜻蜓和豆娘长得很像，但它们其实不是一个物种哦。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-阔翅豆娘-02",
+      "src": "voice/explore/42673e94ec42d27f.mp3",
+      "text": "豆娘的眼睛和蜻蜓长得完全不一样，靠近了看很好区分。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-阔翅豆娘-03",
+      "src": "voice/explore/8048112fc2cfcf99.mp3",
+      "text": "嗯……不过豆娘究竟是为什么被叫做豆娘的呢？"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-雪滴花-01",
+      "src": "voice/explore/c6e869214d176b32.mp3",
+      "text": "因为看上去像雪融化后滴下来的样子，大家都叫它雪滴花。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-雪滴花-02",
+      "src": "voice/explore/f119f126127f846a.mp3",
+      "text": "好可爱的小白花，为什么总是低着头呢？"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-雪滴花-03",
+      "src": "voice/explore/83b1c09b889e66be.mp3",
+      "text": "雪滴花会在下雪的时候开放，安静地藏在雪地里。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-雪蛾-01",
+      "src": "voice/explore/f186450928cd5d40.mp3",
+      "text": "白色的雪蛾在雪地里飞舞的时候，就像和世界融为了一体。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-雪蛾-02",
+      "src": "voice/explore/647640abc96297d6.mp3",
+      "text": "雪蛾的翅膀是半透明的白色，飞起来的时候像在跳舞。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-雪蛾-03",
+      "src": "voice/explore/153960df606d02f1.mp3",
+      "text": "伸出手的话，它们就会落下来——不对，是雪花？"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-青柳蛤-01",
+      "src": "voice/explore/7944ebf4ce63aa7c.mp3",
+      "text": "青柳蛤又叫黄蚬子，到了晚上能找到很多。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-青柳蛤-02",
+      "src": "voice/explore/1068f55003328b0c.mp3",
+      "text": "我好像在哪见过……啊！是小吃店！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-青柳蛤-03",
+      "src": "voice/explore/9a94b111d3365800.mp3",
+      "text": "小吃店里的海鲜，说不定都是在这里捡到的。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-颗粒玉黍螺-01",
+      "src": "voice/explore/2f16e25ca3eba078.mp3",
+      "text": "外壳上的一颗颗凸起好像玉米粒，我猜这就是它名字的由来。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-颗粒玉黍螺-02",
+      "src": "voice/explore/646cdc02173a85b7.mp3",
+      "text": "资料上说玉黍螺会追着潮水跑，它们一定很喜欢冲浪！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-颗粒玉黍螺-03",
+      "src": "voice/explore/41391f81c46515a7.mp3",
+      "text": "潮水涌上来了，又捡到了好多玉黍螺！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-鸢尾花-01",
+      "src": "voice/explore/653576aaff071b8c.mp3",
+      "text": "我在图鉴上看过一副画，画的就是这样一从鸢尾花！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-鸢尾花-02",
+      "src": "voice/explore/38061c60a42475ba.mp3",
+      "text": "鸢尾花好像一只蝴蝶停在叶子上，风一吹动就像真的一样！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-鸢尾花-03",
+      "src": "voice/explore/146a6c3129ee5e16.mp3",
+      "text": "有种鸢尾花的花语是好运的使者，我喜欢这个寓意。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-鹿角珊瑚碎片-01",
+      "src": "voice/explore/130d0f24048f1015.mp3",
+      "text": "这些是珊瑚的碎片，我还没有见过真正的珊瑚。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-鹿角珊瑚碎片-02",
+      "src": "voice/explore/b6a4a014b2680a98.mp3",
+      "text": "珊瑚只能生活在很干净的水域，现在已经很少见了。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-鹿角珊瑚碎片-03",
+      "src": "voice/explore/d73e064ddb99c5ae.mp3",
+      "text": "听说海里的珊瑚都是五颜六色的……真想看看啊！"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-黃蝶-01",
+      "src": "voice/explore/c985ec5b0fc1016a.mp3",
+      "text": "黄蝶翅膀看起来软软的，质感好像金色的裙子一样。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-黃蝶-02",
+      "src": "voice/explore/fb538ad04a5a9d2a.mp3",
+      "text": "听说黄蝶的幼虫会吃谷物和豆类，对农业有害。"
+    },
+    {
+      "region": "道具等级",
+      "label": "道具-黃蝶-03",
+      "src": "voice/explore/6be3ea5c5105e2db.mp3",
+      "text": "原来是只黄蝶！还以为是一朵垂着的黄色小花呢。"
+    }
+  ],
+  "采集提示": [
+    {
+      "region": "采集",
+      "label": "采集手套-01",
+      "src": "voice/explore/b5a1a829eb4d7348.mp3",
+      "text": "这株植物是可以采集的……啊，我还没说完，你动作好快呀。"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-02",
+      "src": "voice/explore/30a913e90a75464c.mp3",
+      "text": "有些植物长得很快，刚采集完过一会儿又长出来了，这也是空间神奇的地方吗？"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-03",
+      "src": "voice/explore/14afa8ba16c36450.mp3",
+      "text": "这些叶子一闪一闪的，一看就是我们需要的样本！"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-04",
+      "src": "voice/explore/e8aa70a6ebe64172.mp3",
+      "text": "有些植物能自然发光，就像有植物外形的水晶一样！"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-05",
+      "src": "voice/explore/a2d9be13544611b4.mp3",
+      "text": "我听研究员说，发光植物的氤含量更高，我们多采一点吧。"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-06",
+      "src": "voice/explore/1b1f9e6c7dbefd18.mp3",
+      "text": "我刚刚在想，这棵植物要拿来做什么好。"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-07",
+      "src": "voice/explore/e48a7cdd8579c1c5.mp3",
+      "text": "要是能把它种在公司花坛里就好了，不过会不会一种下去就枯萎啊？"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-08",
+      "src": "voice/explore/089aab7c96a2dda5.mp3",
+      "text": "稍等——啊，已经采了……我觉得它很好看，还想多看一会儿呢。"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-09",
+      "src": "voice/explore/43eafb727eaca6a9.mp3",
+      "text": "好像每一种花都有花语，但是这些花语是怎么来的没有人知道， 嗯……好想知道啊。"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-10",
+      "src": "voice/explore/ff4989b3d73be125.mp3",
+      "text": "研究部的人可以给新发现的植物起名，我也好想有起名的机会啊。"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-11",
+      "src": "voice/explore/25e0e4be96fedab8.mp3",
+      "text": "缺少药物的时候可以用草药救急，不过还是多带点药比较好。 但我不喜欢药的味道……"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-12",
+      "src": "voice/explore/b699cf3762a31ebe.mp3",
+      "text": "背包里的东西变多了，要休息一下整理背包吗？"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-13",
+      "src": "voice/explore/c0aa214a49b8c3d3.mp3",
+      "text": "这棵植物采下来的时候会发出一股特殊的香味，不过很快就闻不到了。"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-14",
+      "src": "voice/explore/e5738b67b8bfe6cf.mp3",
+      "text": "有些花的稳定时间很短，要在消失前快点摘下来……！"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-15",
+      "src": "voice/explore/848ad31a3695e994.mp3",
+      "text": "采集是工作没办法，但在公司里是不能随便破坏花坛的！"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-16",
+      "src": "voice/explore/fe745556597bfe0b.mp3",
+      "text": "喜欢植物的探索员看到这棵一定很高兴吧？"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-17",
+      "src": "voice/explore/5b029f0343c3d2de.mp3",
+      "text": "不知道研究部用多下来的植物会怎么用，我听说有人曾经偷偷拿出去送人？"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-18",
+      "src": "voice/explore/a74e64bbd280651e.mp3",
+      "text": "花草的生命很短暂，采集后请好好珍惜。"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-19",
+      "src": "voice/explore/b519cdbe549d5dd5.mp3",
+      "text": "刚才植物断掉的声音听起来有点疼，植物会痛吗？"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-20",
+      "src": "voice/explore/a66c7fa3b7e7916c.mp3",
+      "text": "以前有探索员擅自把采到的花送给别人，这也是一种浪漫吗？"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-21",
+      "src": "voice/explore/43dc51a5388ba2d1.mp3",
+      "text": "如果发光的花带回去也能继续发光就好了……"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-22",
+      "src": "voice/explore/a4610720eb7efa97.mp3",
+      "text": "有一部分植物不适合采集，因为它们实在太大了！"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-23",
+      "src": "voice/explore/6f17b9b8cc400b33.mp3",
+      "text": "要是有新的保存方法，就可以采集更多种类的植物了。"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-24",
+      "src": "voice/explore/1cd0137540e7452a.mp3",
+      "text": "这要是在游戏里，我们应该快拿到草药大师的成就了！"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-S01",
+      "src": "voice/explore/453a1f4177dff0a9.mp3",
+      "text": "采集植物的时候要戴专用的手套，然后就像刚才那样……诶！稍微用力摘下来就行！"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-S02",
+      "src": "voice/explore/344c45348ce3117e.mp3",
+      "text": "刚才有看到植物发光吗？ 其实是表面的氤元素正在结晶化，才会一闪一闪的， 我们要采集的就是这些样本。"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-S03",
+      "src": "voice/explore/d3007150143bfcc8.mp3",
+      "text": "在研究部登记过的植物都有标记，一靠近就能发现，很方便的。"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-S04",
+      "src": "voice/explore/02cb7e1d3efa5a07.mp3",
+      "text": "有一些可以采集的样本藏在草丛里很难发现， 我的经验是，仔细观察和周围不一样的植物就行了！"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-S05",
+      "src": "voice/explore/55ec2fe40fea23e2.mp3",
+      "text": "手套能采集的植物有很多种， 说不定还能用在别的地方，总之很有用就是了！"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-S06",
+      "src": "voice/explore/5ac70892e37ea1f4.mp3",
+      "text": "目前标注出来的是一些平时需要的材料和正在研究的样本， 其他植物现在是不需要采集的。"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-S07",
+      "src": "voice/explore/1fce585e3f2262a2.mp3",
+      "text": "采集植物的时候一定一定要记得佩戴专用的保护手套，不然很容易受伤。"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-S08",
+      "src": "voice/explore/7fc1efb528b79331.mp3",
+      "text": "听说采集手套是使用一种很特别的皮革做成的， 不是很硬的那种，用起来还挺舒服的。"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-S09",
+      "src": "voice/explore/efa94e52277a9c63.mp3",
+      "text": "采集好植物后最好马上收起来， 背包里有冷藏袋专门用来存放这些样本，不用担心会坏掉。"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-S10",
+      "src": "voice/explore/34083349d7ea49e9.mp3",
+      "text": "不知道这些植物会分泌什么的物质， 还要小心结晶化的影响，所以我们才需要戴保护手套。安全比什么都重要！"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-S11",
+      "src": "voice/explore/1647c4d106fd5301.mp3",
+      "text": "手套上面涂了一层矿物油， 不仅可以防水，皮革也变得更光滑耐用了。"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-S12",
+      "src": "voice/explore/6c791854a6500355.mp3",
+      "text": "根茎已经损伤的植物不太适合采集，要等它们慢慢恢复才行。"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-S13",
+      "src": "voice/explore/b6a515b5a3c9b1d2.mp3",
+      "text": "最好在有光照的时间里收集植物， 因为这时候的稳定性更强，更容易保存。 不过也会有相反的时候，要解释清楚很难……"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-S14",
+      "src": "voice/explore/987176dece7fe959.mp3",
+      "text": "采到比较大的果实不用担心背包放不下，也不会很重。 因为我们的背包是特制的！"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-S15",
+      "src": "voice/explore/e75da773e958fc7c.mp3",
+      "text": "小颗粒的植物可以先都采下来放在袋子里，研究员会根据他们的需要重新分装。 说不定还会有意外发现！"
+    },
+    {
+      "region": "采集",
+      "label": "采集手套-S16",
+      "src": "voice/explore/c33d02a8ea2d0d11.mp3",
+      "text": "多采集点植物总是有用的。 除了拿来研究外还会用来做药品之类的东西，这样就不会浪费了。"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-01",
+      "src": "voice/explore/a5e509ba940d74d0.mp3",
+      "text": "不一样的木材可以做不一样的工具，多收集一些吧！"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-02",
+      "src": "voice/explore/119a3e24ef0ed5d7.mp3",
+      "text": "不管采集多少木头都不会觉得很重，这就是科技的力量吗？"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-03",
+      "src": "voice/explore/397faa1e0e46e868.mp3",
+      "text": "咚咚咚…… 我一直用这个节奏砍树，我看游戏里都是这样的。"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-04",
+      "src": "voice/explore/3f5fde41aafccd5a.mp3",
+      "text": "砍树的时候什么都没想，已经变成习惯动作了！"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-05",
+      "src": "voice/explore/d0f1445b75ad9665.mp3",
+      "text": "这棵树我好像在哪里见过……是不是以前砍过的？"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-06",
+      "src": "voice/explore/912d742e207d6729.mp3",
+      "text": "不知道木头能不能拿来生火做饭，这样我们就能野炊了！"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-07",
+      "src": "voice/explore/1ae9462b8608491e.mp3",
+      "text": "砍下来的木材就变稳定了，这就是工具的力量！"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-08",
+      "src": "voice/explore/e3f4c3281104d55c.mp3",
+      "text": "这些稳定性不够的树是爬不上去的，我试过了……"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-09",
+      "src": "voice/explore/fe462a73be5b32f0.mp3",
+      "text": "要是有树型的敌人该用斧子还是武器对付？训练课上没有教这个。"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-10",
+      "src": "voice/explore/2f198997a40e79bc.mp3",
+      "text": "收集到的木材之后会一起传输回来，很方便吧？"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-11",
+      "src": "voice/explore/627d571a0ad8706c.mp3",
+      "text": "不知道这次的木头会做成什么呢？哦！可以试试做那个！"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-12",
+      "src": "voice/explore/2b77a29f6b6fb7ec.mp3",
+      "text": "木头够了吗？多收集一点不嫌多。"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-13",
+      "src": "voice/explore/8dac7e5a50ad0f81.mp3",
+      "text": "要是有木材收集比赛，我们说不定是第一名？"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-14",
+      "src": "voice/explore/e78dc806094e4afb.mp3",
+      "text": "刚才那棵树看起来结晶化特别明显！"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-15",
+      "src": "voice/explore/02cccbc682392939.mp3",
+      "text": "苹果树、桃树、香蕉树、面包树……我还没见过面包树。"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-16",
+      "src": "voice/explore/3e6516c850fbf066.mp3",
+      "text": "没有弄坏树根，树就会慢慢长回来，这应该不算破坏环境吧？"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-17",
+      "src": "voice/explore/abf93744f125438c.mp3",
+      "text": "一点点熟练起来了！那么多木头，好有成就感！"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-18",
+      "src": "voice/explore/706a0748ae43f785.mp3",
+      "text": "感觉你好像很喜欢砍树，是有想做的东西吗？"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-19",
+      "src": "voice/explore/419dcbe6e7eb50d1.mp3",
+      "text": "就是这样！你已经掌握砍树的诀窍了！"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-20",
+      "src": "voice/explore/22e281cdc3772795.mp3",
+      "text": "我在报告里写你很擅长收集木材吧？一定会给考核加分的！"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-21",
+      "src": "voice/explore/a2eef1f2f93c68d3.mp3",
+      "text": "咦，这个木头和刚才那个不是一个品种吗？……我快分不清了！"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-22",
+      "src": "voice/explore/94159714aaa91324.mp3",
+      "text": "伐木斧会不会坏掉？好怕下次用的时候突然坏了……"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-23",
+      "src": "voice/explore/a815755c54ecc4f3.mp3",
+      "text": "为什么要砍树？因为树在那里。——突然想到这句台词。"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-24",
+      "src": "voice/explore/8f3e39e7436157cb.mp3",
+      "text": "好像在砍树时听到了奇怪的声音……是我多心了吧。"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-S01",
+      "src": "voice/explore/705717d598bc3d6f.mp3",
+      "text": "看到树的时候就像刚才那样用伐木斧砍几下就行了，但是太大的树不能砍哦，工具会坏的！"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-S02",
+      "src": "voice/explore/80291145415fc52a.mp3",
+      "text": "因为稳定性的问题，每次砍树只能收集到一点。 采集木材一直是很辛苦的工作。"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-S03",
+      "src": "voice/explore/da32ce37fe1f7391.mp3",
+      "text": "稍微熟练些了吗？ 刚才的架势看起来很专业，是掌握到诀窍了吗？"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-S04",
+      "src": "voice/explore/404a798568a35378.mp3",
+      "text": "有些树一眼就能看出来是什么品种，但有些需要对照图鉴才能分辨…… 我作为引导员要学的东西还有很多。"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-S05",
+      "src": "voice/explore/54c4acd3e6339fa2.mp3",
+      "text": "探索员的采集工具都是由技术部开发的，这代伐木斧测试的时候我有参加哦！"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-S06",
+      "src": "voice/explore/0d3655d731aed23e.mp3",
+      "text": "伐木斧只有在空间里才能发挥作用，训练课上是这样教的。"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-S07",
+      "src": "voice/explore/f9c14185586d903a.mp3",
+      "text": "用工具砍树比用武器更容易，所以才会需要伐木斧。 反过来也一样，武器更容易击退敌人，最适合防身。"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-S08",
+      "src": "voice/explore/efb467535e68f5f0.mp3",
+      "text": "虽然可以砍树，但伐木斧对敌人的伤害几乎没有。 要是能替代物器，那伐木斧就该叫伐怪斧了。"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-S09",
+      "src": "voice/explore/6087c56d2d56de22.mp3",
+      "text": "忘记说了，伐木斧也不会对探索员造成伤害。 说是这么说，一直拿在手里也有点吓人，好像在拍恐怖片…… 用完就收起来吧。"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-S10",
+      "src": "voice/explore/02c19825160be811.mp3",
+      "text": "其实伐木斧最适合砍树，是因为它有和树相近的稳定度，采集效果最好…… 其他工具也是这样，各有各的用处！"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-S11",
+      "src": "voice/explore/e9f10429fef766e5.mp3",
+      "text": "我记得训练课上有提过收集木材的原因： 主要是为了造工具，工具拿来收集木材， 然后消耗了，再用木材做更多的工具！"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-S12",
+      "src": "voice/explore/ba6605232598b7c0.mp3",
+      "text": "其实收集资源还有一个原因： 资源要是超过空间的容量就会出现元素溢出，那是很危险的。 所以才需要我们来回收资源。"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-S13",
+      "src": "voice/explore/de0cd85638253bea.mp3",
+      "text": "采集到的木头大部分和平时看到的普通木材是一样的， 不过偶尔也会带有一些特殊的元素。"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-S14",
+      "src": "voice/explore/5d0b8bf767b35913.mp3",
+      "text": "上次看到社刊上有篇论文叫《空间树种具象化表现》， 好像是最近研究部在研究的课题。不过我看不太懂……"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-S15",
+      "src": "voice/explore/854eea30a531c570.mp3",
+      "text": "有些树开花了，有些树没有开花， 我们采集木材其实和花没多大关系…… 只是这些树更稳定，更容易被发现。"
+    },
+    {
+      "region": "采集",
+      "label": "采集斧-S16",
+      "src": "voice/explore/b5f2337911307d24.mp3",
+      "text": "收集的木头上交了以后，多的部分我们可以拿来做点别的。 你有想要的家具吗？"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-01",
+      "src": "voice/explore/82be79efa847f061.mp3",
+      "text": "就算很渴也最好不要直接喝空间里的水，感觉不太卫生。"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-02",
+      "src": "voice/explore/a5e5febc18264bc3.mp3",
+      "text": "这个样本闻起来甜甜的，不知道味道是不是也是甜的……"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-03",
+      "src": "voice/explore/2349ee627dd2d4d4.mp3",
+      "text": "空间里的液体都含有氤元素，但水质各不相同。"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-04",
+      "src": "voice/explore/6ffae9a223b12550.mp3",
+      "text": "无聊的时候我喜欢摇摇瓶子，听水晃荡的声音。"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-05",
+      "src": "voice/explore/c37d34f6b53991ee.mp3",
+      "text": "这里的水温好舒服啊……要是能洗个手就好了。"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-06",
+      "src": "voice/explore/1fc7387ca5b3ec22.mp3",
+      "text": "就算瓶子里的水看起来很好喝的样子，也千万不要尝一口哦！"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-07",
+      "src": "voice/explore/9c704befe7f873eb.mp3",
+      "text": "有些水源位置很难到达，采集时一定要注意安全啊。"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-08",
+      "src": "voice/explore/f3a5372df90386e9.mp3",
+      "text": "空间里的人是不是因为喝了这里的水才变得不稳定的呢……"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-09",
+      "src": "voice/explore/33aeecd7b7c8524c.mp3",
+      "text": "采样瓶还有很多，不用担心会用完！"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-10",
+      "src": "voice/explore/d35749b3d9b130cd.mp3",
+      "text": "不需要装太满，少采集一点没关系的。"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-11",
+      "src": "voice/explore/3ed38a6dc74e6de1.mp3",
+      "text": "这么多水，稍微取一点没关系吧？"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-12",
+      "src": "voice/explore/a58d2089940aea66.mp3",
+      "text": "赶紧进行分类吧，要是和普通的水混在一起就不好了。"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-13",
+      "src": "voice/explore/babea8f2fd2bc84b.mp3",
+      "text": "据说水流的附近总会出现很多生物，希望别是怪物……"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-14",
+      "src": "voice/explore/267cce755f457f15.mp3",
+      "text": "不同的液体存放在不一样的瓶子里，看标签就知道是什么了！"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-15",
+      "src": "voice/explore/a1bd1c15f6128004.mp3",
+      "text": "不知道为什么突然好想去水边玩，下次团建能去就好了。"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-16",
+      "src": "voice/explore/33070f6c521d6b10.mp3",
+      "text": "水边很滑，小心不要摔下去。"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-17",
+      "src": "voice/explore/a34cfb36e0045a14.mp3",
+      "text": "采集瓶的盖子有杀菌消毒的功能，要盖紧哦！"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-18",
+      "src": "voice/explore/a7db10e0c14359d4.mp3",
+      "text": "累了就在水边休息一会儿吧，放松~"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-19",
+      "src": "voice/explore/e5f0b3f3c579acde.mp3",
+      "text": "透明的瓶子里不管放什么都看起来很漂亮！"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-20",
+      "src": "voice/explore/5e68c7eb56763bf7.mp3",
+      "text": "盖子盖紧了吗？我每次都会担心没盖紧漏出来……"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-21",
+      "src": "voice/explore/efa0e5aa242351ab.mp3",
+      "text": "要是渴了可以喝特制的饮料，别拿错哦。"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-22",
+      "src": "voice/explore/003d27d5815aa248.mp3",
+      "text": "是不是弄湿衣服了？我看看……还好，看不出来！"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-23",
+      "src": "voice/explore/11b664a88aeb5fe7.mp3",
+      "text": "刚才水像饮水机一样“咕咚”了一下，你有听到吗？"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-24",
+      "src": "voice/explore/e235c63c876299cf.mp3",
+      "text": "唔……（吞）我刚才在喝水，不好意思……"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-S01",
+      "src": "voice/explore/4664f756b5f38c1e.mp3",
+      "text": "空间内的液体采集比其他种类采集的地点更随机，仔细观察四周，你一定能发现的！"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-S02",
+      "src": "voice/explore/8ab4547730db14c6.mp3",
+      "text": "大部分液体都可以进行采样，除了水，还有树汁、蜂蜜等，有好多好多种呢。"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-S03",
+      "src": "voice/explore/688b64f7426fd508.mp3",
+      "text": "哪怕都是透明无色的液体，也有可能种类不同， 我们在探索过程中只能对其进行简单分类，具体的可能只有研究员们才知道了。"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-S04",
+      "src": "voice/explore/d842df51cd1407fe.mp3",
+      "text": "水里冒出气泡可能不是因为有小鱼，而是发生了元素反应，这些水都是可以采样的。"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-S05",
+      "src": "voice/explore/63885e7cc88c34bf.mp3",
+      "text": "为了尽可能多地收集液体样本，技术部提供了很多采样瓶， 对，就是这个小玻璃瓶！"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-S06",
+      "src": "voice/explore/26721dd21c7ffbd8.mp3",
+      "text": "听见咕噜咕噜的声音了吗，是水质改变的声音， 用采样瓶就可以收集了！"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-S07",
+      "src": "voice/explore/fb73c74e1c0bf62c.mp3",
+      "text": "这种采样瓶是研究部和技术部一起开发的，可以避免采集到的液体和容器产生反应。"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-S08",
+      "src": "voice/explore/2c3b77c14a19f6ae.mp3",
+      "text": "为了方便区分液体样本，采样瓶是透明的， 看起来很像玻璃，但其实材质不一样的。"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-S09",
+      "src": "voice/explore/7e17c38440f1e80c.mp3",
+      "text": "含藻类较多的水样也可以采集， 研究员们有专门的过滤器进行过滤，里面的微生物也是很重要的研究样本。"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-S10",
+      "src": "voice/explore/af3de196fe91544c.mp3",
+      "text": "我们采集到的液体里可能会含有沉降性的固体， 不过不用担心采样失败，收到样本的研究员会好好处理的。"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-S11",
+      "src": "voice/explore/055a9326822306cf.mp3",
+      "text": "采集完水样后，需要贴上空间内坐标的标签，这样就能分清这些水来自哪里了。"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-S12",
+      "src": "voice/explore/e6f534dab9661faa.mp3",
+      "text": "为了保护水样，背包里有特制的防震海绵垫，所以不用担心采样瓶在运送过程中受损。"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-S13",
+      "src": "voice/explore/32bcea02c0acbb45.mp3",
+      "text": "嗯？水是温的吗？ 嗯……有时候还会收集到热的或冰的哦， 我也不清楚是什么原理，但放进背包的时候需要分类保存。"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-S14",
+      "src": "voice/explore/feaa2766ee616e99.mp3",
+      "text": "背包里的冷藏袋除了保存植物样本外， 也可以拿来维持液体样本的低温状态，这样形成的结晶也能保存下来了。"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-S15",
+      "src": "voice/explore/2690e9708418369a.mp3",
+      "text": "一般大家会把温度较高的水样会被放进保温袋， 但技术部的同事说放进冷藏袋里也没关系——如果保温袋已经装满了的话。"
+    },
+    {
+      "region": "采集",
+      "label": "采集瓶-S16",
+      "src": "voice/explore/ecc779360158d42c.mp3",
+      "text": "空间里许多水源的水质还没有经过检查， 接触后如果有任何不适的感觉一定要及时告诉我哦。"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-01",
+      "src": "voice/explore/1cd4839bcfdf05e0.mp3",
+      "text": "有东西在那边飞——啊！捉到了！"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-02",
+      "src": "voice/explore/4e3af1d41f41b291.mp3",
+      "text": "那里好像有什么东西，会不会还有别的虫？"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-03",
+      "src": "voice/explore/616da76d243fece4.mp3",
+      "text": "这次捉到了什么？让我看看……"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-04",
+      "src": "voice/explore/09a6d2dd5a545d38.mp3",
+      "text": "这个是……嗯？好像不是……差点认错了！"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-05",
+      "src": "voice/explore/a89291c20aab0b1f.mp3",
+      "text": "蜻蜓低飞说明要下雨了，空间里也是这样吗？"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-06",
+      "src": "voice/explore/92a63aac62ccfb13.mp3",
+      "text": "不管是哪里的昆虫飞起来都好快啊……"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-07",
+      "src": "voice/explore/1a98d80efa2f438f.mp3",
+      "text": "收集蝴蝶是探索员的个人喜好吗？"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-08",
+      "src": "voice/explore/86ccc916fe02d60a.mp3",
+      "text": "世界上没有两片完全一样的树叶——也没有一样的蝴蝶！"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-09",
+      "src": "voice/explore/f81a14e87ed1ecfc.mp3",
+      "text": "刚才那个好像很漂亮！虽然我只看到一眼。"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-10",
+      "src": "voice/explore/29715593c3f50426.mp3",
+      "text": "趁虫发光的时候抓到的话它还会发光吗？"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-11",
+      "src": "voice/explore/a366bbf63e35ed1b.mp3",
+      "text": "突然很想收集萤火虫，放在办公室里一定很漂亮吧！"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-12",
+      "src": "voice/explore/dc37907ba9de3358.mp3",
+      "text": "听说世界上最大最好看的蝴蝶其实是有毒的。"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-13",
+      "src": "voice/explore/28ec124097662a0b.mp3",
+      "text": "越用越顺手了，感觉现在什么都能抓到！"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-14",
+      "src": "voice/explore/d4c853907f9f7250.mp3",
+      "text": "生物类放进瓶子里，杂物就放进袋子里！"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-15",
+      "src": "voice/explore/7cf0a92510ecfa83.mp3",
+      "text": "据说空间里几乎没有蟑螂，真想住在空间里啊……"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-16",
+      "src": "voice/explore/0bca8fb406963ba9.mp3",
+      "text": "昆虫看起来很小，其实有几亿年的历史。"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-17",
+      "src": "voice/explore/7b82cfeb3941441e.mp3",
+      "text": "我听其他探索员说，捉蝴蝶会让他们想到小时候。"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-18",
+      "src": "voice/explore/bc44f61c2e5c7395.mp3",
+      "text": "不知道这个研究部需不需要，先带回去再说吧。"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-19",
+      "src": "voice/explore/451faba0ad5aa3ee.mp3",
+      "text": "据说蝴蝶扇动翅膀就可能引起一场龙卷风，空间里会不会有这样的事？"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-20",
+      "src": "voice/explore/2d03c35ec0930469.mp3",
+      "text": "采集箱里的麻醉剂还够吗？我看看……嗯，没问题！"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-21",
+      "src": "voice/explore/1680e56f7b7a497c.mp3",
+      "text": "太好了，赶紧放到背包里！"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-22",
+      "src": "voice/explore/7d2cce9d8e32ed61.mp3",
+      "text": "嗯？这好像是我之前没抓到的……？"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-23",
+      "src": "voice/explore/9baa390e7663f729.mp3",
+      "text": "不管收集到什么虫，我都会好好分类！"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-24",
+      "src": "voice/explore/d70c19e291768599.mp3",
+      "text": "等我们再多捉点虫，说不定可以出一本昆虫图鉴！"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-S01",
+      "src": "voice/explore/21b24da337853d67.mp3",
+      "text": "刚才飞过去的东西你用捕虫网捉到了？ 没错！那是可以收集的，像刚才那样挥一下就行！"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-S02",
+      "src": "voice/explore/fb3d928ee68b7bb7.mp3",
+      "text": "看到飘浮的东西可以挥一下网试试，我以前还抓到过羽毛哦！ 不过我不记得那是什么动物的羽毛了……"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-S03",
+      "src": "voice/explore/d0d6d1f0819b7d4b.mp3",
+      "text": "浮空的采集品有很多种，不过一般我们采集的都是虫类。 所以探索员的测试里也会测怕不怕虫！"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-S04",
+      "src": "voice/explore/f61a3de2f8e61943.mp3",
+      "text": "我记得资料上说昆虫飞的时候会影响到空气的结晶化，所以才有研究的价值。"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-S05",
+      "src": "voice/explore/9e9bb9d6cf8e3287.mp3",
+      "text": "一般情况下东西变得能采集都是因为发生了结晶化现象，不过昆虫不太一样。"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-S06",
+      "src": "voice/explore/8988a5016acecffd.mp3",
+      "text": "仔细观察就会发现，我们捉到的虫子翅膀上都有一点结晶化， 所以我们才能采集到它们。"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-S07",
+      "src": "voice/explore/d6d8533332f03aa4.mp3",
+      "text": "昆虫翅膀的结晶化，就像探索员的稳定环一样，原理好像是一样的！"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-S08",
+      "src": "voice/explore/6f8dae8e77af200f.mp3",
+      "text": "目前发现的空间昆虫有上万种，但是我们能捕捉到的种类很少。 大部分都因为太小或者有毒不适合拿来研究。"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-S09",
+      "src": "voice/explore/b454e9623d53ee70.mp3",
+      "text": "每次捉到不同种类的蝴蝶带回去，研究部的人都会特别开心， 他们是不是很喜欢蝴蝶呀……"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-S10",
+      "src": "voice/explore/eb8b418eeb399bf1.mp3",
+      "text": "别看捕虫网的网袋很软，其实很耐用，一般不会弄丢样本的。 要是采集失败了，大概不是虫网的问题。"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-S11",
+      "src": "voice/explore/8b93af7d80662a04.mp3",
+      "text": "据说虫的翅膀不会因为稳定性发生结构上的变化，所以我们可以通过虫的翅膀来分辨种类。"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-S12",
+      "src": "voice/explore/6313310363262228.mp3",
+      "text": "背包里的容器内壁上有一层保护棉，这样蝴蝶在容器里的时候翅膀就不会受伤了。"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-S13",
+      "src": "voice/explore/6e3bff555ace99ec.mp3",
+      "text": "把虫子放进容器里的时候要轻轻地拿，毕竟它们的身体是很脆弱的。"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-S14",
+      "src": "voice/explore/4e1587422ce1902d.mp3",
+      "text": "捕捉到的虫类样本会先送到研究部那里确认， 一部分用在实验里，还有些会做成标本保存下来。"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-S15",
+      "src": "voice/explore/c32c541c913a1c53.mp3",
+      "text": "空间里的虫是不是从我们的世界迷路过去的，这一点公司还在研究。 希望快点出结果吧。"
+    },
+    {
+      "region": "采集",
+      "label": "采集网-S16",
+      "src": "voice/explore/24dbb2cac883ff37.mp3",
+      "text": "博士说要把蝴蝶养在实验室里，说不定以后公司里会多一个蝴蝶博物馆！"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-01",
+      "src": "voice/explore/cf56d1f9861d74ef.mp3",
+      "text": "我都还没看到这颗矿石，你是怎么发现的？"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-02",
+      "src": "voice/explore/034df39e1592aadb.mp3",
+      "text": "咦？刚才是不是有块碎片飞出去了？"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-03",
+      "src": "voice/explore/77edd173164dc804.mp3",
+      "text": "小心！这颗石头挖下来的部分好锋利，你没受伤吧？"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-04",
+      "src": "voice/explore/07ba70e063d8db52.mp3",
+      "text": "要是有敲不完的矿石就好了……不过那样会很累吧？"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-05",
+      "src": "voice/explore/d89d3e52fdd0ff61.mp3",
+      "text": "是不是力道太大了，我好怕碎片飞过来……"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-06",
+      "src": "voice/explore/eaabbd3d73e4f777.mp3",
+      "text": "“来自空间的宝石”会不会变成一种流行？"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-07",
+      "src": "voice/explore/2cd38ffae52ca4c7.mp3",
+      "text": "这块石头在阳光下好像会变色，是我看错了吗……"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-08",
+      "src": "voice/explore/271bf956af6ac24f.mp3",
+      "text": "这个说不定是只有空间才有的稀有矿石！……嗯？好像不是……"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-09",
+      "src": "voice/explore/7be82a929c7df2ab.mp3",
+      "text": "好了好了，已经都敲出来了！"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-10",
+      "src": "voice/explore/18d8dbef507d49ba.mp3",
+      "text": "1、2、3、4……刚才是不是多敲了一下？"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-11",
+      "src": "voice/explore/600ab1cfd6fc464a.mp3",
+      "text": "采矿锤拿在手里很有气势，要是能吓跑怪物就更好了。"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-12",
+      "src": "voice/explore/e78feab573da6f75.mp3",
+      "text": "再来一下——哎，已经采集完了……"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-13",
+      "src": "voice/explore/69789c4b12cc85b5.mp3",
+      "text": "有同事说，砸矿石很解压，是不是和打地鼠差不多？"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-14",
+      "src": "voice/explore/e1769674b784c57b.mp3",
+      "text": "啊！刚才那一下好像太重了……还好还好，石头没飞太远。"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-15",
+      "src": "voice/explore/723c4298a1378690.mp3",
+      "text": "看到矿石就想敲？你好像已经习惯了。"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-16",
+      "src": "voice/explore/ea3182e93f73325f.mp3",
+      "text": "要是没有背包收纳分类，整理这些石头一定很累……"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-17",
+      "src": "voice/explore/b17165f20147e41a.mp3",
+      "text": "矿石最好一次全部收集完，说不定过一会儿就找不到了。"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-18",
+      "src": "voice/explore/183d4d75ba7ce6b1.mp3",
+      "text": "这颗矿石会拿去做什么呢~做成新的采矿锤好像也不错！"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-19",
+      "src": "voice/explore/fa35bed1f9724e58.mp3",
+      "text": "好像看到那边也有矿石……嗯，是我看错了吗？"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-20",
+      "src": "voice/explore/77f41cac459584ce.mp3",
+      "text": "要是没有背包收纳分类，整理这些石头一定很累……"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-21",
+      "src": "voice/explore/bc914a04bf69418a.mp3",
+      "text": "我听说“拿大锤的小女孩更可爱，这就叫反差萌。”"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-22",
+      "src": "voice/explore/a017447d300e5863.mp3",
+      "text": "一直这么敲手会不会累？休息一下吧。"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-23",
+      "src": "voice/explore/97568b0e0a0bb273.mp3",
+      "text": "好漂亮的石头！它的颜色里好像还有别的颜色。"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-24",
+      "src": "voice/explore/de1d732c56fbd3ca.mp3",
+      "text": "听说把石头当护身符带在身边，会有好运！"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-S01",
+      "src": "voice/explore/f39efd1938f76951.mp3",
+      "text": "采矿锤的手感怎么样？ 有了它，你可以采集任何矿石样本，很好用的。"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-S02",
+      "src": "voice/explore/62c31d73b8f39123.mp3",
+      "text": "采矿锤是用特殊工艺制作的，用起来很轻便，不过砸下去的时候感觉很重！"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-S03",
+      "src": "voice/explore/fb47b2ea92bdaf8b.mp3",
+      "text": "有时候走慢一点看看周围，说不定就会看到正在结晶化的矿石， 这时候采集是最好的！"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-S04",
+      "src": "voice/explore/25accc384395069e.mp3",
+      "text": "你发现得好快啊！ 有些矿石和周围的石头长得很像，我会不小心错过…… 有你在就轻松多了！"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-S05",
+      "src": "voice/explore/343764fda18d759b.mp3",
+      "text": "研究部把采集的矿石种类都登记在设备里， 所以一采集完就可以看到样本的资料了。很方便吧？"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-S06",
+      "src": "voice/explore/a1dc6282159bc3e2.mp3",
+      "text": "像这种堆在一起的矿石都是可以开采的，你是不是已经发现规律了？"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-S07",
+      "src": "voice/explore/27d0c89e255cc768.mp3",
+      "text": "对了，用采矿锤要注意控制下力道，要是工具坏了就不好了。"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-S08",
+      "src": "voice/explore/f84416c9bccde1ab.mp3",
+      "text": "可能是采矿锤的技术问题，有些矿石很难采到大块的样本。 这个问题好像现在还没解决……"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-S09",
+      "src": "voice/explore/c7b5a0b943449992.mp3",
+      "text": "有一些矿石的材质比较硬，要用力敲打才能下来。 不知道会不会用坏锤子……"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-S10",
+      "src": "voice/explore/e77b0f40d1dd74b3.mp3",
+      "text": "多敲几下会得到更多矿石——要是真能这样，采集工作就轻松多了。"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-S11",
+      "src": "voice/explore/e6e4fee721931556.mp3",
+      "text": "有一些矿石颜色比较很深，藏在角落里很难发现，我也会帮忙多注意的。"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-S12",
+      "src": "voice/explore/9030ed08979f7cfc.mp3",
+      "text": "我听说有些探索员的武器锤子比采矿锤重多了， 用那个采矿不知道会怎么样……我有点好奇。"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-S13",
+      "src": "voice/explore/d36a586d2d93ec1e.mp3",
+      "text": "探索员的装备很多是用这些矿石做的，所以装备的稳定性比其他工具更高一点哦。"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-S14",
+      "src": "voice/explore/cd3f1b0c216d2de9.mp3",
+      "text": "我们采集到的矿石样本， 不论大小，大部分都会先被送到研究部那边进行鉴定和检测。"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-S15",
+      "src": "voice/explore/82714b4bdc4dd022.mp3",
+      "text": "研究部的报告说， 采集到的矿石带回去后大部分都和那边的普通矿石区别不大， 只有很少数会含有微量的氤元素。"
+    },
+    {
+      "region": "采集",
+      "label": "采集锤-S16",
+      "src": "voice/explore/a08999619642d46d.mp3",
+      "text": "除了给研究部当样本外， 矿石也会给技术部拿去各种东西，最后又回到我们探索员手上。 这样就不会浪费了。"
+    }
+  ]
+}
