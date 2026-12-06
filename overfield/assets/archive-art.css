@@ -1,0 +1,24 @@
+.archive-figure {
+  width:fit-content;
+  max-width:100%;
+  box-sizing:border-box;
+  margin:1rem auto 1.4rem;
+  padding:clamp(.35rem, 1.2vw, .7rem);
+  border:1px solid #b3cbbf;
+  border-radius:.36rem .83rem .5rem .68rem;
+  color:#31594e;
+  background:#f5f8ee;
+  box-shadow:0 .25rem 0 -.12rem #b3cbbf;
+}
+.archive-figure a { display:block; }
+.archive-figure img {
+  display:block;
+  width:auto;
+  height:auto;
+  max-width:min(100%, 43rem);
+  max-height:min(54vh, 28rem);
+  object-fit:contain;
+  border-radius:.25rem;
+}
+.archive-figure figcaption { font-size:.78rem; text-align:left; margin:.5rem .18rem 0; }
+.night .archive-figure { color:#d9ede3; background:#263e34; border-color:#729e8c; box-shadow:none; }

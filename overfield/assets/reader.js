@@ -267,6 +267,30 @@ function makePlate(plate, open) {
   if (plate.context) details.append(make('p', 'plate-context', plate.context));
   return details;
 }
+function makeArchiveArt(section) {
+  const art = window.overfieldArchiveArt?.[activeFile]?.[section.id];
+  if (!art || art.title !== section.title) return null;
+  const figure = make('figure', 'archive-figure');
+  const zoom = make('a', 'game-image-link');
+  zoom.href = 'assets/' + art.src;
+  zoom.dataset.imageTitle = art.title;
+  zoom.dataset.imageEditorial = '客户端的条目配图';
+  zoom.setAttribute('aria-label', '查看大图：' + art.title);
+  if (typeof HTMLDialogElement !== 'undefined' && HTMLDialogElement.prototype.showModal) {
+    zoom.setAttribute('aria-haspopup', 'dialog');
+  }
+  const image = make('img');
+  image.src = zoom.href;
+  image.width = art.width;
+  image.height = art.height;
+  image.alt = art.alt;
+  image.decoding = 'async';
+  const badge = make('span', 'game-image-badge', '查看大图');
+  badge.setAttribute('aria-hidden', 'true');
+  zoom.append(image, badge);
+  figure.append(zoom, make('figcaption', '', '游戏原图'));
+  return figure;
+}
 function makeArchiveVoice(section, inline) {
   const src = window.overfieldArchiveVoices?.[activeFile]?.[section.id];
   if (!src) return null;
@@ -294,6 +318,8 @@ function showContent(requestedArt) {
   const openIds = new Set([...body.querySelectorAll('.reader-plate[open]')].map(node => node.dataset.art));
   let requestedLine;
   const frag = document.createDocumentFragment();
+  const originalArt = makeArchiveArt(s);
+  if (originalArt) frag.append(originalArt);
   const playbackHeading = '拾取或播放时的语音';
   const voice = makeArchiveVoice(s, s.lines.some(line => line.trim() === playbackHeading));
   let lastSpeaker = '';
