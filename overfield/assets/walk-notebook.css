@@ -274,3 +274,25 @@
 .field-story .doodle-game button:focus-visible {outline:2px solid #426f5e;outline-offset:2px}
 .field-story .doodle-answer {flex:0 0 100%;min-height:1.3rem;font-size:.83rem}
 @media(prefers-reduced-motion:reduce){.field-story .doodle-ring:not([hidden]) {animation:none}}
+
+/* The first-read trail: one scene and a clear way onward; the archive stays optional. */
+.field-story :is(.walk-choices,.walk-forward) {display:flex;align-items:flex-start;flex-wrap:wrap;gap:.45rem .85rem}
+.field-story .walk-forward {flex-direction:column;align-items:flex-start;margin:.15rem 0 .4rem}
+.field-story :is(.walk-skip,.walk-read) {display:inline-flex;align-items:center;flex-wrap:wrap;gap:.25rem .5rem;min-height:44px;color:#28554d}
+.field-story .walk-read {padding:.35rem .65rem;border:1px solid #9dbeb1;border-radius:.42rem .72rem .52rem .32rem;background:#edf6ed;font-weight:650}
+.field-story .walk-read span:first-child {font-size:.74rem;color:#3b6156}
+.field-story .walk-read:hover {background:#dcefe3}
+.field-story .walk-forward .walk-next {margin:0;padding-inline:.25rem;background:none}
+.field-story .walk-forward .walk-next:hover {background:#e5f1e9}
+.field-story .walk-extra {margin-top:.35rem;border-top:1px dashed #bdcdc3}
+.field-story .walk-extra > summary {display:flex;align-items:center;flex-wrap:wrap;gap:.12rem .5rem;min-height:44px;padding:.3rem .15rem;cursor:pointer;color:#405f57;list-style:none;font-weight:650}
+.field-story .walk-extra > summary::-webkit-details-marker {display:none}
+.field-story .walk-extra > summary::before {content:"+";width:.7em}
+.field-story .walk-extra[open] > summary::before {content:"−"}
+.field-story .walk-extra summary small {color:#4e625b;font-size:.73rem;font-weight:400}
+.field-story .walk-extra .walk-actions {padding-inline:1rem 0;font-size:.88rem}
+.field-story .walk-extra .walk-actions small {font-size:.68rem;color:#714952}
+.field-story #story-archive {scroll-margin-top:4rem}
+@media(max-width:420px) {
+ .field-story .walk-extra > summary small {flex:1 0 75%;padding-left:1.2rem}
+}
