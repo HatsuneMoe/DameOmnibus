@@ -17,6 +17,20 @@ let active = -1;
 let activeFile = '';
 let term = '';
 let catalogOpen = !compact.matches;
+let shelfOpen = false;
+const shelfToggle = el('readerShelfToggle');
+const shelfPanel = el('readerShelfPanel');
+function updateShelf() {
+  shelfToggle.hidden = !compact.matches;
+  shelfToggle.setAttribute('aria-expanded', String(shelfOpen));
+  shelfPanel.hidden = compact.matches && !shelfOpen;
+}
+function setShelf(open) {
+  shelfOpen = open;
+  catalogOpen = open || !compact.matches;
+  updateShelf();
+  updateDirectory();
+}
 let scrollOnNavigate = false;
 
 function recall(key) {
@@ -629,6 +643,7 @@ async function loadLocation() {
   const label=file.selectedOptions[0].textContent.split(' · ');
   el('volumeKind').textContent=label.length>1?label[0]:'文库选读';
   el('volumeTitle').textContent=label[1] || label[0];
+  el('readerShelfVolume').textContent=label[1] || label[0];
   el('ordinal').textContent='第 '+(active+1)+' / '+total+' 节';
   el('progress').max=total; el('progress').value=active+1;
   el('prev').disabled=active===0;
@@ -639,11 +654,12 @@ async function loadLocation() {
   save('place',hashFor(key,active));
   updateRibbon();
   if (requestedLine) {
+    if (compact.matches) setShelf(false);
     requestedLine.tabIndex = -1;
     requestedLine.focus({preventScroll:true});
     requestedLine.scrollIntoView({block:'start'});
   } else if (scrollOnNavigate || params.has('quote')) {
-    if (compact.matches) { catalogOpen=false; updateDirectory(); }
+    if (compact.matches) setShelf(false);
     el('page').focus({preventScroll:true});
     const match=term && (el('content').querySelector('mark') || el('page').querySelector('mark'));
     if (match) match.scrollIntoView({block:'center'});
@@ -663,7 +679,22 @@ el('catalogToggle').onclick=()=>{
   catalogOpen=!catalogOpen;
   updateDirectory();
 };
-compact.addEventListener('change',()=>{catalogOpen=!compact.matches;updateDirectory();});
+shelfToggle.onclick=()=>setShelf(!shelfOpen);
+shelfPanel.addEventListener('keydown',event=>{
+  if (event.key !== 'Escape' || !compact.matches || !shelfOpen) return;
+  event.preventDefault();
+  setShelf(false);
+  shelfToggle.focus();
+});
+compact.addEventListener('change',()=>{
+  const hadShelfFocus=shelfPanel.contains(document.activeElement);
+  setShelf(compact.matches && hadShelfFocus);
+});
+updateShelf();
+document.querySelector('.reader-skip').onclick=event=>{
+  event.preventDefault();
+  el('page').focus();
+};
 el('prev').onclick=()=>navigate(activeFile,active-1);
 el('next').onclick=()=>navigate(activeFile,active+1);
 el('back').onclick=e=>{e.preventDefault();window.scrollTo(0,0);};

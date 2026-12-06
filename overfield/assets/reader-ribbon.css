@@ -25,3 +25,24 @@
 }
 
 .archive .plate-context { margin:.6rem .75rem; color:var(--sub); font-size:.82rem; line-height:1.45 }
+
+/* The compact shelf is an inline paper tab, not a second reading surface. */
+.archive .reader-skip { position:absolute; z-index:8; top:.45rem; left:.75rem; transform:translateY(calc(-100% - 1rem)); padding:.65rem .85rem; border:1px solid var(--green); border-radius:.35rem; background:var(--sheet); color:var(--green); font-weight:700 }
+.archive .reader-skip:focus { transform:none; outline:2px solid var(--green); outline-offset:2px }
+.archive #readerShelfToggle[hidden], .archive .reader-shelf-panel[hidden] { display:none }
+.archive .preferences button, .archive .turn button { min-width:44px; min-height:44px }
+.archive .turn a { min-height:44px; display:inline-flex; align-items:center }
+@media(max-width:760px) {
+  .archive .library { display:block; padding:0 var(--gutter) }
+  .archive #readerShelfToggle { width:100%; min-height:44px; box-sizing:border-box; display:grid; align-items:center; grid-template-columns:auto auto minmax(0,1fr) auto; gap:.5rem; padding:.35rem .1rem; border:0; border-radius:0; background:transparent; color:var(--green); text-align:start; font-size:.87rem; font-weight:650 }
+  .archive #readerShelfVolume { min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; text-align:end; color:var(--sub); font-weight:400; font-size:.76rem }
+  .archive .shelf-tab-icon { padding:.05rem .24rem; border-inline-start:2px solid var(--green); background:var(--tint); border-radius:.12rem .27rem .27rem .12rem }
+  .archive #readerShelfToggle[aria-expanded="true"] .shelf-chevron { transform:rotate(180deg) }
+  .archive .reader-shelf-panel:not([hidden]) { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:4px 10px; padding:.65rem 0; border-top:1px dashed var(--rule); animation:archive-shelf-open .18s ease-out }
+  .archive .frontispiece { min-height:88px }
+  .archive .front-text { padding-block:.6rem }
+}
+@keyframes archive-shelf-open { from {opacity:.6; transform:translateY(-4px)} to {opacity:1; transform:none} }
+@media(prefers-reduced-motion:reduce) {
+  .archive .reader-shelf-panel:not([hidden]) { animation:none }
+}

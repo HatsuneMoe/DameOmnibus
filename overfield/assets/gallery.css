@@ -49,3 +49,6 @@ h1{font-size:clamp(2.2rem,7vw,4.2rem);line-height:1.08;margin:.12em 0 .2em;lette
 .album-clue summary{cursor:pointer;padding:.24rem 0;color:#405d64;font-weight:700}
 .album-clue ul{padding:0 0 0 1.1em;margin:.15rem 0 .5rem}
 .album-clue li+li{margin-top:.32rem}
+
+/* Keep the paper navigation, with more room for fingertips. */
+.topline nav a { display:inline-flex; align-items:center; justify-content:center; min-width:44px; min-height:44px }

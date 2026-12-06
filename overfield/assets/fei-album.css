@@ -53,3 +53,6 @@
 .fei-album-inline.fei-enhanced .fei-leaf{scroll-margin-top:10rem}
 .fei-album-inline .fei-print .game-image-link{display:block}
 .fei-album-inline .fei-print img{aspect-ratio:480/339}
+
+.fei-top nav a { display:inline-flex; align-items:center; min-width:44px; min-height:44px }
+.fei-top nav { padding-block:.3rem }

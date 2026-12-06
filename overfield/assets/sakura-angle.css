@@ -23,3 +23,5 @@
 @media(prefers-reduced-motion:reduce){.sakura-book.is-angle-ready .sakura-scene{cursor:auto}.is-angle-ready .sk-drag-surface{display:none}.sk-angle-tools span{display:none}.sk-is-rippling .sk-ripple{opacity:.75}}
 
 @media(max-width:560px){.sakura-book[data-umbrella-step="3"] .sk-fei-step .sk-paper-doll,.sk-fei.is-jumping .sk-fei-step .sk-paper-doll{transform:scale(1.06)}}
+
+.sk-angle-tools button { min-width:44px; min-height:44px }
