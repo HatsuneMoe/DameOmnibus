@@ -5,7 +5,7 @@
 **最近复核：Activity。**
 
 这里量的是当前仓库的对白导出，不是原游戏完整度。
-「已有引用」只数首页、剧情导览中能定位的场景；不代表已经分拣。
+「已有引用」包含现行页面与旧剧情整理归档中能定位的场景，不等于已在页面展示或完成分拣。
 「已分拣」指有逐段判断、说明和可定位原文。待证另列，不计入已分拣。
 未登记表示没有台账记录，不代表此前没人读过。
 
@@ -27,8 +27,8 @@
 | [S02](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02) | 29 | 12 | 29/29 | 0 | 0 |
 | [S03](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03) | 29 | 10 | 29/29 | 0 | 0 |
 | [S04](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04) | 25 | 5 | 25/25 | 0 | 0 |
-| **活动与玩法** | 12 | 4 | 12/12 | 0 | 0 |
-| [Activity](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Activity) | 10 | 4 | 10/10 | 0 | 0 |
+| **活动与玩法** | 12 | 3 | 12/12 | 0 | 0 |
+| [Activity](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Activity) | 10 | 3 | 10/10 | 0 | 0 |
 | [Gameplay](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Gameplay) | 2 | 0 | 2/2 | 0 | 0 |
 
 逐段台账：[C00](#c00逐段台账) · [C01](#c01逐段台账) · [C02](#c02逐段台账) · [C03](#c03逐段台账) · [C04](#c04逐段台账) · [C05](#c05逐段台账) · [C06](#c06逐段台账) · [C07](#c07逐段台账) · [C08](#c08逐段台账) · [C09](#c09逐段台账) · [S01](#s01逐段台账) · [S02](#s02逐段台账) · [S03](#s03逐段台账) · [S04](#s04逐段台账) · [Activity](#activity逐段台账) · [Gameplay](#gameplay逐段台账)
@@ -886,7 +886,7 @@
 
 | 场景 | 分拣 | 被引用 | 说明 |
 | --- | --- | --- | --- |
-| [Activity100021_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Activity&scene=Activity100021_Chat) | 关键 | 是 | 菲说F25未找到圣诞老人，诗仍想亲自探索。 |
+| [Activity100021_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Activity&scene=Activity100021_Chat) | 关键 |  | 菲说F25未找到圣诞老人，诗仍想亲自探索。 |
 | [Christmas_2025_Begin](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Activity&scene=Christmas_2025_Begin) | 关键 | 是 | 程橙橙来报到；这次去的是类似F25的模拟空间，雪带回现实仍不变，菲以此想到回忆。 |
 | [Dialog100001_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Activity&scene=Dialog100001_Chat) | 关键 | 是 | 芳汀说玩具库存经空间异常散落，探索部接下回收委托，荧荧负责奖励。 |
 | [Activity100011_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Activity&scene=Activity100011_Chat) | 补充 |  | 菲介绍F07附近的破落庭园和清理委托，幽灵只是目击报告。 |

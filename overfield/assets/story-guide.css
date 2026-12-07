@@ -1,10 +1,15 @@
 .field-story .story-guide .hero {grid-template-columns:minmax(0,1fr)}
 .story-guide .guide-kicker {font-size:.85rem;font-weight:700;color:#35675c;letter-spacing:.08em}
-.guide-index,.guide-notes {margin:1.45rem 0;padding:clamp(1rem,4vw,2rem);border:1px solid #b6d2c8;border-radius:1.2rem .8rem;background:#fbfdf8;scroll-margin-top:6rem}
-.guide-index h2,.guide-notes h2 {margin:0}
-.guide-index h3 {scroll-margin-top:6rem}
-.guide-index ul {padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(8rem,1fr));gap:.5rem}
-.guide-index a,.guide-notes a {display:flex;justify-content:space-between;gap:.5rem;align-items:center;min-height:44px;padding:.35rem .65rem;color:#244f46;background:#e7f2ec;border-radius:.65rem}
-.guide-notes {background:#fff9ee;border-color:#d9cbb0}
-.guide-notes a {display:inline-flex;background:#f2e5cd;color:#563d2e}
-.guide-index a:focus-visible,.guide-notes a:focus-visible {outline:2px solid #35675c;outline-offset:2px}
+.guide-index {margin:1.45rem 0;padding:clamp(1rem,4vw,2rem);border:1px solid #b6d2c8;border-radius:1.2rem .8rem;background:#fbfdf8;scroll-margin-top:6rem}
+.guide-index h2 {margin:0}
+.guide-index h3 {margin-top:1.4rem;scroll-margin-top:6rem}
+.guide-index ul {padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:.8rem}
+.guide-card {display:grid;grid-template-columns:minmax(6rem,30%) minmax(0,1fr);gap:.8rem;align-items:start;border:1px solid #d6e2d9;border-radius:.9rem .6rem;padding:.7rem;background:#fffef9;scroll-margin-top:6rem}
+.guide-card:target {outline:2px solid #597a71;outline-offset:2px}
+.guide-card img {display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:.4rem;background:#f4f0e5}
+.guide-card-num {color:#3f615b;font-size:.79rem}
+.guide-card h4,.guide-card p {margin:.15rem 0}
+.guide-card h4 {font-size:1.02rem;color:#244f46}
+.guide-card p {font-size:.91rem;line-height:1.55}
+.guide-card a {display:inline-flex;gap:.35em;align-items:center;min-height:44px;color:#244f46;text-underline-offset:.2em}
+.guide-card a:focus-visible {outline:2px solid #35675c;outline-offset:2px}

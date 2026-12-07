@@ -513,8 +513,8 @@ function updateCitation(params, kind) {
     return;
   }
   if (origin === 'walk-03-postcard') {
-    back.href = 'story-notes.html#walk-03-postcard';
-    back.textContent = '回剧情手记 · 咖啡馆明信片';
+    back.href = 'story.html#C03';
+    back.textContent = '回导读 · 夜访樱庭';
     return;
   }
   if (origin) {
@@ -554,8 +554,8 @@ function updateCitation(params, kind) {
       return;
     }
     const story = origin.startsWith('story-');
-    back.href = (story ? 'story-notes.html#' : 'index.html#') + origin;
-    back.textContent = story ? '返回剧情手记' : '返回手记出处';
+    back.href = (story ? 'story.html#' : 'index.html#') + origin;
+    back.textContent = story ? '返回导读篇目' : '返回手记出处';
   }
 }
 let pagePin;

@@ -27,10 +27,12 @@ def render():
         sections[key]=re.findall(r'^【(.+)】(?:[ \t]+\d+)?[ \t]*$',text,re.M)
     with (BASE/'data'/'client-art.csv').open(encoding='utf-8-sig', newline='') as source:
         files = {row[0]: (row[1], row[2], row[3]) for row in list(csv.reader(source))[1:] if len(row) == 4}
-    story = (BASE/'story-notes.html').read_text(encoding='utf-8')
+    story = json.loads((BASE/'data'/'story-citations-archive.json').read_text(encoding='utf-8'))['citations']
     story_refs = {}
-    for href in re.findall(r'<a [^>]*class="scene-source"[^>]*href="([^"]+)"',story):
-        href = html.unescape(href)
+    for entry in story:
+        if not entry['art_source']:
+            continue
+        href = entry['href']
         parsed = urlsplit(href)
         keys = parse_qs(parsed.fragment)
         if parsed.path=='reader.html' and keys.get('scene') and keys.get('art'):

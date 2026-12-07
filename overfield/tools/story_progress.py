@@ -18,7 +18,8 @@ SCOPES = (
     ("活动与玩法", ("Activity", "Gameplay")),
 )
 KINDS = {"key": "关键", "context": "补充", "blocked": "待证"}
-PAGES = ("index.html", "story.html", "story-notes.html")
+PAGES = ("index.html", "story.html")
+ARCHIVED_CITATIONS = "data/story-citations-archive.json"
 READER = "https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html"
 
 
@@ -84,8 +85,10 @@ def parse_scenes(source, book):
 def cite_links(inventory):
     found = {book: set() for book in inventory}
     errors = []
-    for page in PAGES:
-        for href in Page(read(page)).links:
+    sources = [(page, Page(read(page)).links) for page in PAGES]
+    sources.append((ARCHIVED_CITATIONS, [row["href"] for row in unique_json(read(ARCHIVED_CITATIONS))["citations"]]))
+    for page, links in sources:
+        for href in links:
             url = urlsplit(href)
             if url.scheme or url.netloc or url.path not in {"reader.html", "./reader.html"}:
                 continue
@@ -145,7 +148,7 @@ def render():
         f"**最近复核：{focus}。**",
         "",
         "这里量的是当前仓库的对白导出，不是原游戏完整度。",
-        "「已有引用」只数首页、剧情导览中能定位的场景；不代表已经分拣。",
+        "「已有引用」包含现行页面与旧剧情整理归档中能定位的场景，不等于已在页面展示或完成分拣。",
         "「已分拣」指有逐段判断、说明和可定位原文。待证另列，不计入已分拣。",
         "未登记表示没有台账记录，不代表此前没人读过。",
         "",
