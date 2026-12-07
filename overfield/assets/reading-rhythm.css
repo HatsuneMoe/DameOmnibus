@@ -1,0 +1,23 @@
+/* Paper rhythm: headings and source marks, without inner cards. */
+.rhythm-flow { max-inline-size: 42em; }
+.rhythm-flow > h4 { margin-block: 1.25em .3em; font-size: 1.03em; color: #614a5c; }
+.rhythm-flow > h4:first-child { margin-block-start: .75em; }
+.rhythm-flow > p:not(.refs), .rhythm-extra > p:not(.refs), .rhythm-note > p:not(.refs) {
+  margin-block: .35em .86em; line-height: 1.78;
+}
+.rhythm-flow .rhythm-refs {
+  border-inline-start: 2px solid #ba9ab2; padding-inline-start: .7rem; margin-block: .25rem 1rem;
+  gap: .3rem .65rem;
+}
+.rhythm-flow .rhythm-note { border-inline-start: 2px solid #af95b4; padding: .3rem 0 .1rem .8rem; margin-block: 1rem .1rem; }
+.rhythm-flow .rhythm-note > strong { font-size: .94em; color: #6a4d68; }
+.rhythm-flow .rhythm-extra {
+  border: 0; border-block-start: 1px dashed #bfa8b6; border-radius: 0; box-shadow: none;
+  background: none; margin-block: .9rem; padding: .15rem 0 .35rem;
+}
+.rhythm-flow .rhythm-extra summary { min-height: 44px; align-content: center; color: #634768; cursor: pointer; }
+.rhythm-flow .rhythm-extra summary:focus-visible { outline: 2px solid #775784; outline-offset: 3px; }
+.rhythm-flow .rhythm-extra[open] { padding-block-end: .85rem; }
+.train-reading .train-arrival { margin-block-end: 1.25rem; }
+.train-reading .train-turning-image { width: 100%; max-width: 34rem; margin-inline: auto; }
+.train-extras .train-cover, .train-extras .paper-theatre { max-inline-size: 29rem; margin-inline: auto; }
