@@ -128,7 +128,7 @@ function parse(key, text) {
 }
 function citationOrigin(params) {
   const id = params.get('from');
-  return /^(?:note-f11-hello|fei-(?:album|inline)-(?:hello|camera|company)|walk-03-postcard|walk-0[2-4]|(?:note|story)-[a-f0-9]{12}(?:-2)?|cast-[a-z0-9]+(?:-[a-z0-9]+-[1-9]\d*)?-[a-f0-9]{12})$/.test(id) ? id : null;
+  return /^(?:note-f11-hello|fei-(?:album|inline)-(?:hello|camera|company)|walk-03-postcard|walk-0[0-4]|walk-crossing|story-archive|(?:note|story)-[a-f0-9]{12}(?:-2)?|cast-[a-z0-9]+(?:-[a-z0-9]+-[1-9]\d*)?-[a-f0-9]{12})$/.test(id) ? id : null;
 }
 function citationAlbum(params) {
   const id = params.get('album');
@@ -513,8 +513,8 @@ function updateCitation(params, kind) {
     return;
   }
   if (origin === 'walk-03-postcard') {
-    back.href = 'story.html#walk-03-postcard';
-    back.textContent = '回海石榴那站 · 咖啡馆明信片';
+    back.href = 'story-notes.html#walk-03-postcard';
+    back.textContent = '回剧情手记 · 咖啡馆明信片';
     return;
   }
   if (origin) {
@@ -541,16 +541,21 @@ function updateCitation(params, kind) {
       back.textContent = '返回人物出处';
       return;
     }
-    const walk = /^(?:story-00abcde1234([01])|walk-0([2-4]))$/.exec(origin);
+    if (origin === 'walk-crossing' || origin === 'story-archive') {
+      back.href = 'story.html#' + origin;
+      back.textContent = '回无剧透导读';
+      return;
+    }
+    const walk = /^walk-0([0-4])$/.exec(origin);
     if (walk) {
-      const n = '0' + (walk[1] ?? walk[2]);
+      const n = '0' + walk[1];
       back.href = 'story.html#walk-' + n;
       back.textContent = '回到散步地图 · 第 ' + n + ' 站';
       return;
     }
     const story = origin.startsWith('story-');
-    back.href = (story ? 'story.html#' : 'index.html#') + origin;
-    back.textContent = story ? '返回剧情导览' : '返回手记出处';
+    back.href = (story ? 'story-notes.html#' : 'index.html#') + origin;
+    back.textContent = story ? '返回剧情手记' : '返回手记出处';
   }
 }
 let pagePin;

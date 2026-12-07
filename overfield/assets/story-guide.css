@@ -1,0 +1,10 @@
+.field-story .story-guide .hero {grid-template-columns:minmax(0,1fr)}
+.story-guide .guide-kicker {font-size:.85rem;font-weight:700;color:#35675c;letter-spacing:.08em}
+.guide-index,.guide-notes {margin:1.45rem 0;padding:clamp(1rem,4vw,2rem);border:1px solid #b6d2c8;border-radius:1.2rem .8rem;background:#fbfdf8;scroll-margin-top:6rem}
+.guide-index h2,.guide-notes h2 {margin:0}
+.guide-index h3 {scroll-margin-top:6rem}
+.guide-index ul {padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(8rem,1fr));gap:.5rem}
+.guide-index a,.guide-notes a {display:flex;justify-content:space-between;gap:.5rem;align-items:center;min-height:44px;padding:.35rem .65rem;color:#244f46;background:#e7f2ec;border-radius:.65rem}
+.guide-notes {background:#fff9ee;border-color:#d9cbb0}
+.guide-notes a {display:inline-flex;background:#f2e5cd;color:#563d2e}
+.guide-index a:focus-visible,.guide-notes a:focus-visible {outline:2px solid #35675c;outline-offset:2px}

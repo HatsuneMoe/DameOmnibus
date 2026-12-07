@@ -18,7 +18,7 @@ SCOPES = (
     ("活动与玩法", ("Activity", "Gameplay")),
 )
 KINDS = {"key": "关键", "context": "补充", "blocked": "待证"}
-PAGES = ("index.html", "story.html")
+PAGES = ("index.html", "story.html", "story-notes.html")
 READER = "https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html"
 
 
