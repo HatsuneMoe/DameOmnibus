@@ -1,0 +1,26 @@
+a.journal-bookmark {
+  display: inline-flex; align-items: center; min-height: 44px; max-width: 100%;
+  padding: .24rem .85rem; border: 1px solid #dbc395; border-radius: 4px 10px 10px 4px;
+  color: #5c4230; background: #fff5d9; line-height: 1.35; overflow-wrap: anywhere;
+  text-decoration: none; font-weight: 650;
+}
+a.journal-bookmark[hidden] { display: none; }
+a.journal-bookmark:hover { background: #ffebbb; }
+a.journal-bookmark:focus-visible, .journal-pencil a:focus-visible, .journal-sources summary:focus-visible {
+  outline: 2px solid #71547e; outline-offset: 3px;
+}
+.journal-bookmark-row { grid-column: 1 / -1; margin: 0 0 .55rem; }
+.journal-prose { max-inline-size: 38em; line-height: 1.8; }
+.journal-prose p { margin-block: .45rem .9rem; }
+.journal-prose .journal-beat { font-size: 1em; margin: 1.2rem 0 .3rem; color: #614b50; }
+.journal-prose .journal-pencil {
+  border-inline-start: 2px solid #b490b0; padding-inline-start: .75rem; margin-block: .7rem 1rem;
+}
+.journal-pencil a { text-decoration: underline; text-decoration-color: #a882a5; text-underline-offset: .22em; }
+.journal-pencil small { display: block; margin-block-start: .16rem; color: #6c555f; line-height: 1.5; }
+.journal-sources summary { display: list-item; align-content: center; min-height: 44px; color: #624765; cursor: pointer; }
+.journal-sources ul { margin: 0 0 .3rem; padding-inline-start: 1.15rem; }
+.journal-margin { color: #5e4e68; font-size: .93em; line-height: 1.65; margin-block: .45rem 1rem; padding-inline-start: .75rem; }
+[data-journal-place] { scroll-margin-top: 6rem; }
+[data-journal-place]:focus { outline: none; }
+[data-journal-place]:target { background: #fff5db; border-radius: .3rem; }

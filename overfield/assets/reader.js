@@ -505,6 +505,7 @@ function updateCitation(params, kind) {
   el('citationPlace').textContent = kind + ' · 第 ' + (active + 1) + ' 节';
   const back = el('citationReturn');
   back.hidden = !(album || origin);
+  back.classList.remove('journal-bookmark');
   back.classList.toggle('citation-postcard', !album && origin === 'walk-03-postcard');
   if (album) {
     back.href = 'gallery.html' + (params.get('albumResume') === '1' ? '?resume=' : '#') + album;
@@ -517,6 +518,13 @@ function updateCitation(params, kind) {
     return;
   }
   if (origin) {
+    const journalBookmark = window.overfieldJournalBookmark?.forCitation(origin);
+    if (journalBookmark) {
+      back.href = journalBookmark.href;
+      back.textContent = journalBookmark.label;
+      back.classList.add('journal-bookmark');
+      return;
+    }
     if (origin.startsWith('fei-inline-')) {
       back.href = 'index.html#' + origin;
       back.textContent = '回手记里的相册 · 这一页';

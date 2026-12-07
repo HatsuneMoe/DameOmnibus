@@ -393,7 +393,11 @@ class Dossier:
     def page(self, edges):
         p = self.p
         name = escape(p['name'])
-        out = [head(name + ' · 人物关系', '../', field_leaf=self.p['id'] == 'fei', dossier_leaf=True, voice_leaf=bool(p.get("audioClips"))), '<main class="dossier" id="top">']
+        page_head = head(name + ' · 人物关系', '../', field_leaf=self.p['id'] == 'fei', dossier_leaf=True, voice_leaf=bool(p.get("audioClips")))
+        if self.p['id'] == 'fei':
+            bookmark = '<link rel="stylesheet" href="../assets/journal-bookmark.css?v=1"><script defer src="../assets/journal-bookmark.js?v=1"></script>'
+            page_head = page_head.replace('</head>', bookmark + '</head>', 1)
+        out = [page_head, '<main class="dossier" id="top">']
         out.append(f'<a class="back-index" href="../characters.html#p-{p["id"]}">‹ 人物目录</a>')
         role = escape(p['role'])
         out.append(f'<section class="identity"><div><p class="dossier-group">{p["group"]}</p><h1>{name}</h1><p class="role-name">{role}</p>')
