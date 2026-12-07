@@ -31,12 +31,46 @@
   grid-column: 2; border-top: 1px dashed #8da9a0; padding-top: .7rem; scroll-margin-top: 7rem;
 }
 .field-story .story-chapter-turn h2 { margin: .05rem 0; font-size: clamp(1.35rem, 3vw, 1.75rem); }
-.field-story .story-continue {
-  display: inline-flex; align-items: center; gap: .35em; min-height: 44px;
-  font-size: .92rem; color: #285347; text-decoration: underline; text-underline-offset: .22em;
-}
 .field-story .story-chapter-turn + .layout { margin-top: .55rem; }
 .field-story #story-opening { scroll-margin-top: 7rem; }
 @media (max-width: 760px) {
   .field-story .story-chapter-turn { display: block; }
+}
+
+/* Fei leaves the reading cues inside the chapters, not on a second route. */
+.field-story .chapter-with-margin {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(12rem, .48fr);
+  gap: clamp(.85rem, 2.2vw, 1.6rem); align-items: start; margin-block-end: .9rem;
+}
+.field-story .chapter-lede { min-width: 0; }
+.field-story .chapter-lede > p:last-child { margin-block-end: 0; }
+.field-story .fei-margin-note {
+  position: relative; min-width: 0; margin: .3rem 0 0; padding: .65rem .85rem .4rem;
+  background: #edf7ee; border: 1px solid #bdd6c7; border-radius: .2rem .75rem .75rem .75rem;
+  box-shadow: 1px 2px 0 #d5e6dc; color: #24483c; scroll-margin-top: 6rem; overflow-wrap: anywhere;
+}
+.field-story .fei-margin-note::before {
+  content: ""; position: absolute; inset: -.28rem auto auto .8rem; width: 2.4rem; height: .54rem;
+  background: #dac391b0; transform: rotate(-5deg); pointer-events: none;
+}
+.field-story .fei-margin-note:target { outline: 2px solid #679286; outline-offset: 2px; }
+.field-story .fei-margin-label {
+  display: flex; align-items: center; gap: .42rem; margin: 0 0 .25rem;
+  font-size: .8rem; line-height: 1.3; font-weight: 720; color: #365e51;
+}
+.field-story .fei-margin-label img { border-radius: 50%; flex: none; }
+.field-story .fei-margin-label > span { margin-inline-start: auto; color: #497061; }
+.field-story .fei-margin-note h3 { margin: .2rem 0 0; font-size: 1rem; line-height: 1.4; color: #24483c; }
+.field-story .fei-margin-note .walk-read {
+  display: flex; gap: .35em; align-items: center; min-height: 44px; padding: .15rem 0;
+  color: #245342; background: none; border: 0; box-shadow: none;
+  font-weight: 650; text-decoration: underline; text-underline-offset: .22em;
+}
+.field-story .fei-margin-note .walk-extra { margin: 0; background: transparent; border: 0; border-top: 1px dashed #9ebfab; }
+.field-story .fei-margin-note .walk-extra > summary { min-height: 44px; align-content: center; color: #365e51; cursor: pointer; }
+.field-story .fei-margin-note .walk-actions { display: flex; flex-wrap: wrap; gap: .15rem .8rem; margin: 0 0 .3rem; }
+.field-story .fei-margin-note .walk-actions a { display: inline-flex; flex-wrap: wrap; align-items: center; min-height: 44px; gap: .2em; }
+.field-story #walk-map, .field-story #walk-crossing { scroll-margin-top: 6rem; }
+@media (max-width: 960px) {
+  .field-story .chapter-with-margin { grid-template-columns: minmax(0, 1fr); gap: .65rem; }
 }
