@@ -55,10 +55,13 @@ function initializeDirectory() {
   const select = document.getElementById('map-person');
   const chart = document.getElementById('map-chart');
   const map = document.getElementById('cast-map');
-  const stop = new URLSearchParams(location.search).get('walk');
+  const params = new URLSearchParams(location.search);
+  const stop = params.get('walk');
+  const fromClues = params.get('clue') === '1';
   const walkBack = map.querySelector('.walk-map-back');
   if (walkBack && /^0[0-4]$/.test(stop)) {
-    walkBack.href = 'story.html#walk-' + stop;
+    walkBack.href = 'story.html#walk-' + stop + (fromClues ? '-clues' : '');
+    walkBack.textContent = fromClues ? '回页边签 · 更多线索 ↩' : '回菲的页边签 · 主线 ' + stop + ' ↩';
     walkBack.hidden = false;
   }
   const switcher = document.querySelector('.view-switch');
@@ -125,7 +128,7 @@ function initializeDirectory() {
     const center = element('a', 'map-center', '');
     center.href = 'characters/' + id + '.html';
     if (/^0[0-4]$/.test(stop)) {
-      const mapSource = element('a', 'walk-map-source', '看这一站的原文 ↗');
+      const mapSource = element('a', 'walk-map-source', '看这条线索的原文 ↗');
       const citations = {
         '00': 'file=C00&scene=Dialog100043_End&from=story-00abcde12340&quote=' + encodeURIComponent('菲：【回溯】是【管理环组】的功能。通过同步观测位'),
         '01': 'file=C01&scene=Dialog101132_Chat&from=story-00abcde12341&quote=' + encodeURIComponent('咲：虽然这一次没有姐姐的消息，但我见到了“夜晚”'),
@@ -133,7 +136,9 @@ function initializeDirectory() {
         "03": "file=C03&scene=Dialog103011_Chat&quote=%E5%92%B2%EF%BC%9A%E6%9C%80%E8%BF%91%E4%B8%80%E6%AC%A1%E6%8E%A2%E7%B4%A2%E4%B8%AD%EF%BC%8C%E6%88%91%E5%8F%88%E4%B8%80%E6%AC%A1%E5%90%AC%E5%88%B0%E4%BA%86%E3%80%82&from=walk-03",
         "04": "file=C04&scene=Dialog104011_Chat&quote=%E8%8F%B2%EF%BC%9A%E7%B3%9F%E4%BA%86%EF%BC%81%E9%82%A3%E5%BE%97%E8%B5%B6%E5%BF%AB%E5%8E%BB%E6%95%91%E6%8F%B4%EF%BC%81&from=walk-04",
       };
-      mapSource.href = 'reader.html#' + citations[stop];
+      mapSource.href = 'reader.html#' + (fromClues
+        ? citations[stop].replace(/(&from=)[a-z0-9-]+/, '$1walk-' + stop + '-clues')
+        : citations[stop]);
       map.querySelector('.walk-map-source')?.remove();
       walkBack.after(mapSource);
     }
