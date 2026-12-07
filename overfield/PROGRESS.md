@@ -5,28 +5,28 @@
 **最近复核：Activity。**
 
 这里量的是当前仓库的对白导出，不是原游戏完整度。
-「已有引用」包含现行页面与旧剧情整理归档中能定位的场景，不等于已在页面展示或完成分拣。
+「已有引用」只数首页、剧情导览中能定位的场景；不代表已经分拣。
 「已分拣」指有逐段判断、说明和可定位原文。待证另列，不计入已分拣。
 未登记表示没有台账记录，不代表此前没人读过。
 
 | 范围 | 导出场景 | 已有引用 | 已分拣 | 待证 | 未登记 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| **主线** | 627 | 96 | 627/627 | 0 | 0 |
+| **主线** | 627 | 91 | 627/627 | 0 | 0 |
 | [C00](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C00) | 51 | 8 | 51/51 | 0 | 0 |
-| [C01](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C01) | 66 | 11 | 66/66 | 0 | 0 |
+| [C01](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C01) | 66 | 10 | 66/66 | 0 | 0 |
 | [C02](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C02) | 74 | 13 | 74/74 | 0 | 0 |
 | [C03](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C03) | 98 | 6 | 98/98 | 0 | 0 |
 | [C04](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C04) | 98 | 6 | 98/98 | 0 | 0 |
 | [C05](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C05) | 81 | 6 | 81/81 | 0 | 0 |
-| [C06](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06) | 46 | 4 | 46/46 | 0 | 0 |
-| [C07](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07) | 29 | 4 | 29/29 | 0 | 0 |
-| [C08](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08) | 52 | 25 | 52/52 | 0 | 0 |
-| [C09](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09) | 32 | 13 | 32/32 | 0 | 0 |
-| **外传** | 122 | 33 | 122/122 | 0 | 0 |
-| [S01](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01) | 39 | 6 | 39/39 | 0 | 0 |
+| [C06](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06) | 46 | 3 | 46/46 | 0 | 0 |
+| [C07](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07) | 29 | 3 | 29/29 | 0 | 0 |
+| [C08](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08) | 52 | 24 | 52/52 | 0 | 0 |
+| [C09](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09) | 32 | 12 | 32/32 | 0 | 0 |
+| **外传** | 122 | 30 | 122/122 | 0 | 0 |
+| [S01](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01) | 39 | 5 | 39/39 | 0 | 0 |
 | [S02](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S02) | 29 | 12 | 29/29 | 0 | 0 |
-| [S03](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03) | 29 | 10 | 29/29 | 0 | 0 |
-| [S04](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04) | 25 | 5 | 25/25 | 0 | 0 |
+| [S03](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03) | 29 | 9 | 29/29 | 0 | 0 |
+| [S04](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04) | 25 | 4 | 25/25 | 0 | 0 |
 | **活动与玩法** | 12 | 3 | 12/12 | 0 | 0 |
 | [Activity](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Activity) | 10 | 3 | 10/10 | 0 | 0 |
 | [Gameplay](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=Gameplay) | 2 | 0 | 2/2 | 0 | 0 |
@@ -97,7 +97,7 @@
 
 | 场景 | 分拣 | 被引用 | 说明 |
 | --- | --- | --- | --- |
-| [Dialog101011_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C01&scene=Dialog101011_Chat) | 关键 | 是 | 芳汀让新人协助一位独立探索员，诗迫不及待想看她如何工作。 |
+| [Dialog101011_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C01&scene=Dialog101011_Chat) | 关键 |  | 芳汀让新人协助一位独立探索员，诗迫不及待想看她如何工作。 |
 | [Dialog101012_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C01&scene=Dialog101012_End) | 补充 |  | 菲给出会合坐标；波特曾带队探索，不等于咲是小队制。 |
 | [Dialog101013_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C01&scene=Dialog101013_End) | 补充 |  | 诗听见附近有人和灰物交手，提议过去帮忙。 |
 | [Dialog101015_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C01&scene=Dialog101015_Chat) | 关键 | 是 | 小队与天根咲会合；咲认得过去开会时站在博士身边的菲。 |
@@ -549,7 +549,7 @@
 
 | 场景 | 分拣 | 被引用 | 说明 |
 | --- | --- | --- | --- |
-| [Dialog106011_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106011_Chat) | 补充 | 是 | 兔从电视看到美食节；诗和直辉发现广场尚无预期的摊位。 |
+| [Dialog106011_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106011_Chat) | 补充 |  | 兔从电视看到美食节；诗和直辉发现广场尚无预期的摊位。 |
 | [Dialog106012_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106012_Chat) | 补充 |  | 朱寅自称阿虎；送来的食材箱已空，兔提议先为常的店拾海鲜。 |
 | [Dialog106013_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106013_End) | 补充 |  | 诗、兔、直辉和阿虎凑齐了小吃店当天可能够用的海鲜。 |
 | [Dialog106014_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C06&scene=Dialog106014_Chat) | 补充 |  | 常收下海鲜并给大家打包小吃，支持他们继续调查。 |
@@ -602,7 +602,7 @@
 
 | 场景 | 分拣 | 被引用 | 说明 |
 | --- | --- | --- | --- |
-| [Dialog107011_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07&scene=Dialog107011_Chat) | 补充 | 是 | 荧荧要介绍疯咖的“命运占卜师”；菲把占卜与观测类比，提到灵会曾研究空间占卜。 |
+| [Dialog107011_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07&scene=Dialog107011_Chat) | 补充 |  | 荧荧要介绍疯咖的“命运占卜师”；菲把占卜与观测类比，提到灵会曾研究空间占卜。 |
 | [Dialog107012_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07&scene=Dialog107012_Chat) | 补充 |  | 荧荧用三个回答推测占卜师是罗塔的人，菲和诗指出措辞并不能坐实。 |
 | [Dialog107013_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07&scene=Dialog107013_Chat) | 关键 |  | 芳汀请小队带F25久未联系的新人回去，校准新人稳定值；琳在带她。 |
 | [Dialog107014_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C07&scene=Dialog107014_Chat) | 补充 |  | 琳和诗是同期；技术部确认洛洛莓的环仍能收发请求，琳推测她只是舍不得离开水晶球。 |
@@ -638,7 +638,7 @@
 
 | 场景 | 分拣 | 被引用 | 说明 |
 | --- | --- | --- | --- |
-| [Dialog108011_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108011_Chat) | 关键 | 是 | 荧荧请小队替她找玩捉迷藏的莉和格；两名孩子是来罗塔定期检查的罗格斯患者，不是空间失踪案。 |
+| [Dialog108011_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108011_Chat) | 关键 |  | 荧荧请小队替她找玩捉迷藏的莉和格；两名孩子是来罗塔定期检查的罗格斯患者，不是空间失踪案。 |
 | [Dialog108012_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108012_Chat) | 补充 | 是 | 菲借队长的管理环组给莉补斯坦因素；她也说明队长用探索员照片当头像是为遵守隐私协议。 |
 | [Dialog108013_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108013_Chat) | 补充 |  | 秘密基地没找到格；菲和诗说明罗格斯患儿稳定性不足时可能误入空间。 |
 | [Dialog108014_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C08&scene=Dialog108014_Chat) | 补充 |  | 米莉亚说“莉”是专用代号，格虽不爱当警长却会回应；菲婉拒警长头衔。 |
@@ -697,7 +697,7 @@
 
 | 场景 | 分拣 | 被引用 | 说明 |
 | --- | --- | --- | --- |
-| [Dialog109011_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109011_Chat) | 补充 | 是 | 诗没见到咲提到的通知，打算先请假，也想让队长歇歇。 |
+| [Dialog109011_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109011_Chat) | 补充 |  | 诗没见到咲提到的通知，打算先请假，也想让队长歇歇。 |
 | [Dialog109012_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109012_Chat) | 关键 | 是 | 诗介绍庆典与可自由进出的模拟空间；她猜队长没听过可能和时间顺序有关，没有给出结论。 |
 | [Dialog109013_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109013_Chat) | 关键 |  | 诗珂在办公室碰头，约去M03找菲并相约庆典见队长。 |
 | [Dialog109021_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=C09&scene=Dialog109021_Chat) | 补充 |  | 兔跟莉、格、蓝希走散；小伏提议随队长走，又教兔迷路就快跑、饿了就吃。 |
@@ -736,7 +736,7 @@
 
 | 场景 | 分拣 | 被引用 | 说明 |
 | --- | --- | --- | --- |
-| [Dialog200001_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200001_Chat) | 关键 | 是 | 荧荧喜欢的火锅店因交叠停业，请队长和诗去F20找证据。 |
+| [Dialog200001_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200001_Chat) | 关键 |  | 荧荧喜欢的火锅店因交叠停业，请队长和诗去F20找证据。 |
 | [Dialog200002_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200002_End) | 补充 |  | 菲首次实地到F20，按若干稳定值波动坐标调查。 |
 | [Dialog200003_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200003_End) | 补充 |  | 菲在首个坐标取数据并清理可能影响稳定性的灰物。 |
 | [Dialog200004_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S01&scene=Dialog200004_End) | 补充 |  | 首处波动可归于灰物；现场同事提取店内资料，菲说明取证要赶在交叠稳定前。 |
@@ -818,7 +818,7 @@
 
 | 场景 | 分拣 | 被引用 | 说明 |
 | --- | --- | --- | --- |
-| [Dialog230011_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03&scene=Dialog230011_End) | 关键 | 是 | 菲初入F11检查读数与录音；想找笔记本却没找到，先往研究部坐标去。 |
+| [Dialog230011_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03&scene=Dialog230011_End) | 关键 |  | 菲初入F11检查读数与录音；想找笔记本却没找到，先往研究部坐标去。 |
 | [Dialog230012_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03&scene=Dialog230012_End) | 补充 |  | 首次委托是在稳定区装因结晶收集设备，菲用博士关于犯错的话给自己打气。 |
 | [Dialog230013_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03&scene=Dialog230013_End) | 补充 |  | 菲摸索稳定器探测功能，准备寻找氤元素浓度高的安装点。 |
 | [Dialog230014_End](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S03&scene=Dialog230014_End) | 关键 |  | 安装测试过后，菲看到灰物，担心继续收集会吸引更多，决定清除。 |
@@ -854,7 +854,7 @@
 
 | 场景 | 分拣 | 被引用 | 说明 |
 | --- | --- | --- | --- |
-| [Dialog240011_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04&scene=Dialog240011_Chat) | 关键 | 是 | 小伏受托去找蓝希参加音乐节；蓝希看她饿了，用魔术变出糖。 |
+| [Dialog240011_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04&scene=Dialog240011_Chat) | 关键 |  | 小伏受托去找蓝希参加音乐节；蓝希看她饿了，用魔术变出糖。 |
 | [Dialog240012_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04&scene=Dialog240012_Chat) | 补充 |  | 莉接过护送任务；蓝希注意到有人不开心，想和蛙蛙帮忙。 |
 | [Dialog240013_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04&scene=Dialog240013_Chat) | 关键 |  | 黑川的整副牌不见；蓝希变错了牌，但夹在牌里的糖让两位大人开心。 |
 | [Dialog240014_Chat](https://hatsunemoe.github.io/DameOmnibus/overfield/reader.html#file=S04&scene=Dialog240014_Chat) | 补充 |  | 莉猜格拿牌防止赌博，并未证实；蓝希从她帽子变出糖，兔接手护送。 |
