@@ -22,13 +22,21 @@
 .train-reading .train-turning-image { width: 100%; max-width: 34rem; margin-inline: auto; }
 .train-extras .train-cover, .train-extras .paper-theatre { max-inline-size: 29rem; margin-inline: auto; }
 
-/* The route and chapter archive share a single handoff, not two introductions. */
-.field-story .story-archive-head {border-top:1px dashed #8da9a0;padding-top:1.05rem;margin:1rem 0;scroll-margin-top:6rem}
-.field-story .story-archive-head h2 {margin:.12rem 0 .3rem;font-size:clamp(1.3rem,3vw,1.7rem)}
-.field-story .story-archive-head p {margin:.15rem 0}
-.field-story .story-archive-kicker {color:#4b7468;font-size:.8rem;letter-spacing:.07em;font-weight:700}
-.field-story .story-archive-head .story-bookmarks {margin:.6rem 0 0}
-.field-story .story-recap {margin:0 0 1rem;background:#f8fbf5;border:1px solid #b8cec4;border-radius:.85rem}
-.field-story .story-recap > summary {cursor:pointer;padding:.72rem .85rem;min-height:44px;color:#285347;overflow-wrap:anywhere}
-.field-story .story-recap > summary small {margin-left:.45rem;color:#46685e}
-.field-story .story-recap-pages {min-width:0}
+/* A small section turn, aligned with the chapter column on wide screens. */
+.field-story .story-chapter-turn {
+  display: grid; grid-template-columns: minmax(185px, 1fr) minmax(0, 3.5fr);
+  gap: clamp(20px, 4vw, 52px); margin-block: 1.5rem 0; scroll-margin-top: 7rem;
+}
+.field-story .story-chapter-turn > section {
+  grid-column: 2; border-top: 1px dashed #8da9a0; padding-top: .7rem; scroll-margin-top: 7rem;
+}
+.field-story .story-chapter-turn h2 { margin: .05rem 0; font-size: clamp(1.35rem, 3vw, 1.75rem); }
+.field-story .story-continue {
+  display: inline-flex; align-items: center; gap: .35em; min-height: 44px;
+  font-size: .92rem; color: #285347; text-decoration: underline; text-underline-offset: .22em;
+}
+.field-story .story-chapter-turn + .layout { margin-top: .55rem; }
+.field-story #story-opening { scroll-margin-top: 7rem; }
+@media (max-width: 760px) {
+  .field-story .story-chapter-turn { display: block; }
+}
